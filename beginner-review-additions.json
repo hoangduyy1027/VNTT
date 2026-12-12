@@ -1,0 +1,686 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-08",
+  "questions": [
+    {
+      "id": "rev-beginner-gomun-sequence",
+      "stage": 0,
+      "subperiod": 4,
+      "topic": "events",
+      "level": "remember",
+      "type": "choice",
+      "prompt": "Gò Mun nằm ở vị trí nào trong chuỗi văn hóa khảo cổ được học?",
+      "explanation": "Gò Mun tiếp sau Đồng Đậu và được đặt trước Đông Sơn trong phân kỳ khảo cổ.",
+      "pitfall": "Chuỗi văn hóa khảo cổ mô tả sự biến đổi hiện vật, không phải danh sách các triều vua.",
+      "sourceIds": [
+        "predongson"
+      ],
+      "options": [
+        "Trước Phùng Nguyên và Đồng Đậu.",
+        "Sau Đồng Đậu và trước Đông Sơn.",
+        "Sau Đông Sơn và trước Đồng Đậu.",
+        "Cùng vị trí với Phùng Nguyên, trước Đồng Đậu."
+      ],
+      "answer": 1,
+      "optionExplanations": [
+        "Phùng Nguyên và Đồng Đậu được đặt trước Gò Mun.",
+        "Đây là thứ tự được trình bày trong bài học.",
+        "Đông Sơn được đặt sau Gò Mun.",
+        "Gò Mun thuộc giai đoạn sau Đồng Đậu trong chuỗi này."
+      ],
+      "hint": "Tìm hai tên văn hóa đứng ngay trước và sau Gò Mun trong bài đọc."
+    },
+    {
+      "id": "rev-beginner-gomun-fishing",
+      "stage": 0,
+      "subperiod": 4,
+      "topic": "society",
+      "level": "understand",
+      "type": "choice",
+      "prompt": "Lưỡi câu đồng và chì lưới Gò Mun giúp nhận biết hoạt động nào của cư dân?",
+      "explanation": "Lưỡi câu và chì lưới là tư liệu về đánh bắt, một hoạt động bên cạnh trồng trọt và săn bắn.",
+      "pitfall": "Không suy ra cư dân chỉ có một cách kiếm sống từ một nhóm hiện vật.",
+      "sourceIds": [
+        "gomun_fishing"
+      ],
+      "options": [
+        "Làm đồ trang sức.",
+        "Se sợi và dệt vải.",
+        "Chế tạo đồ gốm.",
+        "Đánh bắt cá."
+      ],
+      "answer": 3,
+      "optionExplanations": [
+        "Công dụng của lưỡi câu và chì lưới gắn với đánh bắt.",
+        "Hai loại hiện vật này không phải dụng cụ se sợi.",
+        "Chúng phản ánh đánh bắt hơn là sản xuất đồ gốm.",
+        "Lưỡi câu và chì lưới trực tiếp phục vụ đánh bắt."
+      ],
+      "hint": "Liên hệ tên và công dụng của từng hiện vật với cách cư dân kiếm thức ăn."
+    },
+    {
+      "id": "rev-beginner-gomun-community",
+      "stage": 0,
+      "subperiod": 4,
+      "topic": "government",
+      "level": "understand",
+      "type": "choice",
+      "prompt": "Nên hiểu Gò Mun là gì trong bài học này?",
+      "explanation": "Gò Mun là tên văn hóa khảo cổ phản ánh các cộng đồng tiền nhà nước; tư liệu đang dùng chưa xác lập tên người cầm quyền.",
+      "pitfall": "Tên một văn hóa khảo cổ không tự chứng minh đã có một vương triều cùng tên.",
+      "sourceIds": [
+        "predongson"
+      ],
+      "options": [
+        "Một văn hóa khảo cổ của các cộng đồng tiền nhà nước.",
+        "Một vương triều có danh sách vua đã xác định.",
+        "Một kinh đô của nhà nước Âu Lạc.",
+        "Một đơn vị hành chính do nhà Hán đặt ra."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Cách gọi này phù hợp với di tích và hiện vật được giới thiệu.",
+        "Bài học chưa có căn cứ xác lập một triều vua Gò Mun.",
+        "Bài học không xác định Gò Mun là kinh đô Âu Lạc.",
+        "Gò Mun được trình bày là văn hóa khảo cổ, không phải đơn vị cai trị Hán."
+      ],
+      "hint": "Chú ý bài học dùng hiện vật và di tích hay tên vua để nhận diện Gò Mun."
+    },
+    {
+      "id": "rev-beginner-han-111bce",
+      "stage": 1,
+      "subperiod": 1,
+      "topic": "events",
+      "level": "remember",
+      "type": "choice",
+      "prompt": "Từ năm 111 TCN, vùng đất Âu Lạc cũ chuyển sang chịu sự cai trị của triều đại nào?",
+      "explanation": "Nhà Hán đánh bại Nam Việt năm 111 TCN rồi thiết lập bộ máy cai trị trên các vùng đất vừa chiếm.",
+      "pitfall": "Phân biệt giai đoạn thuộc Nam Việt với giai đoạn nhà Hán trực tiếp cai trị.",
+      "sourceIds": [
+        "han_administration"
+      ],
+      "options": [
+        "Nhà Đường.",
+        "Nhà Minh.",
+        "Nhà Hán.",
+        "Nhà Tống."
+      ],
+      "answer": 2,
+      "optionExplanations": [
+        "Nhà Đường thuộc một giai đoạn muộn hơn trong dòng lịch sử.",
+        "Nhà Minh không phải triều đại tiếp quản vùng đất này năm 111 TCN.",
+        "Đây là triều đại đánh bại Nam Việt và thiết lập cai trị năm 111 TCN.",
+        "Nhà Tống không phải chính quyền cai trị được nói đến ở mốc này."
+      ],
+      "hint": "Đối chiếu tên giai đoạn với sự kiện nhà Hán đánh bại Nam Việt."
+    },
+    {
+      "id": "rev-beginner-han-administration",
+      "stage": 1,
+      "subperiod": 1,
+      "topic": "government",
+      "level": "remember",
+      "type": "choice",
+      "prompt": "Nhà Hán tổ chức cai trị vùng đất Âu Lạc cũ bằng cách nào được nêu trong bài?",
+      "explanation": "Nhà Hán tổ chức các quận và cử quan cai trị; buổi đầu vẫn có vai trò của Lạc tướng ở địa phương.",
+      "pitfall": "Việc nhà Hán cử quan cai trị không có nghĩa mọi cộng đồng và vai trò địa phương lập tức biến mất.",
+      "sourceIds": [
+        "han_administration"
+      ],
+      "options": [
+        "Tổ chức các quận và cử quan cai trị.",
+        "Duy trì một triều đình Âu Lạc độc lập.",
+        "Giao quyền cho vua Lê và chúa Trịnh.",
+        "Chia quyền giữa các chúa Trịnh và Nguyễn."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Đây là cách tổ chức được nêu trực tiếp trong bài đọc.",
+        "Bài học trình bày chế độ cai trị của Hán, không phải triều đình Âu Lạc độc lập.",
+        "Vua Lê và chúa Trịnh thuộc một bối cảnh lịch sử khác.",
+        "Cục diện Trịnh–Nguyễn không thuộc thời Hán."
+      ],
+      "hint": "Tìm tên đơn vị quản lý và người do chính quyền Hán cử đến."
+    },
+    {
+      "id": "rev-beginner-han-trung40",
+      "stage": 1,
+      "subperiod": 1,
+      "topic": "events",
+      "level": "remember",
+      "type": "choice",
+      "prompt": "Cuộc khởi nghĩa nào năm 40 mở ra một thời gian tự chủ ngắn sau khi chống chính quyền Đông Hán?",
+      "explanation": "Khởi nghĩa Hai Bà Trưng năm 40 lật đổ chính quyền Đông Hán ở nhiều địa phương và mở ra một thời gian tự chủ ngắn.",
+      "pitfall": "Không nhầm thời gian tự chủ ngắn này với thời kỳ độc lập lâu dài từ thế kỷ X.",
+      "sourceIds": [
+        "trung40",
+        "earlyindependence"
+      ],
+      "options": [
+        "Khởi nghĩa Lam Sơn.",
+        "Cuộc dẹp loạn của Đinh Bộ Lĩnh.",
+        "Cuộc kháng chiến do Ngô Quyền chỉ huy.",
+        "Khởi nghĩa Hai Bà Trưng."
+      ],
+      "answer": 3,
+      "optionExplanations": [
+        "Lam Sơn không phải cuộc khởi nghĩa năm 40 được hỏi.",
+        "Đinh Bộ Lĩnh gắn với việc chấm dứt cát cứ thế kỷ X.",
+        "Ngô Quyền gắn với bước ngoặt Bạch Đằng năm 938.",
+        "Hai Bà Trưng lãnh đạo cuộc khởi nghĩa năm 40 chống chính quyền Đông Hán."
+      ],
+      "hint": "Tìm cuộc khởi nghĩa ở phần kết quả của bài đọc về thời Hán."
+    },
+    {
+      "id": "rev-beginner-ngo-founder",
+      "stage": 2,
+      "subperiod": 0,
+      "topic": "figures",
+      "level": "remember",
+      "type": "choice",
+      "prompt": "Ai chỉ huy chiến thắng Bạch Đằng năm 938 và xưng vương năm 939?",
+      "explanation": "Ngô Quyền đánh bại cuộc xâm lược của Nam Hán năm 938, rồi xưng vương năm 939 và sáng lập triều Ngô.",
+      "pitfall": "Chiến thắng năm 938 và việc xưng vương năm 939 là hai mốc kế tiếp nhau.",
+      "sourceIds": [
+        "ngo938",
+        "ngodinhmuseum"
+      ],
+      "options": [
+        "Đinh Bộ Lĩnh.",
+        "Ngô Quyền.",
+        "Lê Hoàn.",
+        "Lê Lợi."
+      ],
+      "answer": 1,
+      "optionExplanations": [
+        "Đinh Bộ Lĩnh không phải người chỉ huy chiến thắng Bạch Đằng năm 938.",
+        "Ngô Quyền gắn với cả hai mốc 938 và 939 trong bài.",
+        "Lê Hoàn thuộc giai đoạn Tiền Lê, sau triều Ngô.",
+        "Lê Lợi gắn với khởi nghĩa Lam Sơn và triều Lê sơ."
+      ],
+      "hint": "Liên hệ tên triều Ngô với người đứng đầu được giới thiệu trong bài."
+    },
+    {
+      "id": "rev-beginner-ngo-capital",
+      "stage": 2,
+      "subperiod": 0,
+      "topic": "government",
+      "level": "remember",
+      "type": "choice",
+      "prompt": "Ngô Quyền đóng đô ở đâu sau khi xưng vương?",
+      "explanation": "Năm 939, Ngô Quyền xưng vương và đóng đô ở Cổ Loa, đồng thời xây dựng thiết chế triều đình.",
+      "pitfall": "Không nhầm nơi đóng đô của triều Ngô với kinh đô của các triều sau.",
+      "sourceIds": [
+        "ngodinhmuseum"
+      ],
+      "options": [
+        "Hoa Lư.",
+        "Thăng Long.",
+        "Cổ Loa.",
+        "Tây Đô."
+      ],
+      "answer": 2,
+      "optionExplanations": [
+        "Hoa Lư không phải nơi đóng đô của Ngô Quyền được nêu trong bài.",
+        "Thăng Long không phải đáp án cho triều Ngô ở mốc này.",
+        "Bài đọc xác định Cổ Loa là nơi Ngô Quyền đóng đô.",
+        "Tây Đô không phải kinh đô của triều Ngô."
+      ],
+      "hint": "Tìm địa danh đi cùng việc Ngô Quyền xưng vương năm 939."
+    },
+    {
+      "id": "rev-beginner-ngo-fragmentation",
+      "stage": 2,
+      "subperiod": 0,
+      "topic": "government",
+      "level": "understand",
+      "type": "choice",
+      "prompt": "Điều gì làm chính quyền triều Ngô suy yếu sau khi Ngô Quyền mất năm 944?",
+      "explanation": "Tranh chấp trong triều và sự nổi lên của các thế lực địa phương làm chính quyền suy yếu, dẫn tới cục diện cát cứ.",
+      "pitfall": "Không coi một chiến thắng quân sự là bảo đảm cho sự ổn định lâu dài của chính quyền.",
+      "sourceIds": [
+        "ngodinhmuseum",
+        "militaryearly"
+      ],
+      "options": [
+        "Tranh chấp trong triều và sự nổi lên của các thế lực địa phương.",
+        "Nhà Minh thiết lập chế độ đô hộ ngay sau năm 944.",
+        "Lam Sơn mở rộng vùng kiểm soát trong thế kỷ X.",
+        "Chính quyền trung ương đã chấm dứt hoàn toàn các thế lực địa phương."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Đây là những yếu tố được bài học dùng để giải thích sự suy yếu.",
+        "Chế độ Minh thuộc thuộc giai đoạn sau nhiều thế kỷ.",
+        "Lam Sơn không thuộc bối cảnh sau khi Ngô Quyền mất.",
+        "Bài đọc cho thấy thế lực địa phương phát triển, không bị loại bỏ hoàn toàn."
+      ],
+      "hint": "Chú ý hai nơi phát sinh tranh chấp: trong triều và ở các địa phương."
+    },
+    {
+      "id": "rev-beginner-catcu-meaning",
+      "stage": 2,
+      "subperiod": 1,
+      "topic": "government",
+      "level": "understand",
+      "type": "choice",
+      "prompt": "Cụm từ “cát cứ và mười hai sứ quân” phản ánh tình trạng nào?",
+      "explanation": "Quyền lực phân tán vào các thủ lĩnh địa phương, chưa có triều đình đủ sức quản lý thống nhất đất nước.",
+      "pitfall": "Mười hai sứ quân không phải mười hai quan chức cùng phục vụ một trung ương vững mạnh.",
+      "sourceIds": [
+        "militaryearly"
+      ],
+      "options": [
+        "Đất nước được quản lý thống nhất bởi một triều đình mạnh.",
+        "Các thủ lĩnh địa phương đều từ bỏ lực lượng riêng.",
+        "Một bộ máy quận của nhà Hán được khôi phục.",
+        "Nhiều thủ lĩnh kiểm soát những vùng riêng, quyền lực trung ương suy yếu."
+      ],
+      "answer": 3,
+      "optionExplanations": [
+        "Đây là tình trạng trái với sự phân tán quyền lực được mô tả.",
+        "Các thế lực địa phương nắm quyền riêng trong cục diện cát cứ.",
+        "Bài học nói về các thủ lĩnh thế kỷ X, không phải bộ máy Hán.",
+        "Đây là đặc điểm chính của cục diện mười hai sứ quân."
+      ],
+      "hint": "Tự hỏi quyền lực lúc này tập trung vào một triều đình hay phân tán ở địa phương."
+    },
+    {
+      "id": "rev-beginner-catcu-dinh",
+      "stage": 2,
+      "subperiod": 1,
+      "topic": "figures",
+      "level": "remember",
+      "type": "choice",
+      "prompt": "Thủ lĩnh Hoa Lư nào tập hợp lực lượng và đánh dẹp các sứ quân?",
+      "explanation": "Đinh Bộ Lĩnh từ Hoa Lư tập hợp lực lượng, liên kết với Trần Lãm và chấm dứt cục diện cát cứ.",
+      "pitfall": "Phân biệt người lãnh đạo việc thống nhất với các thủ lĩnh liên kết cùng ông.",
+      "sourceIds": [
+        "militaryearly",
+        "dinhunification"
+      ],
+      "options": [
+        "Trần Lãm.",
+        "Đinh Bộ Lĩnh.",
+        "Ngô Xương Văn.",
+        "Lê Hoàn."
+      ],
+      "answer": 1,
+      "optionExplanations": [
+        "Trần Lãm là thủ lĩnh liên kết với Đinh Bộ Lĩnh trong bài.",
+        "Đinh Bộ Lĩnh là thủ lĩnh Hoa Lư được hỏi.",
+        "Ngô Xương Văn thuộc diễn biến dẫn tới cục diện cát cứ, không phải đáp án.",
+        "Lê Hoàn gắn với triều Tiền Lê, sau nhà Đinh."
+      ],
+      "hint": "Tìm nhân vật gắn với cả Hoa Lư và kết quả chấm dứt cát cứ."
+    },
+    {
+      "id": "rev-beginner-catcu-968",
+      "stage": 2,
+      "subperiod": 1,
+      "topic": "events",
+      "level": "remember",
+      "type": "choice",
+      "prompt": "Sau khi chấm dứt cát cứ, Đinh Bộ Lĩnh làm gì năm 968?",
+      "explanation": "Năm 968, Đinh Bộ Lĩnh lên ngôi hoàng đế, lập nhà Đinh với quốc hiệu Đại Cồ Việt.",
+      "pitfall": "Năm 968 đánh dấu việc lập nhà Đinh, không phải sự ra đời của triều Ngô hay Tiền Lê.",
+      "sourceIds": [
+        "dinhunification",
+        "nationalnames"
+      ],
+      "options": [
+        "Lập triều Ngô và đóng đô ở Cổ Loa.",
+        "Lập triều Tiền Lê với quốc hiệu Đại Việt.",
+        "Lên ngôi hoàng đế, lập nhà Đinh với quốc hiệu Đại Cồ Việt.",
+        "Lập triều Lê sơ sau thắng lợi Lam Sơn."
+      ],
+      "answer": 2,
+      "optionExplanations": [
+        "Triều Ngô gắn với Ngô Quyền và có trước cục diện cát cứ này.",
+        "Tiền Lê không phải triều đại Đinh Bộ Lĩnh lập năm 968.",
+        "Đây là kết quả chính trị của quá trình chấm dứt cát cứ.",
+        "Lê sơ và Lam Sơn thuộc giai đoạn muộn hơn."
+      ],
+      "hint": "Ghép tên Đinh Bộ Lĩnh với triều đại và quốc hiệu được nêu ở cuối bài."
+    },
+    {
+      "id": "rev-beginner-tienle-founder",
+      "stage": 2,
+      "subperiod": 3,
+      "topic": "figures",
+      "level": "remember",
+      "type": "choice",
+      "prompt": "Ai lên ngôi năm 980, mở đầu triều Tiền Lê?",
+      "explanation": "Lê Hoàn lên ngôi năm 980 trong lúc triều Đinh biến động và nhà Tống chuẩn bị tiến công.",
+      "pitfall": "Phân biệt Lê Hoàn của Tiền Lê với Lê Lợi của Lê sơ.",
+      "sourceIds": [
+        "lehoan"
+      ],
+      "options": [
+        "Lê Hoàn.",
+        "Đinh Bộ Lĩnh.",
+        "Ngô Quyền.",
+        "Lê Lợi."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Lê Hoàn là người lên ngôi năm 980 được bài học giới thiệu.",
+        "Đinh Bộ Lĩnh sáng lập nhà Đinh, không phải Tiền Lê.",
+        "Ngô Quyền sáng lập triều Ngô, trước thời Tiền Lê.",
+        "Lê Lợi gắn với Lê sơ, không phải Tiền Lê."
+      ],
+      "hint": "Tìm nhân vật còn được gọi là Lê Đại Hành trong bài đọc."
+    },
+    {
+      "id": "rev-beginner-tienle-song981",
+      "stage": 2,
+      "subperiod": 3,
+      "topic": "wars",
+      "level": "remember",
+      "type": "choice",
+      "prompt": "Năm 981, Lê Hoàn lãnh đạo kháng chiến thắng lợi chống quân nào?",
+      "explanation": "Thắng lợi chống Tống năm 981 là mốc quân sự quan trọng của triều Tiền Lê.",
+      "pitfall": "Không nhầm nhà Tống ở mốc 981 với Nam Hán ở chiến thắng Bạch Đằng năm 938.",
+      "sourceIds": [
+        "lehoan"
+      ],
+      "options": [
+        "Quân Nam Hán.",
+        "Quân Minh.",
+        "Quân Mông–Nguyên.",
+        "Quân Tống."
+      ],
+      "answer": 3,
+      "optionExplanations": [
+        "Nam Hán gắn với cuộc kháng chiến do Ngô Quyền chỉ huy năm 938.",
+        "Quân Minh không phải đối phương ở mốc 981.",
+        "Mông–Nguyên gắn với những cuộc kháng chiến thời Trần.",
+        "Lê Hoàn lãnh đạo cuộc kháng chiến chống Tống thắng lợi năm 981."
+      ],
+      "hint": "Đối chiếu lực lượng chuẩn bị tiến công năm 980 với chiến thắng năm sau."
+    },
+    {
+      "id": "rev-beginner-tienle-agriculture",
+      "stage": 2,
+      "subperiod": 3,
+      "topic": "society",
+      "level": "understand",
+      "type": "choice",
+      "prompt": "Lễ cày tịch điền do Lê Hoàn thực hiện năm 987 thể hiện điều gì?",
+      "explanation": "Việc nhà vua cày tịch điền ở Đọi Sơn được bài học dùng để thể hiện sự quan tâm của triều đình đến nông nghiệp.",
+      "pitfall": "Lễ tịch điền gắn với sản xuất nông nghiệp, không phải mốc đổi triều đại.",
+      "sourceIds": [
+        "letichdien"
+      ],
+      "options": [
+        "Triều đình chuyển kinh đô khỏi Hoa Lư.",
+        "Triều đình quan tâm và khuyến khích nông nghiệp.",
+        "Nhà Tiền Lê kết thúc và nhà Lý ra đời.",
+        "Triều đình chấm dứt hoạt động trồng trọt."
+      ],
+      "answer": 1,
+      "optionExplanations": [
+        "Lễ tịch điền không được bài đọc trình bày như một cuộc dời đô.",
+        "Hành động cày ruộng của nhà vua biểu thị sự quan tâm đến nông nghiệp.",
+        "Mốc thay triều Tiền Lê bằng triều Lý là năm 1009 trong bài.",
+        "Ý nghĩa khuyến khích nông nghiệp trái với việc chấm dứt trồng trọt."
+      ],
+      "hint": "Liên hệ hành động cày ruộng với ngành sản xuất mà triều đình muốn quan tâm."
+    },
+    {
+      "id": "rev-beginner-lamson-minh1407",
+      "stage": 2,
+      "subperiod": 7,
+      "topic": "events",
+      "level": "remember",
+      "type": "choice",
+      "prompt": "Biến cố nào mở đầu giai đoạn Minh thuộc năm 1407?",
+      "explanation": "Sau khi nhà Hồ thất bại năm 1407, nhà Minh thiết lập chế độ đô hộ.",
+      "pitfall": "Phân biệt mốc bắt đầu Minh thuộc với mốc khởi nghĩa Lam Sơn năm 1418.",
+      "sourceIds": [
+        "leandmac"
+      ],
+      "options": [
+        "Lê Lợi lên ngôi hoàng đế.",
+        "Khởi nghĩa Lam Sơn giành thắng lợi.",
+        "Nhà Hồ thất bại và nhà Minh thiết lập chế độ đô hộ.",
+        "Nhà Mạc thay thế triều Lê sơ."
+      ],
+      "answer": 2,
+      "optionExplanations": [
+        "Lê Lợi lên ngôi năm 1428, sau khi giai đoạn này kết thúc.",
+        "Thắng lợi Lam Sơn thuộc năm 1427, không phải 1407.",
+        "Đây là biến cố mở đầu giai đoạn được học.",
+        "Sự thay đổi Lê sơ–Mạc thuộc một giai đoạn muộn hơn."
+      ],
+      "hint": "Tìm triều đại thất bại ngay trước khi nhà Minh thiết lập bộ máy cai trị."
+    },
+    {
+      "id": "rev-beginner-lamson-leloi1418",
+      "stage": 2,
+      "subperiod": 7,
+      "topic": "figures",
+      "level": "remember",
+      "type": "choice",
+      "prompt": "Ai lãnh đạo cuộc khởi nghĩa Lam Sơn từ năm 1418?",
+      "explanation": "Lê Lợi lãnh đạo khởi nghĩa Lam Sơn; Nguyễn Trãi tham mưu, soạn thư từ và văn kiện trong đấu tranh với quân Minh.",
+      "pitfall": "Phân biệt vai trò lãnh đạo khởi nghĩa của Lê Lợi với vai trò tham mưu của Nguyễn Trãi.",
+      "sourceIds": [
+        "leandmac",
+        "militaryearly"
+      ],
+      "options": [
+        "Lê Lợi.",
+        "Nguyễn Trãi.",
+        "Lê Hoàn.",
+        "Đinh Bộ Lĩnh."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Lê Lợi là người lãnh đạo khởi nghĩa được nêu trong bài.",
+        "Nguyễn Trãi giữ vai trò tham mưu và soạn thảo văn kiện.",
+        "Lê Hoàn gắn với triều Tiền Lê, không phải khởi nghĩa Lam Sơn.",
+        "Đinh Bộ Lĩnh gắn với việc chấm dứt cát cứ thế kỷ X."
+      ],
+      "hint": "Tìm nhân vật được bài đọc ghi rõ là người lãnh đạo từ năm 1418."
+    },
+    {
+      "id": "rev-beginner-lamson-outcome",
+      "stage": 2,
+      "subperiod": 7,
+      "topic": "events",
+      "level": "understand",
+      "type": "choice",
+      "prompt": "Chuỗi sự kiện nào thể hiện đúng kết quả của khởi nghĩa Lam Sơn?",
+      "explanation": "Thắng lợi năm 1427 kết thúc cuộc khởi nghĩa; năm 1428, Lê Lợi lên ngôi và mở đầu triều Lê sơ.",
+      "pitfall": "Không gộp năm thắng lợi 1427 và năm Lê Lợi lên ngôi 1428 thành một mốc duy nhất.",
+      "sourceIds": [
+        "leandmac"
+      ],
+      "options": [
+        "Thắng lợi năm 1418, rồi Lê Lợi lên ngôi năm 1427.",
+        "Lê Lợi lên ngôi năm 1407, rồi khởi nghĩa bắt đầu năm 1428.",
+        "Nhà Minh lập triều Lê sơ năm 1427, rồi Lê Lợi lên ngôi năm 1527.",
+        "Thắng lợi năm 1427, rồi Lê Lợi lên ngôi năm 1428."
+      ],
+      "answer": 3,
+      "optionExplanations": [
+        "Năm 1418 là mốc khởi đầu, không phải năm thắng lợi của khởi nghĩa.",
+        "Thứ tự và các mốc này không phù hợp với bài đọc.",
+        "Triều Lê sơ gắn với Lê Lợi lên ngôi năm 1428, không do nhà Minh lập.",
+        "Chuỗi này giữ đúng thứ tự thắng lợi quân sự rồi thành lập triều đại."
+      ],
+      "hint": "Đọc hai câu liên tiếp ở phần kết quả: năm kết thúc khởi nghĩa và năm mở đầu triều mới."
+    },
+    {
+      "id": "rev-beginner-leso-founder",
+      "stage": 2,
+      "subperiod": 8,
+      "topic": "figures",
+      "level": "remember",
+      "type": "choice",
+      "prompt": "Người sáng lập triều Lê sơ, lên ngôi năm 1428, là ai?",
+      "explanation": "Sau thắng lợi Lam Sơn, Lê Lợi lên ngôi năm 1428, tức Lê Thái Tổ, mở đầu triều Lê sơ.",
+      "pitfall": "Không nhầm Lê Thái Tổ với Lê Thánh Tông, vị vua gắn với những cải cách thế kỷ XV.",
+      "sourceIds": [
+        "leandmac"
+      ],
+      "options": [
+        "Lê Thánh Tông.",
+        "Lê Lợi.",
+        "Lê Hoàn.",
+        "Mạc Đăng Dung."
+      ],
+      "answer": 1,
+      "optionExplanations": [
+        "Lê Thánh Tông là vua gắn với cải cách và giáo dục, không phải người sáng lập.",
+        "Lê Lợi, tức Lê Thái Tổ, sáng lập triều Lê sơ.",
+        "Lê Hoàn mở đầu Tiền Lê, không phải Lê sơ.",
+        "Mạc Đăng Dung mở đầu triều Mạc sau thời Lê sơ."
+      ],
+      "hint": "Liên hệ vị vua đầu triều Lê sơ với người lãnh đạo Lam Sơn."
+    },
+    {
+      "id": "rev-beginner-leso-law",
+      "stage": 2,
+      "subperiod": 8,
+      "topic": "government",
+      "level": "remember",
+      "type": "choice",
+      "prompt": "Bộ luật nào được bài học nêu như một thành tựu luật pháp thời Lê sơ?",
+      "explanation": "Quốc triều hình luật là ví dụ tiêu biểu trong bài về sự phát triển luật pháp dưới thời Lê sơ.",
+      "pitfall": "Phân biệt bộ luật với văn kiện chính trị, văn bản dời đô và tác phẩm quân sự.",
+      "sourceIds": [
+        "lelaw"
+      ],
+      "options": [
+        "Bình Ngô đại cáo.",
+        "Chiếu dời đô.",
+        "Quốc triều hình luật.",
+        "Binh thư yếu lược."
+      ],
+      "answer": 2,
+      "optionExplanations": [
+        "Đây không phải tên bộ luật được bài đọc nêu.",
+        "Chiếu dời đô không phải bộ luật thời Lê sơ được hỏi.",
+        "Bài học dùng Quốc triều hình luật làm ví dụ về luật pháp Lê sơ.",
+        "Đây không phải bộ luật được giới thiệu trong bài."
+      ],
+      "hint": "Tìm tên văn bản trong phần nói về quản lý và luật pháp của triều đình."
+    },
+    {
+      "id": "rev-beginner-leso-education",
+      "stage": 2,
+      "subperiod": 8,
+      "topic": "society",
+      "level": "understand",
+      "type": "choice",
+      "prompt": "Những bia tiến sĩ đầu tiên được dựng tại Văn Miếu năm 1484 phản ánh lĩnh vực nào phát triển?",
+      "explanation": "Bài học gắn các bia tiến sĩ năm 1484 với sự phát triển của giáo dục và khoa cử thời Lê sơ.",
+      "pitfall": "Bia tiến sĩ là dấu tích về giáo dục khoa cử, không phải mốc xác lập biên giới.",
+      "sourceIds": [
+        "lethanhtong"
+      ],
+      "options": [
+        "Giáo dục và khoa cử.",
+        "Đánh bắt và nghề lưới.",
+        "Kỹ thuật xây thành phòng thủ.",
+        "Việc phân chia quyền lực Trịnh–Nguyễn."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Các bia ghi danh tiến sĩ gắn với giáo dục và thi cử.",
+        "Bài đọc không dùng bia tiến sĩ để phản ánh hoạt động đánh bắt.",
+        "Các bia không được giới thiệu như công trình phòng thủ.",
+        "Cục diện Trịnh–Nguyễn không phải nội dung được các bia năm 1484 phản ánh."
+      ],
+      "hint": "Liên hệ danh xưng tiến sĩ với con đường học tập và thi cử."
+    },
+    {
+      "id": "rev-beginner-dangngoai-dangtrong-rule",
+      "stage": 2,
+      "subperiod": 11,
+      "topic": "government",
+      "level": "remember",
+      "type": "choice",
+      "prompt": "Cách ghép nào đúng về quyền quản lý ở Đàng Ngoài và Đàng Trong?",
+      "explanation": "Đàng Ngoài do vua Lê và phủ chúa Trịnh quản lý; Đàng Trong thuộc quyền các chúa Nguyễn với bộ máy riêng.",
+      "pitfall": "Không đảo vị trí hai chính quyền khi đọc bản đồ hoặc dòng lịch sử phân tranh.",
+      "sourceIds": [
+        "leandmac",
+        "landhistory"
+      ],
+      "options": [
+        "Đàng Ngoài thuộc các chúa Nguyễn; Đàng Trong do vua Lê và chúa Trịnh quản lý.",
+        "Cả hai vùng đều thuộc một phủ chúa Trịnh duy nhất.",
+        "Cả hai vùng đều thuộc một bộ máy của các chúa Nguyễn.",
+        "Đàng Ngoài do vua Lê và chúa Trịnh quản lý; Đàng Trong thuộc các chúa Nguyễn."
+      ],
+      "answer": 3,
+      "optionExplanations": [
+        "Phương án này đảo ngược hai vùng so với bài đọc.",
+        "Đàng Trong có bộ máy riêng của các chúa Nguyễn.",
+        "Đàng Ngoài gắn với vua Lê và phủ chúa Trịnh.",
+        "Cặp ghép này đúng với cơ cấu quyền lực được trình bày."
+      ],
+      "hint": "Ghép từng vùng với họ chúa của vùng đó trước khi chọn cả cặp."
+    },
+    {
+      "id": "rev-beginner-trinhnguyen-1672",
+      "stage": 2,
+      "subperiod": 11,
+      "topic": "wars",
+      "level": "understand",
+      "type": "choice",
+      "prompt": "Sau giai đoạn chiến tranh Trịnh–Nguyễn chủ yếu từ 1627 đến 1672, tình hình thay đổi thế nào?",
+      "explanation": "Các cuộc chiến chủ yếu diễn ra trong giai đoạn 1627–1672, nhưng tình trạng phân chia Đàng Ngoài–Đàng Trong còn tiếp tục sau đó.",
+      "pitfall": "Kết thúc giai đoạn chiến tranh chính không đồng nghĩa đất nước lập tức thống nhất.",
+      "sourceIds": [
+        "leandmac",
+        "division1775"
+      ],
+      "options": [
+        "Hai vùng lập tức được thống nhất năm 1672.",
+        "Tình trạng phân chia Đàng Ngoài–Đàng Trong vẫn tiếp tục.",
+        "Nhà Minh tái lập bộ máy đô hộ ở cả hai vùng.",
+        "Nhà Lê sơ được thành lập trở lại năm 1672."
+      ],
+      "answer": 1,
+      "optionExplanations": [
+        "Bài học cho biết sự phân chia còn kéo dài sau năm 1672.",
+        "Đây là điểm cần phân biệt giữa diễn biến chiến tranh và tình trạng chia cắt.",
+        "Bài học không mô tả việc nhà Minh tái lập cai trị sau các cuộc chiến này.",
+        "Lê sơ không được thành lập lại ở mốc 1672 trong bài."
+      ],
+      "hint": "Tách hai việc: các cuộc chiến chủ yếu kết thúc và tình trạng chia cắt còn tồn tại."
+    },
+    {
+      "id": "rev-beginner-dangtrong-hoian",
+      "stage": 2,
+      "subperiod": 11,
+      "topic": "society",
+      "level": "remember",
+      "type": "choice",
+      "prompt": "Đô thị nào được bài học nêu là nơi buôn bán thịnh đạt trong thế kỷ XVII–XVIII?",
+      "explanation": "Hội An thịnh đạt với sự tham gia của thương nhân Việt, Hoa, Nhật cùng các đoàn tàu nước ngoài.",
+      "pitfall": "Chú ý hoạt động giao thương bên cạnh các cuộc chiến và việc phân chia chính quyền.",
+      "sourceIds": [
+        "hoianlife"
+      ],
+      "options": [
+        "Cổ Loa.",
+        "Hoa Lư.",
+        "Hội An.",
+        "Tây Đô."
+      ],
+      "answer": 2,
+      "optionExplanations": [
+        "Cổ Loa không phải thương cảng được bài đọc giai đoạn này giới thiệu.",
+        "Hoa Lư không phải địa điểm được nêu về giao thương thế kỷ XVII–XVIII.",
+        "Hội An là đô thị được bài học dùng để minh họa hoạt động thương mại.",
+        "Tây Đô không phải đáp án cho thương cảng được nêu trong bài."
+      ],
+      "hint": "Tìm địa danh gắn với thương nhân Việt, Hoa, Nhật và tàu buôn nước ngoài."
+    }
+  ]
+}

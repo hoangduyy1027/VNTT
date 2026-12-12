@@ -1,0 +1,49 @@
+{
+  "reviewedOn": "2026-12-08",
+  "questions": 280,
+  "facts": 200,
+  "periods": 41,
+  "minimumQuestionsPerPeriod": 6,
+  "formats": {
+    "choice": 162,
+    "truefalse": 46,
+    "order": 30,
+    "match": 42
+  },
+  "levels": {
+    "understand": 163,
+    "remember": 64,
+    "apply": 53
+  },
+  "identityDossiers": 17,
+  "factRegions": {
+    "vn": 96,
+    "world": 104
+  },
+  "factTopics": {
+    "science": 40,
+    "society": 31,
+    "culture": 43,
+    "places": 13,
+    "government": 22,
+    "people": 28,
+    "events": 10,
+    "diplomacy": 13
+  },
+  "existingQuestionsRetained": 84,
+  "existingFactsRetained": 96,
+  "checks": [
+    "Unique content IDs and signatures",
+    "All source IDs resolve",
+    "Complete answer schemas for every format",
+    "All 41 periods have at least six questions",
+    "Archaeological uncertainty and 1945/1954/1973/1975/1976 distinctions retained"
+  ],
+  "sourceNotes": [
+    "New Vietnamese stories are paraphrases of the reviewed local reading and deep-study layer, with the same provenance.",
+    "36 new early world stories use 18 UNESCO heritage pages; their stage assignment follows a specific or qualified time anchor.",
+    "20 further world stories use museums, scientific institutions, official organizational histories and space agencies.",
+    "The LEGO source uses a different naming year than some older timelines; the story uses only the qualified 1930s range.",
+    "No claim that these exercises reproduce official exam scoring or measure total historical mastery."
+  ]
+}

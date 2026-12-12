@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "lessons": 41,
+  "takeaways": 123,
+  "glossaryTerms": 21,
+  "questions": 280,
+  "verified": [
+    "Six-stage overview as clean first visit; all 41 lessons have three cited takeaways and an exact-lesson question pool; existing 84 questions unchanged",
+    "Read marker, resume, next lesson, native Back/Forward and glossary open/close with returned focus",
+    "All 41 selectable periods retain their original reading text and open practice questions only for that period; facts suppressed during quiz",
+    "Unrelated draft is preserved with explicit resume/new choice; same-lesson practice resumes without replacing answers",
+    "Basic/detail presentation changes no map geometry; exact 2025 data and focusability; compact fact expand/collapse; no duplicate IDs; menu labels remain mapped correctly",
+    "Saved resume across reload, existing deep links and storage-denied graceful operation"
+  ],
+  "visualVerification": "DOM and behavior checks only; live browser layout not verified"
+}

@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-08",
+  "artifact": "beginner-content.json",
+  "scope": {
+    "lessons": 41,
+    "takeawaysPerLesson": 3,
+    "totalTakeaways": 123,
+    "glossaryTerms": 21
+  },
+  "method": "Paraphrased the source-backed context, government, people, life and outcome fields of all 41 subperiod-reading entries. Read modern-study topics and tables for the existing modern-history distinctions. Glossary definitions explain concepts in the site's context and cite existing source registries; no new historical claims or source objects were added.",
+  "sourceRegistries": [
+    "historical-content-review.json.sources",
+    "subperiod-reading.json.sources",
+    "modern-study.json.sources"
+  ],
+  "glossaryChecks": [
+    {
+      "terms": ["Thuộc địa", "Bảo hộ"],
+      "sourceId": "colonial",
+      "url": "https://www.archives.org.vn/gioi-thieu-tai-lieu-nghiep-vu/ky-ii-dia-gioi-hanh-chinh-viet-nam-thoi-ky-thuoc-dia-phap.htm",
+      "verified": "Read the official archive's distinction between direct French rule in Nam Kỳ and nominal Nguyễn authority under protectorate rule in Bắc Kỳ and Trung Kỳ. Definitions are expressly limited to that Vietnamese colonial context."
+    },
+    {
+      "terms": ["Thừa tuyên"],
+      "sourceId": "archivesadmin",
+      "url": "https://www.archives.org.vn/gioi-thieu-tai-lieu-nghiep-vu/ky-i-dia-gioi-hanh-chinh-viet-nam-thoi-ky-quan-chu.htm",
+      "verified": "Read the official archive's description of Lê Thánh Tông's thừa tuyên system and subordinate phủ and huyện. Definition avoids equating historical units with present provinces."
+    }
+  ],
+  "preservedDistinctions": [
+    "Archaeological cultures are not dynasty names or proof of a named state.",
+    "Early archaeological dates and the selected 208–179 BCE Âu Lạc chronology remain qualified estimates or hypotheses.",
+    "The selected circa 179 BCE Âu Lạc transition differs from the Han conquest of Nam Việt in 111 BCE.",
+    "The Bạch Đằng battle in 938 differs from Ngô Quyền's kingship in 939.",
+    "The Lý–Trần transition is expressed as late 1225 lunar / early 1226 Gregorian.",
+    "Mạc and restored Lê periods overlap; Mạc rule in Cao Bằng continues after losing Thăng Long.",
+    "The 1954 military demarcation line is temporary and is not an international border.",
+    "The Paris agreement and troop withdrawal in 1973 differ from the 1975 end of war and the 1976 completion of state unification.",
+    "The 1945 founding of the Democratic Republic of Vietnam is distinct from the 1976 state-unification process.",
+    "Northern border fighting did not end entirely in March 1979.",
+    "Đổi mới and the latest period are continuing processes, rather than completed changes at one date."
+  ],
+  "validation": {
+    "all41PeriodPairsMatchReadingEntries": true,
+    "exactly3TakeawaysPerLesson": true,
+    "allSourceIdsResolve": true,
+    "allLessonSourceIdsBelongToCorrespondingReadingEntry": true,
+    "uniqueGlossaryIds": true,
+    "newSourceObjects": 0
+  },
+  "limitations": "This content layer preserves the reviewed site's source choices and uncertainties. It is not a new independent audit of all cited historical sources."
+}

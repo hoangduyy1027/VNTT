@@ -1,0 +1,1661 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-09",
+  "purpose": "Câu hỏi dẫn đường và tự giải thích theo từng bài; hướng dẫn lập luận, không tự chấm điểm hay chứng nhận làm chủ kiến thức.",
+  "lessons": [
+    {
+      "stage": 0,
+      "subperiod": 0,
+      "leadQuestion": "Dựa vào đâu để tìm hiểu đời sống con người khi chưa có chữ viết?",
+      "connections": [
+        "Di tích và công cụ là những chứng cứ chính của bài này.",
+        "Vật liệu, hình dáng và dấu vết chế tác giúp nhận diện kỹ thuật cùng hoạt động của cư dân.",
+        "Từ công cụ có thể tìm hiểu đời sống, nhưng chưa thể xác định tên thủ lĩnh hoặc đường biên một quốc gia."
+      ],
+      "distinction": {
+        "title": "Chứng cứ và giới hạn của chứng cứ",
+        "text": "Niên đại khảo cổ là khoảng ước lượng; vị trí phát hiện hiện vật không đồng nghĩa với lãnh thổ quốc gia."
+      },
+      "selfExplain": {
+        "prompt": "Một chiếc rìu tay giúp em biết điều gì, và chưa giúp em biết điều gì?",
+        "expectedPoints": [
+          "Nêu được chứng cứ về hoạt động chế tác và sử dụng công cụ.",
+          "Phân biệt suy luận về đời sống với những thông tin chưa đủ căn cứ như tên người cầm quyền hay biên giới."
+        ]
+      },
+      "sourceIds": [
+        "ankhe",
+        "palaeolithic_museum"
+      ]
+    },
+    {
+      "stage": 0,
+      "subperiod": 1,
+      "leadQuestion": "Đời sống cư dân thay đổi thế nào khi công cụ, đồ gốm và cách kiếm sống đa dạng hơn?",
+      "connections": [
+        "Các cộng đồng sống ở những môi trường khác nhau nên cách khai thác nguồn lợi không giống nhau.",
+        "Công cụ đá mài, đồ gốm và nông nghiệp sơ khai cùng hiện diện với những hoạt động kiếm sống đã có.",
+        "Có biến đổi trong sản xuất và sinh hoạt, nhưng quá trình ấy không diễn ra đồng thời ở mọi vùng."
+      ],
+      "distinction": {
+        "title": "Có nông nghiệp không có nghĩa bỏ hết cách kiếm sống cũ",
+        "text": "Trồng trọt có thể kết hợp với săn bắt, đánh cá và hái lượm; không nên đọc đồ đá mới như một thay đổi xảy ra trong một ngày."
+      },
+      "selfExplain": {
+        "prompt": "Vì sao không thể chỉ nhìn thấy công cụ đá mài rồi kết luận mọi cư dân đều sống bằng trồng lúa?",
+        "expectedPoints": [
+          "Cần phối hợp nhiều loại dấu tích và bối cảnh địa phương.",
+          "Bài học cho thấy nhiều nguồn sống tồn tại đồng thời, không chỉ một phương thức sản xuất."
+        ]
+      },
+      "sourceIds": [
+        "neolithic_museum",
+        "hoabinh_economy2023"
+      ]
+    },
+    {
+      "stage": 0,
+      "subperiod": 2,
+      "leadQuestion": "Hiện vật giúp nhận diện văn hóa Phùng Nguyên như thế nào?",
+      "connections": [
+        "Phùng Nguyên là tên một văn hóa khảo cổ, được nghiên cứu qua các di chỉ và tập hợp hiện vật.",
+        "Đá, gốm, trang sức, dọi se sợi và dấu tích với đồng cho thấy nhiều hoạt động thủ công.",
+        "Sự phong phú ấy giúp tìm hiểu kỹ thuật và sinh hoạt, không cung cấp sẵn một danh sách vua hoặc quan."
+      ],
+      "distinction": {
+        "title": "Văn hóa khảo cổ và triều đại",
+        "text": "Tên Phùng Nguyên dùng để phân loại dấu tích khảo cổ; không phải tên một nhà nước hay một triều vua."
+      },
+      "selfExplain": {
+        "prompt": "Hãy dùng hai loại hiện vật để giải thích vì sao đời sống Phùng Nguyên không chỉ được biết qua công cụ lao động.",
+        "expectedPoints": [
+          "Chọn đúng hai nhóm như đồ gốm, trang sức hoặc dọi se sợi.",
+          "Nối mỗi hiện vật với một mặt sinh hoạt hay hoạt động thủ công, không suy ra bộ máy nhà nước."
+        ]
+      },
+      "sourceIds": [
+        "predongson",
+        "phung_pottery",
+        "phung_spindle"
+      ]
+    },
+    {
+      "stage": 0,
+      "subperiod": 3,
+      "leadQuestion": "Sự hiện diện của công cụ đồng làm thay đổi cách nhìn về đời sống Đồng Đậu ra sao?",
+      "connections": [
+        "Đồng Đậu được đặt sau Phùng Nguyên trong phân kỳ khảo cổ của bài.",
+        "Công cụ và vũ khí bằng đồng xuất hiện bên cạnh đồ đá, xương và gốm.",
+        "Sự thay đổi của tập hợp hiện vật cho thấy kỹ thuật và cách sử dụng vật liệu biến đổi, không phải mọi vật liệu cũ đều mất đi."
+      ],
+      "distinction": {
+        "title": "Đổi mới kỹ thuật và sự cùng tồn tại",
+        "text": "Có thêm công cụ đồng không đồng nghĩa mọi người lập tức ngừng sử dụng đồ đá, xương hoặc gốm."
+      },
+      "selfExplain": {
+        "prompt": "Nếu một di chỉ có cả hiện vật đá, xương và đồng, vì sao chưa thể gọi tập hợp ấy là mâu thuẫn?",
+        "expectedPoints": [
+          "Các vật liệu có thể cùng được sử dụng trong một cộng đồng.",
+          "Phải xét loại hình, công dụng và bối cảnh phát hiện thay vì áp một nhãn vật liệu cho toàn bộ đời sống."
+        ]
+      },
+      "sourceIds": [
+        "predongson"
+      ]
+    },
+    {
+      "stage": 0,
+      "subperiod": 4,
+      "leadQuestion": "Làm thế nào để nối công cụ Gò Mun với hoạt động kiếm sống của cư dân?",
+      "connections": [
+        "Gò Mun được đặt giữa Đồng Đậu và Đông Sơn trong phân kỳ đang dùng.",
+        "Công cụ đồng cùng lưỡi câu và chì lưới cho thấy nhiều kỹ thuật phục vụ đời sống.",
+        "Đánh bắt cần được đặt bên cạnh trồng trọt, săn bắn và môi trường cư trú, không tách thành nghề duy nhất."
+      ],
+      "distinction": {
+        "title": "Công dụng hiện vật và cơ cấu sinh kế",
+        "text": "Một nhóm dụng cụ đánh bắt chứng minh có hoạt động đánh bắt; riêng nhóm đó chưa đủ để xác định toàn bộ nguồn sống của cộng đồng."
+      },
+      "selfExplain": {
+        "prompt": "Vì sao lưỡi câu và chì lưới là bằng chứng quan trọng nhưng chưa đủ để mô tả trọn vẹn đời sống Gò Mun?",
+        "expectedPoints": [
+          "Chúng trực tiếp gắn với hoạt động đánh bắt.",
+          "Cần đối chiếu thêm dấu tích của các hoạt động khác và môi trường cư trú."
+        ]
+      },
+      "sourceIds": [
+        "predongson",
+        "gomun_fishing"
+      ]
+    },
+    {
+      "stage": 0,
+      "subperiod": 5,
+      "leadQuestion": "Vì sao cần học Văn Lang cùng văn hóa Đông Sơn nhưng không đồng nhất hai khái niệm?",
+      "connections": [
+        "Văn Lang được giới thiệu như một nhà nước sơ khai gắn với truyền thống các vua Hùng.",
+        "Hiện vật Đông Sơn giúp tìm hiểu nông nghiệp, nghề đúc đồng và đời sống vật chất, nghệ thuật của cư dân.",
+        "Sự tồn tại của một nền văn hóa vật chất có thể vượt qua các mốc thay đổi chính quyền."
+      ],
+      "distinction": {
+        "title": "Nhà nước và nền tảng văn hóa",
+        "text": "Văn Lang là khái niệm lịch sử chính trị; Đông Sơn là khái niệm khảo cổ. Phạm vi và niên đại của chúng không tự động trùng nhau."
+      },
+      "selfExplain": {
+        "prompt": "Một trống đồng Đông Sơn có thể giúp tìm hiểu Văn Lang ở mặt nào, và vì sao không dùng nó để vẽ ngay biên giới Văn Lang?",
+        "expectedPoints": [
+          "Nêu được giá trị tìm hiểu kỹ thuật, nghệ thuật hoặc đời sống cư dân.",
+          "Phân bố hiện vật và phạm vi quyền lực chính trị là hai loại thông tin khác nhau."
+        ]
+      },
+      "sourceIds": [
+        "nationalnames",
+        "vanlang_aulac_museum",
+        "dongson",
+        "aulac"
+      ]
+    },
+    {
+      "stage": 0,
+      "subperiod": 6,
+      "leadQuestion": "Cổ Loa cho thấy những nhu cầu và khả năng tổ chức nào của Âu Lạc?",
+      "connections": [
+        "Âu Lạc được trình bày gắn với cư dân Âu Việt, Lạc Việt và Thục Phán – An Dương Vương.",
+        "Thành Cổ Loa, mũi tên và khuôn đúc đồng cho thấy hoạt động xây dựng và kỹ thuật phục vụ phòng thủ.",
+        "Sự chuyển tiếp sang Nam Việt cần được giải thích bằng sử liệu và giả thuyết niên đại, không chỉ bằng truyện kể."
+      ],
+      "distinction": {
+        "title": "Khảo cổ, sử liệu và truyền thuyết",
+        "text": "Bài dùng khoảng 208–179 TCN theo một giả thuyết. Không biến niên đại ấy hoặc các chi tiết truyền thuyết thành kết luận được mọi nguồn thống nhất."
+      },
+      "selfExplain": {
+        "prompt": "Hãy giải thích vì sao có thành và vũ khí không đồng nghĩa mọi chi tiết trong truyền thuyết Cổ Loa đã được chứng minh.",
+        "expectedPoints": [
+          "Chứng cứ vật chất trực tiếp hỗ trợ nhận định về xây dựng và phòng thủ.",
+          "Chi tiết truyện kể và niên đại chính quyền cần được kiểm tra bằng những loại tư liệu phù hợp."
+        ]
+      },
+      "sourceIds": [
+        "aulac",
+        "nationalnames"
+      ]
+    },
+    {
+      "stage": 1,
+      "subperiod": 0,
+      "leadQuestion": "Hai mốc khoảng 179 TCN và 111 TCN đánh dấu những thay đổi chính trị khác nhau thế nào?",
+      "connections": [
+        "Theo giả thuyết bài chọn, Âu Lạc bị thôn tính khoảng 179 TCN vào phạm vi Nam Việt đã tồn tại từ trước.",
+        "Năm 111 TCN, nhà Hán đánh bại Nam Việt và tổ chức cai trị các vùng đất chiếm được.",
+        "Trong những thay đổi quyền lực ấy, các truyền thống vật chất không nhất thiết mất đi ngay."
+      ],
+      "distinction": {
+        "title": "Một vùng đổi chủ và một chính quyền ra đời",
+        "text": "Khoảng 179 TCN không phải mốc thành lập toàn bộ Nam Việt; cũng không được dùng thay cho mốc nhà Hán chinh phục năm 111 TCN."
+      },
+      "selfExplain": {
+        "prompt": "Vì sao không thể gộp hai mốc này thành cùng một sự kiện?",
+        "expectedPoints": [
+          "Chủ thể và hình thức thay đổi quyền lực ở hai mốc khác nhau.",
+          "Cần tách diễn biến chính trị khỏi sự tiếp nối của đời sống và văn hóa vật chất."
+        ]
+      },
+      "sourceIds": [
+        "aulac",
+        "han_administration",
+        "dongson"
+      ]
+    },
+    {
+      "stage": 1,
+      "subperiod": 1,
+      "leadQuestion": "Dưới sự cai trị của nhà Hán, điều gì thay đổi và điều gì vẫn có thể tiếp tục?",
+      "connections": [
+        "Từ năm 111 TCN, chính quyền Hán tổ chức cai trị vùng đất Âu Lạc cũ qua các quận và quan lại.",
+        "Thư tịch vẫn ghi nhận vai trò địa phương trong buổi đầu; truyền thống vật chất cũng có sự tiếp nối.",
+        "Sự phản kháng trước chính quyền đô hộ dẫn tới những cuộc đấu tranh, tiêu biểu là khởi nghĩa năm 40."
+      ],
+      "distinction": {
+        "title": "Thay đổi chính quyền và thay thế văn hóa",
+        "text": "Việc có bộ máy cai trị mới không tự động có nghĩa toàn bộ dân cư, kỹ thuật và sinh hoạt cũ đều bị thay thế."
+      },
+      "selfExplain": {
+        "prompt": "Hãy nêu một thay đổi chính trị và một biểu hiện tiếp nối văn hóa trong bài, rồi giải thích vì sao chúng có thể cùng tồn tại.",
+        "expectedPoints": [
+          "Thay đổi: bộ máy quận và quan lại của nhà Hán.",
+          "Tiếp nối: công cụ, đồ dùng hoặc nghệ thuật đúc đồng Đông Sơn ở một số vùng."
+        ]
+      },
+      "sourceIds": [
+        "han_administration",
+        "trung40",
+        "dongson"
+      ]
+    },
+    {
+      "stage": 1,
+      "subperiod": 2,
+      "leadQuestion": "Thắng lợi năm 40 và thất bại năm 43 giúp hiểu điều gì về giành và giữ quyền tự chủ?",
+      "connections": [
+        "Khởi nghĩa năm 40 tập hợp sự hưởng ứng của nhiều địa phương chống chính quyền Đông Hán.",
+        "Sau thắng lợi, Trưng Trắc làm vua và đặt trung tâm chính quyền ở Mê Linh.",
+        "Cuộc phản công của Đông Hán chấm dứt chính quyền ấy năm 43; kết quả ngắn hạn cần tách với ý nghĩa lịch sử của cuộc đấu tranh."
+      ],
+      "distinction": {
+        "title": "Kết quả trực tiếp và ý nghĩa lịch sử",
+        "text": "Một chính quyền tồn tại ngắn không có nghĩa cuộc đấu tranh không có ý nghĩa; ngược lại, ý nghĩa lớn không làm thời gian tồn tại của nó dài hơn thực tế."
+      },
+      "selfExplain": {
+        "prompt": "Hãy phân biệt việc Hai Bà Trưng giành quyền năm 40 với nhiệm vụ giữ quyền trước phản công của Đông Hán.",
+        "expectedPoints": [
+          "Giành quyền tạo điều kiện tổ chức chính quyền tự chủ.",
+          "Giữ quyền đòi hỏi đối phó cuộc phản công; chính quyền thất bại năm 43 chứ chưa mở một thời kỳ độc lập liên tục."
+        ]
+      },
+      "sourceIds": [
+        "trung40",
+        "earlyindependence"
+      ]
+    },
+    {
+      "stage": 1,
+      "subperiod": 3,
+      "leadQuestion": "Vì sao các cuộc đấu tranh từ Bà Triệu đến Lý Bí cần được đặt trong những bối cảnh riêng?",
+      "connections": [
+        "Sau năm 43, bộ máy đô hộ thay đổi qua nhiều triều đại phương Bắc.",
+        "Bà Triệu chống Đông Ngô năm 248; Lý Bí khởi nghĩa chống nhà Lương từ năm 542.",
+        "Thắng lợi của lực lượng Lý Bí mở đường cho việc xưng đế và đặt quốc hiệu Vạn Xuân năm 544."
+      ],
+      "distinction": {
+        "title": "Một giai đoạn dài không phải một cuộc khởi nghĩa duy nhất",
+        "text": "Nhãn Bắc thuộc giúp khái quát thời gian; khi giải thích từng cuộc đấu tranh vẫn phải xác định chủ thể, đối phương và hoàn cảnh."
+      },
+      "selfExplain": {
+        "prompt": "Hãy nối đúng Bà Triệu và Lý Bí với đối phương, rồi giải thích vì sao không chỉ học cả hai dưới một nhãn chung.",
+        "expectedPoints": [
+          "Bà Triệu – Đông Ngô – năm 248; Lý Bí – nhà Lương – từ năm 542.",
+          "Các cuộc đấu tranh cách nhau nhiều thế kỷ và có kết quả, bối cảnh riêng."
+        ]
+      },
+      "sourceIds": [
+        "earlyindependence",
+        "trieu248",
+        "vanxuan",
+        "culture1_10"
+      ]
+    },
+    {
+      "stage": 1,
+      "subperiod": 4,
+      "leadQuestion": "Việc lập Vạn Xuân năm 544 có tự bảo đảm quyền tự chủ được giữ vững về sau không?",
+      "connections": [
+        "Lý Bí xưng đế và đặt quốc hiệu Vạn Xuân năm 544, thể hiện việc xây dựng chính quyền tự chủ.",
+        "Chiến tranh với nhà Lương và những biến động, tranh chấp quyền lực tiếp tục đặt chính quyền trước thử thách.",
+        "Năm 602, quân Tùy tiến đánh và Lý Phật Tử đầu hàng, chấm dứt chặng tự chủ được giới thiệu trong bài."
+      ],
+      "distinction": {
+        "title": "Lập quốc và giữ vững chính quyền",
+        "text": "Không đọc các tên Lý Bí, Triệu Quang Phục, Lý Phật Tử như một chuỗi kế vị yên ổn; cần đặt họ trong chiến tranh và biến động quyền lực."
+      },
+      "selfExplain": {
+        "prompt": "Vì sao nên tách mốc lập quốc 544 khỏi câu hỏi quyền tự chủ được duy trì bằng cách nào?",
+        "expectedPoints": [
+          "Xưng đế và đặt quốc hiệu là bước thiết lập chính quyền.",
+          "Việc duy trì quyền lực còn chịu tác động của chiến tranh, tổ chức kháng chiến và tranh chấp bên trong."
+        ]
+      },
+      "sourceIds": [
+        "vanxuan"
+      ]
+    },
+    {
+      "stage": 1,
+      "subperiod": 5,
+      "leadQuestion": "Vì sao thời kỳ từ sau 602 đến 905 không chỉ là danh sách các cuộc khởi nghĩa?",
+      "connections": [
+        "Sau khi chặng tự chủ Vạn Xuân chấm dứt, bộ máy đô hộ được tái lập và tiếp tục biến đổi.",
+        "Các cuộc nổi dậy thời Đường diễn ra cùng những quá trình bảo tồn, tiếp thu và biến đổi văn hóa.",
+        "Khúc Thừa Dụ giành quyền tự chủ năm 905, tạo một bước chuyển chính trị mới chứ không xóa hết những biến động trước đó."
+      ],
+      "distinction": {
+        "title": "Tiếp thu văn hóa và quyền lực chính trị",
+        "text": "Việc dùng chữ Hán hoặc có sản phẩm gốm mới chưa đủ để kết luận về sự độc lập hay lệ thuộc của một chính quyền."
+      },
+      "selfExplain": {
+        "prompt": "Một tấm bia và một cuộc khởi nghĩa giúp trả lời những câu hỏi lịch sử khác nhau như thế nào?",
+        "expectedPoints": [
+          "Bia có thể giúp tìm hiểu chữ viết, sinh hoạt văn hóa và thông tin được ghi lại.",
+          "Khởi nghĩa giúp tìm hiểu tranh chấp quyền lực và đấu tranh tự chủ; cần phối hợp cả hai mặt để hiểu thời kỳ."
+        ]
+      },
+      "sourceIds": [
+        "annam679",
+        "mai713",
+        "phunghung",
+        "culture1_10",
+        "earlyindependence"
+      ]
+    },
+    {
+      "stage": 1,
+      "subperiod": 6,
+      "leadQuestion": "Quyền tự chủ đầu thế kỷ X được xây dựng qua những việc gì ngoài chiến thắng quân sự?",
+      "connections": [
+        "Khúc Thừa Dụ giành quyền tự chủ năm 905; Khúc Hạo củng cố quản lý và quan hệ với dân qua cải cách.",
+        "Nam Hán tiến đánh năm 930, rồi Dương Đình Nghệ khôi phục quyền tự chủ năm 931.",
+        "Chiến thắng Bạch Đằng năm 938 và việc Ngô Quyền xưng vương năm 939 là hai bước liên tiếp, khác chức năng."
+      ],
+      "distinction": {
+        "title": "Giành quyền, củng cố quyền và xưng vương",
+        "text": "905, 938 và 939 không thay thế nhau: chúng lần lượt gắn với giành tự chủ, đánh bại cuộc xâm lược và tổ chức vương quyền."
+      },
+      "selfExplain": {
+        "prompt": "Hãy giải thích bằng hai ví dụ vì sao bước chuyển đầu thế kỷ X không chỉ do một người hoặc một trận đánh tạo nên.",
+        "expectedPoints": [
+          "Dùng cải cách của Khúc Hạo để giải thích việc củng cố quản lý và đời sống.",
+          "Dùng việc khôi phục tự chủ năm 931 hoặc hai mốc 938–939 để chỉ ra những nhiệm vụ chính trị, quân sự khác nhau."
+        ]
+      },
+      "sourceIds": [
+        "earlyindependence",
+        "khuc_reform",
+        "ngo938"
+      ]
+    },
+    {
+      "stage": 2,
+      "subperiod": 0,
+      "leadQuestion": "Vì sao cần học cả chiến thắng năm 938 và việc dựng chính quyền năm 939?",
+      "connections": [
+        "Bạch Đằng năm 938 đánh bại cuộc xâm lược của Nam Hán.",
+        "Năm 939, Ngô Quyền xưng vương, đặt kinh đô và tổ chức triều đình.",
+        "Sau khi ông mất, tranh chấp trong triều và thế lực địa phương cho thấy việc duy trì chính quyền còn nhiều khó khăn."
+      ],
+      "distinction": {
+        "title": "Giành độc lập và xây dựng nhà nước",
+        "text": "Chiến thắng quân sự mở điều kiện cho việc dựng chính quyền; nó không tự bảo đảm một bộ máy trung ương ổn định lâu dài."
+      },
+      "selfExplain": {
+        "prompt": "Hãy dùng hai mốc 938 và 939 để giải thích vì sao giữ nước cần gắn với dựng nước.",
+        "expectedPoints": [
+          "Nêu được đối tượng và kết quả của chiến thắng năm 938.",
+          "Chỉ ra việc xưng vương, đặt kinh đô và quan chức thuộc nhiệm vụ tổ chức nhà nước.",
+          "Không coi thắng trận là bằng chứng mọi tranh chấp trong nước đã được giải quyết."
+        ]
+      },
+      "sourceIds": [
+        "ngo938",
+        "ngodinhmuseum",
+        "militaryearly"
+      ]
+    },
+    {
+      "stage": 2,
+      "subperiod": 1,
+      "leadQuestion": "Đinh Bộ Lĩnh đã giải quyết vấn đề phân tán quyền lực bằng những cách nào?",
+      "connections": [
+        "Quyền lực trung ương suy yếu khiến nhiều thủ lĩnh kiểm soát các vùng riêng.",
+        "Đinh Bộ Lĩnh tập hợp lực lượng ở Hoa Lư, có liên kết với Trần Lãm và tiến hành đánh dẹp.",
+        "Năm 968, việc lên ngôi hoàng đế và đặt quốc hiệu Đại Cồ Việt đánh dấu bước xây dựng chính quyền mới."
+      ],
+      "distinction": {
+        "title": "Thống nhất không chỉ là danh sách trận đánh",
+        "text": "Cần xem cả việc tập hợp, liên kết lực lượng và tổ chức chính quyền. Không suy từ tên các sứ quân ra những đường ranh chính xác khi chưa có tư liệu phù hợp."
+      },
+      "selfExplain": {
+        "prompt": "Vì sao chỉ kể tên mười hai sứ quân chưa đủ giải thích việc Đinh Bộ Lĩnh chấm dứt cát cứ?",
+        "expectedPoints": [
+          "Tên thủ lĩnh cho biết các trung tâm quyền lực, chưa giải thích quan hệ giữa họ.",
+          "Cần nêu hoạt động liên kết và đánh dẹp của Đinh Bộ Lĩnh.",
+          "Liên hệ kết quả chính trị với việc lập nhà nước Đại Cồ Việt năm 968."
+        ]
+      },
+      "sourceIds": [
+        "militaryearly",
+        "dinhunification",
+        "nationalnames"
+      ]
+    },
+    {
+      "stage": 2,
+      "subperiod": 2,
+      "leadQuestion": "Những dấu hiệu nào cho thấy triều Đinh đang xây dựng một nhà nước độc lập?",
+      "connections": [
+        "Sau khi chấm dứt cát cứ, triều Đinh xác lập quốc hiệu Đại Cồ Việt và kinh đô Hoa Lư.",
+        "Quan văn võ, quân đội, hoạt động đối ngoại và di vật tiền đúc mở những góc nhìn khác nhau về nhà nước.",
+        "Biến cố trong triều năm 979 dẫn đến khủng hoảng trước cuộc chuyển ngôi năm 980."
+      ],
+      "distinction": {
+        "title": "Hiện vật và giới hạn của kết luận",
+        "text": "Một đồng tiền là chứng cứ về đúc tiền và hoạt động kinh tế; chỉ hiện vật ấy chưa đủ chứng minh mức lưu hành tiền trong mọi vùng hay đời sống của mọi nhóm cư dân."
+      },
+      "selfExplain": {
+        "prompt": "Chọn một thiết chế và một hiện vật trong bài, rồi giải thích mỗi loại giúp hiểu triều Đinh ở mặt nào.",
+        "expectedPoints": [
+          "Kinh đô hoặc hệ thống quan chức giúp tìm hiểu tổ chức quyền lực.",
+          "Tiền đúc giúp tìm hiểu một mặt kinh tế và kỹ thuật.",
+          "Nêu giới hạn: một hiện vật không đại diện toàn bộ nền kinh tế."
+        ]
+      },
+      "sourceIds": [
+        "dinhunification",
+        "nationalnames",
+        "ngodinhmuseum",
+        "dinhcoin",
+        "lehoan"
+      ]
+    },
+    {
+      "stage": 2,
+      "subperiod": 3,
+      "leadQuestion": "Vì sao việc giữ nước và chăm lo sản xuất cùng xuất hiện trong bài về Tiền Lê?",
+      "connections": [
+        "Lê Hoàn lên ngôi khi triều Đinh khủng hoảng và nguy cơ tiến công từ nhà Tống xuất hiện.",
+        "Kháng chiến năm 981 bảo vệ nền độc lập; hoạt động khuyến nông phản ánh một mặt công việc trong nước.",
+        "Kinh đô Hoa Lư được kế thừa, trong khi việc tổ chức chính quyền và đời sống vẫn tiếp tục qua các cuộc chuyển triều."
+      ],
+      "distinction": {
+        "title": "Tiền Lê và Lê sơ",
+        "text": "Đây là hai triều đại khác nhau: Tiền Lê gắn với Lê Hoàn cuối thế kỷ X; Lê sơ do Lê Lợi lập năm 1428. Chữ Lê chung không biến hai giai đoạn thành một triều liên tục."
+      },
+      "selfExplain": {
+        "prompt": "Lễ cày tịch điền cho biết điều gì và chưa đủ để kết luận điều gì về nông nghiệp?",
+        "expectedPoints": [
+          "Cho thấy triều đình coi trọng việc khuyến khích nông nghiệp.",
+          "Cần thêm tư liệu sản xuất, ruộng đất và đời sống để đánh giá hiệu quả trên thực tế.",
+          "Không đồng nhất một nghi lễ với mức sung túc của toàn xã hội."
+        ]
+      },
+      "sourceIds": [
+        "lehoan",
+        "nationalnames",
+        "letichdien",
+        "ly",
+        "leandmac"
+      ]
+    },
+    {
+      "stage": 2,
+      "subperiod": 4,
+      "leadQuestion": "Dời đô, đổi quốc hiệu và phát triển giáo dục phản ánh những mặt nào của việc xây dựng đất nước?",
+      "connections": [
+        "Triều Lý hình thành năm 1009, rồi chuyển kinh đô từ Hoa Lư ra Thăng Long năm 1010.",
+        "Quốc hiệu Đại Việt từ năm 1054 cùng những thiết chế quản lý, luật pháp và giáo dục cho thấy nhiều mặt xây dựng nhà nước.",
+        "Bảo vệ đất nước và phát triển đời sống cùng diễn ra trong một vương triều, không phải hai câu chuyện tách biệt."
+      ],
+      "distinction": {
+        "title": "Tên triều đại, quốc hiệu và kinh đô",
+        "text": "Lý là tên vương triều; Đại Việt là quốc hiệu; Thăng Long là kinh đô. Ba khái niệm trả lời ba câu hỏi khác nhau, và các mốc 1009, 1010, 1054 không thể đổi chỗ cho nhau."
+      },
+      "selfExplain": {
+        "prompt": "Vì sao không nên giới thiệu thời Lý chỉ bằng chiến tranh chống Tống?",
+        "expectedPoints": [
+          "Cần bổ sung tổ chức quyền lực, sản xuất và giáo dục.",
+          "Dùng việc dời đô hoặc các cơ sở giáo dục làm ví dụ cụ thể.",
+          "Phân biệt việc lập thiết chế với mức hưởng lợi thực tế của toàn dân."
+        ]
+      },
+      "sourceIds": [
+        "ly",
+        "nationalnames",
+        "militaryearly",
+        "tran"
+      ]
+    },
+    {
+      "stage": 2,
+      "subperiod": 5,
+      "leadQuestion": "Làm thế nào ghép lịch sử kháng chiến với đời sống Đại Việt thời Trần?",
+      "connections": [
+        "Nhà Trần kế tiếp nhà Lý và tiếp tục tổ chức chính quyền, quân đội.",
+        "Các cuộc kháng chiến thế kỷ XIII diễn ra trong bối cảnh nền sản xuất, giáo dục và văn học cũng có những hoạt động riêng.",
+        "Thắng lợi giữ nước không làm lịch sử dừng lại: cuối triều còn có biến động dẫn đến việc nhà Hồ thay ngôi năm 1400."
+      ],
+      "distinction": {
+        "title": "Ba cuộc kháng chiến và một trận đánh",
+        "text": "Năm 1258 là kháng chiến chống Mông Cổ; các lần 1285 và 1287–1288 là chống quân Nguyên. Bạch Đằng năm 1288 là một trận tiêu biểu, không phải tên gọi thay cho cả ba cuộc kháng chiến."
+      },
+      "selfExplain": {
+        "prompt": "Nếu làm một trang giới thiệu thời Trần, em sẽ chọn thêm hai loại tư liệu nào ngoài tư liệu chiến trận?",
+        "expectedPoints": [
+          "Có thể chọn tư liệu về giáo dục hoặc chữ Nôm để làm rõ đời sống văn hóa.",
+          "Có thể chọn tư liệu sản xuất hay tổ chức chính quyền để bổ sung bối cảnh xã hội.",
+          "Giải thích mỗi loại tư liệu trả lời câu hỏi nào, thay vì chỉ nêu tên."
+        ]
+      },
+      "sourceIds": [
+        "tran",
+        "mongol1258",
+        "bach1288object",
+        "ho"
+      ]
+    },
+    {
+      "stage": 2,
+      "subperiod": 6,
+      "leadQuestion": "Có thể đánh giá các cải cách của Hồ Quý Ly chỉ bằng việc nhà Hồ tồn tại ngắn không?",
+      "connections": [
+        "Một số cải cách được khởi đầu khi Hồ Quý Ly còn hoạt động cuối thời Trần.",
+        "Nhà Hồ lập năm 1400, tiếp tục những chính sách về quản lý, thi cử và một số mặt đời sống.",
+        "Cuộc tiến công của quân Minh năm 1406 và thất bại năm 1407 là một quá trình cần phân tích bên cạnh lịch sử cải cách."
+      ],
+      "distinction": {
+        "title": "Chủ trương, thực hiện và kết quả",
+        "text": "Một chính sách được ban hành chưa đồng nghĩa đã đạt mục tiêu. Ngược lại, thất bại quân sự cũng không thay thế việc xem xét từng cải cách, điều kiện thực hiện và ảnh hưởng của nó."
+      },
+      "selfExplain": {
+        "prompt": "Vì sao cần đọc cải cách Hồ Quý Ly theo cả cuối thời Trần và triều Hồ?",
+        "expectedPoints": [
+          "Một số chính sách đã xuất hiện trước khi vương triều Hồ được lập.",
+          "Niên đại triều đại không trùng hoàn toàn với quá trình hoạt động của một nhân vật.",
+          "Đánh giá riêng nội dung chính sách, việc thực hiện và kết quả."
+        ]
+      },
+      "sourceIds": [
+        "ho",
+        "horeforms",
+        "hoexams"
+      ]
+    },
+    {
+      "stage": 2,
+      "subperiod": 7,
+      "leadQuestion": "Khởi nghĩa Lam Sơn đã đi từ hoàn cảnh bị đô hộ đến xây dựng chính quyền mới như thế nào?",
+      "connections": [
+        "Sau năm 1407, chính quyền Minh áp đặt cai trị và khai thác cư dân, tài nguyên.",
+        "Từ năm 1418, nghĩa quân Lam Sơn xây dựng lực lượng, căn cứ và mở rộng hoạt động đấu tranh.",
+        "Thắng lợi năm 1427 được tiếp nối bằng việc Lê Lợi lên ngôi năm 1428 và xây dựng triều Lê sơ."
+      ],
+      "distinction": {
+        "title": "Thắng lợi kháng chiến và lập triều",
+        "text": "Kết thúc đấu tranh quân sự và xác lập vương triều là các bước liên quan nhưng khác nội dung. Giai đoạn Minh thuộc cũng nhắc rằng nền độc lập từ thế kỷ X có những lần bị gián đoạn."
+      },
+      "selfExplain": {
+        "prompt": "Dùng hai mốc 1427 và 1428 để giải thích quan hệ giữa giành lại chủ quyền và tổ chức đất nước.",
+        "expectedPoints": [
+          "Năm 1427 gắn với kết thúc thắng lợi của khởi nghĩa Lam Sơn.",
+          "Năm 1428 gắn với việc lên ngôi và mở đầu triều Lê sơ.",
+          "Nêu được xây dựng chính quyền là nhiệm vụ tiếp nối, không chỉ là một trận đánh khác."
+        ]
+      },
+      "sourceIds": [
+        "leandmac",
+        "militaryearly"
+      ]
+    },
+    {
+      "stage": 2,
+      "subperiod": 8,
+      "leadQuestion": "Luật pháp và bia tiến sĩ giúp hiểu cách tổ chức xã hội thời Lê sơ ra sao?",
+      "connections": [
+        "Triều Lê sơ được lập sau thắng lợi Lam Sơn, với yêu cầu khôi phục và tổ chức đất nước.",
+        "Quản lý nhà nước, luật pháp, khẩn hoang và khoa cử là những lĩnh vực có quan hệ nhưng cần được xem xét bằng các tư liệu khác nhau.",
+        "Thành tựu và những biến động cuối triều cần đặt trong từng chặng, thay vì gán một nhận xét chung cho toàn bộ thời Lê sơ."
+      ],
+      "distinction": {
+        "title": "Luật thời quân chủ và nguyên tắc bình đẳng hiện nay",
+        "text": "Quốc triều hình luật là thành tựu quản lý của thời đại, đồng thời phản ánh trật tự và đặc quyền xã hội. Không thể suy ngay từ việc có bộ luật sang bình đẳng pháp lý như cách hiểu hiện nay."
+      },
+      "selfExplain": {
+        "prompt": "Vì sao nên đọc một bộ luật cùng tư liệu về khoa cử và đời sống cư dân?",
+        "expectedPoints": [
+          "Bộ luật giúp nhận diện quy định và trật tự xã hội.",
+          "Khoa cử cho biết một con đường tuyển chọn người vào bộ máy.",
+          "Cần tư liệu đời sống để kiểm tra việc quy định được thực hiện và tác động ra sao."
+        ]
+      },
+      "sourceIds": [
+        "leandmac",
+        "lelaw",
+        "lethanhtong",
+        "mac"
+      ]
+    },
+    {
+      "stage": 2,
+      "subperiod": 9,
+      "leadQuestion": "Vì sao niên biểu nhà Mạc và nhà Lê Trung hưng có những năm trùng nhau?",
+      "connections": [
+        "Nhà Mạc được lập năm 1527; lực lượng phục hồi nhà Lê xuất hiện từ năm 1533.",
+        "Nhiều trung tâm quyền lực tồn tại trong cùng một thời gian, với phạm vi kiểm soát biến đổi.",
+        "Nhà Mạc mất Thăng Long năm 1592 nhưng tiếp tục có chính quyền tại Cao Bằng đến năm 1677."
+      ],
+      "distinction": {
+        "title": "Mất kinh đô không luôn là chấm dứt mọi chính quyền",
+        "text": "Mốc 1592 nói về việc mất Thăng Long. Khi nói nhà Mạc còn ở Cao Bằng đến 1677, cần ghi rõ địa bàn và chặng tồn tại; không tô một vùng kiểm soát bất biến suốt toàn khoảng năm."
+      },
+      "selfExplain": {
+        "prompt": "Một hiện vật gốm có tên người thợ giúp bổ sung gì cho niên biểu Nam–Bắc triều?",
+        "expectedPoints": [
+          "Bổ sung dấu vết về lao động thủ công và người chế tác.",
+          "Minh văn có thể cung cấp niên đại, người đặt hoặc dâng đồ thờ.",
+          "Cho thấy đời sống xã hội không thể rút gọn vào tranh chấp giữa các triều."
+        ]
+      },
+      "sourceIds": [
+        "mac",
+        "leandmac",
+        "macceramics"
+      ]
+    },
+    {
+      "stage": 2,
+      "subperiod": 10,
+      "leadQuestion": "Tên “Lê Trung hưng” có cho biết đầy đủ ai thực sự quản lý một vùng đất không?",
+      "connections": [
+        "Nhà Lê được phục hồi từ năm 1533, trong khi nhà Mạc vẫn tồn tại.",
+        "Vua Lê giữ ngôi; thực quyền ở Đàng Ngoài dần tập trung vào chúa Trịnh, còn chúa Nguyễn xây dựng chính quyền ở Đàng Trong.",
+        "Trong bối cảnh phân chia quyền lực, các đô thị như Phố Hiến vẫn có hoạt động giao thương và tiếp xúc văn hóa."
+      ],
+      "distinction": {
+        "title": "Danh nghĩa vương triều và quyền lực thực tế",
+        "text": "Cần hỏi đồng thời ba điều: năm nào, địa bàn nào và lực lượng nào đang quản lý. Một tên triều đại chung chưa đủ để xác định quyền kiểm soát ở mọi nơi."
+      },
+      "selfExplain": {
+        "prompt": "Vì sao không nên vẽ bản đồ thời Lê Trung hưng bằng một màu rồi bỏ qua chú thích?",
+        "expectedPoints": [
+          "Nhiều lực lượng cùng tồn tại hoặc quản lý các vùng khác nhau.",
+          "Cần ghi rõ mốc năm và loại phạm vi đang biểu diễn.",
+          "Hình phục dựng không tự xác nhận mức kiểm soát thực tế ở từng địa phương."
+        ]
+      },
+      "sourceIds": [
+        "letrunghung",
+        "leandmac",
+        "landhistory",
+        "phohienlife"
+      ]
+    },
+    {
+      "stage": 2,
+      "subperiod": 11,
+      "leadQuestion": "Vì sao ngừng các cuộc chiến Trịnh–Nguyễn không đồng nghĩa chấm dứt chia cắt?",
+      "connections": [
+        "Các cuộc chiến chủ yếu giữa hai tập đoàn diễn ra trong giai đoạn 1627–1672.",
+        "Sau đó, Đàng Ngoài và Đàng Trong vẫn có các bộ máy quản lý riêng.",
+        "Đến cuối thế kỷ XVIII, quân Trịnh tiến vào Thuận Hóa trong lúc phong trào Tây Sơn phát triển, khiến cục diện tiếp tục biến đổi."
+      ],
+      "distinction": {
+        "title": "Thời gian chiến tranh và thời gian phân chia",
+        "text": "Khoảng 1627–1672 dùng để nói về những cuộc chiến chủ yếu, không phải toàn bộ thời gian tồn tại Đàng Ngoài–Đàng Trong. Phân chia chính trị cũng không có nghĩa giao thương và văn hóa ngừng diễn ra."
+      },
+      "selfExplain": {
+        "prompt": "Dùng Hội An làm ví dụ để giải thích vì sao lịch sử một thời kỳ không chỉ là lịch sử chiến tranh.",
+        "expectedPoints": [
+          "Hội An phản ánh hoạt động của thương nhân và giao lưu trong các thế kỷ XVII–XVIII.",
+          "Hoạt động ấy là một mặt đời sống khác với tranh chấp quyền lực.",
+          "Cần xem đồng thời biến động chính trị và hoạt động kinh tế, xã hội."
+        ]
+      },
+      "sourceIds": [
+        "leandmac",
+        "division1775",
+        "landhistory",
+        "trinhletter",
+        "hoianlife"
+      ]
+    },
+    {
+      "stage": 2,
+      "subperiod": 12,
+      "leadQuestion": "Phong trào Tây Sơn, các chính quyền Tây Sơn và triều Quang Trung khác nhau thế nào?",
+      "connections": [
+        "Phong trào Tây Sơn khởi đầu năm 1771 trước khi các thủ lĩnh xưng đế.",
+        "Nguyễn Nhạc và Nguyễn Huệ có các chặng cầm quyền riêng; bên cạnh chống ngoại xâm còn có tranh chấp với Nguyễn Ánh và công việc xây dựng chính quyền.",
+        "Chiếu lệnh về khuyến nông, việc học cho thấy định hướng chính sách; năm 1802 là bước chuyển sang triều Nguyễn."
+      ],
+      "distinction": {
+        "title": "Văn bản chính sách không tự chứng minh kết quả toàn xã hội",
+        "text": "Một chiếu khuyến nông cho biết công việc chính quyền muốn thực hiện. Để kết luận sản xuất đã phục hồi đến đâu, cần thêm tư liệu thực thi và đời sống, không chỉ nội dung chiếu lệnh."
+      },
+      "selfExplain": {
+        "prompt": "Khi đánh giá Tây Sơn, vì sao cần đặt chiến thắng quân sự cạnh văn bản khuyến nông và việc học?",
+        "expectedPoints": [
+          "Chiến thắng cho biết một mặt bảo vệ đất nước và hoạt động quân sự.",
+          "Văn bản chính sách cho biết chủ trương tổ chức sản xuất và sử dụng tri thức.",
+          "Phân biệt thành công quân sự, mục tiêu chính sách và kết quả thực hiện."
+        ]
+      },
+      "sourceIds": [
+        "tayson",
+        "quangtrungdocs",
+        "landhistory",
+        "rachgam",
+        "nguyen"
+      ]
+    },
+    {
+      "stage": 2,
+      "subperiod": 13,
+      "leadQuestion": "Cải cách hành chính đầu triều Nguyễn giúp hiểu việc quản lý một lãnh thổ rộng ra sao?",
+      "connections": [
+        "Gia Long lập triều Nguyễn năm 1802 và đặt trung tâm chính quyền tại Huế.",
+        "Cải cách 1831–1832 sắp xếp lại đơn vị cấp tỉnh và chức năng của bộ máy địa phương.",
+        "Năm 1858 mở đầu cuộc xâm lược của liên quân Pháp–Tây Ban Nha; triều Nguyễn còn tiếp tục trong hoàn cảnh mới."
+      ],
+      "distinction": {
+        "title": "Mốc phân kỳ bài học không phải ngày kết thúc triều đại",
+        "text": "Bài này dừng ở bước ngoặt 1858 để chuyển sang chủ đề xâm lược và giải phóng dân tộc. Không vì vậy mà kết luận nhà Nguyễn đã chấm dứt ngay năm 1858 hoặc áp địa giới hiện nay cho thế kỷ XIX."
+      },
+      "selfExplain": {
+        "prompt": "Vì sao học cải cách Minh Mệnh cần xem cả đơn vị hành chính và nhiệm vụ của quan chức?",
+        "expectedPoints": [
+          "Tên tỉnh cho biết cách chia không gian quản lý theo mốc.",
+          "Chức quan và nhiệm vụ cho biết bộ máy vận hành ra sao.",
+          "Muốn đặt đường ranh lên bản đồ còn cần dữ liệu địa giới phù hợp, không chỉ danh sách tên."
+        ]
+      },
+      "sourceIds": [
+        "nguyen",
+        "nationalnames",
+        "minhadmin",
+        "nguyencongtru",
+        "invasion1858"
+      ]
+    },
+    {
+      "stage": 3,
+      "subperiod": 0,
+      "leadQuestion": "Vì sao mất quyền tự chủ là một quá trình, không thể chỉ gói trong mốc năm 1858?",
+      "connections": [
+        "Cuộc tấn công Đà Nẵng năm 1858 mở đầu chiến tranh xâm lược; các vùng bị chiếm thay đổi qua nhiều bước.",
+        "Trong khi triều đình thương lượng và ký các hiệp ước, nhiều lực lượng nhân dân tiếp tục kháng chiến.",
+        "Đến các hiệp ước 1883–1884, chế độ cai trị của Pháp được áp đặt với hình thức khác nhau ở Bắc Kỳ, Trung Kỳ và Nam Kỳ."
+      ],
+      "distinction": {
+        "title": "Triều đình tồn tại và quyền tự chủ",
+        "text": "Một triều đình tiếp tục hoạt động không có nghĩa quốc gia còn đầy đủ quyền quyết định; phải xét quyền lực thực tế và điều khoản hiệp ước."
+      },
+      "selfExplain": {
+        "prompt": "Hãy dùng một sự kiện quân sự và một hiệp ước để giải thích quá trình Pháp mở rộng quyền cai trị.",
+        "expectedPoints": [
+          "Mốc 1858 cho thấy chiến tranh bắt đầu; không phải toàn bộ Việt Nam đã bị chiếm trong ngày ấy.",
+          "Các bước chiếm đóng và hiệp ước làm thay đổi quyền kiểm soát; đối chiếu thêm sự kháng chiến của Trương Định để thấy phản ứng không đồng nhất."
+        ]
+      },
+      "sourceIds": [
+        "invasion1858",
+        "colonial",
+        "modern-truongdinh"
+      ]
+    },
+    {
+      "stage": 3,
+      "subperiod": 1,
+      "leadQuestion": "Vì sao cùng mục tiêu cứu nước nhưng các phong trào lại chọn cách hoạt động khác nhau?",
+      "connections": [
+        "Chế độ thuộc địa làm thay đổi đời sống kinh tế, quan hệ lao động và môi trường tiếp nhận tư tưởng.",
+        "Cần Vương, Đông Du và Duy Tân khác nhau về chỗ dựa, cách tổ chức và trọng tâm vận động.",
+        "Những thử nghiệm chưa giành được độc lập nhưng để lại kinh nghiệm, con người và các vấn đề tiếp tục được đặt ra trước năm 1930."
+      ],
+      "distinction": {
+        "title": "Kết quả trước mắt và đóng góp lâu dài",
+        "text": "Chưa giành độc lập không đồng nghĩa không có tác động; cũng không nên coi mọi phong trào là các bước giống nhau của một kế hoạch đã định sẵn."
+      },
+      "selfExplain": {
+        "prompt": "Hãy so sánh Đông Du với Duy Tân bằng hai tiêu chí thay vì chỉ kể tên người lãnh đạo.",
+        "expectedPoints": [
+          "Đông Du gắn với đưa thanh niên sang Nhật học tập; Duy Tân nhấn mạnh học mới, thực nghiệp và cải cách xã hội.",
+          "Giải thích trọng tâm hoạt động, cách huy động con người và kết quả trong điều kiện thuộc địa; không suy rằng hai phong trào hoàn toàn tách biệt về mục tiêu yêu nước."
+        ]
+      },
+      "sourceIds": [
+        "canvuong",
+        "dongdu",
+        "duytan",
+        "modern-colonialsociety",
+        "depth-duytan-museum"
+      ]
+    },
+    {
+      "stage": 3,
+      "subperiod": 2,
+      "leadQuestion": "Vì sao phong trào 1930–1931 và 1936–1939 có trọng tâm trước mắt, cách đấu tranh khác nhau?",
+      "connections": [
+        "Sự ra đời của Đảng năm 1930 diễn ra trong bối cảnh những biến đổi xã hội và các khuynh hướng cứu nước đã tích lũy từ trước.",
+        "Điều kiện trong nước và quốc tế thay đổi khiến yêu cầu dân sinh, dân chủ và khả năng hoạt động công khai được chú trọng trong những năm 1936–1939.",
+        "Khi chiến tranh thế giới bùng nổ và đàn áp gia tăng, hình thức hoạt động cùng nhiệm vụ trước mắt tiếp tục được điều chỉnh."
+      ],
+      "distinction": {
+        "title": "Mục tiêu lâu dài và yêu cầu trước mắt",
+        "text": "Đòi quyền dân chủ, cải thiện đời sống trong một hoàn cảnh cụ thể không có nghĩa đã đạt độc lập hoặc từ bỏ mục tiêu giải phóng dân tộc."
+      },
+      "selfExplain": {
+        "prompt": "Hãy giải thích vì sao không nên dùng cùng một hàng mô tả phương thức đấu tranh cho cả hai phong trào.",
+        "expectedPoints": [
+          "Đặt từng phong trào vào bối cảnh và nhiệm vụ trước mắt của nó; đối chiếu lực lượng công–nông với phạm vi vận động rộng trong cuộc vận động dân chủ.",
+          "Nêu vai trò báo chí, diễn đàn và khả năng hoạt động công khai trong 1936–1939, đồng thời giữ phân biệt với hoạt động bí mật."
+        ]
+      },
+      "sourceIds": [
+        "party1930",
+        "modern-democraticpress",
+        "ww1-museum-xoviet",
+        "ww1-vnmh-dempress"
+      ]
+    },
+    {
+      "stage": 3,
+      "subperiod": 3,
+      "leadQuestion": "Nhật đầu hàng tạo thời cơ; vì sao vẫn cần quá trình chuẩn bị trong nước để giành chính quyền?",
+      "connections": [
+        "Chiến tranh làm biến đổi quyền lực thuộc địa: Nhật vào Đông Dương năm 1940, rồi loại bộ máy Pháp bằng đảo chính tháng 3/1945.",
+        "Việt Minh, các đoàn thể, lực lượng vũ trang và căn cứ được xây dựng qua nhiều năm; cao trào kháng Nhật tiếp tục mở rộng sự tham gia.",
+        "Biến động quốc tế tháng 8 kết hợp sự tổ chức và quyết định hành động trong nước tạo điều kiện tổng khởi nghĩa, tiếp đó là tuyên bố độc lập ngày 2/9/1945."
+      ],
+      "distinction": {
+        "title": "Thời cơ không tự động trở thành thắng lợi",
+        "text": "Không gộp Nhật vào Đông Dương, Nhật đảo chính Pháp, tổng khởi nghĩa và lễ tuyên bố độc lập thành một sự kiện; chúng khác chủ thể, thời điểm và chức năng."
+      },
+      "selfExplain": {
+        "prompt": "Hãy nối hai yếu tố trong nước với một yếu tố quốc tế để giải thích thắng lợi tháng Tám.",
+        "expectedPoints": [
+          "Nêu việc xây dựng tổ chức quần chúng, lực lượng và căn cứ làm cơ sở huy động hành động.",
+          "Nêu sự suy yếu của bộ máy thống trị và Nhật đầu hàng như thời cơ, rồi giải thích vai trò chủ động chớp thời cơ; tránh quy mọi kết quả cho một nguyên nhân."
+        ]
+      },
+      "sourceIds": [
+        "party1930",
+        "modern-vietminh1941",
+        "modern-famine1945",
+        "depth-august-uprising",
+        "ww2-surrender-announcement"
+      ]
+    },
+    {
+      "stage": 4,
+      "subperiod": 0,
+      "leadQuestion": "Sau khi tuyên bố độc lập, chính quyền mới phải làm gì để tồn tại và bảo vệ thành quả?",
+      "connections": [
+        "Từ cuối năm 1945, nhà nước mới cùng lúc chịu sức ép về lương thực, học chữ, tổ chức quyền lực và nguy cơ xâm lược.",
+        "Chống đói, Bình dân học vụ, Tổng tuyển cử và Hiến pháp gắn việc chăm lo đời sống với củng cố thể chế.",
+        "Kháng chiến ở Nam Bộ đi cùng thương lượng có giới hạn trong năm 1946; tình hình tiếp tục dẫn đến Toàn quốc kháng chiến cuối năm."
+      ],
+      "distinction": {
+        "title": "Thương lượng và công nhận độc lập hoàn toàn",
+        "text": "Hiệp định Sơ bộ 6/3/1946 cần được đọc theo đúng điều khoản và tình thế; không thể thay bằng kết luận Pháp đã công nhận đầy đủ nền độc lập như tuyên bố ngày 2/9."
+      },
+      "selfExplain": {
+        "prompt": "Vì sao chống đói, chống mù chữ và xây dựng Quốc hội cũng là việc bảo vệ chính quyền?",
+        "expectedPoints": [
+          "Các công việc này đáp ứng nhu cầu sống, giúp người dân tham gia và tạo cơ sở xã hội cho nhà nước.",
+          "Thiết chế đại diện, Hiến pháp và tổ chức bộ máy bổ sung năng lực quản lý; bảo vệ độc lập cần cả xã hội, thể chế, quốc phòng và đối ngoại."
+        ]
+      },
+      "sourceIds": [
+        "august1945",
+        "modern-literacy1945",
+        "depth-election1946",
+        "depth-constitution1946",
+        "depth-preliminary1946",
+        "nambo1945"
+      ]
+    },
+    {
+      "stage": 4,
+      "subperiod": 1,
+      "leadQuestion": "Một chiến dịch quyết định được chuẩn bị bằng những nguồn lực và chuyển biến nào của cả cuộc kháng chiến?",
+      "connections": [
+        "Toàn quốc kháng chiến mở rộng cuộc chiến đã diễn ra ở Nam Bộ; bảo toàn lực lượng và xây dựng hậu phương là yêu cầu ban đầu.",
+        "Chiến đấu, sản xuất, giáo dục và liên lạc quốc tế cùng tạo khả năng mở các chiến dịch lớn hơn.",
+        "Điện Biên Phủ tác động mạnh đến đàm phán Genève, nhưng các văn kiện đình chiến chưa hoàn thành thống nhất đất nước."
+      ],
+      "distinction": {
+        "title": "Đình chiến và thống nhất",
+        "text": "Giới tuyến gần vĩ tuyến 17 là giới tuyến quân sự tạm thời để đình chiến và tập kết quân, không phải một đường biên quốc gia được thiết lập vĩnh viễn."
+      },
+      "selfExplain": {
+        "prompt": "Hãy giải thích thắng lợi Điện Biên Phủ bằng ít nhất hai mặt ngoài bản thân trận đánh.",
+        "expectedPoints": [
+          "Nêu hậu phương, hậu cần, sự tham gia của người dân và quá trình xây dựng lực lượng, không chỉ tên người chỉ huy.",
+          "Liên hệ các chuyển biến quân sự trước đó với đàm phán; phân biệt tác động của chiến thắng và nội dung giải pháp đình chiến."
+        ]
+      },
+      "sourceIds": [
+        "military1945",
+        "depth-state-resistance",
+        "depth-border-turningpoint",
+        "depth-dbp-campaign",
+        "genevaagreement",
+        "genevadeclaration"
+      ]
+    },
+    {
+      "stage": 4,
+      "subperiod": 2,
+      "leadQuestion": "Vì sao cần học hoạt động ở hai miền cùng với sự thay đổi cách Hoa Kỳ tham chiến?",
+      "connections": [
+        "Sau Genève, đất nước chưa thống nhất theo dự kiến; cục diện trong nước gắn với đối đầu và can dự quốc tế.",
+        "Miền Bắc vừa xây dựng, vừa chống phá hoại và chi viện; ở miền Nam, đấu tranh chính trị, quân sự và ngoại giao được kết hợp.",
+        "Những thay đổi chiến lược và tương quan lực lượng diễn ra cùng đàm phán, dẫn tới Hiệp định Paris năm 1973 nhưng chưa chấm dứt chiến sự thực tế."
+      ],
+      "distinction": {
+        "title": "Tên chiến lược và quá trình thực hiện",
+        "text": "Khi phân biệt chiến tranh đặc biệt, chiến tranh cục bộ và Việt Nam hóa chiến tranh, cần xét lực lượng chiến đấu và mức độ can dự; một mốc chuyển chiến lược không làm mọi hoạt động cũ biến mất ngay."
+      },
+      "selfExplain": {
+        "prompt": "Hãy so sánh hai chiến lược bằng lực lượng trực tiếp chiến đấu và vai trò của Hoa Kỳ, rồi nêu một giới hạn của cách chia mốc.",
+        "expectedPoints": [
+          "Nêu ai giữ vai trò chiến đấu chính và Hoa Kỳ sử dụng cố vấn, quân chiến đấu, phương tiện hay sức ép như thế nào.",
+          "Giải thích việc chuyển chiến lược và rút quân là quá trình; không đồng nhất năm 1969 với việc toàn bộ quân Mỹ rút hết."
+        ]
+      },
+      "sourceIds": [
+        "genevadeclaration",
+        "depth-us-strategies",
+        "depth-special-war",
+        "depth-local-war",
+        "depth-us-ending",
+        "modern-northernsociety",
+        "paristext"
+      ]
+    },
+    {
+      "stage": 4,
+      "subperiod": 3,
+      "leadQuestion": "Vì sao Hiệp định Paris và thắng lợi năm 1975 là hai bước chuyển khác nhau?",
+      "connections": [
+        "Hiệp định Paris đặt ra ngừng bắn và rút quân Mỹ cùng những lực lượng thuộc diện quy định; việc thi hành phải được phân biệt với điều khoản.",
+        "Chiến sự miền Nam còn tiếp diễn, trong khi miền Bắc phục hồi và tiếp tục chi viện.",
+        "Các chiến dịch mùa Xuân 1975 chấm dứt cuộc chiến và cục diện chia cắt; việc hình thành bộ máy nhà nước chung được thực hiện tiếp trong năm 1976."
+      ],
+      "distinction": {
+        "title": "Ký kết, thực hiện và kết quả sau đó",
+        "text": "Không dùng ngày ký hiệp định để thay cho ngày kết thúc chiến tranh; cũng không dùng mốc 30/4/1975 để thay cho tiến trình thống nhất Nhà nước năm 1976."
+      },
+      "selfExplain": {
+        "prompt": "Hãy đặt 1973, 1975 và 1976 vào ba dòng và giải thích điều thay đổi ở mỗi dòng.",
+        "expectedPoints": [
+          "1973: khuôn khổ hiệp định và rút quân Mỹ; chiến sự miền Nam chưa chấm dứt trong thực tế.",
+          "1975: kết thúc cuộc chiến, chấm dứt cục diện chia cắt; 1976: Tổng tuyển cử và Quốc hội chung hoàn thành thống nhất về mặt Nhà nước."
+        ]
+      },
+      "sourceIds": [
+        "paristext",
+        "depth-us-ending",
+        "depth-spring1975",
+        "modern-recovery1973",
+        "unification1976"
+      ]
+    },
+    {
+      "stage": 5,
+      "subperiod": 0,
+      "leadQuestion": "Vì sao sau thắng lợi năm 1975 vẫn phải hiệp thương và tổ chức Tổng tuyển cử chung?",
+      "connections": [
+        "Chiến tranh kết thúc nhưng hai chính phủ còn tồn tại trong giai đoạn chuyển tiếp.",
+        "Hiệp thương và Tổng tuyển cử ngày 25/4/1976 tạo cơ sở hình thành Quốc hội chung của cả nước.",
+        "Quốc hội khóa VI quyết định các vấn đề của nhà nước thống nhất, trong đó có quốc hiệu ngày 2/7/1976."
+      ],
+      "distinction": {
+        "title": "Thống nhất lãnh thổ và thống nhất thiết chế",
+        "text": "Hai nội dung có liên hệ nhưng không diễn ra trọn vẹn trong cùng một ngày; cần theo dõi cả quá trình tổ chức quyền lực chung."
+      },
+      "selfExplain": {
+        "prompt": "Hãy giải thích vai trò của cuộc bầu cử năm 1976 thay vì chỉ nhớ ngày bỏ phiếu.",
+        "expectedPoints": [
+          "Bầu ra cơ quan đại diện và quyền lực nhà nước chung của nhân dân cả nước.",
+          "Từ Quốc hội chung, tiến hành những quyết định về tổ chức và biểu tượng của nhà nước thống nhất; không coi việc bầu cử chỉ là đổi tên nước."
+        ]
+      },
+      "sourceIds": [
+        "unification1976",
+        "parliament1976",
+        "prg"
+      ]
+    },
+    {
+      "stage": 5,
+      "subperiod": 1,
+      "leadQuestion": "Những khó khăn sau chiến tranh đến từ các yếu tố nào, và vì sao cần tìm cách quản lý mới?",
+      "connections": [
+        "Hậu quả chiến tranh, nguồn lực thiếu, yêu cầu quốc phòng và các trở ngại đối ngoại cùng gây sức ép lên tái thiết.",
+        "Cơ chế kế hoạch hóa, phân phối và những hạn chế quản lý tác động đến sản xuất, sinh hoạt; các thử nghiệm tháo gỡ xuất hiện trước năm 1986.",
+        "Đổi mới được đặt ra từ yêu cầu thực tiễn, không phải một quyết định tách rời toàn bộ những tìm tòi trước đó."
+      ],
+      "distinction": {
+        "title": "Bối cảnh khó khăn và hạn chế chủ quan",
+        "text": "Không quy mọi khó khăn cho riêng chiến tranh hoặc riêng cơ chế quản lý; cần phân biệt điều kiện xuất phát, sức ép bên ngoài và cách hoạch định, thực hiện chính sách."
+      },
+      "selfExplain": {
+        "prompt": "Hãy dùng một biểu hiện đời sống và hai nhóm nguyên nhân để giải thích yêu cầu Đổi mới.",
+        "expectedPoints": [
+          "Tem phiếu hoặc thiếu hàng cho thấy khó khăn phân phối, nhưng tự nó chưa giải thích mọi nguyên nhân.",
+          "Kết hợp hậu quả chiến tranh và sức ép quốc phòng, đối ngoại với bất cập quản lý; nêu những thử nghiệm trước 1986 để tránh câu chuyện thay đổi đột ngột."
+        ]
+      },
+      "sourceIds": [
+        "depth-postwar-moit",
+        "modern-rationing",
+        "southwest",
+        "modern-border1979-vov",
+        "depth-pre1986-vna",
+        "doimoi"
+      ]
+    },
+    {
+      "stage": 5,
+      "subperiod": 2,
+      "leadQuestion": "Đổi mới thay đổi cách huy động và sử dụng nguồn lực như thế nào?",
+      "connections": [
+        "Khó khăn kinh tế và những tìm tòi trước đó đặt ra yêu cầu điều chỉnh tư duy, cơ chế và chính sách.",
+        "Đại hội VI năm 1986 là bước ngoặt đường lối; những chính sách như Khoán 10 tiếp tục cụ thể hóa và khuyến khích chủ động sản xuất.",
+        "Chuyển đổi trong nước đi cùng mở rộng quan hệ đối ngoại; kết quả xuất hiện qua nhiều bước, không đồng đều và không hoàn tất ngay năm 1986."
+      ],
+      "distinction": {
+        "title": "Bước ngoặt đường lối và thay đổi đã hoàn thành",
+        "text": "Đổi mới là một quá trình trên nhiều lĩnh vực, lấy kinh tế làm trọng tâm; không phải thay mọi cơ chế trong một ngày hoặc chỉ là một chính sách nông nghiệp."
+      },
+      "selfExplain": {
+        "prompt": "Hãy giải thích mối liên hệ giữa mốc 1986, Khoán 10 năm 1988 và sự chủ động của người sản xuất.",
+        "expectedPoints": [
+          "1986 xác định đường lối; các chính sách cụ thể được triển khai và điều chỉnh tiếp theo.",
+          "Khoán 10 góp phần phát huy chủ động, lao động và vốn của hộ nông dân; dùng thay đổi cơ chế để giải thích thay vì chỉ liệt kê hai mốc."
+        ]
+      },
+      "sourceIds": [
+        "doimoi",
+        "depth-pre1986-vna",
+        "modern-khoan10",
+        "depth-daihoi7",
+        "depth-daihoi9"
+      ]
+    },
+    {
+      "stage": 5,
+      "subperiod": 3,
+      "leadQuestion": "Gia nhập một tổ chức quốc tế có ý nghĩa gì ngoài việc thêm một mốc vào bảng thời gian?",
+      "connections": [
+        "Gia nhập ASEAN và bình thường hóa quan hệ với Hoa Kỳ năm 1995 mở rộng các khuôn khổ quan hệ trong điều kiện Đổi mới.",
+        "Hợp tác kinh tế đi cùng đàm phán và điều chỉnh chính sách, chứ không chỉ là tuyên bố tham gia.",
+        "Tư cách thành viên WTO có hiệu lực ngày 11/1/2007 sau khi hồ sơ được thông qua năm 2006; cần phân biệt các bước pháp lý."
+      ],
+      "distinction": {
+        "title": "ASEAN, WTO và ngày có hiệu lực",
+        "text": "ASEAN là hiệp hội khu vực, WTO là tổ chức thương mại toàn cầu; ngày nộp đơn, thông qua hồ sơ và trở thành thành viên không thay thế nhau."
+      },
+      "selfExplain": {
+        "prompt": "Hãy chỉ ra một điểm khác giữa ASEAN và WTO, rồi giải thích vì sao mốc 2006 không thay được mốc 2007.",
+        "expectedPoints": [
+          "Phân biệt phạm vi và chức năng của hai tổ chức, tránh chỉ ghép tên với năm.",
+          "Đàm phán và phê duyệt hồ sơ là các bước trước khi tư cách thành viên WTO có hiệu lực; ngày hiệu lực xác định việc chính thức trở thành thành viên."
+        ]
+      },
+      "sourceIds": [
+        "asean",
+        "us1995",
+        "wto",
+        "modern-trade1986"
+      ]
+    },
+    {
+      "stage": 5,
+      "subperiod": 4,
+      "leadQuestion": "Đánh giá hội nhập bằng cách nào để thấy cả cơ hội, kết quả và những vấn đề còn phải giải quyết?",
+      "connections": [
+        "WTO và các hiệp định thương mại mở rộng khuôn khổ hợp tác, đồng thời đặt ra những cam kết thực hiện.",
+        "EVFTA có hiệu lực năm 2020 là một mốc pháp lý; hiệu quả còn phụ thuộc khả năng đáp ứng cam kết và hoạt động của các chủ thể trong nước.",
+        "Khi đánh giá phát triển, cần đối chiếu tăng trưởng với phân phối cơ hội, sinh kế và bảo tồn văn hóa; đây là giai đoạn vẫn đang tiếp diễn."
+      ],
+      "distinction": {
+        "title": "Cam kết, cơ hội và kết quả",
+        "text": "Một hiệp định có hiệu lực không chứng minh mọi mục tiêu phát triển đã hoàn thành; số liệu tăng trưởng cũng không cho biết mọi nhóm dân cư hưởng lợi như nhau."
+      },
+      "selfExplain": {
+        "prompt": "Hãy nêu một bằng chứng cần có trước khi kết luận hội nhập đã cải thiện đời sống của mọi người.",
+        "expectedPoints": [
+          "Ngoài quy mô tăng trưởng, cần dữ liệu về thu nhập, việc làm hoặc mức nghèo và sự khác nhau giữa các nhóm.",
+          "Ghi rõ thời gian, phạm vi và nguồn; phân biệt cơ hội do khuôn khổ hợp tác tạo ra với kết quả đã được quan sát."
+        ]
+      },
+      "sourceIds": [
+        "wto",
+        "evfta",
+        "depth-poverty2022",
+        "modern-thanglongunesco"
+      ]
+    }
+  ],
+  "sources": {
+    "ankhe": {
+      "title": "Kỹ nghệ đá cũ An Khê: nghiên cứu của nhóm khai quật Việt–Nga",
+      "publisher": "Viện Khảo cổ và Dân tộc học, Viện Hàn lâm Khoa học Nga; Viện Khảo cổ học Việt Nam",
+      "url": "https://archaeology.nsc.ru/en/publications/jr-aeae-en/18-46-3/annot-01/"
+    },
+    "palaeolithic_museum": {
+      "title": "Thời đại đồ đá cũ",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/4038/thoi-djai-djo-dja-cu"
+    },
+    "neolithic_museum": {
+      "title": "Thời đại đồ đá mới",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/4039/thoi-djai-djo-dja-moi"
+    },
+    "hoabinh_economy2023": {
+      "title": "Các hoạt động kinh tế của cư dân văn hóa Hòa Bình từ 20.000 đến 7.000 năm BP — Nguyễn Khắc Sử",
+      "publisher": "Bảo tàng Lịch sử Quốc gia, Thông báo khoa học số 1, 2023",
+      "url": "https://baotanglichsu.vn/DataFiles/2023/09/News/Tieng%20Viet/20.9.2023/Thong%20bao%20khoa%20h%E1%BB%8Dc%20s%C3%B3%201%20nam%202023/008.pdf"
+    },
+    "predongson": {
+      "title": "Phùng Nguyên, Đồng Đậu và Gò Mun",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/4016/cac-van-hoa-tien-djong-son-phung-nguyen-djong-djau-go-mun-khoang-4-000-2-500-nam-cach-ngay-nay"
+    },
+    "phung_pottery": {
+      "title": "Những nét cơ bản về loại hình gốm trong văn hóa Phùng Nguyên",
+      "publisher": "Bảo tàng Lịch sử Quốc gia — Bùi Thị Thu Phương",
+      "url": "https://baotanglichsu.vn/VI/Articles/3101/69617/nhung-net-co-ban-ve-loai-hinh-gom-trong-van-hoa-phung-nguyen.html"
+    },
+    "phung_spindle": {
+      "title": "Dọi se sợi",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/1002/28040/doi-se-soi.html"
+    },
+    "gomun_fishing": {
+      "title": "Lưỡi câu — văn hóa Gò Mun",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/1002/28049/luoi-cau.html"
+    },
+    "nationalnames": {
+      "title": "Quốc hiệu và kinh đô qua các thời kỳ",
+      "publisher": "Bảo tàng Lịch sử Quốc gia — Trịnh Sinh",
+      "url": "https://baotanglichsu.vn/VI/Articles/3101/71478/bau-vat-ke-chuyen-kinh-djo-nuoc-viet.html"
+    },
+    "vanlang_aulac_museum": {
+      "title": "Nhà nước Văn Lang – Âu Lạc",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/4043/nha-nuoc-van-lang-au-lac"
+    },
+    "dongson": {
+      "title": "Văn hóa Đông Sơn: phạm vi và niên đại",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/2004/68340/van-hoa-djong-son-phat-hien-va-nghien-cuu.html"
+    },
+    "aulac": {
+      "title": "Giả thuyết về sự thành lập nước Âu Lạc",
+      "publisher": "Ban Quản lý khu di tích Cổ Loa",
+      "url": "https://thanhcoloa.vn/thanh-lap-nha-nuoc-au-lac"
+    },
+    "han_administration": {
+      "title": "Việt Nam sử lược, Quyển II: Bắc thuộc thời đại – Chương I + II",
+      "publisher": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài — bản đăng lại tác phẩm Trần Trọng Kim",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/viet-nam-su-luoc/quyen-ii-bac-thuoc-thoi-dai-chuong-i-ii.html"
+    },
+    "trung40": {
+      "title": "Cuộc khởi nghĩa Hai Bà Trưng (năm 40–43 sau Công nguyên)",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/VI/Articles/3098/13485/cuoc-khoi-nghia-hai-ba-trung-nam-40-43-sau-cong-nguyen.html"
+    },
+    "earlyindependence": {
+      "title": "Cuộc đấu tranh giành độc lập dân tộc thế kỷ I–X",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsuquocgia.vn/vi/Articles/4045/cuoc-djau-tranh-gianh-djoc-lap-dan-toc-the-ky-1-10"
+    },
+    "trieu248": {
+      "title": "Khu di tích Bà Triệu",
+      "publisher": "Cục Di sản văn hóa",
+      "url": "https://dsvh.gov.vn/di-tich-lich-su-va-kien-truc-nghe-thuat-khu-di-tich-ba-trieu-1237"
+    },
+    "vanxuan": {
+      "title": "Vạn Xuân và các chính quyền tự chủ, 544–602",
+      "publisher": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài, Bộ Ngoại giao",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/vii.-nha-tien-ly-va-nha-trieu-58-nam-544-602-quoc-hieu-van-xuan-kinh-do-long-bien.html"
+    },
+    "culture1_10": {
+      "title": "Cuộc đấu tranh bảo tồn và tiếp thu, phát triển nền văn hóa dân tộc, thế kỷ 1–10",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/4044/cuoc-djau-tranh-bao-ton-va-tiep-thu-phat-trien-nen-van-hoa-dan-toc-the-ky-1-10"
+    },
+    "annam679": {
+      "title": "Giới thiệu một số công trình nghiên cứu của GS. Bửu Cầm về lịch sử, văn hóa Việt Nam",
+      "publisher": "Khoa Văn học, Trường Đại học KHXH&NV, ĐHQG TP. Hồ Chí Minh — Nguyễn Tuấn Cường",
+      "url": "https://www.khoavanhoc-ngonngu.edu.vn/nghien-cuu/h%C3%A1n-n%C3%B4m/7369-gi%E1%BB%9Bi-thi%E1%BB%87u-m%E1%BB%99t-s%E1%BB%91-c%C3%B4ng-tr%C3%ACnh-nghi%C3%AAn-c%E1%BB%A9u-c%E1%BB%A7a-gs-b%E1%BB%ADu-c%E1%BA%A7m-v%E1%BB%81-l%E1%BB%8Bch-s%E1%BB%AD,-v%C4%83n-ho%C3%A1-vi%E1%BB%87t-nam.html"
+    },
+    "mai713": {
+      "title": "Khảo cứu lại cuộc khởi nghĩa Mai Thúc Loan — Phan Huy Lê",
+      "publisher": "Khoa Lịch sử, Trường ĐH KHXH&NV, ĐHQG Hà Nội",
+      "url": "https://his.ussh.vnu.edu.vn/vi/news/nguyen-viet-hoang/khao-cuu-lai-cuoc-khoi-nghia-mai-thuc-loan-gs-vs-phan-huy-le-5743.html"
+    },
+    "phunghung": {
+      "title": "Phùng Hưng và vấn đề niên đại cuối thế kỷ VIII",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsuquocgia.vn/vi/Articles/3098/12335/chuyen-ve-phung-hung-cua-djat-djuong-lam-hai-vua.html"
+    },
+    "khuc_reform": {
+      "title": "Vài nét về cuộc cải cách đầu tiên trong lịch sử Việt Nam",
+      "publisher": "Bảo tàng Lịch sử Quốc gia — Hoài An",
+      "url": "https://baotanglichsu.vn/VI/Articles/3096/19556/vai-net-ve-cuoc-cai-cach-djau-tien-trong-lich-su-viet-nam.html"
+    },
+    "ngo938": {
+      "title": "Ngô Quyền và chiến thắng Bạch Đằng năm 938",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/3098/13934/ngo-quyen-va-chienthang-bach-dang-nam-938.html"
+    },
+    "ngodinhmuseum": {
+      "title": "Thời Ngô – Đinh – Tiền Lê: thiết chế nhà nước và di vật",
+      "publisher": "Bảo tàng Lịch sử TP. Hồ Chí Minh",
+      "url": "https://www.baotanglichsutphcm.com.vn/trung-bay/trung-bay-thuong-xuyen/lich-su-viet-nam-tu-thoi-nguyen-thuy-den-thoi-nguyen/phong-3-thoi-ngo-dinh-tien-le-939-1009"
+    },
+    "militaryearly": {
+      "title": "Lịch sử tư tưởng quân sự Việt Nam, tập 1: từ thế kỷ III TCN đến thế kỷ XV",
+      "publisher": "Kho tư liệu, văn kiện Đảng — công trình Viện Lịch sử quân sự Việt Nam",
+      "url": "https://tulieuvankien.dangcongsan.vn/van-kien-tu-lieu-ve-dang/book/sach-chinh-tri/lich-su-tu-tuong-quan-su-viet-nam-tap-1-tu-the-ky-iii-tr-cn-den-the-ky-xv-324"
+    },
+    "dinhunification": {
+      "title": "Nhà Đinh với sự nghiệp thống nhất đất nước",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/VI/Articles/3096/10060/nha-djinh-voi-su-nghiep-thong-nhat-djat-nuoc.html"
+    },
+    "dinhcoin": {
+      "title": "Ghi chú về tiền Thái Bình hưng bảo — Phạm Quốc Quân",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://vnmh.com.vn/vi/Articles/3096/4804/ghi-chu-ve-tien-thai-binh-hung-bao.html"
+    },
+    "lehoan": {
+      "title": "Lê Hoàn lên ngôi năm 980 và kháng chiến chống Tống năm 981",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/VI/Articles/3097/15910/mua-xuan-nam-981-khang-chien-chong-quan-tong-lan-thu-nhat-thang-loi.html"
+    },
+    "letichdien": {
+      "title": "Lê Hoàn, nhà vua đầu tiên cày tịch điền — Tam Mai",
+      "publisher": "Tạp chí Di sản văn hóa số 20; tác giả Bảo tàng Hà Nam",
+      "url": "https://dsvh.gov.vn/Upload/files/Tap%20chi%20DSVH/So%2020/2013_Le%20Hoan%20nha%20vua%20dau%20tien%20cay%20tich%20dien.pdf"
+    },
+    "ly": {
+      "title": "Thời Lý, 1009–1225",
+      "publisher": "Bảo tàng Lịch sử TP. Hồ Chí Minh",
+      "url": "https://www.baotanglichsutphcm.com.vn/trung-bay/trung-bay-thuong-xuyen/lich-su-viet-nam-tu-thoi-nguyen-thuy-den-thoi-nguyen/phong-4-thoi-ly-1009-1225"
+    },
+    "leandmac": {
+      "title": "Lê sơ, Mạc, Lê Trung hưng và các cuộc phân tranh",
+      "publisher": "Bảo tàng Lịch sử TP. Hồ Chí Minh",
+      "url": "https://www.baotanglichsutphcm.com.vn/trung-bay/trung-bay-thuong-xuyen/lich-su-viet-nam-tu-thoi-nguyen-thuy-den-thoi-nguyen/phong-9-thoi-le-so-mac-le-trung-hung-1428--1788"
+    },
+    "tran": {
+      "title": "Thời Trần–Hồ và cách ghi 1225/1226",
+      "publisher": "Bảo tàng Lịch sử TP. Hồ Chí Minh",
+      "url": "https://www.baotanglichsutphcm.com.vn/phong-5-thoi-tran-ho-1226--1407"
+    },
+    "mongol1258": {
+      "title": "Kháng chiến chống Mông Cổ và Đông Bộ Đầu năm 1258",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/2001/66125/noi-gan-lien-voi-chien-cong-hien-hach-cua-nha-tran.html"
+    },
+    "bach1288object": {
+      "title": "Cọc Bạch Đằng — hồ sơ hiện vật năm 1288",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/1002/28186/coc-bach-djang.html"
+    },
+    "ho": {
+      "title": "Nhà Hồ, Đại Ngu và cuộc xâm lược của nhà Minh",
+      "publisher": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài, Bộ Ngoại giao",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xv.-nha-ho-1400-1407-quoc-hieu-dai-ngu-kinh-do-tay-do-thanh-hoa-.html"
+    },
+    "horeforms": {
+      "title": "Những cải cách của Hồ Quý Ly cuối thế kỷ XIV – đầu thế kỷ XV",
+      "publisher": "Bảo tàng Lịch sử Quốc gia — Lê Khiêm tổng hợp từ Nguyễn Quang Ngọc và Phạm Ái Phương",
+      "url": "https://baotanglichsu.vn/VI/Articles/3098/14720/nhung-cai-cach-cua-ho-quy-ly-cuoi-the-ky-xiv-djau-the-ky-xv.html"
+    },
+    "hoexams": {
+      "title": "Những cải cách trong thi cử triều Hồ",
+      "publisher": "Bảo tàng Lịch sử Quốc gia — Đinh Văn Niêm, đăng lại bee.net.vn",
+      "url": "https://baotanglichsu.vn/vi/Articles/3091/6355/nhung-cai-cach-trong-thi-cu-trieu-ho.html"
+    },
+    "lelaw": {
+      "title": "Đặc quyền pháp luật của quý tộc thời Lê sơ qua Quốc triều hình luật",
+      "publisher": "Bảo tàng Lịch sử Quốc gia — Phạm Hoàng Mạnh Hà",
+      "url": "https://baotanglichsu.vn/VI/Articles/3096/69672/djac-quyen-phap-luat-cua-quy-toc-thoi-le-so-qua-quoc-trieu-hinh-luat.html"
+    },
+    "lethanhtong": {
+      "title": "Vua Lê Thánh Tông: giáo dục và bia tiến sĩ",
+      "publisher": "Trung tâm Hoạt động Văn hóa Khoa học Văn Miếu – Quốc Tử Giám",
+      "url": "https://vanmieu.gov.vn/vi/visit/notable-figures/le-thanh-tong"
+    },
+    "mac": {
+      "title": "Nhà Mạc tại Thăng Long và ở Cao Bằng",
+      "publisher": "Bảo tàng Lịch sử Quốc gia — nghiên cứu Trần Thị Vinh",
+      "url": "https://baotanglichsuquocgia.vn/vi/Articles/3129/17861/nha-mac-va-thoi-djai-nha-mac-hon-hai-muoi-nam-nghien-cuu-va-nhan-thuc.html"
+    },
+    "macceramics": {
+      "title": "Gốm Việt Nam – Một truyền thống riêng biệt",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/VI/Articles/3101/72682/gom-viet-nam-mot-truyen-thong-rieng-biet.html"
+    },
+    "letrunghung": {
+      "title": "Nhà Lê Trung hưng, 1533–1788",
+      "publisher": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài, Bộ Ngoại giao",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xx.-nha-le-trung-hung-255-nam-1533-1788-.html"
+    },
+    "landhistory": {
+      "title": "Hà Nội–Huế–Sài Gòn và tiến trình lãnh thổ, 1069–1802",
+      "publisher": "Nguyễn Quang Ngọc, Tạp chí Khoa học Đại học Huế, 2020",
+      "url": "https://jos.hueuni.edu.vn/index.php/hujos-ssh/article/download/6058/1076/19091"
+    },
+    "phohienlife": {
+      "title": "Đô thị thương cảng Phố Hiến",
+      "publisher": "Bảo tàng Lịch sử Quốc gia — giới thiệu chuyên khảo Đăng Trường",
+      "url": "https://baotanglichsu.vn/VI/Articles/3129/14646/djo-thi-thuong-cang-pho-hien.html"
+    },
+    "division1775": {
+      "title": "Hoạt động của quân đội thời chúa Nguyễn (Phần 2): chiến tranh và chiến dịch 1774–1775",
+      "publisher": "Cổng thông tin Visit Huế — Sở Văn hóa, Thể thao và Du lịch thành phố Huế",
+      "url": "https://visithue.vn/HOAT-DONG-CUA-QUAN-DOI-THOI-CHUA-NGUYEN-Phan-2.html/?pid=MTc3MzV8Y3NkbGRs0"
+    },
+    "trinhletter": {
+      "title": "Thư của chúa Trịnh Tráng trong Lưu trữ Vatican",
+      "publisher": "Viện Nghiên cứu Hán Nôm, Viện Hàn lâm Khoa học xã hội Việt Nam",
+      "url": "https://hannom.vass.gov.vn/van-hoa-thuong-thuc-han-nom/di-san-han-nom-tren-truong-quoc-te-thu-cua-chua-trinh-trang-trong-luu-tru-vatican-576269"
+    },
+    "hoianlife": {
+      "title": "Di tích kiến trúc nghệ thuật Đô thị cổ Hội An",
+      "publisher": "Cục Di sản văn hóa",
+      "url": "https://dsvh.gov.vn/di-tich-kien-truc-nghe-thuat-do-thi-co-hoi-an-2942"
+    },
+    "tayson": {
+      "title": "Phong trào và triều Tây Sơn, 1771–1802",
+      "publisher": "Bảo tàng Lịch sử TP. Hồ Chí Minh",
+      "url": "https://www.baotanglichsutphcm.com.vn/trung-bay/trung-bay-thuong-xuyen/lich-su-viet-nam-tu-thoi-nguyen-thuy-den-thoi-nguyen/phong-10-thoi-tay-son-1771-1802"
+    },
+    "quangtrungdocs": {
+      "title": "Văn bản Quang Trung lưu giữ tại Bảo tàng Lịch sử Quốc gia",
+      "publisher": "Bảo tàng Lịch sử Quốc gia — Đinh Quỳnh Hoa",
+      "url": "https://baotanglichsu.vn/vi/Articles/3101/18710/van-ban-quang-trung-luu-giu-tai-bao-tang-lich-su-quoc-gia.html"
+    },
+    "rachgam": {
+      "title": "Chiến thắng Rạch Gầm–Xoài Mút",
+      "publisher": "Cục Di sản văn hóa",
+      "url": "https://dsvh.gov.vn/di-tich-lich-su-dia-diem-chien-thang-rach-gam-xoai-mut-1209"
+    },
+    "nguyen": {
+      "title": "Triều Nguyễn, 1802–1945",
+      "publisher": "Bảo tàng Lịch sử TP. Hồ Chí Minh",
+      "url": "https://www.baotanglichsutphcm.com.vn/trung-bay/trung-bay-thuong-xuyen/lich-su-viet-nam-tu-thoi-nguyen-thuy-den-thoi-nguyen/phong-12-thoi-nguyen-1802--1945"
+    },
+    "minhadmin": {
+      "title": "Tổ chức bộ máy chính quyền địa phương nhìn từ cải cách của vua Minh Mệnh",
+      "publisher": "Trung tâm Lưu trữ quốc gia I",
+      "url": "https://www.archives.org.vn/gioi-thieu-tai-lieu-nghiep-vu/to-chuc-bo-may-chinh-quyen-dia-phuong-nhin-tu-cai-cach-cua-vua-minh-menh.htm"
+    },
+    "nguyencongtru": {
+      "title": "Nguyễn Công Trứ – Nhà khẩn hoang kiệt xuất qua tài liệu cổ",
+      "publisher": "Ban Quản lý khu di tích Nguyễn Du — bài Nguyễn Hồng Nhung, Trung tâm Lưu trữ quốc gia I",
+      "url": "https://nguyendu.com.vn/vi/nguyen-cong-tru---nha-khan-hoang-kiet-xuat-qua-tai-lieu-co-5E99EFC17963540A9EC72A12A8740345.html"
+    },
+    "invasion1858": {
+      "title": "Châu bản về cuộc chống liên quân Pháp–Tây Ban Nha tại Đà Nẵng",
+      "publisher": "Trung tâm Lưu trữ quốc gia I",
+      "url": "https://archives.org.vn/gioi-thieu-tai-lieu-nghiep-vu/chau-ban-trieu-nguyen-ve-cuoc-khang-chien-chong-lien-quan-phap-tay-ban-nha-tai-da-nang-nhung-ngay-dau.htm"
+    },
+    "colonial": {
+      "title": "Địa giới và cơ cấu cai trị thời thuộc địa",
+      "publisher": "Trung tâm Lưu trữ quốc gia I",
+      "url": "https://www.archives.org.vn/gioi-thieu-tai-lieu-nghiep-vu/ky-ii-dia-gioi-hanh-chinh-viet-nam-thoi-ky-thuoc-dia-phap.htm"
+    },
+    "modern-truongdinh": {
+      "title": "Trương Định khởi nghĩa chống Pháp ở Gia Định",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/3097/15047/thang-9-1861-truong-djinhtruong-cong-djinh-khoi-nghia-chong-phap-o-gia-djinh.html"
+    },
+    "canvuong": {
+      "title": "Dụ Cần Vương và phong trào chống Pháp",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/3096/12032/du-can-vuong-djinh-cao-cua-truyen-thong-yeu-nuoc.html"
+    },
+    "dongdu": {
+      "title": "Đông Du: Phan Bội Châu, Cường Để và các du học sinh",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/3097/14624/phong-trao-djongdu-1905-1908-mot-hinh-thuc-xay-dung-luc-luong-cach-mang-nhung-namdjau-the-ky-xx.html"
+    },
+    "duytan": {
+      "title": "Phan Châu Trinh và hoạt động Duy Tân",
+      "publisher": "Cổng Thông tin điện tử Chính phủ",
+      "url": "https://baochinhphu.vn/quang-nam-to-chuc-hoi-thao-ve-nha-yeu-nuoc-phan-chau-trinh-10222090910065146.htm"
+    },
+    "modern-colonialsociety": {
+      "title": "Đảng Cộng sản Việt Nam ra đời – bối cảnh xã hội thuộc địa và các khuynh hướng yêu nước",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/2002/68220/djang-cong-san-viet-nam-ra-djoi-buoc-ngoat-lich-su-cua-cach-mang-viet-nam.html"
+    },
+    "depth-duytan-museum": {
+      "title": "Phong trào Duy Tân đầu thế kỷ XX",
+      "publisher": "Bảo tàng Lịch sử Quốc gia — PGS.TS. Chương Thâu, Viện Sử học",
+      "url": "https://baotanglichsuquocgia.vn/vi/Articles/2001/65506/phong-trao-duy-tan-djau-the-ky-xx.html"
+    },
+    "party1930": {
+      "title": "Thành lập Đảng và phong trào cách mạng 1930–1945",
+      "publisher": "Cổng Thông tin điện tử Chính phủ",
+      "url": "https://baochinhphu.vn/su-hinh-thanh-phat-trien-hoan-thien-duong-loi-chien-luoc-cach-mang-giai-phong-dan-toc-cua-dang-thoi-ky-1930-1945-102299495.htm"
+    },
+    "modern-democraticpress": {
+      "title": "Nhóm báo chí cách mạng thời kỳ 1936–1939",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/4053/nhom-bao-chi-cach-mang-thoi-ky-1936-1939"
+    },
+    "ww1-museum-xoviet": {
+      "title": "Xô viết Nghệ Tĩnh — đỉnh cao phong trào 1930–1931",
+      "publisher": "Bảo tàng Lịch sử TP.HCM",
+      "url": "https://www.baotanglichsutphcm.com.vn/ban-tin/ky-niem-89-nam-phong-trao--xo-viet-nghe-tinh-dinh-cao-cua-phong-trao-cach-mang--nhung-nam-1930--1931?pagenumber=33"
+    },
+    "ww1-vnmh-dempress": {
+      "title": "Nhóm báo chí cách mạng thời kỳ 1936–1939",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/4053/nhom-bao-chi-cach-mang-thoi-ky-1936-1939"
+    },
+    "modern-vietminh1941": {
+      "title": "19/5/1941: Thành lập Mặt trận Việt Minh",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/3097/16382/19-5-1941-thanh-lap-mat-tran-viet-minh.html"
+    },
+    "modern-famine1945": {
+      "title": "Nạn đói 1944–1945: Ký ức 70 năm không thể phai mờ",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/2002/68183/nan-djoi-1944-1945-ky-uc-70-nam-khong-the-phai-mo.html"
+    },
+    "depth-august-uprising": {
+      "title": "Tổng khởi nghĩa Cách mạng tháng Tám năm 1945",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/VI/Articles/3097/18473/tong-khoi-nghia-cach-mang-thang-tam-nam-1945.html"
+    },
+    "ww2-surrender-announcement": {
+      "title": "Ceremonial Surrender",
+      "publisher": "Truman Library Institute, tư liệu Harry S. Truman Library and Museum",
+      "url": "https://www.trumanlibraryinstitute.org/ceremonial-surrender/"
+    },
+    "august1945": {
+      "title": "Từ Ủy ban Dân tộc giải phóng đến Chính phủ lâm thời năm 1945",
+      "publisher": "Cổng Thông tin điện tử Chính phủ",
+      "url": "https://chinhphu.vn/giai-doan-1945-1954-khang-chien-va-kien-quoc/i-tu-uy-ban-dan-toc-giai-phong-den-chinh-phu-lam-thoi-nuoc-viet-nam-dan-chu-cong-hoa-10001588"
+    },
+    "modern-literacy1945": {
+      "title": "Bình dân học vụ – thắp sáng tương lai",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/VI/Articles/3090/75718/thong-tin-bao-chi-trung-bay-chuyen-dje-binh-dan-hoc-vu-thap-sang-tuong-lai.html"
+    },
+    "depth-election1946": {
+      "title": "Tổng tuyển cử 1946: Kết quả tinh thần đoàn kết của dân tộc Việt Nam",
+      "publisher": "Báo Điện tử Chính phủ",
+      "url": "https://baochinhphu.vn/tong-tuyen-cu-1946-ket-qua-tinh-than-doan-ket-cua-dan-toc-viet-nam-102196060.htm"
+    },
+    "depth-constitution1946": {
+      "title": "Hiến pháp nước Việt Nam Dân chủ Cộng hòa năm 1946",
+      "publisher": "Quốc hội Việt Nam — Tư liệu Quốc hội",
+      "url": "https://quochoi.vn/tulieuquochoi/anpham/Pages/anpham.aspx?AnPhamItemID=314"
+    },
+    "depth-preliminary1946": {
+      "title": "Hiệp định Sơ bộ ngày 6 tháng 3 năm 1946 — toàn văn",
+      "publisher": "Bộ Ngoại giao — Cơ sở dữ liệu điều ước quốc tế",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/943db446-9edf-4eac-9873-3a3a41fe290b"
+    },
+    "nambo1945": {
+      "title": "Nam Bộ kháng chiến, 23/9/1945",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/3097/61816/ngay-nam-bokhang-chien-23-9-1945.html"
+    },
+    "military1945": {
+      "title": "Lịch sử tư tưởng quân sự Việt Nam, tập 4: 1945–1975",
+      "publisher": "Kho tư liệu, văn kiện Đảng",
+      "url": "https://tulieuvankien.dangcongsan.vn/van-kien-tu-lieu-ve-dang/book/sach-chinh-tri/lich-su-tu-tuong-quan-su-viet-nam-tap-4-tu-nam-1945-den-nam-1975-328"
+    },
+    "depth-state-resistance": {
+      "title": "Vai trò của Nhà nước dân chủ nhân dân trong cuộc kháng chiến chống thực dân Pháp và chiến thắng Điện Biên Phủ",
+      "publisher": "Ban Nội chính Trung ương",
+      "url": "https://noichinh.vn/nghien-cuu-trao-doi/201406/vai-tro-cua-nha-nuoc-dan-chu-nhan-dan-trong-cuoc-khang-chien-chong-thuc-dan-phap-va-chien-thang-dien-bien-phu-295007/"
+    },
+    "depth-border-turningpoint": {
+      "title": "Bước ngoặt cơ bản của cuộc kháng chiến chống thực dân Pháp và sự trưởng thành của Quân đội nhân dân Việt Nam",
+      "publisher": "Báo Điện tử Chính phủ — bài của Bộ trưởng Bộ Quốc phòng Phùng Quang Thanh",
+      "url": "https://baochinhphu.vn/buoc-ngoat-co-ban-cua-cuoc-khang-chien-chong-thuc-dan-phap-va-su-truong-thanh-cua-quan-doi-nhan-dan-viet-nam-10241536.htm"
+    },
+    "depth-dbp-campaign": {
+      "title": "Thông cáo của Bộ Tổng Tư lệnh về Chiến dịch Điện Biên Phủ, đăng Báo Nhân Dân ngày 12–15/5/1954",
+      "publisher": "Bộ Tổng Tư lệnh Quân đội nhân dân Việt Nam — bản văn do Báo Nhân Dân công bố",
+      "url": "https://special.nhandan.vn/thong-cao-cua-Bo-Tong-Tu-lenh-ve-chien-dich-Dien-Bien-Phu/index.html"
+    },
+    "genevaagreement": {
+      "title": "Hiệp định đình chỉ chiến sự ở Việt Nam, đề ngày 20/7/1954; phụ lục giới tuyến",
+      "publisher": "Office of the Historian — bản văn trong FRUS",
+      "url": "https://history.state.gov/historicaldocuments/frus1952-54v16/d1035"
+    },
+    "genevadeclaration": {
+      "title": "Tuyên bố cuối cùng ngày 21/7/1954, đặc biệt khoản 6",
+      "publisher": "Office of the Historian — bản văn trong FRUS",
+      "url": "https://history.state.gov/historicaldocuments/frus1952-54v16/d1038"
+    },
+    "depth-us-strategies": {
+      "title": "Kỷ niệm 50 năm giải phóng miền Nam, thống nhất đất nước — các giai đoạn 1954–1975",
+      "publisher": "Bộ Công an",
+      "url": "https://mps.gov.vn/bai-viet/nhiet-liet-chao-mung-50-nam-ngay-giai-phong-mien-nam-thong-nhat-dat-nuoc-3041975---3042025-d2-t44627"
+    },
+    "depth-special-war": {
+      "title": "Chữ và nghĩa: Làm phá sản chiến tranh đặc biệt — dẫn Từ điển bách khoa quân sự Việt Nam",
+      "publisher": "Báo Quân đội nhân dân Cuối tuần",
+      "url": "https://ct.qdnd.vn/clb-chien-si/chu-va-nghia-lam-pha-san-chien-tranh-dac-biet-528077"
+    },
+    "depth-local-war": {
+      "title": "Cuộc Tổng tiến công và nổi dậy Tết Mậu Thân 1968, đánh thắng chiến lược Chiến tranh cục bộ của Mỹ (1965–1968)",
+      "publisher": "Cổng Thông tin điện tử Chính phủ",
+      "url": "https://chinhphu.vn/giai-doan-1955-1975-xay-dung-cnxh-va-dau-tranh-thong-nhat-dat-nuoc/3-cuoc-tong-tien-cong-va-noi-day-tet-mau-than-1968-danh-thang-chien-luoc-chien-tranh-cuc-bo-cua--10001024"
+    },
+    "depth-us-ending": {
+      "title": "Ending the Vietnam War, 1969–1973",
+      "publisher": "U.S. Department of State — Office of the Historian",
+      "url": "https://history.state.gov/milestones/1969-1976/ending-vietnam"
+    },
+    "modern-northernsociety": {
+      "title": "Vai trò của hậu phương miền Bắc trong Đại thắng mùa Xuân năm 1975",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/VI/Articles/3096/73891/vai-tro-cua-hau-phuong-mien-bac-trong-djai-thang-mua-xuan-nam-1975.html"
+    },
+    "paristext": {
+      "title": "Toàn văn Hiệp định Paris, UNTS tập 935",
+      "publisher": "Liên Hợp Quốc",
+      "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%20935/v935.pdf"
+    },
+    "depth-spring1975": {
+      "title": "Chiến thắng mùa xuân 1975 — những mốc son lịch sử",
+      "publisher": "Báo Điện tử Chính phủ",
+      "url": "https://baochinhphu.vn/chien-thang-mua-xuan-1975-nhung-moc-son-lich-su-10274124.htm"
+    },
+    "modern-recovery1973": {
+      "title": "Khôi phục và phát triển kinh tế, dồn sức chi viện cho miền Nam",
+      "publisher": "Cổng Thông tin điện tử Chính phủ",
+      "url": "https://chinhphu.vn/giai-doan-1955-1975-xay-dung-cnxh-va-dau-tranh-thong-nhat-dat-nuoc/5-khoi-phuc-va-phat-trien-kinh-te-don-suc-chi-vien-cho-mien-nam-2871"
+    },
+    "unification1976": {
+      "title": "Kỳ họp Quốc hội và thống nhất nhà nước năm 1976",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/3097/74768/48-nam-mot-ky-hop-lich-su-cua-quoc-hoi.html"
+    },
+    "parliament1976": {
+      "title": "Tư liệu Quốc hội về quá trình thống nhất nhà nước",
+      "publisher": "Quốc hội Việt Nam",
+      "url": "https://quochoi.vn/tulieuquochoi/anpham/Pages/anpham.aspx?AnPhamItemID=233"
+    },
+    "prg": {
+      "title": "Chính phủ Cách mạng lâm thời Cộng hòa miền Nam Việt Nam, 1969–1976",
+      "publisher": "Cổng Thông tin điện tử Chính phủ",
+      "url": "https://chinhphu.vn/thanh-vien-chinh-phu-qua-cac-thoi-ky-68352?governId=614"
+    },
+    "depth-postwar-moit": {
+      "title": "Giai đoạn 1975–1985",
+      "publisher": "Bộ Công Thương",
+      "url": "https://moit.gov.vn/gioi-thieu/cac-thoi-ky-phat-trien/giai-doan-1975-1985.html"
+    },
+    "modern-rationing": {
+      "title": "Hiện vật thời kỳ bao cấp trước năm 1985",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/4087/68961/hien-vat-thoi-ky-bao-cap-truoc-nam-1985.html"
+    },
+    "southwest": {
+      "title": "Chiến đấu bảo vệ biên giới Tây Nam, 1977–1979",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/2002/68153/cuoc-chien-djau-bao-ve-to-quoc-tren-bien-gioi-tay-nam-cua-nhan-dan-viet-nam-tu-ngay-30-4-1977-djen-7-1-1979.html"
+    },
+    "modern-border1979-vov": {
+      "title": "Cuộc chiến bảo vệ biên giới phía Bắc: Để thế hệ trẻ hiểu rõ về lịch sử",
+      "publisher": "Đài Tiếng nói Việt Nam, 25/9/2019; dẫn PGS.TS Đinh Quang Hải, Viện trưởng Viện Sử học",
+      "url": "https://vov.gov.vn/cuoc-chien-bao-ve-bien-gioi-phia-bac-de-the-he-tre-hieu-ro-ve-lich-su-dtnew-104439?keyDevice=true"
+    },
+    "depth-pre1986-vna": {
+      "title": "Những chủ trương khởi đầu quá trình tìm con đường đổi mới",
+      "publisher": "Thông tấn xã Việt Nam — Nhân vật và Sự kiện, 6/6/2023",
+      "url": "https://nvsk.vnanet.vn/print/nhung-chu-truong-khoi-dau-qua-trinh-tim-con-duong-doi-moi-32241.vna"
+    },
+    "doimoi": {
+      "title": "Đại hội VI, tháng 12/1986 và đường lối Đổi mới",
+      "publisher": "Kho tư liệu, văn kiện Đảng",
+      "url": "https://tulieuvankien.dangcongsan.vn/ban-chap-hanh-trung-uong-dang/dai-hoi-dang/lan-thu-vi/dai-hoi-dai-bieu-toan-quoc-lan-thu-vi-cua-dang-19"
+    },
+    "modern-khoan10": {
+      "title": "Chính phủ nhiệm kỳ Quốc hội khóa VIII, 1987–1992 – triển khai Nghị quyết 10 năm 1988",
+      "publisher": "Cổng Thông tin điện tử Chính phủ",
+      "url": "https://chinhphu.vn/giai-doan-1986-2003-muoi-tam-nam-su-nghiep-doi-moi/i-chinh-phu-nhiem-ky-quoc-hoi-khoa-viii-1987-1992-2916"
+    },
+    "depth-daihoi7": {
+      "title": "Báo cáo của Ban Chấp hành Trung ương khóa VI về các văn kiện trình Đại hội VII",
+      "publisher": "Kho tư liệu, văn kiện Đảng",
+      "url": "https://tulieuvankien.dangcongsan.vn/ban-chap-hanh-trung-uong-dang/dai-hoi-dang/lan-thu-vii/bao-cao-cua-ban-chap-hanh-trung-uong-khoa-vi-ve-cac-van-kien-trinh-dai-hoi-vii-cua-dang-1560"
+    },
+    "depth-daihoi9": {
+      "title": "Đại hội đại biểu toàn quốc lần thứ IX của Đảng",
+      "publisher": "Kho tư liệu, văn kiện Đảng",
+      "url": "https://tulieuvankien.dangcongsan.vn/ban-chap-hanh-trung-uong-dang/dai-hoi-dang/lan-thu-ix/dai-hoi-dai-bieu-toan-quoc-lan-thu-ix-cua-dang-11"
+    },
+    "asean": {
+      "title": "Việt Nam gia nhập ASEAN, 28/7/1995",
+      "publisher": "ASEAN Secretariat",
+      "url": "https://asean.org/asean-milestone/"
+    },
+    "us1995": {
+      "title": "Tuyên bố bình thường hóa quan hệ Việt Nam–Hoa Kỳ năm 1995",
+      "publisher": "Cục Văn thư và Lưu trữ nhà nước",
+      "url": "https://luutru.gov.vn/cong-bo-gioi-thieu-tai-lieu/tuyen-bo-cua-tong-thong-hoa-ky-bill-clinton-ve-binh-thuong-hoa-quan-he-ngoai-giao-voi-viet-nam-ngay-11-7-1995.htm"
+    },
+    "wto": {
+      "title": "Việt Nam trở thành thành viên WTO ngày 11/1/2007",
+      "publisher": "World Trade Organization",
+      "url": "https://www.wto.org/english/thewto_e/acc_e/a1_vietnam_e.htm"
+    },
+    "modern-trade1986": {
+      "title": "Giai đoạn 1986–2006: phát triển công thương và hội nhập kinh tế",
+      "publisher": "Bộ Công Thương",
+      "url": "https://moit.gov.vn/gioi-thieu/cac-thoi-ky-phat-trien/giai-doan-1986-2006.html"
+    },
+    "evfta": {
+      "title": "EVFTA: ngày có hiệu lực 1/8/2020",
+      "publisher": "Hội đồng Liên minh châu Âu — cơ quan lưu chiểu",
+      "url": "https://www.consilium.europa.eu/en/documents/treaties-agreements/agreement/?DocLanguage=en&id=2019016"
+    },
+    "depth-poverty2022": {
+      "title": "2022 Vietnam Poverty and Equity Assessment Report",
+      "publisher": "World Bank",
+      "url": "https://www.worldbank.org/en/country/vietnam/publication/2022-vietnam-poverty-and-equity-assessment-report"
+    },
+    "modern-thanglongunesco": {
+      "title": "Central Sector of the Imperial Citadel of Thang Long – Hanoi",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1328/"
+    }
+  }
+}

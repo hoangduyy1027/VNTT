@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "checkedAt": "2026-12-08",
+  "questions": 280,
+  "verified": [
+    "Seven-question journey mixes all four formats and at least five eras",
+    "Streak counts checked answers only; mistakes reset it and reveal controls never deduct credit",
+    "Wrong-question queue is grouped by period and cleared by a correct checked answer",
+    "Fresh round avoids just-completed questions when unseen questions exist",
+    "Quick presets preserve unrelated draft until explicit start",
+    "Identity clues reveal progressively, persist on reload, and all appear as exam question data",
+    "Shuffled option order is stable on reload and still grades by original answer index",
+    "All three difficulty filters select matching questions",
+    "Exact current-lesson shortcut",
+    "Mixed fact collection covers all six eras and both regions",
+    "Topic filter, chronological ordering, load more, reshuffle and context/manual-stage interaction"
+  ],
+  "visualVerification": {
+    "desktop": "Observed dashboard, progressive identity clues, green correct-answer feedback and expanded 200-story collection in managed cloud browser",
+    "mobile": "Responsive CSS and behavior checks only; no narrow browser rendering"
+  }
+}

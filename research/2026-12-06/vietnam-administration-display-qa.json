@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "scope": "Display existing dated Vietnamese administrative geometry in either map mode; no historical geometry or source years changed.",
+  "verified": [
+    "63 administrative units at the 2009 snapshot",
+    "34 administrative units at the 2025 snapshot",
+    "Main boundary and label checkboxes are visible and synchronized",
+    "Known missing historical years remain free of modern administrative geometry",
+    "Snapshot buttons select the correct year and Vietnam land view",
+    "Back/Forward and wider atlas regression pass",
+    "2009/2025 paths and names are not duplicated",
+    "Names use collision-aware offsets and positional leader lines"
+  ],
+  "visualVerification": "SVG map inspected at 900 x 760; all 34 label elements visible in the Vietnam land extent. Full browser QA remains unavailable behind sign-in."
+}

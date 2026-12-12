@@ -1,0 +1,158 @@
+{
+  "reviewedOn": "2026-12-05",
+  "sources": {
+    "ne": {
+      "title": "Natural Earth · nền tự nhiên 1:10 triệu",
+      "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "note": "Đường bờ và địa danh tham chiếu hiện nay; vùng núi và vị trí nhãn khái quát, không phục dựng đường bờ cổ."
+    },
+    "clio": {
+      "title": "Cliopatria / Seshat · phục dựng khu vực",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "paperUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11822181/",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "note": "Ước tính học thuật. Khoảng năm là hiệu lực của bản ghi hình học, không phải niên đại thành lập chính quyền hay xác nhận kiểm soát thực tế."
+    },
+    "wb": {
+      "title": "World Bank WDI / FAO · diện tích bề mặt quốc gia",
+      "url": "https://data.worldbank.org/indicator/AG.SRF.TOTL.K2",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://datacatalog.worldbank.org/public-licenses#cc-by",
+      "note": "Số liệu theo năm, bao gồm đất và thủy vực theo định nghĩa WDI; không phải diện tích vùng biển."
+    },
+    "phuquoc": {
+      "title": "Đặc khu Phú Quốc · vị trí địa lý",
+      "url": "https://phuquoc.angiang.gov.vn/gioi-thieu-ve-phu-quoc-0"
+    },
+    "condao": {
+      "title": "Cổng thông tin du lịch Côn Đảo · vị trí quần đảo",
+      "url": "https://www.condao.com.vn/vi/news/Tin-tuc/thong-tin-tong-quan-huyen-con-dao-1676.html"
+    },
+    "catba": {
+      "title": "UNESCO · Vịnh Hạ Long – Quần đảo Cát Bà",
+      "url": "https://whc.unesco.org/en/list/672/"
+    },
+    "bachlongvi": {
+      "title": "Đặc khu Bạch Long Vỹ · vị trí địa lý",
+      "url": "https://bachlongvy.haiphong.gov.vn/dieu-kien-tu-nhien/vi-tri-dia-ly-va-khi-hau-huyen-dao-bach-long-vy-591919"
+    },
+    "islands": {
+      "title": "Tư liệu biển đảo · vị trí Hoàng Sa, Trường Sa",
+      "url": "https://tlpl.moj.gov.vn/Pages/chi-tiet-de-tai.aspx?CategoryDT=DT&ItemID=736"
+    },
+    "guangdong": {
+      "title": "Sở Ngoại vụ Quảng Đông · phân biệt tỉnh Quảng Đông và thành phố Quảng Châu",
+      "url": "https://en.gdfao.gov.cn/aboutguangdong.html"
+    },
+    "hoanglien": {
+      "title": "Vườn quốc gia Hoàng Liên · vị trí trên dãy Hoàng Liên Sơn",
+      "url": "https://hoanglienpark.com/about-us"
+    },
+    "lyson": {
+      "title": "Quy hoạch Lý Sơn · tư liệu địa lý và đất đai",
+      "url": "https://lyson.quangngai.gov.vn/upload/2006771/20250508/1BCTMTHKHSDD_2025-LY_SON_CONG_BO_da_gop_ca1f1.pdf"
+    },
+    "phuquy": {
+      "title": "UBND Phú Quý · thuyết minh quy hoạch sử dụng đất",
+      "url": "https://storage-vnportal.vnpt.vn/btn-ubnd/sitefolders/phuquy/N%C4%83m%202024/Th%C3%A1ng%208/170-TB%20kem%20BCTM%20DCQHSDD2030%20PHU%20QUY%202972024.pdf"
+    },
+    "coto": {
+      "title": "Cảng vụ Hàng hải Quảng Ninh · tư liệu tọa độ Cô Tô",
+      "url": "https://cangvuhanghaiquangninh.gov.vn/images/uploads/attach/TT50-2025-TT-BXD.pdf"
+    },
+    "gb-CHN": {
+      "title": "geoBoundaries / Wikimedia Commons · Trung Quốc, mốc 2019",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHN/ADM1/",
+      "downloadUrl": "https://github.com/wmgeolab/geoBoundaries/tree/main/releaseData/gbOpen/CHN/ADM1",
+      "license": "Public domain",
+      "licenseUrl": "https://www.geoboundaries.org/",
+      "note": "Địa giới khái quát theo năm đại diện của nguồn; không phải xác nhận pháp lý. Chỉ hiển thị phần nằm trong khung khu vực."
+    },
+    "gb-LAO": {
+      "title": "geoBoundaries / OpenStreetMap / Wambacher · Lào, mốc 2017",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LAO/ADM1/",
+      "downloadUrl": "https://github.com/wmgeolab/geoBoundaries/tree/main/releaseData/gbOpen/LAO/ADM1",
+      "license": "ODbL 1.0",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "note": "Địa giới khái quát theo năm đại diện của nguồn; không phải xác nhận pháp lý. Chỉ hiển thị phần nằm trong khung khu vực."
+    },
+    "gb-KHM": {
+      "title": "geoBoundaries / OpenStreetMap / Wambacher · Campuchia, mốc 2017",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/KHM/ADM1/",
+      "downloadUrl": "https://github.com/wmgeolab/geoBoundaries/tree/main/releaseData/gbOpen/KHM/ADM1",
+      "license": "ODbL 1.0",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "note": "Địa giới khái quát theo năm đại diện của nguồn; không phải xác nhận pháp lý. Chỉ hiển thị phần nằm trong khung khu vực."
+    },
+    "gb-THA": {
+      "title": "geoBoundaries / OpenStreetMap / Wambacher · Thái Lan, mốc 2017",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/THA/ADM1/",
+      "downloadUrl": "https://github.com/wmgeolab/geoBoundaries/tree/main/releaseData/gbOpen/THA/ADM1",
+      "license": "ODbL 1.0",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "note": "Địa giới khái quát theo năm đại diện của nguồn; không phải xác nhận pháp lý. Chỉ hiển thị phần nằm trong khung khu vực."
+    }
+  },
+  "downloads": {
+    "land": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_land.zip",
+    "rivers": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_rivers_lake_centerlines.zip",
+    "lakes": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_lakes.zip",
+    "labels": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_points.zip",
+    "regions": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_polys.zip",
+    "peaks": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip",
+    "marine": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_marine_polys.zip",
+    "VNM-ADM0": "https://www.geoboundaries.org/api/current/gbOpen/VNM/ADM0/",
+    "VNM-ADM1": "https://www.geoboundaries.org/api/current/gbOpen/VNM/ADM1/",
+    "CHN-ADM0": "https://www.geoboundaries.org/api/current/gbOpen/CHN/ADM0/",
+    "CHN-ADM1": "https://www.geoboundaries.org/api/current/gbOpen/CHN/ADM1/",
+    "LAO-ADM0": "https://www.geoboundaries.org/api/current/gbOpen/LAO/ADM0/",
+    "LAO-ADM1": "https://www.geoboundaries.org/api/current/gbOpen/LAO/ADM1/",
+    "KHM-ADM0": "https://www.geoboundaries.org/api/current/gbOpen/KHM/ADM0/",
+    "KHM-ADM1": "https://www.geoboundaries.org/api/current/gbOpen/KHM/ADM1/",
+    "THA-ADM0": "https://www.geoboundaries.org/api/current/gbOpen/THA/ADM0/",
+    "THA-ADM1": "https://www.geoboundaries.org/api/current/gbOpen/THA/ADM1/"
+  },
+  "sourceHashes": {
+    "rivers.zip": "ded71b01870855ccfe19b51f2ec14c9bb48fae23c0e9f3c11974d426433b5c38",
+    "peaks.zip": "c7465b5df43045c3b639ab26ce61128273c2391b597074077a55f06fe63e1c99",
+    "land.zip": "e547d749445eaa0964aba76738090ec88f5e63c4585122170f98c67a7ea922dc",
+    "lakes.zip": "0803a06f9c3cb4671d89b68c48b142aad9366ba40f665245e12a913fbc61722a",
+    "marine.zip": "a2d3395904c41e718e02c3ec5bc988712164c524c236fad32d95d282ca303b2a",
+    "labels.zip": "2cf54b21fc684f0f7023886379c7ae9c5c716d8bd4c3ead19050f3a7f53e4f7d",
+    "regions.zip": "cb7b9db200284ed1551f20eacc7f3333e9b5f311c19f7cb2670694529f688682",
+    "LAO-ADM1.geojson": "2764a9e7e26cc5bced842686623ccf50aa081c529c693f3a68e2a7b63b585769",
+    "CHN-ADM1.geojson": "3a00467a0db9b4136facb5f2f3d0edbfd96adb15651cfdf63991da9281030e85",
+    "CHN-ADM0.geojson": "567c4a547b6318d911b17792d42da3378f3232a2ccfeb07090fdea4ee16c40b7",
+    "LAO-ADM0.geojson": "ba429d6121d6c193752bb3daaa1438a59fe339857fb168c258d23af2c5e0d0cd",
+    "KHM-ADM1.geojson": "e057f5378e3e01e55b8ff6c91c97d665d7636de1b903cce4ba7d318f1e653b28",
+    "THA-ADM1.geojson": "145beb11e52785a42e16997c92a65426b3df8d009941db6b012ec8e411f3e33c",
+    "THA-ADM0.geojson": "226eeef03694dc708201f142c992a819798841c0302c89e78cac8579b5058cde",
+    "KHM-ADM0.geojson": "a44140ae62a1dbe8d7cb176bc9b8afc38a65df66c05f84edba2b8b86a8fb4649",
+    "neighbor-areas.json": "e7e93f55bad07d15d73a7b506388537239f83a8a7931fcaf27b1a3f5822d2806",
+    "cliopatria.geojson": "b099e8dd5efb1e7572b3ad59f5b69e2229fcd1688a46aaaefcb45cd99eb6d8d9"
+  },
+  "counts": {
+    "referenceFeatures": 44,
+    "neighborSnapshotUnits": {
+      "CHN": 9,
+      "LAO": 18,
+      "KHM": 25,
+      "THA": 73
+    },
+    "neighborReconstructions": 182
+  },
+  "rejected": [
+    "VNM geoBoundaries ADM1: source based on Wikimedia, 64 units and annual ambiguity in 2008; retained GSO/OCHA and archival sources instead.",
+    "Several Cliopatria dynasty labels and regional extents show chronology or control conflicts; omitted those polity families rather than extending them into VN review exclusions."
+  ],
+  "method": [
+    "Clip only to a geographic viewport, never to modern Vietnam borders.",
+    "Keep source area for full polity separate from displayed clipped geometry.",
+    "Compute administrative geometry area on original full geometry using EPSG:6933; show as estimate, not official statistics.",
+    "No reservoir geometry on ancient reference maps.",
+    "Island and region label locations are approximate cartographic anchors, not boundary or sovereignty polygons."
+  ]
+}

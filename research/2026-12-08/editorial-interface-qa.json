@@ -1,0 +1,50 @@
+{
+  "passed": true,
+  "checkedAt": "2026-12-08",
+  "verified": [
+    "Persistent desktop menu, user collapse preference and correct active view",
+    "375px and 768px behavior: drawer closes on navigation and Escape; content inert while menu is open",
+    "Compact period picker updates lesson context, collapses after choice and preserves keyboard focus",
+    "Independent year lookup",
+    "Read-to-recall shortcut focuses the takeaways heading",
+    "Review keeps its draft and grading flow while the introductory header and fact card are hidden",
+    "Question list expands on wide viewports and collapses at compact breakpoint",
+    "Storage failure fallback",
+    "Key text color pairs meet 4.5:1 contrast",
+    "Reduced motion and responsive stylesheet breakpoints"
+  ],
+  "contrasts": [
+    {
+      "label": "Body text",
+      "ratio": 10.74
+    },
+    {
+      "label": "Muted text",
+      "ratio": 4.87
+    },
+    {
+      "label": "Primary action",
+      "ratio": 7.25
+    },
+    {
+      "label": "Sidebar text",
+      "ratio": 9.53
+    },
+    {
+      "label": "Selected navigation",
+      "ratio": 11.51
+    },
+    {
+      "label": "Dark body",
+      "ratio": 10.76
+    },
+    {
+      "label": "Dark action",
+      "ratio": 9.44
+    }
+  ],
+  "visualVerification": {
+    "desktop": "Observed in cloud browser: overview, period switching, reading bar, review session, green answer feedback and light/dark overview",
+    "mobile": "Behavior and CSS breakpoints checked; narrow browser rendering not visually verified"
+  }
+}

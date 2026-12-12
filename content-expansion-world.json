@@ -1,0 +1,602 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-08",
+  "facts": [
+    {
+      "id": "fact-expand-world-gobekli-pillars",
+      "stage": 0,
+      "region": "world",
+      "topic": "science",
+      "from": -10000,
+      "to": -8000,
+      "dateLabel": "Khoảng thiên niên kỷ X–IX TCN",
+      "title": "Cột đá chữ T có trước đồ gốm",
+      "text": "Ở Göbekli Tepe tại Thổ Nhĩ Kỳ ngày nay, các cộng đồng săn bắt, hái lượm dựng những công trình đá lớn trong thời đồ đá mới trước gốm. Những cột chữ T nguyên khối được đẽo từ cao nguyên đá vôi gần đó, cho thấy kỹ năng tổ chức xây dựng rất sớm.",
+      "sourceIds": [
+        "exp-world-gobekli"
+      ]
+    },
+    {
+      "id": "fact-expand-world-gobekli-animals",
+      "stage": 0,
+      "region": "world",
+      "topic": "culture",
+      "from": -10000,
+      "to": -8000,
+      "dateLabel": "Khoảng thiên niên kỷ X–IX TCN",
+      "title": "Động vật hoang dã trên những cột đá",
+      "text": "Các cột đá ở Göbekli Tepe mang nhiều hình chạm động vật hoang dã. Giới nghiên cứu diễn giải những quần thể này có thể gắn với nghi lễ chung của cộng đồng; đó vẫn là cách giải thích khảo cổ, không phải một chức năng đã biết chắc hoàn toàn.",
+      "sourceIds": [
+        "exp-world-gobekli"
+      ]
+    },
+    {
+      "id": "fact-expand-world-lascaux-animal-art",
+      "stage": 0,
+      "region": "world",
+      "topic": "culture",
+      "from": -400000,
+      "to": -10000,
+      "dateLabel": "Thời đồ đá cũ · niên đại khái quát của quần thể Vézère",
+      "title": "Họa sĩ thời đồ đá quan sát động vật rất kỹ",
+      "text": "Các bức vẽ ở hang Lascaux thuộc thung lũng Vézère, Pháp, thể hiện nhiều động vật với dáng chuyển động và màu sắc phong phú. UNESCO nhấn mạnh độ tinh tế trong quan sát của người vẽ, cho thấy nghệ thuật thời đồ đá cũ không chỉ gồm những nét ký hiệu đơn giản.",
+      "sourceIds": [
+        "exp-world-vezere"
+      ]
+    },
+    {
+      "id": "fact-expand-world-cap-blanc-horses",
+      "stage": 0,
+      "region": "world",
+      "topic": "culture",
+      "from": -400000,
+      "to": -10000,
+      "dateLabel": "Thời đồ đá cũ · niên đại khái quát của quần thể Vézère",
+      "title": "Ngựa được tạc nổi trên vách đá",
+      "text": "Ở Cap-Blanc trong quần thể Vézère, nghệ nhân thời đồ đá cũ tạo một dải phù điêu ngựa bằng cách chạm vào đá. Đây là kỹ thuật tạo hình khác với tranh vẽ bằng màu ở Lascaux, dù cả hai đều thuộc di sản nghệ thuật tiền sử của vùng.",
+      "sourceIds": [
+        "exp-world-vezere"
+      ]
+    },
+    {
+      "id": "fact-expand-world-dholavira-water",
+      "stage": 0,
+      "region": "world",
+      "topic": "science",
+      "from": -3000,
+      "to": -1500,
+      "dateLabel": "Khoảng 3000–1500 TCN",
+      "title": "Thành phố cổ biết giữ từng mùa nước",
+      "text": "Dholavira phát triển trên đảo Khadir khô hạn ở Gujarat, Ấn Độ ngày nay. Cư dân khai thác nước từ hai dòng chảy theo mùa và xây dựng hệ thống quản lý nước phức tạp để duy trì một đô thị có thành lũy, đường phố và nhà ở.",
+      "sourceIds": [
+        "exp-world-dholavira"
+      ]
+    },
+    {
+      "id": "fact-expand-world-dholavira-beads",
+      "stage": 0,
+      "region": "world",
+      "topic": "society",
+      "from": -3000,
+      "to": -1500,
+      "dateLabel": "Khoảng 3000–1500 TCN",
+      "title": "Xưởng hạt chuỗi nối với những tuyến buôn xa",
+      "text": "Khảo cổ tại Dholavira tìm thấy xưởng chế tác hạt chuỗi cùng đồ làm từ đá, vỏ sò, đồng và nhiều vật liệu khác. Dấu tích trao đổi với các đô thị Harappa, Lưỡng Hà và bán đảo Oman cho thấy đời sống thủ công của thành phố gắn với thương mại liên vùng.",
+      "sourceIds": [
+        "exp-world-dholavira"
+      ]
+    },
+    {
+      "id": "fact-expand-world-chavin-galleries",
+      "stage": 0,
+      "region": "world",
+      "topic": "science",
+      "from": -1500,
+      "to": -500,
+      "dateLabel": "Khoảng thế kỷ XV–V TCN",
+      "title": "Bên trong đền có cả đường thông gió",
+      "text": "Quần thể nghi lễ Chavín ở vùng Andes của Peru có các hành lang bên trong công trình đá. Mạng lưới này kết hợp với lỗ thông gió và hệ thống thoát nước, cho thấy kiến trúc nghi lễ cũng đòi hỏi những giải pháp kỹ thuật thực tế.",
+      "sourceIds": [
+        "exp-world-chavin"
+      ]
+    },
+    {
+      "id": "fact-expand-world-chavin-pilgrims",
+      "stage": 0,
+      "region": "world",
+      "topic": "society",
+      "from": -1500,
+      "to": -500,
+      "dateLabel": "Khoảng thế kỷ XV–V TCN",
+      "title": "Một trung tâm đón người hành hương nhiều vùng",
+      "text": "Chavín từng là nơi hành hương, thu hút những cộng đồng khác nhau về địa bàn và ngôn ngữ trong thế giới Andes. Hình tượng người và động vật được chạm trên cột, bia và tượng đá là một phần ngôn ngữ biểu tượng của trung tâm tôn giáo này.",
+      "sourceIds": [
+        "exp-world-chavin"
+      ]
+    },
+    {
+      "id": "fact-expand-world-persepolis-platform",
+      "stage": 0,
+      "region": "world",
+      "topic": "places",
+      "from": -518,
+      "to": -424,
+      "dateLabel": "Từ khoảng năm 518 TCN",
+      "title": "Cung điện đứng trên nền vừa tự nhiên vừa nhân tạo",
+      "text": "Darius I khởi dựng Persepolis trên một nền cao kết hợp địa hình tự nhiên với phần do con người xây đắp. Các đời vua kế tiếp bổ sung cung điện, đại sảnh và cầu thang, tạo thành một không gian thể hiện quyền lực của đế quốc Achaemenid.",
+      "sourceIds": [
+        "exp-world-persepolis"
+      ]
+    },
+    {
+      "id": "fact-expand-world-persepolis-bull-capitals",
+      "stage": 0,
+      "region": "world",
+      "topic": "science",
+      "from": -518,
+      "to": -424,
+      "dateLabel": "Thế kỷ VI–V TCN",
+      "title": "Hai đầu bò đá cùng đỡ mái cung điện",
+      "text": "Một dạng đầu cột đặc trưng ở Persepolis chạm hai phần thân trước của bò quỳ, đặt lưng vào nhau bên dưới dầm mái. Kết hợp mái được làm nhẹ và dầm gỗ giúp kiến trúc sư tạo những đại sảnh rộng với các cột đá thanh mảnh.",
+      "sourceIds": [
+        "exp-world-persepolis"
+      ]
+    },
+    {
+      "id": "fact-expand-world-kuk-highland-crops",
+      "stage": 0,
+      "region": "world",
+      "topic": "society",
+      "from": -5000,
+      "to": -4400,
+      "dateLabel": "Khoảng 7.000–6.400 năm trước",
+      "title": "Nông nghiệp cũng phát triển ở cao nguyên New Guinea",
+      "text": "Dấu tích tại Kuk, ở độ cao khoảng 1.500 mét trên đảo New Guinea, cho thấy một quá trình phát triển nông nghiệp độc lập. Cư dân sử dụng cách nhân giống sinh dưỡng cho chuối, khoai môn và khoai từ; lịch sử trồng trọt không chỉ gắn với các đồng bằng sông lớn.",
+      "sourceIds": [
+        "exp-world-kuk"
+      ]
+    },
+    {
+      "id": "fact-expand-world-kuk-wooden-drains",
+      "stage": 0,
+      "region": "world",
+      "topic": "science",
+      "from": -2000,
+      "to": -179,
+      "dateLabel": "Từ khoảng 4.000 năm trước · mốc quy đổi gần đúng",
+      "title": "Dụng cụ gỗ giúp cải tạo vùng đầm lầy",
+      "text": "Tại Kuk, dấu tích canh tác cho thấy sự chuyển đổi từ những mô đất trồng ở rìa đầm lầy sang hệ thống mương thoát nước. Người xưa đào mương bằng dụng cụ gỗ; những đường mương còn lưu trong lòng đất giúp khảo cổ học nhận diện thay đổi kỹ thuật canh tác.",
+      "sourceIds": [
+        "exp-world-kuk"
+      ]
+    },
+    {
+      "id": "fact-expand-world-petra-caravans",
+      "stage": 1,
+      "region": "world",
+      "topic": "diplomacy",
+      "from": -100,
+      "to": 100,
+      "dateLabel": "Những thế kỷ quanh đầu Công nguyên",
+      "title": "Một ngã tư của hương liệu, lụa và gia vị",
+      "text": "Petra, thành phố của người Nabataean, là điểm giao thương giữa Arabia, Ai Cập và vùng Syria–Phoenicia. Hương liệu Arabia, lụa Trung Hoa và gia vị Ấn Độ từng đi qua trung tâm caravan này, cho thấy các mạng lưới thương mại cổ nối những vùng rất xa nhau.",
+      "sourceIds": [
+        "exp-world-petra"
+      ]
+    },
+    {
+      "id": "fact-expand-world-petra-rainwater",
+      "stage": 1,
+      "region": "world",
+      "topic": "science",
+      "from": -100,
+      "to": 500,
+      "dateLabel": "Thời Nabataean, La Mã và Byzantine",
+      "title": "Sống giữa vùng khô nhờ điều khiển nước mưa",
+      "text": "Petra có các kênh, đường hầm, đập chuyển dòng và mạng bể chứa để kiểm soát, tích trữ mưa theo mùa. Hệ thống ấy giúp duy trì khu dân cư lớn trong môi trường khô hạn, bên cạnh những mặt tiền công trình được tạc trực tiếp vào núi đá.",
+      "sourceIds": [
+        "exp-world-petra"
+      ]
+    },
+    {
+      "id": "fact-expand-world-teotihuacan-river",
+      "stage": 1,
+      "region": "world",
+      "topic": "science",
+      "from": 1,
+      "to": 700,
+      "dateLabel": "Thế kỷ I–VII",
+      "title": "Một dòng sông được đưa vào quy hoạch đô thị",
+      "text": "Ở Teotihuacan tại Mexico ngày nay, dòng San Juan được điều chỉnh để cắt qua trục đường chính của thành phố. Trục Bắc–Nam này gắn với các quần thể công trình lớn, cho thấy quy hoạch đô thị cổ đại có thể bao gồm cả việc tổ chức lại cảnh quan tự nhiên.",
+      "sourceIds": [
+        "exp-world-teotihuacan"
+      ]
+    },
+    {
+      "id": "fact-expand-world-teotihuacan-neighbourhoods",
+      "stage": 1,
+      "region": "world",
+      "topic": "society",
+      "from": 1,
+      "to": 700,
+      "dateLabel": "Thế kỷ I–VII",
+      "title": "Thành phố rộng hơn khu kim tự tháp",
+      "text": "Dù nổi tiếng với các kim tự tháp Mặt Trời và Mặt Trăng, khu nghi lễ chỉ chiếm một phần của Teotihuacan. Các cuộc khai quật còn phát hiện những khu nhà ở và cung điện bên ngoài trung tâm, giúp nghiên cứu thành phố như một không gian sinh sống chứ không chỉ là tập hợp đền đài.",
+      "sourceIds": [
+        "exp-world-teotihuacan"
+      ]
+    },
+    {
+      "id": "fact-expand-world-sanchi-gateways",
+      "stage": 1,
+      "region": "world",
+      "topic": "culture",
+      "from": 1,
+      "to": 100,
+      "dateLabel": "Thế kỷ I",
+      "title": "Cổng đá của một bảo tháp được trang trí qua nhiều đời",
+      "text": "Các cổng torana quanh Bảo tháp số 1 ở Sanchi được trang trí dưới triều Satavahana trong thế kỷ I. Công trình không ra đời hoàn chỉnh trong một lần xây dựng; nhiều triều đại đã nối tiếp mở rộng và bổ sung các bộ phận của nó.",
+      "sourceIds": [
+        "exp-world-sanchi"
+      ]
+    },
+    {
+      "id": "fact-expand-world-sanchi-four-shrines",
+      "stage": 1,
+      "region": "world",
+      "topic": "government",
+      "from": 400,
+      "to": 500,
+      "dateLabel": "Thế kỷ V",
+      "title": "Bốn lối vào được bổ sung nơi thờ dưới thời Gupta",
+      "text": "Trong thế kỷ V, dưới triều Gupta, Bảo tháp lớn ở Sanchi được bổ sung bốn nơi thờ ở các cửa theo bốn hướng. Dấu tích của những lần xây thêm giúp người nghiên cứu theo dõi hoạt động bảo trợ Phật giáo qua nhiều chính quyền khác nhau.",
+      "sourceIds": [
+        "exp-world-sanchi"
+      ]
+    },
+    {
+      "id": "fact-expand-world-koguryo-everyday-murals",
+      "stage": 1,
+      "region": "world",
+      "topic": "society",
+      "from": 300,
+      "to": 600,
+      "dateLabel": "Khoảng thế kỷ IV–VI",
+      "title": "Bữa ăn và trang phục đi vào tranh trong mộ",
+      "text": "Tranh tường trong một số mộ Koguryo mô tả trang phục, thức ăn, nơi ở và nghi thức mai táng. Vì vậy, công trình dành cho người đã mất lại trở thành nguồn tư liệu quan trọng về cuộc sống của người đang sống trong xã hội đương thời.",
+      "sourceIds": [
+        "exp-world-koguryo"
+      ]
+    },
+    {
+      "id": "fact-expand-world-koguryo-stone-ceilings",
+      "stage": 1,
+      "region": "world",
+      "topic": "science",
+      "from": 300,
+      "to": 600,
+      "dateLabel": "Khoảng thế kỷ IV–VI",
+      "title": "Mái buồng mộ phải đỡ sức nặng của cả gò đất",
+      "text": "Các mộ Koguryo có một, hai hoặc nhiều buồng bằng đá, phủ bên ngoài bằng gò đất hay đá. Thiết kế trần được tính để chịu sức nặng phía trên, phản ánh những giải pháp kỹ thuật trong xây dựng công trình ngầm.",
+      "sourceIds": [
+        "exp-world-koguryo"
+      ]
+    },
+    {
+      "id": "fact-expand-world-mogao-camel-cart",
+      "stage": 1,
+      "region": "world",
+      "topic": "diplomacy",
+      "from": 581,
+      "to": 618,
+      "dateLabel": "Thời Tùy · 581–618",
+      "title": "Xe do lạc đà kéo xuất hiện trên tranh hang động",
+      "text": "Hang số 302 tại Mogao lưu lại cảnh một con lạc đà kéo xe gắn với hoạt động giao thương thời Tùy. Bức tranh là một chi tiết cụ thể về trao đổi trên Con đường Tơ lụa, giữa một quần thể nổi tiếng chủ yếu vì nghệ thuật Phật giáo.",
+      "sourceIds": [
+        "exp-world-mogao"
+      ]
+    },
+    {
+      "id": "fact-expand-world-mogao-farm-workers",
+      "stage": 1,
+      "region": "world",
+      "topic": "society",
+      "from": 618,
+      "to": 907,
+      "dateLabel": "Thời Đường · 618–907",
+      "title": "Vách hang Phật giáo còn vẽ người làm ruộng",
+      "text": "Hang số 23 tại Mogao có cảnh người lao động ngoài đồng thời Đường. Những hình ảnh đời thường như vậy giúp tranh tường trở thành tư liệu về kinh tế và xã hội, bên cạnh giá trị tôn giáo và nghệ thuật của chúng.",
+      "sourceIds": [
+        "exp-world-mogao"
+      ]
+    },
+    {
+      "id": "fact-expand-world-meroe-pyramids",
+      "stage": 1,
+      "region": "world",
+      "topic": "culture",
+      "from": -100,
+      "to": 400,
+      "dateLabel": "Những thế kỷ cuối TCN–thế kỷ IV",
+      "title": "Kim tự tháp cũng thuộc di sản vương quốc Kush",
+      "text": "Meroe ở Sudan ngày nay bảo tồn các kim tự tháp gắn với khu mai táng hoàng gia Kush. Kiến trúc tại đây kết hợp những yếu tố địa phương với ảnh hưởng từ Ai Cập, Hy Lạp và La Mã; kim tự tháp không phải loại công trình chỉ xuất hiện ở Ai Cập.",
+      "sourceIds": [
+        "exp-world-meroe"
+      ]
+    },
+    {
+      "id": "fact-expand-world-meroe-water-reservoirs",
+      "stage": 1,
+      "region": "world",
+      "topic": "science",
+      "from": -100,
+      "to": 400,
+      "dateLabel": "Những thế kỷ cuối TCN–thế kỷ IV",
+      "title": "Hồ chứa kể chuyện thích nghi ở vùng bán hoang mạc",
+      "text": "Các địa điểm Meroe, Naqa và Musawwarat es-Sufra còn lưu dấu những công trình quản lý nước trong môi trường bán hoang mạc. Các hồ chứa giúp nghiên cứu cách cư dân Kush thích nghi với khu vực nằm giữa lưu vực sông Nile và vùng nội địa khô hạn.",
+      "sourceIds": [
+        "exp-world-meroe"
+      ]
+    },
+    {
+      "id": "fact-expand-world-timbuktu-books-trade",
+      "stage": 2,
+      "region": "world",
+      "topic": "society",
+      "from": 1400,
+      "to": 1600,
+      "dateLabel": "Thế kỷ XV–XVI",
+      "title": "Bản chép tay cũng là hàng hóa ở Timbuktu",
+      "text": "Timbuktu từng là một thị trường trao đổi bản chép tay, bên cạnh muối, vàng, gia súc và ngũ cốc. Cùng mạng lưới trường học và trung tâm Sankore, hoạt động mua bán sách cho thấy thương mại và đời sống học thuật có thể phát triển gắn bó với nhau.",
+      "sourceIds": [
+        "exp-world-timbuktu"
+      ]
+    },
+    {
+      "id": "fact-expand-world-timbuktu-earth-building",
+      "stage": 2,
+      "region": "world",
+      "topic": "culture",
+      "from": 1570,
+      "to": 1583,
+      "dateLabel": "Các đợt tu bổ trong thế kỷ XVI",
+      "title": "Công trình đất được gìn giữ bằng việc chăm sóc liên tục",
+      "text": "Ba thánh đường Djingareyber, Sankore và Sidi Yahia ở Timbuktu là những ví dụ nổi bật của kiến trúc đất. Các lần sửa chữa, mở rộng trong thế kỷ XVI và kỹ thuật bảo trì truyền thống cho thấy tuổi thọ của công trình phụ thuộc cả vào công sức gìn giữ của cộng đồng.",
+      "sourceIds": [
+        "exp-world-timbuktu"
+      ]
+    },
+    {
+      "id": "fact-expand-world-kilwa-minted-money",
+      "stage": 2,
+      "region": "world",
+      "topic": "government",
+      "from": 1000,
+      "to": 1400,
+      "dateLabel": "Thế kỷ XI–XIV",
+      "title": "Một cảng Đông Phi đúc đồng tiền riêng",
+      "text": "Kilwa Kisiwani từng đúc tiền riêng trong thời kỳ từ thế kỷ XI đến XIV. Thành phố Swahili này tham gia mạng thương mại Ấn Độ Dương nối Đông Phi với Arabia, Ấn Độ và Trung Hoa, cho thấy vai trò chủ động của các đô thị châu Phi trong trao đổi quốc tế.",
+      "sourceIds": [
+        "exp-world-kilwa"
+      ]
+    },
+    {
+      "id": "fact-expand-world-kilwa-coral-architecture",
+      "stage": 2,
+      "region": "world",
+      "topic": "culture",
+      "from": 1310,
+      "to": 1333,
+      "dateLabel": "Đầu thế kỷ XIV",
+      "title": "Cung điện ven biển xây từ đá san hô",
+      "text": "Cung điện Husuni Kubwa tại Kilwa được xây khoảng 1310–1333 và có một bể tắm lớn hình bát giác. Các di tích trong thành phố sử dụng đá san hô và vữa vôi, gắn kỹ thuật xây dựng với vật liệu của môi trường ven biển Đông Phi.",
+      "sourceIds": [
+        "exp-world-kilwa"
+      ]
+    },
+    {
+      "id": "fact-expand-world-nanmadol-artificial-islets",
+      "stage": 2,
+      "region": "world",
+      "topic": "science",
+      "from": 1200,
+      "to": 1500,
+      "dateLabel": "Khoảng 1200–1500",
+      "title": "Hơn một trăm đảo nhỏ được con người kiến tạo",
+      "text": "Nan Madol ngoài khơi Pohnpei ở Micronesia gồm hơn một trăm đảo nhỏ nhân tạo dựng bằng các khối bazan và san hô. Trên đó còn dấu tích cung điện, đền, mộ và nơi ở, cho thấy quy mô tổ chức xây dựng của các xã hội đảo Thái Bình Dương.",
+      "sourceIds": [
+        "exp-world-nanmadol"
+      ]
+    },
+    {
+      "id": "fact-expand-world-nanmadol-saudeleur",
+      "stage": 2,
+      "region": "world",
+      "topic": "government",
+      "from": 1200,
+      "to": 1500,
+      "dateLabel": "Khoảng 1200–1500",
+      "title": "Trung tâm quyền lực đặt giữa những đảo đá",
+      "text": "Các công trình của Nan Madol tạo thành trung tâm nghi lễ của triều Saudeleur. Sự tập trung những công trình đá lớn, không gian cư trú và khu mai táng cho phép khảo cổ học nghiên cứu tổ chức xã hội cùng thực hành tôn giáo của thời kỳ này.",
+      "sourceIds": [
+        "exp-world-nanmadol"
+      ]
+    },
+    {
+      "id": "fact-expand-world-qhapaq-terrains",
+      "stage": 2,
+      "region": "world",
+      "topic": "science",
+      "from": 1400,
+      "to": 1500,
+      "dateLabel": "Phát triển mạnh nhất trong thế kỷ XV",
+      "title": "Đường Inca nối núi tuyết với bờ biển",
+      "text": "Mạng đường Qhapaq Ñan dài khoảng 30.000 kilômét, đi qua nhiều địa hình từ núi Andes cao đến rừng, thung lũng và hoang mạc. Người Inca xây dựng mạng lưới qua nhiều thế kỷ, đồng thời tận dụng một phần hạ tầng của những cộng đồng có trước.",
+      "sourceIds": [
+        "exp-world-qhapaq"
+      ]
+    },
+    {
+      "id": "fact-expand-world-qhapaq-stations",
+      "stage": 2,
+      "region": "world",
+      "topic": "government",
+      "from": 1400,
+      "to": 1500,
+      "dateLabel": "Thế kỷ XV",
+      "title": "Con đường có cả nơi nghỉ và kho chứa",
+      "text": "Qhapaq Ñan không chỉ gồm mặt đường mà còn có những công trình phục vụ lưu trú, dự trữ và trao đổi hàng hóa. Hệ thống đảm nhận thông tin, thương mại và phòng thủ, giúp kết nối những vùng địa lý rất khác nhau trong thế giới Andes.",
+      "sourceIds": [
+        "exp-world-qhapaq"
+      ]
+    },
+    {
+      "id": "fact-expand-world-ranikivav-inverted-temple",
+      "stage": 2,
+      "region": "world",
+      "topic": "culture",
+      "from": 1000,
+      "to": 1100,
+      "dateLabel": "Thế kỷ XI",
+      "title": "Một giếng nước được thiết kế như ngôi đền đảo ngược",
+      "text": "Rani-ki-Vav ở Gujarat, Ấn Độ, có bảy tầng bậc thang đi xuống lòng đất. Công trình được thiết kế như một ngôi đền đảo ngược, kết hợp việc tiếp cận nguồn nước với quan niệm về tính thiêng của nước.",
+      "sourceIds": [
+        "exp-world-ranikivav"
+      ]
+    },
+    {
+      "id": "fact-expand-world-ranikivav-sculptures",
+      "stage": 2,
+      "region": "world",
+      "topic": "places",
+      "from": 1000,
+      "to": 1100,
+      "dateLabel": "Thế kỷ XI",
+      "title": "Đi xuống giếng cũng là đi qua một không gian điêu khắc",
+      "text": "Các tầng của Rani-ki-Vav mang hơn 500 tượng chính cùng nhiều hình trang trí nhỏ. Đề tài kết hợp tôn giáo, thần thoại và đời sống, cho thấy một công trình chứa nước cũng có thể trở thành tác phẩm nghệ thuật quy mô lớn.",
+      "sourceIds": [
+        "exp-world-ranikivav"
+      ]
+    },
+    {
+      "id": "fact-expand-world-coalbrookdale-coke",
+      "stage": 2,
+      "region": "world",
+      "topic": "science",
+      "from": 1709,
+      "to": 1709,
+      "dateLabel": "Năm 1709",
+      "title": "Than cốc thay đổi cách luyện sắt",
+      "text": "Tại Coalbrookdale năm 1709, Abraham Darby I phát triển kỹ thuật luyện sắt bằng than cốc. Bước chuyển trong lựa chọn nhiên liệu là một phần của những thay đổi lớn về sản xuất sắt trong thế kỷ XVIII.",
+      "sourceIds": [
+        "exp-world-ironbridge"
+      ]
+    },
+    {
+      "id": "fact-expand-world-ironbridge-three-generations",
+      "stage": 2,
+      "region": "world",
+      "topic": "science",
+      "from": 1779,
+      "to": 1779,
+      "dateLabel": "Năm 1779",
+      "title": "Một cây cầu mang dấu ấn đời Darby thứ ba",
+      "text": "Cầu Iron Bridge được dựng năm 1779 bởi Abraham Darby III, nhiều thập niên sau bước tiến luyện sắt của Abraham Darby I. Cây cầu sắt nổi tiếng vừa là một công trình giao thông, vừa cho thấy khả năng ứng dụng vật liệu của thời công nghiệp.",
+      "sourceIds": [
+        "exp-world-ironbridge"
+      ]
+    }
+  ],
+  "sources": {
+    "exp-world-gobekli": {
+      "title": "Göbekli Tepe — Statement of Outstanding Universal Value",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/decisions/7148"
+    },
+    "exp-world-vezere": {
+      "title": "Prehistoric Sites and Decorated Caves of the Vézère Valley",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/85"
+    },
+    "exp-world-dholavira": {
+      "title": "Dholavira: a Harappan City",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1645"
+    },
+    "exp-world-chavin": {
+      "title": "Chavin (Archaeological Site)",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/330"
+    },
+    "exp-world-persepolis": {
+      "title": "Persepolis",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/114"
+    },
+    "exp-world-kuk": {
+      "title": "Kuk Early Agricultural Site",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/887"
+    },
+    "exp-world-petra": {
+      "title": "Petra",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/326"
+    },
+    "exp-world-teotihuacan": {
+      "title": "Pre-Hispanic City of Teotihuacan",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/414"
+    },
+    "exp-world-sanchi": {
+      "title": "Buddhist Monuments at Sanchi",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/524"
+    },
+    "exp-world-koguryo": {
+      "title": "Complex of Koguryo Tombs",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1091"
+    },
+    "exp-world-mogao": {
+      "title": "Mogao Caves",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/440"
+    },
+    "exp-world-meroe": {
+      "title": "Archaeological Sites of the Island of Meroe",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1336"
+    },
+    "exp-world-timbuktu": {
+      "title": "Timbuktu",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/119"
+    },
+    "exp-world-kilwa": {
+      "title": "Ruins of Kilwa Kisiwani and Ruins of Songo Mnara",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/144"
+    },
+    "exp-world-nanmadol": {
+      "title": "Nan Madol: Ceremonial Centre of Eastern Micronesia",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1503"
+    },
+    "exp-world-qhapaq": {
+      "title": "Qhapaq Ñan, Andean Road System",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1459"
+    },
+    "exp-world-ranikivav": {
+      "title": "Rani-ki-Vav (the Queen’s Stepwell) at Patan, Gujarat",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/922"
+    },
+    "exp-world-ironbridge": {
+      "title": "Ironbridge Gorge",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/371"
+    }
+  }
+}

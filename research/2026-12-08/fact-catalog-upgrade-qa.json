@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "checkedAt": "2026-12-08",
+  "verified": [
+    "Manual next changes story immediately, preserves expanded state and gives a fresh five-minute deadline",
+    "Automatic rotation returns the card to compact view",
+    "96-to-200 catalog migration preserves dismissal cooldown, current story and previously unseen stories",
+    "New stories enter the same unique bag without duplicate IDs",
+    "Active-review suppression prevents manual story changes",
+    "Short sequence includes both regions and at least four topics"
+  ]
+}

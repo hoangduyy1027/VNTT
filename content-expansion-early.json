@@ -1,0 +1,1785 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-08",
+  "questions": [
+    {
+      "id": "rev-expand-early-0-0-01",
+      "stage": 0,
+      "subperiod": 0,
+      "type": "choice",
+      "topic": "society",
+      "level": "understand",
+      "prompt": "Vì sao bài học nhắc đến nhiều địa điểm như An Khê, Núi Đọ, Ngườm và Sơn Vi?",
+      "explanation": "Những di tích khác nhau giúp nhìn thấy bức tranh đa dạng của thời đồ đá cũ trên đất Việt Nam ngày nay.",
+      "pitfall": "Nhiều địa điểm trong một bài không có nghĩa chúng thuộc cùng một chính quyền.",
+      "hint": "Tìm cách bài đọc mô tả quan hệ giữa di tích và kỹ nghệ.",
+      "sourceIds": [
+        "ankhe",
+        "palaeolithic_museum"
+      ],
+      "options": [
+        "Để nhận biết nhiều cộng đồng và kỹ nghệ đá khác nhau.",
+        "Để xác định bốn kinh đô nối tiếp của một triều đại.",
+        "Để coi các di tích là bốn tỉnh có địa giới ổn định.",
+        "Để khẳng định mọi cư dân dùng một bộ công cụ giống hệt."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Các địa điểm phản ánh sự đa dạng của cư dân và kỹ nghệ.",
+        "Bài học không xác định các địa điểm này là kinh đô.",
+        "Di tích khảo cổ không phải đơn vị hành chính cấp tỉnh.",
+        "Bài đọc nêu nhiều kỹ nghệ, không đồng nhất mọi công cụ."
+      ]
+    },
+    {
+      "id": "rev-expand-early-0-0-02",
+      "stage": 0,
+      "subperiod": 0,
+      "type": "truefalse",
+      "topic": "society",
+      "level": "understand",
+      "prompt": "Từ đoạn đọc, đánh giá các nhận định về công cụ An Khê.",
+      "explanation": "Cần đọc cả loại hình và vật liệu của hiện vật, thay vì gộp mọi công cụ cổ vào cùng một nhóm.",
+      "pitfall": "Đá cũ là bối cảnh khảo cổ; không chuyển vật liệu của thời kim khí vào đó.",
+      "hint": "Gạch riêng tên vật liệu và tên các loại công cụ.",
+      "sourceIds": [
+        "ankhe"
+      ],
+      "passage": "Bộ công cụ An Khê được giới thiệu có rìu tay, công cụ mũi nhọn cùng những dạng công cụ chặt, nạo. Cư dân chế tác đá cuội và mảnh tước để sử dụng.",
+      "statements": [
+        {
+          "text": "Bộ công cụ có nhiều loại hình chứ không chỉ một kiểu rìu.",
+          "answer": true,
+          "explanation": "Đoạn đọc nêu rìu tay, mũi nhọn và công cụ chặt, nạo."
+        },
+        {
+          "text": "Nguyên liệu được nêu trong đoạn là đồng đã nấu chảy.",
+          "answer": false,
+          "explanation": "Đoạn đọc nói đến đá cuội và mảnh tước."
+        },
+        {
+          "text": "Chặt và nạo là hai công dụng được nhắc đến.",
+          "answer": true,
+          "explanation": "Tên công cụ cho thấy những công dụng khác nhau trong sinh hoạt."
+        }
+      ]
+    },
+    {
+      "id": "rev-expand-early-0-0-03",
+      "stage": 0,
+      "subperiod": 0,
+      "type": "choice",
+      "topic": "events",
+      "level": "apply",
+      "prompt": "Một bảng giới thiệu ghi “An Khê: đúng ngày 1/1 năm 800.000 TCN”. Nên sửa điểm nào?",
+      "explanation": "Mốc khoảng 80 vạn năm trước chỉ là một neo thời gian rất khái quát; không thể suy ra ngày, tháng cụ thể.",
+      "pitfall": "Không biến một con số quy đổi để tra cứu thành ngày lịch sử chính xác.",
+      "hint": "Chú ý từ chỉ mức độ chắc chắn trong bài đọc.",
+      "sourceIds": [
+        "ankhe"
+      ],
+      "options": [
+        "Đổi thành 800.000 SCN để khỏi cần ghi “khoảng”.",
+        "Chỉ bỏ địa danh, giữ nguyên ngày tháng chính xác.",
+        "Dùng niên đại ước lượng và bỏ ngày, tháng không có căn cứ.",
+        "Giữ ngày tháng vì con số càng cụ thể càng đáng tin."
+      ],
+      "answer": 2,
+      "optionExplanations": [
+        "Đổi kỷ nguyên làm sai hoàn toàn vị trí thời gian.",
+        "Vấn đề là độ chắc chắn của niên đại, không phải tên di tích.",
+        "Bài học coi mốc rất sớm này là ước lượng khảo cổ.",
+        "Độ chi tiết của cách viết không tạo ra chứng cứ."
+      ]
+    },
+    {
+      "id": "rev-expand-early-0-0-04",
+      "stage": 0,
+      "subperiod": 0,
+      "type": "match",
+      "topic": "society",
+      "level": "understand",
+      "prompt": "Ghép câu hỏi nghiên cứu với loại thông tin phù hợp trong bài đồ đá cũ.",
+      "explanation": "Mỗi câu hỏi cần một nhóm thông tin riêng: vật liệu, loại hình công cụ hoặc giới hạn của chứng cứ.",
+      "pitfall": "Không dùng bằng chứng về công cụ để trả lời thay cho tư liệu về bộ máy chính trị.",
+      "hint": "Tách câu hỏi “bằng gì”, “dạng nào” và “ai”.",
+      "sourceIds": [
+        "ankhe",
+        "palaeolithic_museum"
+      ],
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Cư dân chế tác bằng gì?",
+          "right": "Đá cuội và mảnh tước"
+        },
+        {
+          "id": "p2",
+          "left": "Bộ công cụ có những dạng nào?",
+          "right": "Rìu tay, mũi nhọn, công cụ chặt và nạo"
+        },
+        {
+          "id": "p3",
+          "left": "Có thể nêu tên người cầm quyền không?",
+          "right": "Tư liệu hiện dùng chưa cho phép xác định"
+        }
+      ]
+    },
+    {
+      "id": "rev-expand-early-0-0-05",
+      "stage": 0,
+      "subperiod": 0,
+      "type": "choice",
+      "topic": "society",
+      "level": "remember",
+      "prompt": "Nhóm vật liệu nào được nêu trực tiếp cho hoạt động chế tác công cụ ở thời đồ đá cũ?",
+      "explanation": "Nhận biết nguyên liệu là bước đầu để hiểu kỹ thuật chế tác, trước khi bàn đến hình dáng hay công dụng.",
+      "pitfall": "Không gọi mọi hiện vật cổ là đồ đồng.",
+      "hint": "Xem câu đầu phần đời sống và kỹ thuật.",
+      "sourceIds": [
+        "ankhe"
+      ],
+      "options": [
+        "Đá cuội và mảnh tước.",
+        "Đồng thỏi và khuôn đúc.",
+        "Sắt luyện và thép tấm.",
+        "Gạch nung và vữa xây."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Đây là hai dạng nguyên liệu được bài đọc nêu.",
+        "Đó không phải nhóm vật liệu của công cụ đang được hỏi.",
+        "Bài không mô tả kỹ thuật luyện sắt, thép ở bối cảnh này.",
+        "Đây không phải vật liệu của bộ công cụ đá được giới thiệu."
+      ]
+    },
+    {
+      "id": "rev-expand-early-0-1-01",
+      "stage": 0,
+      "subperiod": 1,
+      "type": "choice",
+      "topic": "society",
+      "level": "remember",
+      "prompt": "Những môi trường cư trú nào được nhắc đến trong bài đồ đá mới?",
+      "explanation": "Môi trường cư trú đa dạng giúp giải thích vì sao đời sống và cách khai thác nguồn lợi khác nhau giữa các cộng đồng.",
+      "pitfall": "Không thu hẹp toàn bộ cư dân đồ đá mới vào một kiểu nơi ở.",
+      "hint": "Tìm ba dạng địa hình ở phần bối cảnh.",
+      "sourceIds": [
+        "neolithic_museum"
+      ],
+      "options": [
+        "Chỉ một đô thị có quy hoạch thống nhất.",
+        "Hang động, thềm sông và vùng ven biển.",
+        "Chỉ các cung điện nằm trong thành.",
+        "Chỉ những đồn điền do nhà nước lập."
+      ],
+      "answer": 1,
+      "optionExplanations": [
+        "Không có căn cứ về một đô thị duy nhất thống nhất.",
+        "Bài học giới thiệu nhiều môi trường sống khác nhau.",
+        "Cung điện không phải môi trường cư trú được nêu.",
+        "Đồn điền không thuộc mô tả của bài đồ đá mới."
+      ]
+    },
+    {
+      "id": "rev-expand-early-0-1-02",
+      "stage": 0,
+      "subperiod": 1,
+      "type": "match",
+      "topic": "society",
+      "level": "understand",
+      "prompt": "Ghép nhóm tư liệu với mặt đời sống mà nó giúp tìm hiểu.",
+      "explanation": "Khảo cổ học kết hợp nhiều nhóm hiện vật và dấu tích để tìm hiểu các mặt khác nhau của đời sống.",
+      "pitfall": "Một nhóm tư liệu không đại diện đầy đủ cho mọi hoạt động của cư dân.",
+      "hint": "Phân biệt kỹ thuật, đồ dùng và thực hành văn hóa.",
+      "sourceIds": [
+        "neolithic_museum"
+      ],
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Công cụ đá mài",
+          "right": "Kỹ thuật chế tác công cụ"
+        },
+        {
+          "id": "p2",
+          "left": "Các kiểu đồ gốm",
+          "right": "Hoạt động thủ công và đồ dùng"
+        },
+        {
+          "id": "p3",
+          "left": "Tập tục mai táng",
+          "right": "Thực hành văn hóa của cộng đồng"
+        }
+      ]
+    },
+    {
+      "id": "rev-expand-early-0-1-03",
+      "stage": 0,
+      "subperiod": 1,
+      "type": "choice",
+      "topic": "society",
+      "level": "understand",
+      "prompt": "Kỹ thuật nào được bài học dùng để mô tả một chuyển biến quan trọng trong chế tác công cụ đá?",
+      "explanation": "Đá mài cùng đồ gốm là dấu hiệu giúp nhận biết những thay đổi về kỹ thuật trong thời đồ đá mới.",
+      "pitfall": "Đổi mới kỹ thuật không chỉ có nghĩa thay đá bằng kim loại.",
+      "hint": "Đọc lại tên kỹ thuật đứng cạnh đồ gốm.",
+      "sourceIds": [
+        "neolithic_museum"
+      ],
+      "options": [
+        "Chỉ đúc công cụ bằng đồng.",
+        "Chỉ rèn lưỡi thép.",
+        "Chỉ dùng công cụ lấy sẵn không chế tác.",
+        "Mài công cụ đá."
+      ],
+      "answer": 3,
+      "optionExplanations": [
+        "Bài nói đến đồ đá mới, không đồng nhất với đúc đồng.",
+        "Rèn thép không phải kỹ thuật được nêu ở đây.",
+        "Tư liệu cho thấy người sử dụng đã chế tác công cụ.",
+        "Đá mài là một nét nổi bật được nêu cho giai đoạn này."
+      ]
+    },
+    {
+      "id": "rev-expand-early-0-1-04",
+      "stage": 0,
+      "subperiod": 1,
+      "type": "choice",
+      "topic": "events",
+      "level": "apply",
+      "prompt": "Khi so sánh hai cộng đồng đồ đá mới, điều nào giúp tránh áp cùng một mốc chuyển tiếp cho cả hai?",
+      "explanation": "Các mốc đồ đá mới và thời kim khí dùng để khái quát quá trình dài, trong khi từng vùng có nhịp thay đổi riêng.",
+      "pitfall": "Thuận tiện cho ghi nhớ không đồng nghĩa với hoàn toàn đồng thời trong thực tế.",
+      "hint": "Tìm lời lưu ý về sự khác nhau giữa các vùng.",
+      "sourceIds": [
+        "neolithic_museum",
+        "predongson"
+      ],
+      "options": [
+        "Xem bối cảnh từng vùng và ghi rõ tính khái quát của phân kỳ.",
+        "Chọn một năm duy nhất rồi áp cho mọi nơi.",
+        "Bỏ các dấu tích khác nhau vì chúng làm khó việc nhớ năm.",
+        "Coi tên giai đoạn là bằng chứng mọi nơi biến đổi đồng thời."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Bài học nhấn mạnh biến đổi khác nhau giữa các vùng.",
+        "Một năm chung che khuất sự khác nhau của quá trình phát triển.",
+        "Dấu tích khác nhau là dữ liệu cần giải thích, không phải điều phải bỏ.",
+        "Tên phân kỳ chỉ khái quát, không chứng minh sự đồng thời tuyệt đối."
+      ]
+    },
+    {
+      "id": "rev-expand-early-0-2-01",
+      "stage": 0,
+      "subperiod": 2,
+      "type": "choice",
+      "topic": "society",
+      "level": "understand",
+      "prompt": "Những mẩu xỉ đồng được nhắc trong bài Phùng Nguyên bổ sung góc nhìn nào?",
+      "explanation": "Xỉ đồng là một loại dấu tích vật chất, cần đọc cùng công cụ đá, đồ gốm và các sản phẩm thủ công khác.",
+      "pitfall": "Không suy từ dấu vết của vật liệu mới rằng mọi vật liệu cũ đều biến mất.",
+      "hint": "Chú ý sự cùng tồn tại của các nhóm hiện vật.",
+      "sourceIds": [
+        "predongson"
+      ],
+      "options": [
+        "Có thể biết tên người đã làm từng đồ vật.",
+        "Có dấu vết liên quan đến hoạt động với đồng bên cạnh đồ đá và gốm.",
+        "Mọi công cụ đá đã biến mất hoàn toàn.",
+        "Đã có bản đồ địa giới của một vương triều."
+      ],
+      "answer": 1,
+      "optionExplanations": [
+        "Một hiện vật không tự cho biết tên người chế tác.",
+        "Bài đặt xỉ đồng trong một tập hợp hiện vật thủ công đa dạng.",
+        "Đồ đá vẫn được nêu rõ trong đời sống Phùng Nguyên.",
+        "Xỉ đồng không cung cấp bản đồ địa giới chính trị."
+      ]
+    },
+    {
+      "id": "rev-expand-early-0-2-02",
+      "stage": 0,
+      "subperiod": 2,
+      "type": "truefalse",
+      "topic": "society",
+      "level": "understand",
+      "prompt": "Đọc đoạn mô tả rồi đánh giá cách hiểu về sản phẩm Phùng Nguyên.",
+      "explanation": "Tập hợp hiện vật giúp thấy đời sống sản xuất, đồ dùng và trang sức, thay vì chỉ chú ý đến chiến tranh.",
+      "pitfall": "Đa dạng hiện vật không có nghĩa mọi sản phẩm có cùng công dụng.",
+      "hint": "So sánh danh sách sản phẩm trong đoạn với từng nhận định.",
+      "sourceIds": [
+        "predongson",
+        "phung_pottery",
+        "phung_spindle"
+      ],
+      "passage": "Hiện vật Phùng Nguyên gồm đồ gốm nhiều kiểu và hoa văn, đồ trang sức, công cụ đá, dọi se sợi cùng dấu tích xỉ đồng.",
+      "statements": [
+        {
+          "text": "Chỉ xem vũ khí sẽ bỏ qua nhiều mặt của đời sống được nêu.",
+          "answer": true,
+          "explanation": "Tập hợp còn có đồ gốm, trang sức và công cụ thủ công."
+        },
+        {
+          "text": "Đồ gốm trong bài chỉ có một kiểu và không có hoa văn.",
+          "answer": false,
+          "explanation": "Đoạn đọc nêu sự phong phú của kiểu dáng và hoa văn."
+        },
+        {
+          "text": "Dọi se sợi là nhóm hiện vật khác với xỉ đồng.",
+          "answer": true,
+          "explanation": "Hai tên gọi chỉ hai nhóm dấu tích thủ công khác nhau."
+        }
+      ]
+    },
+    {
+      "id": "rev-expand-early-0-2-03",
+      "stage": 0,
+      "subperiod": 2,
+      "type": "match",
+      "topic": "society",
+      "level": "remember",
+      "prompt": "Ghép hiện vật Phùng Nguyên với cách nhận diện phù hợp.",
+      "explanation": "Liên hệ tên hiện vật với công dụng giúp hiểu cụ thể hơn nội dung “thủ công phát triển”.",
+      "pitfall": "Không đồng nhất mọi hiện vật đá với vũ khí.",
+      "hint": "Tìm công dụng gần nhất với từng đồ vật.",
+      "sourceIds": [
+        "phung_spindle",
+        "phung_pottery",
+        "predongson"
+      ],
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Dọi se sợi",
+          "right": "Dụng cụ gắn với làm sợi"
+        },
+        {
+          "id": "p2",
+          "left": "Bình và các loại đồ đựng bằng gốm",
+          "right": "Sản phẩm nghề gốm"
+        },
+        {
+          "id": "p3",
+          "left": "Đồ đeo bằng đá hoặc ngọc",
+          "right": "Đồ trang sức"
+        }
+      ]
+    },
+    {
+      "id": "rev-expand-early-0-2-04",
+      "stage": 0,
+      "subperiod": 2,
+      "type": "choice",
+      "topic": "events",
+      "level": "apply",
+      "prompt": "Một nhãn trưng bày ghi “Phùng Nguyên thuộc sơ kỳ thời đại đồng nên không thể có đồ đá”. Nên sửa thế nào?",
+      "explanation": "Tên thời đại khái quát bước phát triển kỹ thuật; thực tế vẫn có sự cùng tồn tại của nhiều vật liệu và nghề thủ công.",
+      "pitfall": "Không hiểu tên thời đại như lệnh cấm sử dụng vật liệu của giai đoạn trước.",
+      "hint": "Đối chiếu tên phân kỳ với danh sách hiện vật trong bài.",
+      "sourceIds": [
+        "predongson"
+      ],
+      "options": [
+        "Giữ cách phân kỳ nhưng nêu đồ đá, gốm và dấu tích đồng cùng xuất hiện.",
+        "Xóa mọi hiện vật đá khỏi phần giới thiệu.",
+        "Đổi Phùng Nguyên thành tên một triều vua.",
+        "Coi đồ đá là bằng chứng chắc chắn nhãn niên đại sai."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Bài học đồng thời nêu nhiều vật liệu trong bối cảnh sơ kỳ thời đại đồng.",
+        "Đồ đá là phần quan trọng của tập hợp hiện vật đang giới thiệu.",
+        "Tên văn hóa khảo cổ không trở thành tên triều đại vì cách sửa nhãn.",
+        "Một cách phân kỳ không đòi hỏi vật liệu cũ biến mất."
+      ]
+    },
+    {
+      "id": "rev-expand-early-0-3-01",
+      "stage": 0,
+      "subperiod": 3,
+      "type": "choice",
+      "topic": "society",
+      "level": "remember",
+      "prompt": "Nhóm hiện vật đồng nào được nêu trực tiếp trong bài Đồng Đậu?",
+      "explanation": "Đồ đồng phục vụ nhiều công dụng, trong đó có lưỡi câu và những công cụ, vũ khí có mũi nhọn.",
+      "pitfall": "Không chỉ nhớ tên văn hóa mà bỏ qua hiện vật cụ thể.",
+      "hint": "Tìm ba danh từ đứng sau cụm “lưỡi câu”.",
+      "sourceIds": [
+        "predongson"
+      ],
+      "options": [
+        "Ngói cung điện, gạch và tượng thờ lớn.",
+        "Lưỡi câu, mũi tên và lao.",
+        "Bia ký, chuông chùa và ấn quan.",
+        "Tiền giấy, sách in và đồ sứ."
+      ],
+      "answer": 1,
+      "optionExplanations": [
+        "Các vật liệu, loại hình này không nằm trong danh sách của bài.",
+        "Bài đọc liệt kê đúng ba dạng hiện vật đồng này.",
+        "Đây không phải nhóm được nêu trong bài Đồng Đậu.",
+        "Nhóm này không phù hợp với tập hợp hiện vật đang hỏi."
+      ]
+    },
+    {
+      "id": "rev-expand-early-0-3-02",
+      "stage": 0,
+      "subperiod": 3,
+      "type": "truefalse",
+      "topic": "society",
+      "level": "understand",
+      "prompt": "Đánh giá các nhận định về vật liệu và hoa văn Đồng Đậu.",
+      "explanation": "Vật liệu và cách trang trí là hai nhóm thông tin khác nhau, đều có ích khi tìm hiểu đời sống cư dân.",
+      "pitfall": "Không nhầm tên mô típ hoa văn với loại vật liệu.",
+      "hint": "Tách nhóm vật liệu ra khỏi nhóm hình trang trí.",
+      "sourceIds": [
+        "predongson"
+      ],
+      "passage": "Hiện vật Đồng Đậu có đồng, đá, xương và gốm. Hoa văn đồ gốm được giới thiệu gồm sóng nước, khuông nhạc và các vòng tròn đồng tâm.",
+      "statements": [
+        {
+          "text": "Tập hợp hiện vật cho thấy nhiều vật liệu cùng được sử dụng.",
+          "answer": true,
+          "explanation": "Đoạn đọc liệt kê bốn nhóm vật liệu."
+        },
+        {
+          "text": "Sóng nước và khuông nhạc ở đây là tên mô típ hoa văn gốm.",
+          "answer": true,
+          "explanation": "Các từ này nằm trong phần mô tả trang trí đồ gốm."
+        },
+        {
+          "text": "Có đồ đồng đồng nghĩa không còn bất kỳ đồ gốm nào.",
+          "answer": false,
+          "explanation": "Đồ gốm và hoa văn của chúng vẫn được mô tả rõ."
+        }
+      ]
+    },
+    {
+      "id": "rev-expand-early-0-3-03",
+      "stage": 0,
+      "subperiod": 3,
+      "type": "match",
+      "topic": "society",
+      "level": "understand",
+      "prompt": "Ghép phần mô tả Đồng Đậu với nhóm thông tin tương ứng.",
+      "explanation": "Nhận diện đúng nhóm thông tin giúp tránh gộp công dụng, vật liệu và hoa văn thành một đặc điểm chung chung.",
+      "pitfall": "Một văn hóa khảo cổ được mô tả bằng nhiều đặc điểm kết hợp.",
+      "hint": "Tìm nhóm nào nói về hình dạng trang trí, nhóm nào nói về vật liệu.",
+      "sourceIds": [
+        "predongson"
+      ],
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Lưỡi câu, mũi tên, lao bằng đồng",
+          "right": "Loại hình hiện vật đồng"
+        },
+        {
+          "id": "p2",
+          "left": "Sóng nước, khuông nhạc, vòng tròn đồng tâm",
+          "right": "Hoa văn trên đồ gốm"
+        },
+        {
+          "id": "p3",
+          "left": "Đá và xương vẫn có trong tập hợp",
+          "right": "Sự cùng tồn tại của các vật liệu"
+        }
+      ]
+    },
+    {
+      "id": "rev-expand-early-0-3-04",
+      "stage": 0,
+      "subperiod": 3,
+      "type": "choice",
+      "topic": "events",
+      "level": "remember",
+      "prompt": "Trong bài Đồng Đậu, hai văn hóa đứng trước và sau nó là những tên nào?",
+      "explanation": "Đồng Đậu nằm giữa Phùng Nguyên và Gò Mun trong chuỗi phân kỳ khảo cổ đang sử dụng.",
+      "pitfall": "Quan hệ trước–sau này không phải một danh sách vua kế vị.",
+      "hint": "Đọc câu mở đầu và kết quả của bài Đồng Đậu.",
+      "sourceIds": [
+        "predongson"
+      ],
+      "options": [
+        "Phùng Nguyên đứng trước, Gò Mun đứng sau.",
+        "Gò Mun đứng trước, Phùng Nguyên đứng sau.",
+        "Đông Sơn đứng trước, Phùng Nguyên đứng sau.",
+        "Âu Lạc đứng trước, An Khê đứng sau."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Đây là quan hệ tiếp nối được bài học trình bày.",
+        "Hai vị trí này bị đảo ngược.",
+        "Đông Sơn được đặt sau các văn hóa Tiền Đông Sơn.",
+        "Âu Lạc là bối cảnh nhà nước khác với chuỗi văn hóa đang hỏi."
+      ]
+    },
+    {
+      "id": "rev-expand-early-0-3-05",
+      "stage": 0,
+      "subperiod": 3,
+      "type": "choice",
+      "topic": "society",
+      "level": "apply",
+      "prompt": "Một mảnh gốm có hoa văn giống kiểu Đồng Đậu. Cách kết luận nào thận trọng hơn?",
+      "explanation": "Đặc điểm gốm góp phần nhận diện văn hóa khảo cổ; cần đặt nó trong tập hợp dấu tích và bối cảnh phù hợp.",
+      "pitfall": "Gợi ý nhận diện chưa phải kết luận chính xác đến từng người hay từng ngày.",
+      "hint": "Tự hỏi một dấu hiệu riêng lẻ trả lời được đến mức nào.",
+      "sourceIds": [
+        "predongson"
+      ],
+      "options": [
+        "Hoa văn ấy chứng minh mọi di tích cùng một chính quyền.",
+        "Xem đó là gợi ý để đối chiếu thêm các đặc điểm và bối cảnh di tích.",
+        "Chỉ một hoa văn đủ xác định ngày chế tác chính xác.",
+        "Một nét trang trí đủ xác định tên chủ nhân của mảnh gốm."
+      ],
+      "answer": 1,
+      "optionExplanations": [
+        "Đặc điểm hiện vật không tự xác lập một chính quyền chung.",
+        "Bài sử dụng nhiều nhóm hiện vật và mốc phân kỳ gần đúng.",
+        "Tên hoa văn không cung cấp ngày lịch cụ thể.",
+        "Bài không có căn cứ nhận diện tên cá nhân từ một mảnh gốm."
+      ]
+    },
+    {
+      "id": "rev-expand-early-0-4-01",
+      "stage": 0,
+      "subperiod": 4,
+      "type": "choice",
+      "topic": "society",
+      "level": "remember",
+      "prompt": "Không gian cư trú nào gắn với cư dân Gò Mun trong bài đọc?",
+      "explanation": "Bối cảnh châu thổ giúp liên hệ nghề đánh bắt với những hoạt động sản xuất khác của cư dân.",
+      "pitfall": "Tên một văn hóa khảo cổ không phải địa giới hành chính hiện đại.",
+      "hint": "Tìm tên con sông trong phần bối cảnh Gò Mun.",
+      "sourceIds": [
+        "predongson"
+      ],
+      "options": [
+        "Vùng sa mạc không có sông ngòi.",
+        "Một kinh đô được xác định bằng biên giới tỉnh hiện nay.",
+        "Vùng châu thổ sông Hồng.",
+        "Một thành phố duy nhất trên đảo xa bờ."
+      ],
+      "answer": 2,
+      "optionExplanations": [
+        "Không gian bài đọc là vùng châu thổ, không phải sa mạc.",
+        "Bài không đồng nhất di tích với kinh đô hay địa giới tỉnh hiện nay.",
+        "Đây là không gian được nêu trực tiếp trong bối cảnh.",
+        "Bài không giới thiệu Gò Mun là cộng đồng của một đảo xa bờ."
+      ]
+    },
+    {
+      "id": "rev-expand-early-0-4-02",
+      "stage": 0,
+      "subperiod": 4,
+      "type": "truefalse",
+      "topic": "society",
+      "level": "understand",
+      "prompt": "Đọc đoạn sinh kế Gò Mun rồi đánh giá các nhận định.",
+      "explanation": "Một nhóm ngư cụ làm rõ nghề đánh bắt nhưng không thay thế toàn bộ bức tranh sinh kế.",
+      "pitfall": "Không biến “quan trọng” thành “duy nhất”.",
+      "hint": "Đếm các hoạt động được liệt kê ngoài đánh bắt.",
+      "sourceIds": [
+        "gomun_fishing",
+        "predongson"
+      ],
+      "passage": "Bài học nêu lưỡi câu đồng và chì lưới, đồng thời nhắc tới trồng trọt và săn bắn. Những hoạt động này cùng tạo nên sinh kế của cư dân.",
+      "statements": [
+        {
+          "text": "Đánh bắt là một hoạt động quan trọng được hiện vật phản ánh.",
+          "answer": true,
+          "explanation": "Lưỡi câu và chì lưới là dấu tích gắn với đánh bắt."
+        },
+        {
+          "text": "Có ngư cụ nghĩa là cư dân hoàn toàn không trồng trọt.",
+          "answer": false,
+          "explanation": "Đoạn đọc vẫn nêu hoạt động trồng trọt."
+        },
+        {
+          "text": "Nên nhìn sinh kế qua nhiều hoạt động kết hợp.",
+          "answer": true,
+          "explanation": "Các hoạt động được trình bày song song, không loại trừ nhau."
+        }
+      ]
+    },
+    {
+      "id": "rev-expand-early-0-4-03",
+      "stage": 0,
+      "subperiod": 4,
+      "type": "choice",
+      "topic": "society",
+      "level": "apply",
+      "prompt": "Lưỡi câu bằng đồng giúp phản bác nhận định nào về việc sử dụng đồng?",
+      "explanation": "Một hiện vật có thể giúp kiểm tra một nhận định khái quát: lưỡi câu đồng cho thấy luyện kim còn phục vụ sinh hoạt và sản xuất.",
+      "pitfall": "Tránh đồng nhất đồ đồng với vũ khí.",
+      "hint": "Xem công dụng của lưỡi câu khác gì với mũi tên.",
+      "sourceIds": [
+        "gomun_fishing"
+      ],
+      "options": [
+        "Đồ đồng chỉ dùng cho chiến đấu, không phục vụ kiếm sống.",
+        "Đồng là một vật liệu có trong hiện vật Gò Mun.",
+        "Kỹ thuật làm công cụ có liên hệ với sinh kế.",
+        "Ngư cụ giúp tìm hiểu đời sống của cư dân."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Lưỡi câu là công cụ kiếm ăn, nên bác bỏ chữ “chỉ” trong nhận định.",
+        "Đây là thông tin phù hợp, không phải nhận định bị bác bỏ.",
+        "Ví dụ lưỡi câu ủng hộ mối liên hệ này.",
+        "Đây là cách dùng tư liệu phù hợp với bài đọc."
+      ]
+    },
+    {
+      "id": "rev-expand-early-0-5-01",
+      "stage": 0,
+      "subperiod": 5,
+      "type": "choice",
+      "topic": "society",
+      "level": "remember",
+      "prompt": "Hai hoạt động nổi bật nào được nhắc đến khi mô tả đời sống cư dân Đông Sơn gắn với Văn Lang?",
+      "explanation": "Đọc về nhà nước sơ khai cần gắn hoạt động chính trị với nền tảng sản xuất và kỹ thuật của cư dân.",
+      "pitfall": "Không để danh sách vua che khuất đời sống sản xuất.",
+      "hint": "Tìm hai cụm từ mở đầu phần đời sống.",
+      "sourceIds": [
+        "dongson"
+      ],
+      "options": [
+        "Khai mỏ công nghiệp và chế tạo máy.",
+        "Trồng lúa nước và đúc đồng.",
+        "Chỉ săn bắt và không có thủ công.",
+        "Chỉ chăn nuôi du mục trên sa mạc."
+      ],
+      "answer": 1,
+      "optionExplanations": [
+        "Đó là hoạt động thuộc bối cảnh công nghệ khác.",
+        "Bài học nêu trực tiếp nông nghiệp lúa nước và nghề đúc đồng.",
+        "Cách mô tả này bỏ qua nền tảng sản xuất, thủ công của bài.",
+        "Đây không phải bối cảnh được trình bày."
+      ]
+    },
+    {
+      "id": "rev-expand-early-0-5-02",
+      "stage": 0,
+      "subperiod": 5,
+      "type": "match",
+      "topic": "government",
+      "level": "understand",
+      "prompt": "Ghép tên gọi với loại khái niệm phù hợp trong bài Văn Lang.",
+      "explanation": "Ba tên gọi liên quan chặt chẽ nhưng không chỉ cùng một loại khái niệm.",
+      "pitfall": "Không dùng tên nhà nước, văn hóa và danh xưng người đứng đầu thay thế nhau.",
+      "hint": "Tự hỏi mỗi tên đang chỉ một chính thể, một văn hóa hay một danh xưng.",
+      "sourceIds": [
+        "vanlang_aulac_museum",
+        "nationalnames",
+        "dongson"
+      ],
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Văn Lang",
+          "right": "Nhà nước sơ khai được giới thiệu"
+        },
+        {
+          "id": "p2",
+          "left": "Đông Sơn",
+          "right": "Văn hóa khảo cổ gắn với nền tảng vật chất"
+        },
+        {
+          "id": "p3",
+          "left": "Hùng Vương",
+          "right": "Danh xưng các vua trong truyền thống"
+        }
+      ]
+    },
+    {
+      "id": "rev-expand-early-0-5-03",
+      "stage": 0,
+      "subperiod": 5,
+      "type": "choice",
+      "topic": "society",
+      "level": "apply",
+      "prompt": "Muốn làm một bảng giới thiệu Văn Lang có cả đời sống vật chất và nghệ thuật, nhóm tư liệu nào phù hợp nhất?",
+      "explanation": "Lựa chọn tư liệu phải phù hợp với câu hỏi: hiện vật giúp nhìn vào sản xuất, đồ dùng và nghệ thuật của cư dân.",
+      "pitfall": "Không dùng một danh sách nhân vật để thay toàn bộ phần văn hóa vật chất.",
+      "hint": "Đối chiếu mục tiêu bảng giới thiệu với loại tư liệu cần dùng.",
+      "sourceIds": [
+        "dongson"
+      ],
+      "options": [
+        "Chỉ tên những vị vua trong truyền thống.",
+        "Chỉ đường biên tỉnh, thành hiện nay.",
+        "Chỉ một niên đại tuyệt đối không ghi nguồn.",
+        "Công cụ, đồ dùng, vũ khí và trống đồng Đông Sơn."
+      ],
+      "answer": 3,
+      "optionExplanations": [
+        "Danh xưng vua không thay thế chứng cứ về đồ dùng, kỹ thuật.",
+        "Địa giới hiện nay không trả lời trực tiếp câu hỏi về đời sống Đông Sơn.",
+        "Một mốc năm thiếu nguồn không đủ cho nội dung được hỏi.",
+        "Các nhóm hiện vật được bài dùng để tìm hiểu kỹ thuật và nghệ thuật."
+      ]
+    },
+    {
+      "id": "rev-expand-early-0-5-04",
+      "stage": 0,
+      "subperiod": 5,
+      "type": "choice",
+      "topic": "events",
+      "level": "understand",
+      "prompt": "Cụm “khoảng thế kỷ VII TCN” trong bài Văn Lang nên được hiểu thế nào?",
+      "explanation": "Một niên đại khái quát giúp định vị quá trình, nhưng không cung cấp đầy đủ niên biểu cá nhân.",
+      "pitfall": "Giữ đúng ý nghĩa của từ “khoảng” khi kể lại bài.",
+      "hint": "Chú ý đơn vị thế kỷ và lời lưu ý của bài.",
+      "sourceIds": [
+        "nationalnames",
+        "vanlang_aulac_museum"
+      ],
+      "options": [
+        "Mốc khái quát của quá trình hình thành nhà nước sơ khai, còn cần đọc thận trọng.",
+        "Một ngày đăng quang đã xác định cho tất cả các vua Hùng.",
+        "Thời điểm kết thúc mọi hoạt động của văn hóa Đông Sơn.",
+        "Một ranh giới tỉnh được đo đạc chính xác trong năm đó."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Bài dùng từ “khoảng” để thể hiện mức độ chắc chắn của niên đại.",
+        "Không thể suy từ mốc thế kỷ sang ngày đăng quang của từng đời vua.",
+        "Bài không lấy mốc này làm kết thúc văn hóa Đông Sơn.",
+        "Niên đại và địa giới là hai loại thông tin khác nhau."
+      ]
+    },
+    {
+      "id": "rev-expand-early-0-6-01",
+      "stage": 0,
+      "subperiod": 6,
+      "type": "choice",
+      "topic": "government",
+      "level": "remember",
+      "prompt": "Tên Thục Phán được liên hệ với danh xưng nào trong bài Âu Lạc?",
+      "explanation": "Liên hệ tên người với danh xưng giúp đọc các nguồn dùng những cách gọi khác nhau mà không nhầm nhân vật.",
+      "pitfall": "Một nhân vật có thể được nhắc bằng tên hoặc vương hiệu.",
+      "hint": "Xem phần người đứng đầu Âu Lạc.",
+      "sourceIds": [
+        "aulac"
+      ],
+      "options": [
+        "Triệu Việt Vương.",
+        "An Dương Vương.",
+        "Trưng Vương.",
+        "Mai Hắc Đế."
+      ],
+      "answer": 1,
+      "optionExplanations": [
+        "Triệu Việt Vương gắn với Triệu Quang Phục.",
+        "Thục Phán xưng An Dương Vương trong cách dựng lại lịch sử của bài.",
+        "Trưng Vương thuộc giai đoạn tự chủ năm 40–43.",
+        "Mai Hắc Đế gắn với Mai Thúc Loan."
+      ]
+    },
+    {
+      "id": "rev-expand-early-0-6-02",
+      "stage": 0,
+      "subperiod": 6,
+      "type": "truefalse",
+      "topic": "government",
+      "level": "understand",
+      "prompt": "Đánh giá các nhận định về tổ chức và bối cảnh Âu Lạc.",
+      "explanation": "Những tên chức và bối cảnh liên kết cư dân giúp hiểu tổ chức Âu Lạc, đồng thời phải giữ điều kiện của nguồn sử liệu.",
+      "pitfall": "Không gộp người đứng đầu, chức ở triều đình và chức ở địa phương thành một.",
+      "hint": "Tìm các từ chỉ cấp độ quản lý trong đoạn.",
+      "sourceIds": [
+        "aulac"
+      ],
+      "passage": "Bài học gắn Âu Lạc với sự liên kết cư dân Âu Việt và Lạc Việt. Thục Phán xưng An Dương Vương; theo cách dựng lại từ sử liệu, vẫn có Lạc hầu ở triều đình và Lạc tướng tại địa phương.",
+      "statements": [
+        {
+          "text": "Âu Việt và Lạc Việt là hai nhóm cư dân được nhắc trong bối cảnh.",
+          "answer": true,
+          "explanation": "Đoạn đọc nêu sự liên kết giữa hai nhóm cư dân."
+        },
+        {
+          "text": "Lạc hầu và Lạc tướng được bài đặt ở cùng một vị trí quản lý.",
+          "answer": false,
+          "explanation": "Bài phân biệt triều đình với địa phương."
+        },
+        {
+          "text": "Cách mô tả tổ chức được trình bày qua sự dựng lại từ sử liệu.",
+          "answer": true,
+          "explanation": "Đoạn đọc ghi rõ điều kiện của cách mô tả, không khẳng định có hồ sơ đầy đủ từng chức quan."
+        }
+      ]
+    },
+    {
+      "id": "rev-expand-early-0-6-03",
+      "stage": 0,
+      "subperiod": 6,
+      "type": "choice",
+      "topic": "events",
+      "level": "apply",
+      "prompt": "Một tờ giới thiệu khẳng định khoảng 208–179 TCN là niên đại được mọi nguồn thống nhất về Âu Lạc. Nên chỉnh thế nào?",
+      "explanation": "Phải phân biệt điều được khảo cổ xác nhận với cách dựng lại niên đại nhà nước từ sử liệu và giả thuyết nghiên cứu.",
+      "pitfall": "Có di tích không đồng nghĩa mọi chi tiết trong một niên biểu đều đã chắc chắn.",
+      "hint": "Tìm lời lưu ý đi cùng khoảng năm của Âu Lạc.",
+      "sourceIds": [
+        "aulac"
+      ],
+      "options": [
+        "Bỏ từ “khoảng” để mốc năm chắc chắn hơn.",
+        "Đổi toàn bộ sang niên đại của triều Ngô.",
+        "Giữ khẳng định vì có thành Cổ Loa là đủ chứng minh mọi mốc năm.",
+        "Nêu đây là giả thuyết niên đại đang được bài sử dụng."
+      ],
+      "answer": 3,
+      "optionExplanations": [
+        "Bỏ từ chỉ ước lượng làm tăng mức khẳng định vượt quá nguồn.",
+        "Triều Ngô là một bối cảnh khác, không giải quyết vấn đề niên đại Âu Lạc.",
+        "Sự hiện diện của di tích không tự thống nhất mọi giả thuyết niên đại.",
+        "Bài đọc ghi rõ đây là một giả thuyết sử học."
+      ]
+    },
+    {
+      "id": "rev-expand-early-0-6-04",
+      "stage": 0,
+      "subperiod": 6,
+      "type": "choice",
+      "topic": "government",
+      "level": "understand",
+      "prompt": "Cổ Loa giữ vai trò nào trong phần giới thiệu Âu Lạc?",
+      "explanation": "Cổ Loa cần được hiểu trong quan hệ với quyền lực nhà nước và hoạt động phòng thủ, không chỉ như một tên di tích.",
+      "pitfall": "Đối chiếu địa điểm với đúng chính quyền trong từng thời kỳ.",
+      "hint": "Xem câu mở đầu phần bối cảnh Âu Lạc.",
+      "sourceIds": [
+        "aulac"
+      ],
+      "options": [
+        "Trung tâm chính trị gắn với An Dương Vương.",
+        "Địa điểm đóng chính quyền Trưng Vương năm 40.",
+        "Phủ thành được nhà Đường đặt tên năm 679.",
+        "Kinh đô được nhà Nguyễn chọn năm 1802."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Đây là vai trò được bài Âu Lạc nêu.",
+        "Trưng Vương gắn với trung tâm Mê Linh trong bài sau.",
+        "Bài không mô tả Cổ Loa bằng quyết định năm 679.",
+        "Nhà Nguyễn đặt kinh đô tại Huế, thuộc giai đoạn khác."
+      ]
+    },
+    {
+      "id": "rev-expand-early-1-0-01",
+      "stage": 1,
+      "subperiod": 0,
+      "type": "choice",
+      "topic": "government",
+      "level": "understand",
+      "prompt": "Mốc Âu Lạc chuyển vào phạm vi Nam Việt có đồng nghĩa Nam Việt mới bắt đầu tồn tại vào lúc đó không?",
+      "explanation": "Một chính quyền có thể tồn tại trước khi thôn tính thêm lãnh thổ; hai mốc không tự trùng nhau.",
+      "pitfall": "Không lấy thời điểm một vùng đổi chủ làm ngày thành lập toàn bộ chính quyền mới.",
+      "hint": "Đọc kỹ lời lưu ý về mốc 179 TCN.",
+      "sourceIds": [
+        "aulac",
+        "han_administration"
+      ],
+      "options": [
+        "Không; vì Nam Việt chỉ là tên mới của triều Ngô.",
+        "Không; bài nêu Nam Việt đã tồn tại từ trước mốc chuyển quyền đối với Âu Lạc.",
+        "Có; mọi chính quyền chỉ tồn tại từ khi chiếm thêm một vùng đất.",
+        "Có; đây cũng là năm nhà Hán lập Nam Việt."
+      ],
+      "answer": 1,
+      "optionExplanations": [
+        "Nam Việt không phải tên của triều Ngô.",
+        "Bài phân biệt thời điểm tồn tại chính quyền với thời điểm mở rộng phạm vi cai trị.",
+        "Đó là suy luận sai về thời gian tồn tại của một chính quyền.",
+        "Bài không nói nhà Hán lập Nam Việt ở mốc này."
+      ]
+    },
+    {
+      "id": "rev-expand-early-1-0-02",
+      "stage": 1,
+      "subperiod": 0,
+      "type": "choice",
+      "topic": "figures",
+      "level": "remember",
+      "prompt": "Nhân vật nào được bài gắn với các vua họ Triệu cai trị Nam Việt?",
+      "explanation": "Các tên có yếu tố “Triệu” không đồng nghĩa cùng một thời kỳ hay cùng một chính quyền.",
+      "pitfall": "Phân biệt Triệu Đà với Triệu Quang Phục.",
+      "hint": "Tìm vai trò nhân vật ở đầu bài về Nam Việt.",
+      "sourceIds": [
+        "aulac",
+        "nationalnames"
+      ],
+      "options": [
+        "Khúc Hạo.",
+        "Lý Phật Tử.",
+        "Triệu Đà.",
+        "Triệu Quang Phục."
+      ],
+      "answer": 2,
+      "optionExplanations": [
+        "Khúc Hạo gắn với cải cách đầu thế kỷ X.",
+        "Lý Phật Tử thuộc chặng cuối thời Vạn Xuân.",
+        "Triệu Đà là vua Nam Việt được bài nêu.",
+        "Triệu Quang Phục thuộc chặng tự chủ sau Lý Bí."
+      ]
+    },
+    {
+      "id": "rev-expand-early-1-0-03",
+      "stage": 1,
+      "subperiod": 0,
+      "type": "truefalse",
+      "topic": "society",
+      "level": "understand",
+      "prompt": "Đánh giá các nhận định về văn hóa vật chất khi vùng đất Âu Lạc cũ đổi chủ.",
+      "explanation": "Đổi chủ về chính trị và biến đổi đời sống vật chất không phải hai quá trình luôn diễn ra cùng nhịp.",
+      "pitfall": "Không dùng một loại hiện vật thay cho toàn bộ niên biểu chính trị.",
+      "hint": "So sánh điều đoạn đọc nói về chính quyền với điều nói về văn hóa.",
+      "sourceIds": [
+        "dongson",
+        "aulac"
+      ],
+      "passage": "Trong giai đoạn được trình bày là thuộc Nam Việt, truyền thống vật chất Đông Sơn vẫn tiếp tục, với đồ đồng và nông nghiệp. Niên đại của văn hóa khảo cổ không nhất thiết trùng với thời gian tồn tại của chính quyền.",
+      "statements": [
+        {
+          "text": "Đồ đồng có thể tiếp tục được dùng sau một thay đổi chính quyền.",
+          "answer": true,
+          "explanation": "Đoạn đọc nêu sự tiếp nối vật chất Đông Sơn."
+        },
+        {
+          "text": "Thời gian tồn tại của một văn hóa phải luôn khớp với một triều vua.",
+          "answer": false,
+          "explanation": "Đoạn đọc yêu cầu phân biệt hai loại niên đại."
+        },
+        {
+          "text": "Chỉ nhìn đồ đồng là có thể biết chính xác người cai trị trong mọi năm.",
+          "answer": false,
+          "explanation": "Văn hóa vật chất có thể tiếp tục qua nhiều chính quyền."
+        }
+      ]
+    },
+    {
+      "id": "rev-expand-early-1-0-04",
+      "stage": 1,
+      "subperiod": 0,
+      "type": "choice",
+      "topic": "government",
+      "level": "apply",
+      "prompt": "Khi gặp tên “Nam Việt” trong bài này, nên dùng chú thích nào để tránh hiểu theo nghĩa địa lý hiện đại?",
+      "explanation": "Từ ngữ lịch sử cần được hiểu theo bối cảnh của thời kỳ, không chỉ theo nghĩa quen thuộc ngày nay.",
+      "pitfall": "Cùng có chữ “Nam” không có nghĩa tên gọi chỉ cùng một không gian chính trị.",
+      "hint": "Xem tên triều đại, người cai trị đi cùng Nam Việt.",
+      "sourceIds": [
+        "han_administration",
+        "aulac"
+      ],
+      "options": [
+        "Một chính quyền lịch sử do các vua họ Triệu cai trị.",
+        "Tên gọi chung cho mọi tỉnh phía nam Việt Nam hiện nay.",
+        "Tên khác của mọi chính quyền tự chủ thế kỷ X.",
+        "Đơn vị hành chính được nhà Đường lập năm 679."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Chú thích xác định đúng tên chính thể trong bối cảnh bài.",
+        "Cách hiểu này đổi một quốc hiệu lịch sử thành cách gọi vùng hiện nay.",
+        "Những chính quyền thế kỷ X không đồng nhất với Nam Việt.",
+        "Năm 679 gắn với An Nam đô hộ phủ, không phải Nam Việt."
+      ]
+    },
+    {
+      "id": "rev-expand-early-1-0-05",
+      "stage": 1,
+      "subperiod": 0,
+      "type": "order",
+      "topic": "events",
+      "level": "understand",
+      "prompt": "Sắp xếp các thay đổi chính trị sau theo trình tự được bài học sử dụng.",
+      "explanation": "Chuỗi phân biệt nhà nước Âu Lạc, chặng thuộc Nam Việt và cuộc chinh phục của Hán; mốc cổ đại được giữ điều kiện giả thuyết.",
+      "pitfall": "Không đảo chiều các năm TCN: số lớn hơn nằm sớm hơn.",
+      "hint": "Đặt sự tồn tại của Âu Lạc trước các lần chuyển quyền.",
+      "sourceIds": [
+        "aulac",
+        "han_administration"
+      ],
+      "items": [
+        {
+          "id": "e1",
+          "text": "Âu Lạc tồn tại với trung tâm Cổ Loa"
+        },
+        {
+          "id": "e2",
+          "text": "Âu Lạc bị Triệu Đà thôn tính khoảng 179 TCN theo giả thuyết đã chọn"
+        },
+        {
+          "id": "e3",
+          "text": "Nhà Hán đánh bại Nam Việt năm 111 TCN"
+        }
+      ],
+      "correctOrder": [
+        "e1",
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "id": "rev-expand-early-1-1-01",
+      "stage": 1,
+      "subperiod": 1,
+      "type": "choice",
+      "topic": "figures",
+      "level": "remember",
+      "prompt": "Tô Định giữ vai trò nào trong bối cảnh dẫn tới cuộc khởi nghĩa năm 40?",
+      "explanation": "Xác định đúng vai trò của Tô Định giúp phân biệt chính quyền đô hộ với lực lượng khởi nghĩa.",
+      "pitfall": "Không chỉ nhớ tên nhân vật mà bỏ qua bên và chức vụ của họ.",
+      "hint": "Đối chiếu phần nhân vật của bài thời Hán.",
+      "sourceIds": [
+        "trung40"
+      ],
+      "options": [
+        "Thủ lĩnh giành quyền tự chủ năm 905.",
+        "Người lãnh đạo chiến thắng Bạch Đằng năm 938.",
+        "Thái thú Giao Chỉ của chính quyền Đông Hán.",
+        "Người đặt quốc hiệu Vạn Xuân."
+      ],
+      "answer": 2,
+      "optionExplanations": [
+        "Khúc Thừa Dụ gắn với mốc 905.",
+        "Ngô Quyền gắn với chiến thắng năm 938.",
+        "Đây là chức vụ và chính quyền mà bài gắn với Tô Định.",
+        "Vai trò đó thuộc Lý Bí ở thế kỷ VI."
+      ]
+    },
+    {
+      "id": "rev-expand-early-1-1-02",
+      "stage": 1,
+      "subperiod": 1,
+      "type": "truefalse",
+      "topic": "society",
+      "level": "understand",
+      "prompt": "Từ đoạn đọc, đánh giá sự tiếp nối của cộng đồng và văn hóa dưới thời Hán.",
+      "explanation": "Sự thay đổi bộ máy cai trị không làm cho cộng đồng và văn hóa địa phương đồng loạt biến mất.",
+      "pitfall": "Không dùng việc đổi chính quyền để suy ra sự thay thế toàn bộ dân cư, văn hóa.",
+      "hint": "Tìm những từ “vẫn” và “tiếp nối” trong đoạn.",
+      "sourceIds": [
+        "han_administration",
+        "dongson"
+      ],
+      "passage": "Bài học nêu việc nhà Hán tổ chức các quận, cử quan cai trị, nhưng buổi đầu vẫn có vai trò của Lạc tướng địa phương. Một số vùng còn tiếp nối truyền thống Đông Sơn vào đầu Công nguyên.",
+      "statements": [
+        {
+          "text": "Chính quyền Hán cử quan và lực lượng địa phương có vai trò là hai thông tin có thể cùng tồn tại.",
+          "answer": true,
+          "explanation": "Đoạn đọc nêu cả hai mặt của bộ máy cai trị buổi đầu."
+        },
+        {
+          "text": "Văn hóa bản địa hoàn toàn biến mất ngay khi nhà Hán cai trị.",
+          "answer": false,
+          "explanation": "Đoạn đọc vẫn ghi nhận sự tiếp nối Đông Sơn."
+        },
+        {
+          "text": "Cần tách thay đổi cai trị khỏi giả định mọi đời sống đều đổi ngay lập tức.",
+          "answer": true,
+          "explanation": "Dữ liệu cho thấy tiếp nối văn hóa bên trong một bối cảnh chính trị mới."
+        }
+      ]
+    },
+    {
+      "id": "rev-expand-early-1-1-03",
+      "stage": 1,
+      "subperiod": 1,
+      "type": "choice",
+      "topic": "government",
+      "level": "apply",
+      "prompt": "Một sơ đồ chỉ có quan do Hán cử đến, hoàn toàn bỏ vai trò địa phương buổi đầu. Cần bổ sung thông tin nào từ bài?",
+      "explanation": "Một sơ đồ đúng cần thể hiện cả bộ máy do triều đình Hán tổ chức và những vai trò địa phương mà nguồn vẫn ghi nhận.",
+      "pitfall": "Bổ sung một mặt của bối cảnh không có nghĩa phủ định mặt còn lại.",
+      "hint": "Xem lời lưu ý đi sau việc tổ chức quận và cử quan.",
+      "sourceIds": [
+        "han_administration"
+      ],
+      "options": [
+        "Vai trò của Lạc tướng ở địa phương vẫn được thư tịch ghi nhận.",
+        "Nhà Hán không từng đặt quan cai trị tại đây.",
+        "Mọi quận đều là những nước độc lập không liên hệ Hán.",
+        "Đã có hệ thống tỉnh giống hệt Việt Nam hiện nay."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Thông tin này làm sơ đồ đầy đủ hơn mà không phủ nhận chế độ cai trị Hán.",
+        "Bài có nêu nhà Hán cử quan, nên không thể xóa thông tin đó.",
+        "Đây không phải quan hệ chính trị được bài trình bày.",
+        "Không thể áp hệ thống tỉnh hiện đại vào bối cảnh này."
+      ]
+    },
+    {
+      "id": "rev-expand-early-1-2-01",
+      "stage": 1,
+      "subperiod": 2,
+      "type": "choice",
+      "topic": "figures",
+      "level": "remember",
+      "prompt": "Trưng Nhị được bài học giới thiệu với vai trò nào?",
+      "explanation": "Hai Bà Trưng là tên gọi chung cho Trưng Trắc và Trưng Nhị, với vai trò cùng lãnh đạo cuộc khởi nghĩa.",
+      "pitfall": "Phân biệt người lãnh đạo khởi nghĩa với người chỉ huy phía đối phương.",
+      "hint": "Đọc riêng mục vai trò của Trưng Nhị.",
+      "sourceIds": [
+        "trung40"
+      ],
+      "options": [
+        "Tiến hành cải cách thuế và hộ tịch thời họ Khúc.",
+        "Cùng Trưng Trắc lãnh đạo khởi nghĩa chống Đông Hán.",
+        "Chỉ huy quân Đông Hán phản công năm 42–43.",
+        "Đặt An Nam đô hộ phủ năm 679."
+      ],
+      "answer": 1,
+      "optionExplanations": [
+        "Cải cách này thuộc Khúc Hạo.",
+        "Đây là vai trò của Trưng Nhị trong phần nhân vật.",
+        "Vai trò phản công gắn với lực lượng do Mã Viện chỉ huy.",
+        "An Nam đô hộ phủ thuộc thời Đường, muộn hơn nhiều."
+      ]
+    },
+    {
+      "id": "rev-expand-early-1-2-02",
+      "stage": 1,
+      "subperiod": 2,
+      "type": "choice",
+      "topic": "wars",
+      "level": "remember",
+      "prompt": "Cuộc phản công của Đông Hán dẫn tới thất bại của chính quyền Hai Bà Trưng gắn với tướng nào?",
+      "explanation": "Đến năm 43, cuộc phản công của quân Đông Hán làm chính quyền tự chủ Hai Bà Trưng thất bại.",
+      "pitfall": "Không ghép các tướng chống ngoại xâm ở thế kỷ sau vào phía Đông Hán.",
+      "hint": "Tìm tên người chỉ huy quân phản công trong phần kết quả.",
+      "sourceIds": [
+        "trung40",
+        "earlyindependence"
+      ],
+      "options": [
+        "Triệu Quang Phục.",
+        "Ngô Quyền.",
+        "Mã Viện.",
+        "Dương Đình Nghệ."
+      ],
+      "answer": 2,
+      "optionExplanations": [
+        "Triệu Quang Phục chống Lương ở thế kỷ VI.",
+        "Ngô Quyền chống Nam Hán năm 938.",
+        "Mã Viện được bài nêu là người chỉ huy cuộc phản công.",
+        "Dương Đình Nghệ chống Nam Hán ở thế kỷ X."
+      ]
+    },
+    {
+      "id": "rev-expand-early-1-2-03",
+      "stage": 1,
+      "subperiod": 2,
+      "type": "choice",
+      "topic": "government",
+      "level": "understand",
+      "prompt": "Thông tin miễn thuế hai năm dưới chính quyền Trưng Vương cho thấy điều gì ngoài hoạt động quân sự?",
+      "explanation": "Một cuộc khởi nghĩa thành công còn đặt ra việc điều hành đời sống; miễn thuế là một ví dụ được nguồn bảo tàng giới thiệu.",
+      "pitfall": "Giữ đúng thời hạn của chính sách và phạm vi kết luận.",
+      "hint": "Phân biệt giành chính quyền với công việc quản lý sau đó.",
+      "sourceIds": [
+        "trung40"
+      ],
+      "options": [
+        "Chính quyền mới chỉ chiến đấu mà không có chính sách nào.",
+        "Mọi sắc thuế thời cổ đều bị xóa bỏ vĩnh viễn từ đó.",
+        "Quyền tự chủ được duy trì liên tục không bị gián đoạn về sau.",
+        "Có những quyết sách liên quan đến đời sống cư dân và quản lý sau khởi nghĩa."
+      ],
+      "answer": 3,
+      "optionExplanations": [
+        "Thông tin miễn thuế trực tiếp bác bỏ cách nói “chỉ chiến đấu”.",
+        "Bài nêu thời hạn hai năm, không phải một quyết định vĩnh viễn cho mọi thời.",
+        "Chính quyền tự chủ đã thất bại năm 43.",
+        "Một quyết định thuế là dấu hiệu của việc điều hành chính quyền."
+      ]
+    },
+    {
+      "id": "rev-expand-early-1-2-04",
+      "stage": 1,
+      "subperiod": 2,
+      "type": "truefalse",
+      "topic": "government",
+      "level": "understand",
+      "prompt": "Đánh giá cách mô tả thời gian và tính chất chính quyền Hai Bà Trưng.",
+      "explanation": "Cần thấy cả kết quả giành quyền tự chủ và giới hạn thời gian của chính quyền mới.",
+      "pitfall": "Không đánh đồng ý nghĩa lâu dài của cuộc khởi nghĩa với thời gian tồn tại của chính quyền.",
+      "hint": "Chú ý cụm “gần ba năm”.",
+      "sourceIds": [
+        "trung40",
+        "earlyindependence"
+      ],
+      "passage": "Khởi nghĩa năm 40 giành thắng lợi, Trưng Trắc được suy tôn làm vua và xây dựng chính quyền ở Mê Linh. Quyền tự chủ tồn tại gần ba năm, đến khi quân Đông Hán phản công và chế độ đô hộ tái lập năm 43.",
+      "statements": [
+        {
+          "text": "Thắng lợi khởi nghĩa mở ra nhiệm vụ xây dựng chính quyền.",
+          "answer": true,
+          "explanation": "Đoạn đọc chuyển từ giành thắng lợi sang việc suy tôn vua và đặt trung tâm chính quyền."
+        },
+        {
+          "text": "Thời gian tự chủ này kéo dài liên tục suốt nhiều thế kỷ.",
+          "answer": false,
+          "explanation": "Đoạn đọc nêu gần ba năm, không phải nhiều thế kỷ."
+        },
+        {
+          "text": "Năm 43 là mốc tái lập đô hộ được bài sử dụng.",
+          "answer": true,
+          "explanation": "Cuộc phản công và thất bại của chính quyền được gắn với mốc này."
+        }
+      ]
+    },
+    {
+      "id": "rev-expand-early-1-2-05",
+      "stage": 1,
+      "subperiod": 2,
+      "type": "order",
+      "topic": "events",
+      "level": "understand",
+      "prompt": "Sắp xếp các bước trong chặng tự chủ Hai Bà Trưng theo quan hệ trước–sau.",
+      "explanation": "Thắng lợi khởi nghĩa mở đường cho việc tổ chức chính quyền; cuộc phản công về sau chấm dứt chặng tự chủ.",
+      "pitfall": "Hai bước đầu có quan hệ tiếp nối trong cùng năm 40, không phải hai năm riêng được tự đặt thêm.",
+      "hint": "Tách khởi nghĩa, tổ chức chính quyền và cuộc phản công.",
+      "sourceIds": [
+        "trung40",
+        "earlyindependence"
+      ],
+      "items": [
+        {
+          "id": "e1",
+          "text": "Khởi nghĩa năm 40 lật đổ chính quyền Đông Hán ở nhiều địa phương"
+        },
+        {
+          "id": "e2",
+          "text": "Trưng Trắc được suy tôn làm vua, chính quyền đặt tại Mê Linh"
+        },
+        {
+          "id": "e3",
+          "text": "Quân Đông Hán phản công, chính quyền Hai Bà Trưng thất bại năm 43"
+        }
+      ],
+      "correctOrder": [
+        "e1",
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "id": "rev-expand-early-1-3-01",
+      "stage": 1,
+      "subperiod": 3,
+      "type": "choice",
+      "topic": "government",
+      "level": "understand",
+      "prompt": "Vì sao không nên gọi toàn bộ thời gian từ sau năm 43 đến trước Vạn Xuân là sự cai trị của một triều đại duy nhất?",
+      "explanation": "Tên giai đoạn lớn giúp khái quát nhưng cần phân biệt từng chính quyền và hoàn cảnh cụ thể trong đó.",
+      "pitfall": "Không để nhãn “Bắc thuộc” xóa mất những biến đổi bên trong.",
+      "hint": "Đọc câu mô tả bộ máy đô hộ ở phần chính quyền.",
+      "sourceIds": [
+        "earlyindependence"
+      ],
+      "options": [
+        "Vì mọi cuộc nổi dậy đều diễn ra trong năm 43.",
+        "Vì nhà Đường cai trị suốt từ năm 43 đến năm 544.",
+        "Bộ máy đô hộ thay đổi qua nhiều triều đại phương Bắc.",
+        "Vì giai đoạn đó không có chính quyền cai trị nào."
+      ],
+      "answer": 2,
+      "optionExplanations": [
+        "Các cuộc nổi dậy thuộc nhiều mốc khác nhau.",
+        "Nhà Đường không cai trị toàn bộ khoảng thời gian được hỏi.",
+        "Bài nhấn mạnh sự thay đổi triều đại và bộ máy đô hộ.",
+        "Bài có mô tả chính quyền đô hộ ở giai đoạn này."
+      ]
+    },
+    {
+      "id": "rev-expand-early-1-3-02",
+      "stage": 1,
+      "subperiod": 3,
+      "type": "order",
+      "topic": "events",
+      "level": "remember",
+      "prompt": "Sắp xếp các mốc dẫn tới chặng tự chủ Vạn Xuân theo thời gian.",
+      "explanation": "Chuỗi này cho thấy các cuộc đấu tranh diễn ra ở những bối cảnh khác nhau, không chỉ là một cuộc nổi dậy kéo dài.",
+      "pitfall": "Khởi nghĩa Lý Bí và việc đặt quốc hiệu là hai bước cách nhau hai năm.",
+      "hint": "Sắp số năm từ nhỏ đến lớn và giữ đúng tên sự kiện.",
+      "sourceIds": [
+        "earlyindependence",
+        "trieu248",
+        "vanxuan"
+      ],
+      "items": [
+        {
+          "id": "e1",
+          "text": "Chế độ đô hộ được tái lập sau thất bại của Hai Bà Trưng năm 43"
+        },
+        {
+          "id": "e2",
+          "text": "Khởi nghĩa Bà Triệu chống Đông Ngô năm 248"
+        },
+        {
+          "id": "e3",
+          "text": "Lý Bí khởi nghĩa chống Lương năm 542"
+        },
+        {
+          "id": "e4",
+          "text": "Lý Bí xưng đế, đặt quốc hiệu Vạn Xuân năm 544"
+        }
+      ],
+      "correctOrder": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "id": "rev-expand-early-1-3-03",
+      "stage": 1,
+      "subperiod": 3,
+      "type": "choice",
+      "topic": "society",
+      "level": "apply",
+      "prompt": "Một bài giới thiệu chỉ kể tên các cuộc khởi nghĩa mà không nhắc gốm, chậu trống hay trống đồng. Phần nào còn thiếu?",
+      "explanation": "Lịch sử thời kỳ này gồm cả đấu tranh chính trị và quá trình bảo tồn, tiếp thu, biến đổi văn hóa.",
+      "pitfall": "Không thu hẹp lịch sử nhiều thế kỷ thành danh sách các trận đánh.",
+      "hint": "Xem nhóm hiện vật có thể trả lời câu hỏi nào về đời sống.",
+      "sourceIds": [
+        "culture1_10"
+      ],
+      "options": [
+        "Đời sống văn hóa và sự biến đổi thủ công trong thời kỳ đô hộ.",
+        "Ngày đăng quang chính xác của mọi thủ lĩnh.",
+        "Bản đồ tỉnh, thành của thế kỷ XXI.",
+        "Thông tin rằng văn hóa bản địa đã hoàn toàn biến mất."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Nhóm hiện vật góp phần tìm hiểu văn hóa và kỹ thuật của giai đoạn.",
+        "Bài học không có đầy đủ những ngày đăng quang như vậy.",
+        "Địa giới hiện đại không thay cho nội dung văn hóa đang thiếu.",
+        "Hiện vật còn phản ánh sự tiếp nối, nên không thể kết luận biến mất hoàn toàn."
+      ]
+    },
+    {
+      "id": "rev-expand-early-1-3-04",
+      "stage": 1,
+      "subperiod": 3,
+      "type": "choice",
+      "topic": "events",
+      "level": "understand",
+      "prompt": "Cặp mốc nào phân biệt đúng khởi nghĩa và việc xây dựng nhà nước của Lý Bí?",
+      "explanation": "Khởi nghĩa giành thắng lợi và việc xác lập quốc hiệu là những dấu mốc khác nhau trong quá trình giành quyền tự chủ.",
+      "pitfall": "Không ghép đúng tên nhân vật với sai mốc và sai đối phương.",
+      "hint": "Đọc phần vai trò nhân vật và phần kết quả.",
+      "sourceIds": [
+        "vanxuan"
+      ],
+      "options": [
+        "542: tự chủ họ Khúc; 544: Dương Đình Nghệ thắng Nam Hán.",
+        "542: khởi nghĩa chống Lương; 544: xưng đế, đặt quốc hiệu Vạn Xuân.",
+        "542: đặt An Nam đô hộ phủ; 544: khởi nghĩa chống Ngô.",
+        "542: Bạch Đằng; 544: Ngô Quyền xưng vương."
+      ],
+      "answer": 1,
+      "optionExplanations": [
+        "Họ Khúc và Dương Đình Nghệ không thuộc các mốc này.",
+        "Đây là hai bước được bài học giới thiệu.",
+        "An Nam đô hộ phủ và cuộc khởi nghĩa chống Ngô thuộc các bối cảnh khác.",
+        "Bạch Đằng và việc Ngô Quyền xưng vương thuộc thế kỷ X."
+      ]
+    },
+    {
+      "id": "rev-expand-early-1-3-05",
+      "stage": 1,
+      "subperiod": 3,
+      "type": "match",
+      "topic": "figures",
+      "level": "understand",
+      "prompt": "Ghép tên nhân vật với nét nhận diện phù hợp để tránh nhầm bối cảnh.",
+      "explanation": "Nhận diện cả nhân vật, phía đối đầu và thời điểm giúp tránh coi mọi cuộc đấu tranh thời Bắc thuộc là một sự kiện.",
+      "pitfall": "Một triều đại phương Bắc không đại diện cho mọi thế kỷ Bắc thuộc.",
+      "hint": "So sánh tên triều đại gắn với từng nhân vật.",
+      "sourceIds": [
+        "trieu248",
+        "vanxuan",
+        "trung40"
+      ],
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Bà Triệu",
+          "right": "Chống Đông Ngô trong cuộc khởi nghĩa năm 248"
+        },
+        {
+          "id": "p2",
+          "left": "Lý Bí",
+          "right": "Chống Lương, tiến tới đặt quốc hiệu Vạn Xuân"
+        },
+        {
+          "id": "p3",
+          "left": "Mã Viện",
+          "right": "Tướng Đông Hán trong cuộc phản công Hai Bà Trưng"
+        }
+      ]
+    },
+    {
+      "id": "rev-expand-early-1-4-01",
+      "stage": 1,
+      "subperiod": 4,
+      "type": "match",
+      "topic": "figures",
+      "level": "understand",
+      "prompt": "Ghép các nhân vật với vai trò trong tiến trình Vạn Xuân.",
+      "explanation": "Giai đoạn Vạn Xuân trải qua những thay đổi người cầm quyền và hoàn cảnh chiến tranh.",
+      "pitfall": "Không gộp mọi hoạt động từ năm 544 đến 602 vào riêng một nhân vật.",
+      "hint": "Lần theo đầu, giữa và cuối chặng tự chủ.",
+      "sourceIds": [
+        "vanxuan"
+      ],
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Lý Bí",
+          "right": "Xưng đế, đặt quốc hiệu Vạn Xuân năm 544"
+        },
+        {
+          "id": "p2",
+          "left": "Triệu Quang Phục",
+          "right": "Tiếp tục kháng chiến chống Lương, về sau xưng Triệu Việt Vương"
+        },
+        {
+          "id": "p3",
+          "left": "Lý Phật Tử",
+          "right": "Nắm quyền ở chặng cuối và đầu hàng quân Tùy năm 602"
+        }
+      ]
+    },
+    {
+      "id": "rev-expand-early-1-4-02",
+      "stage": 1,
+      "subperiod": 4,
+      "type": "choice",
+      "topic": "society",
+      "level": "remember",
+      "prompt": "Việc dựng chùa Khai Quốc được bài nhắc đến để tìm hiểu khía cạnh nào của thời Vạn Xuân?",
+      "explanation": "Công trình tín ngưỡng là một loại tư liệu giúp mở rộng việc học ra ngoài quốc hiệu và các cuộc chiến.",
+      "pitfall": "Một công trình tôn giáo không tự cho biết đã hết chiến tranh.",
+      "hint": "Đọc mục đời sống của Vạn Xuân.",
+      "sourceIds": [
+        "vanxuan"
+      ],
+      "options": [
+        "Vị trí của Phật giáo trong đời sống thời kỳ này.",
+        "Việc Phật giáo hoàn toàn không có mặt.",
+        "Sự ra đời của hệ thống tỉnh hiện đại.",
+        "Việc mọi hoạt động quân sự đã chấm dứt."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Công trình chùa được nêu trong nội dung đời sống và tôn giáo.",
+        "Thông tin dựng chùa không phù hợp với nhận định không có Phật giáo.",
+        "Bài không liên hệ ngôi chùa với hệ thống tỉnh hiện đại.",
+        "Vạn Xuân vẫn tồn tại trong hoàn cảnh chiến tranh."
+      ]
+    },
+    {
+      "id": "rev-expand-early-1-4-03",
+      "stage": 1,
+      "subperiod": 4,
+      "type": "order",
+      "topic": "events",
+      "level": "understand",
+      "prompt": "Sắp xếp các chặng quyền lực sau trong thời kỳ Vạn Xuân.",
+      "explanation": "Bài trình bày một tiến trình có thay đổi quyền lực, kết thúc bằng cuộc tiến công của Tùy năm 602.",
+      "pitfall": "Trình tự các chặng không có nghĩa tất cả đều nối tiếp trong hòa bình.",
+      "hint": "Tìm quan hệ “về sau” và “chặng cuối” trong bài.",
+      "sourceIds": [
+        "vanxuan"
+      ],
+      "items": [
+        {
+          "id": "e1",
+          "text": "Lý Bí lập chính quyền với quốc hiệu Vạn Xuân"
+        },
+        {
+          "id": "e2",
+          "text": "Triệu Quang Phục tiếp tục kháng chiến chống Lương"
+        },
+        {
+          "id": "e3",
+          "text": "Lý Phật Tử nắm quyền trong chặng cuối"
+        },
+        {
+          "id": "e4",
+          "text": "Quân Tùy tiến đánh, Lý Phật Tử đầu hàng năm 602"
+        }
+      ],
+      "correctOrder": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "id": "rev-expand-early-1-4-04",
+      "stage": 1,
+      "subperiod": 4,
+      "type": "choice",
+      "topic": "government",
+      "level": "apply",
+      "prompt": "Một sơ đồ để Lý Bí cầm quyền xuyên suốt toàn bộ 544–602 cần được sửa theo hướng nào?",
+      "explanation": "Khoảng tồn tại của một giai đoạn không phải khoảng trị vì của duy nhất một người.",
+      "pitfall": "Phân biệt thời kỳ chính trị với nhiệm kỳ hoặc thời gian cầm quyền của nhân vật.",
+      "hint": "Đọc tên các nhân vật được liệt kê trong cùng bài.",
+      "sourceIds": [
+        "vanxuan"
+      ],
+      "options": [
+        "Xóa mọi thay đổi quyền lực vì cùng dùng nhãn Vạn Xuân.",
+        "Chỉ giữ năm 602 rồi xem đó là năm lập nước.",
+        "Thể hiện các chặng có Lý Bí, Triệu Quang Phục và Lý Phật Tử.",
+        "Đổi tên Lý Bí thành Ngô Quyền cho toàn bộ khoảng này."
+      ],
+      "answer": 2,
+      "optionExplanations": [
+        "Một nhãn giai đoạn không chứng minh người cầm quyền không đổi.",
+        "Năm 602 được dùng cho kết thúc, không phải thành lập Vạn Xuân.",
+        "Bài nêu các thay đổi người nắm quyền trong chặng tự chủ.",
+        "Ngô Quyền thuộc thế kỷ X, không giải quyết sai sót."
+      ]
+    },
+    {
+      "id": "rev-expand-early-1-5-01",
+      "stage": 1,
+      "subperiod": 5,
+      "type": "choice",
+      "topic": "government",
+      "level": "remember",
+      "prompt": "Quyết định năm 679 của nhà Đường được bài học nhắc đến là gì?",
+      "explanation": "Tên một cơ quan cai trị giúp nhận diện cách tổ chức quyền lực thời Đường tại vùng đất này.",
+      "pitfall": "An Nam đô hộ phủ không phải quốc hiệu của chính quyền tự chủ Vạn Xuân.",
+      "hint": "Tìm tên tổ chức trong mục chính quyền.",
+      "sourceIds": [
+        "annam679"
+      ],
+      "options": [
+        "Đặt quốc hiệu Vạn Xuân.",
+        "Lập triều đình Trưng Vương.",
+        "Suy tôn Ngô Quyền làm vua.",
+        "Đặt An Nam đô hộ phủ."
+      ],
+      "answer": 3,
+      "optionExplanations": [
+        "Quốc hiệu Vạn Xuân gắn với Lý Bí năm 544.",
+        "Trưng Vương thuộc chặng tự chủ năm 40–43.",
+        "Ngô Quyền xưng vương năm 939, không do quyết định này.",
+        "Đây là thay đổi tổ chức đô hộ được gắn với năm 679."
+      ]
+    },
+    {
+      "id": "rev-expand-early-1-5-02",
+      "stage": 1,
+      "subperiod": 5,
+      "type": "choice",
+      "topic": "figures",
+      "level": "remember",
+      "prompt": "Phùng Hưng được bài học đặt trong bối cảnh nào?",
+      "explanation": "Với một nhân vật có vấn đề niên đại, nên nhớ bối cảnh và vai trò cùng lời lưu ý của nguồn.",
+      "pitfall": "Không thay khoảng thế kỷ bằng một ngày tháng tự đặt.",
+      "hint": "Tìm cặp từ chỉ thế kỷ và địa điểm đi cùng tên Phùng Hưng.",
+      "sourceIds": [
+        "phunghung"
+      ],
+      "options": [
+        "Thủ lĩnh nổi dậy cuối thế kỷ VIII, gắn với Tống Bình.",
+        "Người giành quyền tự chủ năm 905 cho họ Khúc.",
+        "Vua Nam Việt trong chặng thôn tính Âu Lạc.",
+        "Tướng Nam Hán chỉ huy thủy quân năm 938."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Bài gắn Phùng Hưng với thế kỷ VIII và Tống Bình, có lưu ý niên đại.",
+        "Mốc 905 gắn với Khúc Thừa Dụ.",
+        "Triệu Đà là nhân vật Nam Việt trong bối cảnh đó.",
+        "Phùng Hưng không phải tướng xâm lược Nam Hán."
+      ]
+    },
+    {
+      "id": "rev-expand-early-1-5-03",
+      "stage": 1,
+      "subperiod": 5,
+      "type": "choice",
+      "topic": "events",
+      "level": "understand",
+      "prompt": "Mốc năm 905 nằm ở vị trí nào trong tiến trình mà bài học mô tả?",
+      "explanation": "Năm 905 là một bước trong tiến trình giành tự chủ, cần được nối với những bước củng cố tiếp theo ở thế kỷ X.",
+      "pitfall": "Không chỉ thuộc năm mà quên vị trí của nó trong tiến trình.",
+      "hint": "Xem sự kiện nào nối bài này với thời kỳ họ Khúc.",
+      "sourceIds": [
+        "earlyindependence"
+      ],
+      "options": [
+        "Lý Phật Tử đầu hàng quân Tùy.",
+        "Khúc Thừa Dụ giành quyền tự chủ, mở chặng chuyển tiếp trước nền độc lập thế kỷ X.",
+        "Nhà Đường lần đầu đặt An Nam đô hộ phủ.",
+        "Chính quyền Hai Bà Trưng thất bại."
+      ],
+      "answer": 1,
+      "optionExplanations": [
+        "Sự kiện đầu hàng quân Tùy gắn với năm 602.",
+        "Bài dùng mốc 905 để mở chặng tự chủ họ Khúc.",
+        "An Nam đô hộ phủ được gắn với mốc 679.",
+        "Thất bại của chính quyền Hai Bà Trưng gắn với năm 43."
+      ]
+    },
+    {
+      "id": "rev-expand-early-1-5-04",
+      "stage": 1,
+      "subperiod": 5,
+      "type": "truefalse",
+      "topic": "society",
+      "level": "understand",
+      "prompt": "Đánh giá các nhận định từ tư liệu văn hóa thế kỷ VII–VIII.",
+      "explanation": "Văn hóa thời đô hộ có cả tiếp nối và tiếp thu; hiện vật giúp nhìn những quá trình ấy một cách cụ thể.",
+      "pitfall": "Không lấy một dấu tích văn hóa làm bằng chứng duy nhất về tình trạng độc lập chính trị.",
+      "hint": "Phân biệt loại tư liệu với câu hỏi về quyền lực.",
+      "sourceIds": [
+        "culture1_10"
+      ],
+      "passage": "Bài đọc giới thiệu bia Trường Xuân năm 618 và gốm men thế kỷ VII–VIII. Chúng phản ánh việc dùng chữ Hán cùng sự phát triển kỹ thuật gốm trong đời sống văn hóa.",
+      "statements": [
+        {
+          "text": "Bia và gốm là hai loại tư liệu khác nhau để tìm hiểu văn hóa.",
+          "answer": true,
+          "explanation": "Một bên là văn tự trên đá, một bên là sản phẩm thủ công."
+        },
+        {
+          "text": "Có dùng chữ Hán thì không cần xem xét bối cảnh cai trị hay tự chủ nữa.",
+          "answer": false,
+          "explanation": "Việc dùng chữ và tình trạng quyền lực chính trị là hai vấn đề khác nhau."
+        },
+        {
+          "text": "Tư liệu thủ công bổ sung cho việc học các cuộc nổi dậy.",
+          "answer": true,
+          "explanation": "Nó giúp hiểu những mặt đời sống không thể hiện hết bằng danh sách sự kiện quân sự."
+        }
+      ]
+    },
+    {
+      "id": "rev-expand-early-1-5-05",
+      "stage": 1,
+      "subperiod": 5,
+      "type": "match",
+      "topic": "government",
+      "level": "remember",
+      "prompt": "Ghép tên gọi với cách hiểu đúng trong bối cảnh thời Đường.",
+      "explanation": "Một cơ quan cai trị, một danh xưng và một tên người không nên bị dùng lẫn với nhau.",
+      "pitfall": "Tách chức năng của tên gọi trước khi ghép mốc thời gian.",
+      "hint": "Tự hỏi tên nào chỉ tổ chức, tên nào chỉ nhân vật hoặc danh xưng.",
+      "sourceIds": [
+        "annam679",
+        "mai713",
+        "phunghung"
+      ],
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "An Nam đô hộ phủ",
+          "right": "Tổ chức cai trị được nhà Đường đặt năm 679"
+        },
+        {
+          "id": "p2",
+          "left": "Mai Hắc Đế",
+          "right": "Danh xưng gắn với Mai Thúc Loan"
+        },
+        {
+          "id": "p3",
+          "left": "Phùng Hưng",
+          "right": "Thủ lĩnh nổi dậy gắn với Tống Bình cuối thế kỷ VIII"
+        }
+      ]
+    },
+    {
+      "id": "rev-expand-early-1-6-01",
+      "stage": 1,
+      "subperiod": 6,
+      "type": "order",
+      "topic": "events",
+      "level": "remember",
+      "prompt": "Sắp xếp các bước tự chủ từ họ Khúc tới chiến thắng Bạch Đằng.",
+      "explanation": "Tiến trình tự chủ có cả bước bị gián đoạn và bước khôi phục, trước thắng lợi năm 938.",
+      "pitfall": "Không kể từ 905 đến 938 như một đường phát triển không gặp biến động.",
+      "hint": "Đối chiếu bốn năm và đọc kỹ hành động gắn với mỗi năm.",
+      "sourceIds": [
+        "earlyindependence",
+        "ngo938"
+      ],
+      "items": [
+        {
+          "id": "e1",
+          "text": "Khúc Thừa Dụ giành quyền tự chủ năm 905"
+        },
+        {
+          "id": "e2",
+          "text": "Nam Hán tiến đánh, chính quyền họ Khúc thất bại năm 930"
+        },
+        {
+          "id": "e3",
+          "text": "Dương Đình Nghệ khôi phục quyền tự chủ năm 931"
+        },
+        {
+          "id": "e4",
+          "text": "Ngô Quyền đánh bại Nam Hán ở Bạch Đằng năm 938"
+        }
+      ],
+      "correctOrder": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "id": "rev-expand-early-1-6-02",
+      "stage": 1,
+      "subperiod": 6,
+      "type": "match",
+      "topic": "government",
+      "level": "understand",
+      "prompt": "Ghép nội dung cải cách thời Khúc Hạo với vấn đề quản lý gần nhất.",
+      "explanation": "Các chính sách liên quan đến những mặt quản lý cụ thể của đời sống, không chỉ là những khẩu hiệu chung về tự chủ.",
+      "pitfall": "Phân biệt thuế, thông tin dân cư và nghĩa vụ lao động.",
+      "hint": "Tìm nhóm nào nói về người, nhóm nào nói về đóng góp và lao động.",
+      "sourceIds": [
+        "khuc_reform"
+      ],
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Lập hộ tịch",
+          "right": "Nắm thông tin dân cư, họ tên và quê quán"
+        },
+        {
+          "id": "p2",
+          "left": "Điều chỉnh thuế ruộng",
+          "right": "Tổ chức nghĩa vụ đóng góp gắn với ruộng đất"
+        },
+        {
+          "id": "p3",
+          "left": "Giảm hoặc tha lực dịch",
+          "right": "Giảm gánh nặng huy động lao động cho dân"
+        }
+      ]
+    }
+  ],
+  "facts": [],
+  "sources": {}
+}

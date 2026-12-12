@@ -1,0 +1,58 @@
+[
+  {
+    "itemId": "img-modern-hanoi-citadel",
+    "localPath": "/workspace/scratch/23ea8a7d62dd/atlas-completion/modern-assets/img-modern-hanoi-citadel.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Hanoi_citadel.jpg",
+    "bytes": 91503,
+    "sha256": "c69d898cbfa79a514e5e9c9ae18402404ba6e54fc9617fbb83bd1a6997c0a413"
+  },
+  {
+    "itemId": "img-modern-phan-boi-chau",
+    "localPath": "/workspace/scratch/23ea8a7d62dd/atlas-completion/modern-assets/img-modern-phan-boi-chau.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Portrait_of_Mr._Phan_B%E1%BB%99i_Ch%C3%A2u.jpg",
+    "bytes": 185731,
+    "sha256": "3772486cc0a4115c0812b65453fbebdfc5204782dcbb597d14033275443058e0"
+  },
+  {
+    "itemId": "img-modern-phan-chau-trinh",
+    "localPath": "/workspace/scratch/23ea8a7d62dd/atlas-completion/modern-assets/img-modern-phan-chau-trinh.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Phan_Chau_Trinh.jpg",
+    "bytes": 261579,
+    "sha256": "279af1d38f39195dfdff637e18c1d1e87120b2d01ae4392bbfef866e3f199fcd"
+  },
+  {
+    "itemId": "img-modern-nguyen-ai-quoc-1921",
+    "localPath": "/workspace/scratch/23ea8a7d62dd/atlas-completion/modern-assets/img-modern-nguyen-ai-quoc-1921.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Nguyen_A%C3%AFn_Nu%C3%A4%27C_%28Ho-Chi-Minh%29%2C_d%C3%A9l%C3%A9gu%C3%A9_indochinois%2C_Congr%C3%A8s_communiste_de_Marseille%2C_1921%2C_Meurisse%2C_BNF_Gallica.jpg/960px-Nguyen_A%C3%AFn_Nu%C3%A4%27C_%28Ho-Chi-Minh%29%2C_d%C3%A9l%C3%A9gu%C3%A9_indochinois%2C_Congr%C3%A8s_communiste_de_Marseille%2C_1921%2C_Meurisse%2C_BNF_Gallica.jpg",
+    "bytes": 356980,
+    "sha256": "e8a3b0ac4cbd39e5f6a8101b3007f4f2d1e255c17c36308d8a5c6178a55f3a02"
+  },
+  {
+    "itemId": "img-modern-paris-1973",
+    "localPath": "/workspace/scratch/23ea8a7d62dd/atlas-completion/modern-assets/img-modern-paris-1973.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Vietnam_peace_agreement_signing.jpg/960px-Vietnam_peace_agreement_signing.jpg",
+    "bytes": 152296,
+    "sha256": "f4f4f6e3b796b3a919ce1a1017a28b51621ad922de5a19e88db71716126bab60"
+  },
+  {
+    "itemId": "img-modern-hien-luong",
+    "localPath": "/workspace/scratch/23ea8a7d62dd/atlas-completion/modern-assets/img-modern-hien-luong.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Benhai03.JPG",
+    "bytes": 447686,
+    "sha256": "7bcba0ca99774d488b67db67925f4563b3d43292f44e2baf0cb20e241d1e89ca"
+  },
+  {
+    "itemId": "img-modern-wef-2010",
+    "localPath": "/workspace/scratch/23ea8a7d62dd/atlas-completion/modern-assets/img-modern-wef-2010.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/World_Economic_Forum_%28WEF%29_meeting_in_Ho_Chi_Minh_City%2C_Vietnam%2C_June_7%2C_2010.jpg",
+    "bytes": 530209,
+    "sha256": "d8f49aff2d2a6861e41e4c1a9b94e5dabb29014e1f24604da5412fe5abdec4b9"
+  },
+  {
+    "itemId": "img-modern-state-bank",
+    "localPath": "/workspace/scratch/23ea8a7d62dd/atlas-completion/modern-assets/img-modern-state-bank.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Banco_Estatal_de_Vietnam%2C_Hanoi%2C_Vietnam_%2836733497852%29.jpg/1280px-Banco_Estatal_de_Vietnam%2C_Hanoi%2C_Vietnam_%2836733497852%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "bytes": 348482,
+    "sha256": "84e9bd884abd0b27394757811ecbb81bef500700dc5e7251d7a58508a997dbba"
+  }
+]

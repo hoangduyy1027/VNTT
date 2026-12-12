@@ -1,0 +1,565 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-09",
+  "lessons": [
+    {
+      "stage": 0,
+      "subperiod": 0,
+      "goal": "Nhận biết dấu tích đồ đá cũ và cách đọc niên đại khảo cổ.",
+      "takeaways": [
+        { "text": "An Khê, Núi Đọ, Ngườm và Sơn Vi phản ánh nhiều cộng đồng và kỹ nghệ đá khác nhau.", "sourceIds": ["ankhe", "palaeolithic_museum"] },
+        { "text": "Công cụ An Khê gồm rìu tay, công cụ mũi nhọn và công cụ chặt, nạo.", "sourceIds": ["ankhe"] },
+        { "text": "Mốc khoảng 80 vạn năm trước là ước lượng khảo cổ; chưa có căn cứ xác định người cầm quyền hay biên giới chính trị.", "sourceIds": ["ankhe", "palaeolithic_museum"] }
+      ]
+    },
+    {
+      "stage": 0,
+      "subperiod": 1,
+      "goal": "Nhận ra những thay đổi trong sản xuất và đời sống thời đồ đá mới.",
+      "takeaways": [
+        { "text": "Cư dân sống ở nhiều môi trường, từ hang động, thềm sông đến ven biển.", "sourceIds": ["neolithic_museum"] },
+        { "text": "Nông nghiệp sơ khai đi cùng săn bắt, đánh cá và hái lượm; công cụ đá mài và đồ gốm được sử dụng.", "sourceIds": ["neolithic_museum", "hoabinh_economy2023"] },
+        { "text": "Biến đổi diễn ra khác nhau giữa các vùng; các văn hóa khảo cổ ở đây chưa phải một nhà nước thống nhất.", "sourceIds": ["neolithic_museum", "predongson"] }
+      ]
+    },
+    {
+      "stage": 0,
+      "subperiod": 2,
+      "goal": "Hiểu Phùng Nguyên là văn hóa khảo cổ được nhận diện qua hiện vật.",
+      "takeaways": [
+        { "text": "Phùng Nguyên là văn hóa khảo cổ sơ kỳ thời đại đồng ở Bắc Bộ, chưa phải tên một triều vua.", "sourceIds": ["predongson"] },
+        { "text": "Đồ gốm nhiều kiểu và hoa văn, dọi se sợi, trang sức và xỉ đồng cho thấy các hoạt động thủ công.", "sourceIds": ["predongson", "phung_pottery", "phung_spindle"] },
+        { "text": "Khảo cổ học đặt Phùng Nguyên trước Đồng Đậu; mốc chuyển tiếp được dùng gần đúng.", "sourceIds": ["predongson"] }
+      ]
+    },
+    {
+      "stage": 0,
+      "subperiod": 3,
+      "goal": "Nhận biết Đồng Đậu qua công cụ đồng và đồ gốm.",
+      "takeaways": [
+        { "text": "Đồng Đậu tiếp nối Phùng Nguyên và được đặt trước Gò Mun trong phân kỳ khảo cổ.", "sourceIds": ["predongson"] },
+        { "text": "Lưỡi câu, mũi tên và lao đồng xuất hiện bên cạnh hiện vật đá, xương và gốm.", "sourceIds": ["predongson"] },
+        { "text": "Hoa văn sóng nước, khuông nhạc và vòng tròn đồng tâm là những dấu hiệu nhận diện đồ gốm Đồng Đậu.", "sourceIds": ["predongson"] }
+      ]
+    },
+    {
+      "stage": 0,
+      "subperiod": 4,
+      "goal": "Tìm hiểu đời sống Gò Mun qua công cụ sản xuất.",
+      "takeaways": [
+        { "text": "Gò Mun nằm sau Đồng Đậu và trước Đông Sơn theo cách phân kỳ khảo cổ đang dùng.", "sourceIds": ["predongson"] },
+        { "text": "Lưỡi câu đồng và chì lưới cho thấy hoạt động đánh bắt, bên cạnh trồng trọt và săn bắn.", "sourceIds": ["gomun_fishing"] },
+        { "text": "Tên Gò Mun chỉ một văn hóa khảo cổ; các di tích chưa cho phép xác định một bộ máy cai trị cụ thể.", "sourceIds": ["predongson"] }
+      ]
+    },
+    {
+      "stage": 0,
+      "subperiod": 5,
+      "goal": "Phân biệt nhà nước sơ khai Văn Lang với văn hóa Đông Sơn.",
+      "takeaways": [
+        { "text": "Văn Lang gắn với các vua Hùng và quá trình hình thành nhà nước sơ khai; mốc khoảng thế kỷ VII TCN cần đọc thận trọng.", "sourceIds": ["nationalnames", "vanlang_aulac_museum"] },
+        { "text": "Nông nghiệp lúa nước và nghề đúc đồng nổi bật trong đời sống cư dân Đông Sơn.", "sourceIds": ["dongson"] },
+        { "text": "Văn hóa Đông Sơn tiếp tục tồn tại qua những lần thay đổi chính quyền, không kết thúc cùng Văn Lang.", "sourceIds": ["dongson", "aulac"] }
+      ]
+    },
+    {
+      "stage": 0,
+      "subperiod": 6,
+      "goal": "Nhận biết Âu Lạc, Cổ Loa và giới hạn của các mốc niên đại.",
+      "takeaways": [
+        { "text": "Âu Lạc gắn với cư dân Âu Việt, Lạc Việt và Thục Phán – An Dương Vương, với trung tâm ở Cổ Loa.", "sourceIds": ["aulac"] },
+        { "text": "Thành Cổ Loa, mũi tên và khuôn đúc đồng cho thấy hoạt động xây dựng và kỹ thuật phục vụ phòng thủ.", "sourceIds": ["aulac", "nationalnames"] },
+        { "text": "Khoảng 208–179 TCN và việc Triệu Đà thôn tính Âu Lạc khoảng 179 TCN được trình bày theo một giả thuyết sử học.", "sourceIds": ["aulac"] }
+      ]
+    },
+    {
+      "stage": 1,
+      "subperiod": 0,
+      "goal": "Phân biệt mốc Âu Lạc vào Nam Việt với mốc nhà Hán chinh phục.",
+      "takeaways": [
+        { "text": "Theo giả thuyết được chọn, Âu Lạc bị thôn tính khoảng 179 TCN; Nam Việt của họ Triệu đã tồn tại từ trước.", "sourceIds": ["aulac", "han_administration"] },
+        { "text": "Truyền thống vật chất Đông Sơn tiếp tục trong giai đoạn này; niên đại văn hóa không trùng niên đại chính quyền.", "sourceIds": ["dongson"] },
+        { "text": "Năm 111 TCN, nhà Hán đánh bại Nam Việt và thiết lập bộ máy cai trị trên vùng đất vừa chiếm.", "sourceIds": ["han_administration"] }
+      ]
+    },
+    {
+      "stage": 1,
+      "subperiod": 1,
+      "goal": "Hiểu bộ máy cai trị nhà Hán và bước chuyển tới khởi nghĩa Hai Bà Trưng.",
+      "takeaways": [
+        { "text": "Từ năm 111 TCN, nhà Hán cai trị vùng đất Âu Lạc cũ qua các quận và quan được cử đến.", "sourceIds": ["han_administration"] },
+        { "text": "Truyền thống Đông Sơn còn tiếp tục ở một số vùng vào đầu Công nguyên qua công cụ, đồ dùng và đồ đồng.", "sourceIds": ["dongson"] },
+        { "text": "Khởi nghĩa Hai Bà Trưng năm 40 lật đổ chính quyền Đông Hán tại nhiều địa phương, mở một chặng tự chủ ngắn.", "sourceIds": ["trung40", "earlyindependence"] }
+      ]
+    },
+    {
+      "stage": 1,
+      "subperiod": 2,
+      "goal": "Nắm ba nét chính về chính quyền Hai Bà Trưng.",
+      "takeaways": [
+        { "text": "Sau khởi nghĩa năm 40, Trưng Trắc được suy tôn làm vua, đặt trung tâm chính quyền tại Mê Linh.", "sourceIds": ["trung40"] },
+        { "text": "Theo giới thiệu của Bảo tàng Lịch sử Quốc gia, chính quyền Trưng Vương miễn thuế cho cư dân trong hai năm.", "sourceIds": ["trung40"] },
+        { "text": "Quân Đông Hán do Mã Viện chỉ huy phản công; năm 43, chính quyền Hai Bà Trưng thất bại và chế độ đô hộ trở lại.", "sourceIds": ["trung40", "earlyindependence"] }
+      ]
+    },
+    {
+      "stage": 1,
+      "subperiod": 3,
+      "goal": "Theo dõi các cuộc nổi dậy từ Bà Triệu đến Lý Bí.",
+      "takeaways": [
+        { "text": "Bà Triệu lãnh đạo khởi nghĩa chống Đông Ngô năm 248; Lý Bí khởi nghĩa chống nhà Lương từ năm 542.", "sourceIds": ["trieu248", "vanxuan"] },
+        { "text": "Gốm và đồ đồng thế kỷ II–III cho thấy truyền thống bản địa tiếp nối cùng những biến đổi trong thủ công.", "sourceIds": ["culture1_10"] },
+        { "text": "Lý Bí xưng đế và đặt quốc hiệu Vạn Xuân năm 544, mở một chặng tự chủ mới.", "sourceIds": ["vanxuan"] }
+      ]
+    },
+    {
+      "stage": 1,
+      "subperiod": 4,
+      "goal": "Nhận biết Vạn Xuân và những lần chuyển quyền trong giai đoạn tự chủ.",
+      "takeaways": [
+        { "text": "Lý Bí xưng đế, đặt quốc hiệu Vạn Xuân năm 544; chặng tự chủ sau đó trải qua chiến tranh và những biến động quyền lực gắn với Triệu Quang Phục, Lý Phật Tử.", "sourceIds": ["vanxuan"] },
+        { "text": "Theo sử liệu được giới thiệu, Lý Nam Đế dựng chùa Khai Quốc, cho thấy vị trí của Phật giáo thời kỳ này.", "sourceIds": ["vanxuan"] },
+        { "text": "Năm 602, quân Tùy tiến đánh, Lý Phật Tử đầu hàng và chặng tự chủ Vạn Xuân chấm dứt.", "sourceIds": ["vanxuan"] }
+      ]
+    },
+    {
+      "stage": 1,
+      "subperiod": 5,
+      "goal": "Hiểu thời kỳ đô hộ sau năm 602 và bước chuyển tự chủ năm 905.",
+      "takeaways": [
+        { "text": "Sau năm 602, chế độ đô hộ được tái lập; nhà Đường đặt An Nam đô hộ phủ năm 679.", "sourceIds": ["vanxuan", "annam679"] },
+        { "text": "Mai Thúc Loan và Phùng Hưng lãnh đạo những cuộc nổi dậy thời Đường; niên đại Phùng Hưng còn có cách xác định khác nhau.", "sourceIds": ["mai713", "phunghung"] },
+        { "text": "Năm 905, Khúc Thừa Dụ giành quyền tự chủ, mở chặng chuyển tiếp trước nền độc lập thế kỷ X.", "sourceIds": ["earlyindependence"] }
+      ]
+    },
+    {
+      "stage": 1,
+      "subperiod": 6,
+      "goal": "Phân biệt tự chủ thời Khúc với chiến thắng 938 và ngôi vua năm 939.",
+      "takeaways": [
+        { "text": "Khúc Thừa Dụ giành quyền tự chủ năm 905; Khúc Hạo củng cố quản lý qua cải cách thuế, hộ tịch và lực dịch.", "sourceIds": ["earlyindependence", "khuc_reform"] },
+        { "text": "Nam Hán tiến đánh năm 930; Dương Đình Nghệ khôi phục quyền tự chủ năm 931.", "sourceIds": ["khuc_reform", "ngo938"] },
+        { "text": "Ngô Quyền đánh bại Nam Hán trên sông Bạch Đằng năm 938, rồi xưng vương năm 939.", "sourceIds": ["ngo938"] }
+      ]
+    },
+    {
+      "stage": 2,
+      "subperiod": 0,
+      "goal": "Hiểu sự hình thành và những biến động của triều Ngô.",
+      "takeaways": [
+        { "text": "Chiến thắng Bạch Đằng năm 938 đánh bại cuộc xâm lược của Nam Hán.", "sourceIds": ["ngo938"] },
+        { "text": "Ngô Quyền xưng vương năm 939, đóng đô ở Cổ Loa và đặt quan văn võ.", "sourceIds": ["ngodinhmuseum"] },
+        { "text": "Sau khi Ngô Quyền mất năm 944, tranh chấp trong triều và thế lực địa phương làm chính quyền suy yếu.", "sourceIds": ["ngodinhmuseum", "militaryearly"] }
+      ]
+    },
+    {
+      "stage": 2,
+      "subperiod": 1,
+      "goal": "Hiểu cát cứ và vai trò của Đinh Bộ Lĩnh trong việc thống nhất quyền lực.",
+      "takeaways": [
+        { "text": "Sau khi Ngô Xương Văn mất năm 965, nhiều thủ lĩnh địa phương kiểm soát những vùng riêng.", "sourceIds": ["militaryearly"] },
+        { "text": "Đinh Bộ Lĩnh tập hợp lực lượng từ Hoa Lư, liên kết với Trần Lãm và đánh dẹp các sứ quân.", "sourceIds": ["militaryearly"] },
+        { "text": "Năm 968, Đinh Bộ Lĩnh lên ngôi hoàng đế, lập nhà Đinh và đặt quốc hiệu Đại Cồ Việt.", "sourceIds": ["dinhunification", "nationalnames"] }
+      ]
+    },
+    {
+      "stage": 2,
+      "subperiod": 2,
+      "goal": "Nhận biết kinh đô, tổ chức và biến cố cuối triều Đinh.",
+      "takeaways": [
+        { "text": "Nhà Đinh đặt kinh đô tại Hoa Lư, tổ chức quan văn võ và quân đội để củng cố quyền lực trung ương.", "sourceIds": ["dinhunification", "ngodinhmuseum"] },
+        { "text": "Tiền đồng thường gọi là Thái Bình hưng bảo là di vật của hoạt động đúc tiền thời Đinh.", "sourceIds": ["dinhcoin"] },
+        { "text": "Đinh Tiên Hoàng và Đinh Liễn bị sát hại năm 979; triều đình khủng hoảng, rồi Lê Hoàn lên ngôi năm 980.", "sourceIds": ["lehoan"] }
+      ]
+    },
+    {
+      "stage": 2,
+      "subperiod": 3,
+      "goal": "Nắm vai trò của Lê Hoàn trong giữ nước và chăm lo nông nghiệp.",
+      "takeaways": [
+        { "text": "Lê Hoàn lên ngôi năm 980 và lãnh đạo cuộc kháng chiến chống Tống thắng lợi năm 981.", "sourceIds": ["lehoan"] },
+        { "text": "Nhà Tiền Lê tiếp tục đóng đô ở Hoa Lư; lễ cày tịch điền năm 987 thể hiện sự quan tâm đến nông nghiệp.", "sourceIds": ["nationalnames", "letichdien"] },
+        { "text": "Năm 1009, nhà Lý thay nhà Tiền Lê và tiếp tục xây dựng quốc gia độc lập.", "sourceIds": ["ly", "landhistory"] }
+      ]
+    },
+    {
+      "stage": 2,
+      "subperiod": 4,
+      "goal": "Giải thích việc dời đô, đổi quốc hiệu và phát triển giáo dục phản ánh những mặt nào của công cuộc xây dựng nhà nước thời Lý.",
+      "takeaways": [
+        { "text": "Nhà Lý thành lập năm 1009; Lý Thái Tổ dời đô từ Hoa Lư ra Thăng Long năm 1010.", "sourceIds": ["ly"] },
+        { "text": "Quốc hiệu đổi thành Đại Việt năm 1054; giáo dục phát triển với Văn Miếu và Quốc Tử Giám.", "sourceIds": ["ly", "nationalnames"] },
+        { "text": "Ngôi vua chuyển sang họ Trần cuối năm 1225 âm lịch, tương ứng đầu năm 1226 dương lịch.", "sourceIds": ["tran"] }
+      ]
+    },
+    {
+      "stage": 2,
+      "subperiod": 5,
+      "goal": "Nhận biết đời sống văn hóa và các cuộc kháng chiến thời Trần.",
+      "takeaways": [
+        { "text": "Quốc học viện được lập và chữ Nôm từng bước được sử dụng trong văn học thời Trần.", "sourceIds": ["tran"] },
+        { "text": "Nhà Trần chống Mông Cổ năm 1258 và quân Nguyên các năm 1285, 1287–1288, giữ vững nền độc lập.", "sourceIds": ["tran", "mongol1258", "bach1288object"] },
+        { "text": "Năm 1400, nhà Hồ thay triều Trần.", "sourceIds": ["ho"] }
+      ]
+    },
+    {
+      "stage": 2,
+      "subperiod": 6,
+      "goal": "Hiểu nhà Hồ, các cải cách và sự chuyển sang thời Minh thuộc.",
+      "takeaways": [
+        { "text": "Hồ Quý Ly lập nhà Hồ năm 1400, đặt quốc hiệu Đại Ngu và đóng đô tại Tây Đô.", "sourceIds": ["ho"] },
+        { "text": "Cải cách khởi đầu từ cuối thời Trần; dưới triều Hồ tiếp tục đổi mới thi cử và có Quảng tế thự chữa bệnh cho dân.", "sourceIds": ["horeforms", "hoexams"] },
+        { "text": "Quân Minh tiến công từ năm 1406; nhà Hồ thất bại năm 1407 và đất Đại Ngu bị đặt dưới quyền đô hộ.", "sourceIds": ["ho"] }
+      ]
+    },
+    {
+      "stage": 2,
+      "subperiod": 7,
+      "goal": "Theo dõi quá trình từ Minh thuộc đến thắng lợi Lam Sơn.",
+      "takeaways": [
+        { "text": "Sau năm 1407, nhà Minh tổ chức bộ máy cai trị Giao Chỉ; cư dân chịu sức ép thuế khóa và phục dịch.", "sourceIds": ["leandmac", "militaryearly"] },
+        { "text": "Từ năm 1418, lực lượng Lam Sơn xây dựng căn cứ và mở rộng vùng kiểm soát.", "sourceIds": ["leandmac", "militaryearly"] },
+        { "text": "Khởi nghĩa Lam Sơn thắng lợi năm 1427; Lê Lợi lên ngôi năm 1428, mở đầu triều Lê sơ.", "sourceIds": ["leandmac", "militaryearly"] }
+      ]
+    },
+    {
+      "stage": 2,
+      "subperiod": 8,
+      "goal": "Nhận biết việc củng cố nhà nước, luật pháp và giáo dục thời Lê sơ.",
+      "takeaways": [
+        { "text": "Lê Lợi lên ngôi năm 1428, mở đầu thời Lê sơ sau thắng lợi Lam Sơn.", "sourceIds": ["leandmac"] },
+        { "text": "Triều đình củng cố quản lý và luật pháp với Quốc triều hình luật; những bia tiến sĩ đầu tiên ở Văn Miếu được dựng năm 1484.", "sourceIds": ["lelaw", "lethanhtong"] },
+        { "text": "Năm 1527, Mạc Đăng Dung lên ngôi, chấm dứt thời Lê sơ và lập triều Mạc.", "sourceIds": ["mac"] }
+      ]
+    },
+    {
+      "stage": 2,
+      "subperiod": 9,
+      "goal": "Hiểu nhà Mạc trong cục diện nhiều chính quyền cùng tồn tại.",
+      "takeaways": [
+        { "text": "Nhà Mạc lập năm 1527, đóng đô tại Thăng Long; nhà Lê được phục hồi từ năm 1533, tạo cục diện Nam–Bắc triều.", "sourceIds": ["mac", "leandmac"] },
+        { "text": "Minh văn trên đồ thờ gốm thời Mạc ghi năm sản xuất, người làm và người cung tiến.", "sourceIds": ["macceramics"] },
+        { "text": "Mất Thăng Long năm 1592 chưa phải kết thúc hoàn toàn nhà Mạc: các chính quyền Mạc còn tồn tại ở Cao Bằng đến năm 1677.", "sourceIds": ["mac"] }
+      ]
+    },
+    {
+      "stage": 2,
+      "subperiod": 10,
+      "goal": "Phân biệt vai trò vua Lê, chúa Trịnh và chúa Nguyễn thời Lê Trung hưng.",
+      "takeaways": [
+        { "text": "Nhà Lê được phục hồi từ năm 1533, có thời gian tồn tại đồng thời với nhà Mạc.", "sourceIds": ["letrunghung", "leandmac"] },
+        { "text": "Vua Lê giữ ngôi hoàng đế; thực quyền ở Đàng Ngoài dần thuộc chúa Trịnh, còn chúa Nguyễn xây dựng chính quyền ở Đàng Trong.", "sourceIds": ["letrunghung", "leandmac"] },
+        { "text": "Phố Hiến là một trung tâm giao thương và tiếp xúc văn hóa trong các thế kỷ XVII–XVIII.", "sourceIds": ["phohienlife"] }
+      ]
+    },
+    {
+      "stage": 2,
+      "subperiod": 11,
+      "goal": "Phân biệt các cuộc chiến Trịnh–Nguyễn với thời gian chia cắt kéo dài.",
+      "takeaways": [
+        { "text": "Các cuộc chiến Trịnh–Nguyễn chủ yếu diễn ra năm 1627–1672; tình trạng chia cắt tiếp tục sau đó.", "sourceIds": ["leandmac", "division1775", "trinhletter"] },
+        { "text": "Hội An thịnh đạt trong thế kỷ XVII–XVIII với hoạt động buôn bán của thương nhân Việt, Hoa, Nhật và các đoàn tàu nước ngoài.", "sourceIds": ["hoianlife"] },
+        { "text": "Quân Trịnh tiến vào Thuận Hóa năm 1774–1775, trong lúc phong trào Tây Sơn đang phát triển.", "sourceIds": ["division1775", "landhistory"] }
+      ]
+    },
+    {
+      "stage": 2,
+      "subperiod": 12,
+      "goal": "Hiểu phong trào Tây Sơn và sự hình thành các chính quyền Tây Sơn.",
+      "takeaways": [
+        { "text": "Phong trào Tây Sơn bùng nổ năm 1771; Nguyễn Nhạc xưng đế năm 1778 và Nguyễn Huệ lên ngôi Quang Trung năm 1788.", "sourceIds": ["tayson"] },
+        { "text": "Chiếu lệnh thời Quang Trung nêu chủ trương khuyến nông và tổ chức dịch sách phục vụ việc học.", "sourceIds": ["quangtrungdocs"] },
+        { "text": "Các chính quyền Tây Sơn cùng tồn tại và tranh chấp với Nguyễn Ánh; năm 1802, Nguyễn Ánh thắng và lập triều Nguyễn.", "sourceIds": ["tayson", "landhistory", "nguyen"] }
+      ]
+    },
+    {
+      "stage": 2,
+      "subperiod": 13,
+      "goal": "Nhận biết kinh đô và cải cách hành chính đầu triều Nguyễn.",
+      "takeaways": [
+        { "text": "Năm 1802, Gia Long lập triều Nguyễn, đặt kinh đô tại Huế và thống nhất chính quyền từ Bắc vào Nam.", "sourceIds": ["nguyen", "nationalnames"] },
+        { "text": "Cải cách Minh Mệnh năm 1831–1832 sắp xếp lại các đơn vị hành chính cấp tỉnh.", "sourceIds": ["minhadmin"] },
+        { "text": "Liên quân Pháp–Tây Ban Nha tấn công Đà Nẵng ngày 1/9/1858; triều Nguyễn vẫn tiếp tục tồn tại sau mốc này.", "sourceIds": ["invasion1858", "nguyen"] }
+      ]
+    },
+    {
+      "stage": 3,
+      "subperiod": 0,
+      "goal": "Theo dõi quá trình xâm lược và sự hình thành các chế độ cai trị của Pháp.",
+      "takeaways": [
+        { "text": "Cuộc tấn công Đà Nẵng ngày 1/9/1858 mở đầu quá trình xâm lược của liên quân Pháp–Tây Ban Nha.", "sourceIds": ["invasion1858"] },
+        { "text": "Triều Nguyễn còn tồn tại nhưng mất dần quyền kiểm soát khi Pháp mở rộng các vùng chiếm đóng.", "sourceIds": ["colonial"] },
+        { "text": "Các hiệp ước năm 1883–1884 áp đặt bảo hộ ở Bắc Kỳ và Trung Kỳ; Nam Kỳ đã trở thành thuộc địa Pháp.", "sourceIds": ["colonial", "party1930"] }
+      ]
+    },
+    {
+      "stage": 3,
+      "subperiod": 1,
+      "goal": "Nhận biết các phong trào cứu nước và biến đổi xã hội đầu thời thuộc địa.",
+      "takeaways": [
+        { "text": "Phong trào Cần Vương, Đông Du và Duy Tân thể hiện những cách tìm đường cứu nước khác nhau.", "sourceIds": ["canvuong", "dongdu", "duytan"] },
+        { "text": "Đồn điền, mỏ và giao thông thuộc địa làm biến đổi kinh tế, đồng thời hình thành tầng lớp công nhân.", "sourceIds": ["modern-colonialsociety"] },
+        { "text": "Các phong trào chưa giành được độc lập; những tổ chức và tư tưởng mới tiếp tục xuất hiện trước năm 1930.", "sourceIds": ["party1930"] }
+      ]
+    },
+    {
+      "stage": 3,
+      "subperiod": 2,
+      "goal": "Nắm các mốc và hình thức hoạt động cách mạng trong thập niên 1930.",
+      "takeaways": [
+        { "text": "Đảng Cộng sản Việt Nam ra đời năm 1930; tiếp đó là cao trào 1930–1931 và cuộc vận động dân chủ 1936–1939.", "sourceIds": ["party1930"] },
+        { "text": "Báo chí cách mạng công khai bằng tiếng Việt và tiếng Pháp truyền bá tư tưởng và vận động quần chúng.", "sourceIds": ["modern-democraticpress"] },
+        { "text": "Chiến tranh thế giới thứ hai đặt phong trào trước bối cảnh mới, chuyển hướng sang nhiệm vụ giải phóng dân tộc.", "sourceIds": ["party1930"] }
+      ]
+    },
+    {
+      "stage": 3,
+      "subperiod": 3,
+      "goal": "Phân biệt bối cảnh chiến tranh, Cách mạng tháng Tám và lễ tuyên bố độc lập.",
+      "takeaways": [
+        { "text": "Nhật vào Đông Dương năm 1940 rồi đảo chính Pháp tháng 3/1945, làm thay đổi cục diện cai trị.", "sourceIds": ["party1930", "august1945"] },
+        { "text": "Nạn đói 1944–1945 gây thảm họa; phá kho thóc cứu đói trở thành một hình thức vận động quần chúng.", "sourceIds": ["modern-famine1945"] },
+        { "text": "Cách mạng tháng Tám giành chính quyền ở nhiều địa phương; ngày 2/9/1945 đánh dấu sự ra đời nước Việt Nam Dân chủ Cộng hòa.", "sourceIds": ["party1930", "august1945"] }
+      ]
+    },
+    {
+      "stage": 4,
+      "subperiod": 0,
+      "goal": "Hiểu các nhiệm vụ cấp bách của nhà nước mới sau năm 1945.",
+      "takeaways": [
+        { "text": "Sau khi tuyên bố độc lập, Chính phủ phải xây dựng bộ máy, chống đói, chống mù chữ và bảo vệ chính quyền.", "sourceIds": ["august1945", "modern-literacy1945", "nambo1945"] },
+        { "text": "Bình dân học vụ khởi động từ tháng 9/1945, thu hút người dân nhiều lứa tuổi học chữ quốc ngữ.", "sourceIds": ["modern-literacy1945"] },
+        { "text": "Nam Bộ kháng chiến từ ngày 23/9/1945; Toàn quốc kháng chiến ngày 19/12/1946 là bước mở rộng tiếp theo.", "sourceIds": ["nambo1945", "military1945"] }
+      ]
+    },
+    {
+      "stage": 4,
+      "subperiod": 1,
+      "goal": "Nắm các mốc kháng chiến chống Pháp và cách hiểu đúng về Genève.",
+      "takeaways": [
+        { "text": "Toàn quốc kháng chiến bắt đầu ngày 19/12/1946, tiếp nối cuộc kháng chiến ở Nam Bộ từ năm 1945.", "sourceIds": ["nambo1945", "military1945"] },
+        { "text": "Cuộc kháng chiến kéo dài đến chiến thắng Điện Biên Phủ và các văn kiện Genève năm 1954.", "sourceIds": ["military1945", "modern-giap", "genevaagreement"] },
+        { "text": "Giới tuyến gần vĩ tuyến 17 được dùng để đình chiến và tập kết quân, là giới tuyến quân sự tạm thời, không phải biên giới quốc gia.", "sourceIds": ["genevaagreement", "genevadeclaration"] }
+      ]
+    },
+    {
+      "stage": 4,
+      "subperiod": 2,
+      "goal": "Hiểu tình hình hai miền sau Genève và giới hạn của Hiệp định Paris.",
+      "takeaways": [
+        { "text": "Sau Genève, giới tuyến gần vĩ tuyến 17 phân chia khu vực tập kết quân tạm thời; đất nước chưa được thống nhất.", "sourceIds": ["genevaagreement", "genevadeclaration"] },
+        { "text": "Người dân miền Bắc vừa sản xuất, vừa chiến đấu và chi viện chiến trường miền Nam.", "sourceIds": ["modern-northernsociety"] },
+        { "text": "Các chuyển biến quân sự và đàm phán dẫn đến Hiệp định Paris năm 1973, nhưng chiến tranh vẫn tiếp diễn sau đó.", "sourceIds": ["paris1973", "paristext"] }
+      ]
+    },
+    {
+      "stage": 4,
+      "subperiod": 3,
+      "goal": "Phân biệt rút quân năm 1973, kết thúc chiến tranh năm 1975 và thống nhất Nhà nước năm 1976.",
+      "takeaways": [
+        { "text": "Hiệp định Paris ngày 27/1/1973 quy định rút quân Hoa Kỳ và các lực lượng nước ngoài liên quan, nhưng chiến sự ở miền Nam còn tiếp diễn.", "sourceIds": ["paris1973", "paristext"] },
+        { "text": "Miền Bắc khôi phục sản xuất và giao thông sau chiến tranh phá hoại, đồng thời tiếp tục chi viện miền Nam.", "sourceIds": ["modern-recovery1973"] },
+        { "text": "Ngày 30/4/1975 chấm dứt cục diện chia cắt Bắc–Nam; thống nhất về mặt Nhà nước được hoàn thành năm 1976.", "sourceIds": ["military1945", "unification1976"] }
+      ]
+    },
+    {
+      "stage": 5,
+      "subperiod": 0,
+      "goal": "Hiểu các bước thống nhất Nhà nước sau khi chiến tranh kết thúc.",
+      "takeaways": [
+        { "text": "Sau năm 1975, hai chính phủ còn tồn tại trong thời gian hiệp thương và chuẩn bị nhà nước chung.", "sourceIds": ["unification1976", "prg", "parliament1976"] },
+        { "text": "Tổng tuyển cử chung ngày 25/4/1976 bầu Quốc hội của cả nước.", "sourceIds": ["unification1976", "parliament1976"] },
+        { "text": "Ngày 2/7/1976, Quốc hội khóa VI quyết định quốc hiệu Cộng hòa xã hội chủ nghĩa Việt Nam, hoàn thành thống nhất về mặt Nhà nước.", "sourceIds": ["unification1976", "parliament1976"] }
+      ]
+    },
+    {
+      "stage": 5,
+      "subperiod": 1,
+      "goal": "Nhận biết khó khăn đời sống, bảo vệ biên giới và yêu cầu đổi mới sau chiến tranh.",
+      "takeaways": [
+        { "text": "Kinh tế chủ yếu theo kế hoạch tập trung và bao cấp; nhiều nhu yếu phẩm được phân phối bằng tem phiếu.", "sourceIds": ["modern-rationing", "modern-premiers"] },
+        { "text": "Việt Nam chiến đấu bảo vệ biên giới Tây Nam và phía Bắc; giao tranh ở phía Bắc còn kéo dài sau tháng 3/1979.", "sourceIds": ["southwest", "north1979", "modern-border1979-vov"] },
+        { "text": "Việt Nam gia nhập Liên Hợp Quốc năm 1977; khó khăn kinh tế đặt ra yêu cầu Đổi mới năm 1986.", "sourceIds": ["un1977", "doimoi"] }
+      ]
+    },
+    {
+      "stage": 5,
+      "subperiod": 2,
+      "goal": "Nhận biết khởi đầu Đổi mới và những thay đổi trong nông nghiệp, đối ngoại.",
+      "takeaways": [
+        { "text": "Đại hội VI năm 1986 khởi xướng Đổi mới nhằm khắc phục khó khăn kinh tế và cải thiện đời sống.", "sourceIds": ["doimoi"] },
+        { "text": "Nghị quyết 10 năm 1988 đổi mới quản lý nông nghiệp, khuyến khích hộ nông dân đầu tư lao động và vốn.", "sourceIds": ["modern-khoan10"] },
+        { "text": "Tháng 7/1995 ghi nhận hai mốc đối ngoại: bình thường hóa quan hệ Việt Nam–Hoa Kỳ và gia nhập ASEAN.", "sourceIds": ["asean", "us1995"] }
+      ]
+    },
+    {
+      "stage": 5,
+      "subperiod": 3,
+      "goal": "Theo dõi quá trình mở rộng quan hệ kinh tế từ năm 1995 đến gia nhập WTO.",
+      "takeaways": [
+        { "text": "Gia nhập ASEAN và bình thường hóa quan hệ với Hoa Kỳ năm 1995 mở rộng hợp tác khu vực và quốc tế.", "sourceIds": ["asean", "us1995"] },
+        { "text": "Thương mại với ASEAN mở rộng, với các mặt hàng như gạo, dệt may, thủy sản và linh kiện điện tử.", "sourceIds": ["modern-aseantrade"] },
+        { "text": "Việt Nam chính thức trở thành thành viên WTO ngày 11/1/2007, sau quá trình đàm phán và thông qua hồ sơ gia nhập.", "sourceIds": ["wto"] }
+      ]
+    },
+    {
+      "stage": 5,
+      "subperiod": 4,
+      "goal": "Nhận biết các mốc hội nhập và di sản trong giai đoạn vẫn đang tiếp diễn.",
+      "takeaways": [
+        { "text": "Từ khi gia nhập WTO năm 2007, Việt Nam tiếp tục thực hiện các cam kết và mở rộng hợp tác quốc tế.", "sourceIds": ["wto", "evfta", "us2023"] },
+        { "text": "Khu trung tâm Hoàng thành Thăng Long được UNESCO ghi danh Di sản thế giới năm 2010.", "sourceIds": ["modern-thanglongunesco"] },
+        { "text": "EVFTA có hiệu lực ngày 1/8/2020 là một mốc đã được xác nhận trong giai đoạn hội nhập còn tiếp diễn.", "sourceIds": ["evfta"] }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "id": "tien-su",
+      "term": "Tiền sử",
+      "aliases": ["thời tiền sử"],
+      "definition": "Trong phần đầu dòng lịch sử, đây là thời kỳ rất sớm được tìm hiểu chủ yếu qua di tích và hiện vật khảo cổ. Những bằng chứng ấy giúp dựng lại công cụ và đời sống của các cộng đồng cư dân.",
+      "sourceIds": ["palaeolithic_museum", "neolithic_museum"]
+    },
+    {
+      "id": "khao-co",
+      "term": "Khảo cổ",
+      "aliases": ["khảo cổ học"],
+      "definition": "Cách tìm hiểu quá khứ qua những dấu tích vật chất như công cụ, đồ gốm, mộ táng và công trình. Một hiện vật là bằng chứng cần được đọc trong bối cảnh di tích và niên đại của nó.",
+      "sourceIds": ["ankhe", "predongson", "aulac"]
+    },
+    {
+      "id": "van-hoa-khao-co",
+      "term": "Văn hóa khảo cổ",
+      "aliases": [],
+      "definition": "Tên gọi nhóm di tích và hiện vật có những đặc điểm chung, dùng để nhận diện các cộng đồng trong một khoảng thời gian và không gian. Phùng Nguyên hay Đồng Đậu là tên văn hóa khảo cổ, không phải tên triều đại.",
+      "sourceIds": ["predongson", "dongson"]
+    },
+    {
+      "id": "nien-dai",
+      "term": "Niên đại",
+      "aliases": ["niên đại khảo cổ"],
+      "definition": "Thời điểm hoặc khoảng thời gian được xác định cho một sự kiện, di tích hay hiện vật. Niên đại khảo cổ có thể là ước lượng; từ “khoảng” cho biết mốc đó không được xác định chính xác đến từng năm.",
+      "sourceIds": ["ankhe", "predongson", "aulac"]
+    },
+    {
+      "id": "quoc-hieu",
+      "term": "Quốc hiệu",
+      "aliases": [],
+      "definition": "Tên chính thức của một nước trong một thời kỳ, như Đại Cồ Việt, Đại Việt hay Đại Ngu. Quốc hiệu cần phân biệt với tên triều đại, chẳng hạn Lý hoặc Hồ.",
+      "sourceIds": ["nationalnames", "ho"]
+    },
+    {
+      "id": "kinh-do",
+      "term": "Kinh đô",
+      "aliases": [],
+      "definition": "Nơi đặt triều đình và trung tâm chính trị của nhà nước quân chủ. Dời đô là chuyển trung tâm ấy, như việc nhà Lý chuyển từ Hoa Lư ra Thăng Long năm 1010.",
+      "sourceIds": ["nationalnames", "ly"]
+    },
+    {
+      "id": "trieu-dai",
+      "term": "Triều đại",
+      "aliases": ["triều vua"],
+      "definition": "Một dòng vua cầm quyền, như triều Lý hay triều Trần. Có thời kỳ nhiều triều đại cùng tồn tại và kiểm soát các vùng khác nhau, như nhà Lê và nhà Mạc.",
+      "sourceIds": ["ly", "tran", "mac", "leandmac"]
+    },
+    {
+      "id": "do-ho",
+      "term": "Đô hộ",
+      "aliases": ["chế độ đô hộ"],
+      "definition": "Trong các thời Bắc thuộc và Minh thuộc, từ này chỉ việc triều đình bên ngoài đặt bộ máy cai trị lên vùng đất đã chiếm. Bộ máy và mức độ kiểm soát thay đổi theo từng giai đoạn.",
+      "sourceIds": ["han_administration", "annam679", "militaryearly"]
+    },
+    {
+      "id": "tu-chu",
+      "term": "Tự chủ",
+      "aliases": ["quyền tự chủ"],
+      "definition": "Khả năng tự tổ chức và điều hành chính quyền tại chỗ, như thời Hai Bà Trưng hoặc họ Khúc. Trong dòng lịch sử này, mỗi chặng tự chủ có hoàn cảnh và mức độ bền vững riêng.",
+      "sourceIds": ["trung40", "khuc_reform", "earlyindependence"]
+    },
+    {
+      "id": "cat-cu",
+      "term": "Cát cứ",
+      "aliases": [],
+      "definition": "Tình trạng nhiều thủ lĩnh nắm quyền tại các vùng riêng, trong khi chính quyền trung ương không đủ sức quản lý thống nhất. Cục diện mười hai sứ quân là ví dụ trên dòng lịch sử.",
+      "sourceIds": ["militaryearly", "dinhunification"]
+    },
+    {
+      "id": "quan-chu",
+      "term": "Quân chủ",
+      "aliases": ["nhà nước quân chủ", "bộ máy quân chủ"],
+      "definition": "Hình thức nhà nước có vua hoặc hoàng đế đứng đầu. Quyền lực thực tế có thể phân chia khác nhau; thời Lê Trung hưng, cần phân biệt ngôi vua Lê với quyền của chúa Trịnh.",
+      "sourceIds": ["nationalnames", "letrunghung", "leandmac"]
+    },
+    {
+      "id": "thua-tuyen",
+      "term": "Thừa tuyên",
+      "aliases": ["đạo thừa tuyên"],
+      "definition": "Đơn vị hành chính lớn dưới thời Lê Thánh Tông, quản lý các phủ và huyện bên dưới. Tên gọi và địa giới của thừa tuyên phải đọc theo thời kỳ, không đồng nhất với tỉnh hiện nay.",
+      "sourceIds": ["archivesadmin"]
+    },
+    {
+      "id": "thuoc-dia",
+      "term": "Thuộc địa",
+      "aliases": ["xứ thuộc địa"],
+      "definition": "Trong cách phân chia cai trị của Pháp ở Việt Nam, Nam Kỳ là xứ thuộc địa do Pháp trực tiếp quản lý. Cần phân biệt chế độ này với chế độ bảo hộ ở Bắc Kỳ và Trung Kỳ.",
+      "sourceIds": ["colonial"]
+    },
+    {
+      "id": "bao-ho",
+      "term": "Bảo hộ",
+      "aliases": ["xứ bảo hộ", "chế độ bảo hộ"],
+      "definition": "Ở Bắc Kỳ và Trung Kỳ thời Pháp, triều Nguyễn còn tồn tại và có quyền trên danh nghĩa, nhưng Pháp nắm quyền quyết định các vấn đề quan trọng. Tên gọi “bảo hộ” ở đây chỉ một chế độ cai trị thuộc địa cụ thể.",
+      "sourceIds": ["colonial"]
+    },
+    {
+      "id": "khoi-nghia",
+      "term": "Khởi nghĩa",
+      "aliases": ["nổi dậy"],
+      "definition": "Cuộc nổi dậy có tổ chức chống chính quyền đang cai trị, nhằm giành quyền làm chủ. Các cuộc khởi nghĩa như Hai Bà Trưng và Lam Sơn khác nhau về lực lượng, quy mô và kết quả.",
+      "sourceIds": ["trung40", "leandmac", "militaryearly"]
+    },
+    {
+      "id": "khang-chien",
+      "term": "Kháng chiến",
+      "aliases": [],
+      "definition": "Cuộc chiến đấu chống xâm lược hoặc tái xâm lược để bảo vệ hay giành lại độc lập. Trong các giai đoạn hiện đại trên trang, kháng chiến còn gắn với sản xuất, hậu phương, học tập và ngoại giao.",
+      "sourceIds": ["lehoan", "nambo1945", "military1945", "modern-wartimeeducation"]
+    },
+    {
+      "id": "hiep-dinh",
+      "term": "Hiệp định",
+      "aliases": [],
+      "definition": "Văn kiện ghi những điều các bên tham gia thỏa thuận, như ngừng bắn hoặc rút quân. Cần đọc đúng các bên, điều khoản và thời hạn; ký hiệp định không có nghĩa mọi chiến sự lập tức kết thúc.",
+      "sourceIds": ["genevaagreement", "paristext"]
+    },
+    {
+      "id": "gioi-tuyen-quan-su-tam-thoi",
+      "term": "Giới tuyến quân sự tạm thời",
+      "aliases": ["giới tuyến quân sự", "giới tuyến tạm thời"],
+      "definition": "Trong các văn kiện Genève năm 1954, đây là đường phân chia khu vực tập kết quân gần vĩ tuyến 17. Tuyên bố cuối cùng xác định đường này không phải ranh giới chính trị hay lãnh thổ.",
+      "sourceIds": ["genevaagreement", "genevadeclaration"]
+    },
+    {
+      "id": "hiep-thuong",
+      "term": "Hiệp thương",
+      "aliases": [],
+      "definition": "Việc các bên cùng bàn bạc để đi đến thống nhất về một vấn đề. Sau năm 1975, đại diện hai miền hiệp thương để chuẩn bị Tổng tuyển cử chung và thống nhất về mặt Nhà nước.",
+      "sourceIds": ["unification1976", "parliament1976"]
+    },
+    {
+      "id": "tong-tuyen-cu",
+      "term": "Tổng tuyển cử",
+      "aliases": ["Tổng tuyển cử chung"],
+      "definition": "Cuộc bầu cử trên phạm vi cả nước để cử tri lựa chọn đại biểu Quốc hội. Tổng tuyển cử ngày 25/4/1976 bầu Quốc hội chung của hai miền trong tiến trình thống nhất Nhà nước.",
+      "sourceIds": ["unification1976", "parliament1976", "depth-election1946"]
+    },
+    {
+      "id": "doi-moi",
+      "term": "Đổi mới",
+      "aliases": ["công cuộc Đổi mới", "đường lối Đổi mới"],
+      "definition": "Quá trình thay đổi tư duy, cơ chế và chính sách phát triển được Đại hội VI khởi xướng năm 1986, với kinh tế là trọng tâm. Các thay đổi được thực hiện từng bước và tiếp tục điều chỉnh, không hoàn tất ngay trong năm 1986.",
+      "sourceIds": ["doimoi", "depth-daihoi7", "modern-khoan10"]
+    }
+  ]
+}

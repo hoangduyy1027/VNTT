@@ -1,0 +1,33 @@
+{
+  "reviewedOn": "2026-12-05",
+  "feature": "Single floating Bạn có biết? card in the lower-right corner",
+  "timing": {
+    "firstVisit": "immediate",
+    "visibleRotationMilliseconds": 300000,
+    "dismissalCooldownMilliseconds": 300000,
+    "autoHide": false
+  },
+  "rotation": "Shuffled bag of 96 sourced facts; no repeat before the bag is exhausted and no consecutive repeat at its boundary.",
+  "persistence": "Same-tab session storage preserves the remaining rotation/cooldown across reloads. First entry in a fresh session is immediate. Storage failure falls back to in-memory scheduling.",
+  "background": "Processes at most one overdue change on return from a hidden tab or BFCache; does not burst through missed intervals.",
+  "ui": [
+    "Close button with accessible label",
+    "Sources and further reading",
+    "Keyboard Escape and focus return",
+    "Responsive fixed position and a scrollable card",
+    "Existing inline featured cards replaced by an on-demand searchable fact library"
+  ],
+  "verification": {
+    "fakeClockTests": "passed",
+    "navigationAndFactLibraryRegression": "passed",
+    "reviewRegression": "passed",
+    "browserQA": "unverified; previous local-preview URL policy block has not been retried"
+  },
+  "unchangedEmbeddedPayloads": [
+    "territory-data",
+    "administration-data",
+    "modern-study-data",
+    "historical-facts-data",
+    "review-bank-data"
+  ]
+}

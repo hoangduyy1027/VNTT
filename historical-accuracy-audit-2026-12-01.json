@@ -1,0 +1,1311 @@
+{
+  "reviewedOn": "2026-12-01",
+  "scope": {
+    "majorStages": 6,
+    "subperiods": 41,
+    "milestones": 79,
+    "periodReadingEntries": 41,
+    "staticSections": true,
+    "territoryAndAdministration": true,
+    "quizQuestions": 3
+  },
+  "method": "Independent text/source-scope review plus source-data and dated spatial spot checks; map reconstruction is not legal or complete historical boundary validation.",
+  "findings": [
+    {
+      "severity": "misleading",
+      "target": "periods[0].records[2].people",
+      "old": "Các cộng đồng nông nghiệp sơ khai.",
+      "replacement": "Các cộng đồng cư dân thời đá mới; sinh kế khác nhau theo vùng và thời điểm.",
+      "reason": "Mục này được đặt tại neo 8000 TCN nhưng gọi cư dân chung là các cộng đồng nông nghiệp sơ khai. Công trình tổng kết Nguyễn Khắc Sử 2021 (trang PDF 2) cho biết cư dân Hòa Bình 20.000–7.000 BP chủ yếu săn bắt, thu lượm và chưa có bằng chứng chắc chắn về trồng trọt. Vì thế không nên gán sinh kế nông nghiệp cho mọi cộng đồng ở đầu khoảng đồ đá mới. Không cần đổi khoảng phân kỳ ước lượng; câu mới chỉ giới hạn cách mô tả cư dân.",
+      "sourceIds": [
+        "neolithic_museum",
+        "hoabinh2021"
+      ],
+      "sourceUrls": [
+        "https://baotanglichsu.vn/vi/Articles/4039/thoi-djai-djo-dja-moi",
+        "https://baotanglichsuquocgia.vn/DataFiles/2021/10/News/Ti%E1%BA%BFng%20Vi%E1%BB%87t/12.10.2021/Thong%20bao%20khoa%20hoc/Van%20hoa%20Hoa%20Binh%20sau...%20Nguyen%20Khac%20Su.pdf"
+      ]
+    },
+    {
+      "severity": "citation-gap",
+      "target": "periods[0].records[1].event",
+      "old": "Cộng đồng người nguyên thủy săn bắt, hái lượm và dùng công cụ đá ghè đẽo.",
+      "replacement": "Cộng đồng người nguyên thủy săn bắt, hái lượm và dùng công cụ đá ghè đẽo.",
+      "reason": "Giữ nội dung khái quát, sửa bộ nguồn: ankhe chỉ nghiên cứu kỹ nghệ khoảng 0,8 triệu năm, predongson chỉ nghiên cứu Phùng Nguyên–Đồng Đậu–Gò Mun; chúng không chứng minh mốc hàng chục nghìn năm và sinh kế ghi ở đây. palaeolithic_museum trực tiếp giới thiệu kỹ nghệ đá cũ; hoabinh2021/hoabinh_economy2023 cung cấp nghiên cứu về săn bắt, thu lượm trong một phần thời đại. Nếu giữ riêng neo 40000, tiếp tục coi là neo khái quát, không diễn giải là niên đại chính xác của các di tích Hòa Bình.",
+      "sourceIds": [
+        "palaeolithic_museum",
+        "hoabinh2021",
+        "hoabinh_economy2023"
+      ],
+      "sourceUrls": [
+        "https://baotanglichsu.vn/vi/Articles/4038/thoi-djai-djo-dja-cu",
+        "https://baotanglichsuquocgia.vn/DataFiles/2021/10/News/Ti%E1%BA%BFng%20Vi%E1%BB%87t/12.10.2021/Thong%20bao%20khoa%20hoc/Van%20hoa%20Hoa%20Binh%20sau...%20Nguyen%20Khac%20Su.pdf",
+        "https://baotanglichsu.vn/DataFiles/2023/09/News/Tieng%20Viet/20.9.2023/Thong%20bao%20khoa%20h%E1%BB%8Dc%20s%C3%B3%201%20nam%202023/008.pdf"
+      ]
+    },
+    {
+      "severity": "citation-gap",
+      "target": "periods[0].records[2].event",
+      "old": "Công cụ đá mài, trồng trọt, chăn nuôi và làm gốm phát triển.",
+      "replacement": "Công cụ đá mài, trồng trọt, chăn nuôi và làm gốm phát triển.",
+      "reason": "Giữ câu khái quát cho toàn khoảng 10.000–4.000 năm, thay nguồn theo đúng phạm vi. predongson và aulac không khảo sát thời đại đá mới; neolithic_museum trực tiếp hỗ trợ đá mài, gốm và biến đổi sinh kế. hoabinh_economy2023 thảo luận thận trọng bằng chứng trồng trọt và nêu dấu tích chăn nuôi khoảng 7.000 BP (trang PDF 10), không khẳng định tất cả đã phát triển ở 8000 TCN. Cũng sửa bộ nguồn subperiodDefinitions[0][1] theo cùng cách.",
+      "sourceIds": [
+        "neolithic_museum",
+        "hoabinh_economy2023"
+      ],
+      "sourceUrls": [
+        "https://baotanglichsu.vn/vi/Articles/4039/thoi-djai-djo-dja-moi",
+        "https://baotanglichsu.vn/DataFiles/2023/09/News/Tieng%20Viet/20.9.2023/Thong%20bao%20khoa%20h%E1%BB%8Dc%20s%C3%B3%201%20nam%202023/008.pdf"
+      ]
+    },
+    {
+      "severity": "citation-gap",
+      "target": "periods[0].records[5].label",
+      "old": "Văn Lang · khoảng thế kỷ VII TCN",
+      "replacement": "Văn Lang · khoảng thế kỷ VII TCN",
+      "reason": "Không cần sửa mốc xấp xỉ thế kỷ VII TCN. Nhưng predongson không nói niên đại Văn Lang, còn aulac trình bày sự chuyển tiếp sang Âu Lạc chứ không là nguồn trực tiếp cho mốc này. nationalnames dẫn Đại Việt sử lược về thế kỷ VII TCN; vanlang_aulac_museum hỗ trợ bối cảnh nhà nước sơ khai. Gắn đúng nguồn như mục tiểu kỳ đã làm.",
+      "sourceIds": [
+        "nationalnames",
+        "vanlang_aulac_museum"
+      ],
+      "sourceUrls": [
+        "https://baotanglichsu.vn/VI/Articles/3101/71478/bau-vat-ke-chuyen-kinh-djo-nuoc-viet.html",
+        "https://baotanglichsu.vn/vi/Articles/4043/nha-nuoc-van-lang-au-lac"
+      ]
+    },
+    {
+      "severity": "citation-gap",
+      "target": "periods[1].records[0].event",
+      "old": "Triệu Đà thôn tính Âu Lạc.",
+      "replacement": "Triệu Đà thôn tính Âu Lạc.",
+      "reason": "Giữ câu theo giả thuyết phân kỳ đã giải thích; sửa nguồn của mốc. earlyindependence bắt đầu từ thế kỷ I SCN và ngo938 tập trung thế kỷ X, không chứng minh năm 179 TCN. aulac và nationalnames trực tiếp nêu khoảng 208–179 TCN đang được sử dụng.",
+      "sourceIds": [
+        "aulac",
+        "nationalnames"
+      ],
+      "sourceUrls": [
+        "https://thanhcoloa.vn/thanh-lap-nha-nuoc-au-lac",
+        "https://baotanglichsu.vn/VI/Articles/3101/71478/bau-vat-ke-chuyen-kinh-djo-nuoc-viet.html"
+      ]
+    },
+    {
+      "severity": "citation-gap",
+      "target": "periods[1].records[1].event",
+      "old": "Nhà Hán chiếm Nam Việt và tổ chức cai trị Giao Chỉ.",
+      "replacement": "Nhà Hán chiếm Nam Việt và tổ chức cai trị Giao Chỉ.",
+      "reason": "Giữ câu; earlyindependence và ngo938 không trình bày cuộc chinh phục Nam Việt năm 111 TCN. han_administration, đã có trong dữ liệu đọc tiểu kỳ, trực tiếp ghi nhà Hán đánh Nam Việt năm 111 TCN và tổ chức các quận. Bản đăng lại Việt Nam sử lược là nguồn sử học cũ, chỉ nên dùng đúng phạm vi mốc và cơ cấu khái quát như ghi chú hiện có.",
+      "sourceIds": [
+        "han_administration"
+      ],
+      "sourceUrls": [
+        "https://scov.gov.vn/dat-nuoc-con-nguoi/viet-nam-su-luoc/quyen-ii-bac-thuoc-thoi-dai-chuong-i-ii.html"
+      ]
+    },
+    {
+      "severity": "citation-gap",
+      "target": "periods[1].records[6].event",
+      "old": "Nhà Đường lập An Nam đô hộ phủ.",
+      "replacement": "Nhà Đường lập An Nam đô hộ phủ.",
+      "reason": "Giữ câu; cả earlyindependence lẫn ngo938 không nêu năm 679. annam679 đã có trong dữ liệu đọc tiểu kỳ, trực tiếp đối chiếu Cựu Đường thư, Tân Đường thư và Cương mục, nêu nhà Đường đặt An Nam đô hộ phủ tháng 8 năm 679. Thêm annam679 vào nguồn mốc và nguồn toàn giai đoạn nếu dùng để đỡ câu tĩnh staticText[41].",
+      "sourceIds": [
+        "annam679"
+      ],
+      "sourceUrls": [
+        "https://www.khoavanhoc-ngonngu.edu.vn/nghien-cuu/h%C3%A1n-n%C3%B4m/7369-gi%E1%BB%9Bi-thi%E1%BB%87u-m%E1%BB%99t-s%E1%BB%91-c%C3%B4ng-tr%C3%ACnh-nghi%C3%AAn-c%E1%BB%A9u-c%E1%BB%A7a-gs-b%E1%BB%ADu-c%E1%BA%A7m-v%E1%BB%81-l%E1%BB%8Bch-s%E1%BB%AD,-v%C4%83n-ho%C3%A1-vi%E1%BB%87t-nam.html"
+      ]
+    },
+    {
+      "severity": "misleading",
+      "target": "$['subperiod-reading-data'].entries[20].life (stage 2, subperiod 6)",
+      "old": "Triều đình đo đạc ruộng đất, cải cách thi cử và lập Quảng tế thự để chữa bệnh cho dân.",
+      "replacement": "Nhà Hồ tiếp tục các cải cách đã khởi đầu khi Hồ Quý Ly còn nắm quyền dưới triều Trần; năm 1404 sửa quy chế thi cử, bổ sung thi viết chữ và toán, đồng thời có Quảng tế thự chữa bệnh cho dân.",
+      "reason": "Trong mục 1400–1407, câu hiện tại dễ khiến người đọc quy toàn bộ quá trình đo đạc và cải cách thi cử cho triều Hồ. Các biện pháp hạn điền/đo đạc đã khởi đầu cuối triều Trần (nguồn bảo tàng nêu hạn điền 1397); chấn chỉnh thi cử từ 1396, tiếp tục sau 1400. Nguồn ho đang gộp cải cách của cá nhân Hồ Quý Ly qua hai triều; cần bổ sung horeforms và hoexams vào sourceIds/fieldSourceIds.life. Không cần thêm một năm đo đạc cụ thể khi sửa câu.",
+      "sourceIds": [
+        "horeforms",
+        "hoexams",
+        "ho"
+      ],
+      "sourceUrls": [
+        "https://baotanglichsu.vn/VI/Articles/3098/14720/nhung-cai-cach-cua-ho-quy-ly-cuoi-the-ky-xiv-djau-the-ky-xv.html",
+        "https://baotanglichsu.vn/vi/Articles/3091/6355/nhung-cai-cach-trong-thi-cu-trieu-ho.html",
+        "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xv.-nha-ho-1400-1407-quoc-hieu-dai-ngu-kinh-do-tay-do-thanh-hoa-.html"
+      ]
+    },
+    {
+      "severity": "misleading",
+      "target": "$.periods[2].records[16].culture (1858)",
+      "old": "Mốc chuyển tiếp sang giai đoạn thuộc địa.",
+      "replacement": "Mở đầu quá trình Pháp xâm lược và từng bước áp đặt chế độ thuộc địa, bảo hộ.",
+      "reason": "Ưu tiên thấp: đây có thể được hiểu là nhãn phân kỳ, nhưng câu ngắn dễ làm mốc mở đầu xâm lược 1858 thành thời điểm chế độ thuộc địa đã được xác lập. Châu bản được dẫn trực tiếp chứng minh cuộc tấn công; việc cắt nhượng và thiết lập các chế độ cai trị diễn ra về sau. Giữ nguyên event, government, people và mốc 1/9/1858.",
+      "sourceIds": [
+        "invasion1858",
+        "colonial"
+      ],
+      "sourceUrls": [
+        "https://archives.org.vn/gioi-thieu-tai-lieu-nghiep-vu/chau-ban-trieu-nguyen-ve-cuoc-khang-chien-chong-lien-quan-phap-tay-ban-nha-tai-da-nang-nhung-ngay-dau.htm",
+        "https://www.archives.org.vn/gioi-thieu-tai-lieu-nghiep-vu/ky-ii-dia-gioi-hanh-chinh-viet-nam-thoi-ky-thuoc-dia-phap.htm"
+      ]
+    },
+    {
+      "severity": "citation-gap",
+      "target": "$.subperiodDefinitions[2][0].sourceIds",
+      "old": "[\"nationalnames\",\"archivesadmin\"]",
+      "replacement": "[\"ngo938\",\"ngodinhmuseum\"]",
+      "reason": "Không sửa nội dung. Hai nguồn hiện gắn cho bước ngoặt Bạch Đằng và triều Ngô không trình bày mốc 939/Cổ Loa; nationalnames chuyển từ Bắc thuộc sang Đinh và archivesadmin tập trung địa giới từ Đinh. Nguồn ngo938 nêu rõ Ngô Quyền xưng vương mùa xuân 939 và chọn Cổ Loa, ngodinhmuseum hỗ trợ thiết chế triều Ngô.",
+      "sourceIds": [
+        "ngo938",
+        "ngodinhmuseum"
+      ],
+      "sourceUrls": [
+        "https://baotanglichsu.vn/vi/Articles/3098/13934/ngo-quyen-va-chienthang-bach-dang-nam-938.html",
+        "https://www.baotanglichsutphcm.com.vn/trung-bay/trung-bay-thuong-xuyen/lich-su-viet-nam-tu-thoi-nguyen-thuy-den-thoi-nguyen/phong-3-thoi-ngo-dinh-tien-le-939-1009"
+      ]
+    },
+    {
+      "severity": "citation-gap",
+      "target": "$.periods[2].records[5].sourceIds; also $['subperiod-reading-data'].entries[18].fieldSourceIds.people",
+      "old": "[\"ly\"]",
+      "replacement": "[\"ly\",\"militaryearly\"]",
+      "reason": "Không sửa các sự kiện 1075–1077. Nguồn ly chỉ là tổng quan phòng trưng bày, nêu đánh Tống năm 1077, không có tên Lý Thường Kiệt hoặc phòng tuyến Như Nguyệt và không trình bày chiến dịch 1075. militaryearly đã có trong hệ thống và trực tiếp nêu cuộc tiến công cuối 1075, vai trò Lý Thường Kiệt, phòng tuyến và phản công 1077. Ở reading entry18, thêm militaryearly vào mảng people đang là [ly,nationalnames], không thay cả mảng bằng replacement của milestone.",
+      "sourceIds": [
+        "ly",
+        "militaryearly"
+      ],
+      "sourceUrls": [
+        "https://www.baotanglichsutphcm.com.vn/trung-bay/trung-bay-thuong-xuyen/lich-su-viet-nam-tu-thoi-nguyen-thuy-den-thoi-nguyen/phong-4-thoi-ly-1009-1225",
+        "https://tulieuvankien.dangcongsan.vn/van-kien-tu-lieu-ve-dang/book/sach-chinh-tri/lich-su-tu-tuong-quan-su-viet-nam-tap-1-tu-the-ky-iii-tr-cn-den-the-ky-xv-324"
+      ]
+    },
+    {
+      "severity": "citation-gap",
+      "target": "$.periods[2].records[8].sourceIds; also $['subperiod-reading-data'].entries[19].fieldSourceIds.people",
+      "old": "[\"tran\"]",
+      "replacement": "[\"tran\",\"bach1288object\"]",
+      "reason": "Không sửa nội dung Bạch Đằng 1288 hoặc vai trò Trần Hưng Đạo. Nguồn tran chỉ nêu tổng quát ba lần chống Mông–Nguyên, không có trận Bạch Đằng hoặc tên người chỉ huy. Hồ sơ hiện vật Cọc Bạch Đằng của bảo tàng trực tiếp nêu niên đại 1288, trận địa cọc và Trần Hưng Đạo. Có thể thêm bach1288object vào fieldSourceIds.people/sourceIds của reading entry19 (hiện people là [mongol1258,tran]).",
+      "sourceIds": [
+        "tran",
+        "bach1288object"
+      ],
+      "sourceUrls": [
+        "https://www.baotanglichsutphcm.com.vn/phong-5-thoi-tran-ho-1226--1407",
+        "https://baotanglichsu.vn/vi/Articles/1002/28186/coc-bach-djang.html"
+      ]
+    },
+    {
+      "severity": "citation-gap",
+      "target": "$.periods[5].records[9].sourceIds",
+      "old": "[\"nationalnames\"]",
+      "replacement": "[\"modern-thanglong2010\"]",
+      "reason": "Mốc kỷ niệm 1.000 năm Thăng Long–Hà Nội năm 2010 đúng, nhưng nationalnames là bài về quốc hiệu và kinh đô cổ, không đề cập sự kiện năm 2010. Bài tường thuật đương thời của Cổng TTĐT Chính phủ xác nhận lễ ngày 10/10/2010. Chỉ cần sửa nguồn, giữ nguyên văn mô tả.",
+      "sourceIds": [
+        "modern-thanglong2010"
+      ],
+      "sourceUrls": [
+        "https://baochinhphu.vn/mit-tinh-dieu-binh-dieu-hanh-ky-niem-1000-nam-thang-long-ha-noi-10240164.htm"
+      ]
+    },
+    {
+      "severity": "citation-gap",
+      "target": "$.subperiodDefinitions[5][3].sourceIds",
+      "old": "[\"unification1976\", \"doimoi\"]",
+      "replacement": "[\"asean\", \"wto\"]",
+      "reason": "Mô tả gia nhập ASEAN năm 1995 và WTO năm 2007 đúng. Hai nguồn đang gắn chỉ nói về thống nhất năm 1976 và Đại hội VI năm 1986; không chứng minh các mốc hội nhập này. Dùng trực tiếp nguồn của hai tổ chức đã có trong kho.",
+      "sourceIds": [
+        "asean",
+        "wto"
+      ],
+      "sourceUrls": [
+        "https://asean.org/asean-milestone/",
+        "https://www.wto.org/english/thewto_e/acc_e/a1_vietnam_e.htm"
+      ]
+    },
+    {
+      "severity": "citation-gap",
+      "target": "$.historicalReview.sources.north1979.url (also cited by $.periods[5].records[5], $.subperiod-reading-data.entries[37], $.subperiod-reading-data.eventNotes[7])",
+      "old": "https://bocongan.gov.vn/truyen-thong/longform/cung-ca-nuoc-chien-dau-bao-ve-bien-gioi-to-quoc-va-chong-chien-tranh-pha-hoai-nhieu-mat-cua-cac-the-luc-thu-dich-1750844232",
+      "replacement": "https://nvsk.vnanet.vn/su-kien/cuoc-chien-dau-bao-ve-bien-gioi-phia-bac-1979-2-141783.vna",
+      "reason": "Lời văn hiện tại đúng và cần giữ nguyên. Tuy nhiên bài Bộ Công an đang gắn không nêu ngày 17/2/1979, việc rút quân tháng 3 hay giao tranh kéo dài trong thập niên 1980. Hồ sơ TTXVN nêu cuộc chiến 17/2–18/3/1979 và xung đột kéo dài đến 1989; bài VOV xác nhận rút quân tháng 3 và tiếp diễn tại Vị Xuyên. Có thể thay nội dung nguồn north1979 bằng hồ sơ TTXVN để sửa đồng thời mọi nơi dùng ID này; thêm VOV nếu cần chứng minh riêng việc rút quân.",
+      "sourceIds": [
+        "modern-border1979-vna",
+        "modern-border1979-vov"
+      ],
+      "sourceUrls": [
+        "https://nvsk.vnanet.vn/su-kien/cuoc-chien-dau-bao-ve-bien-gioi-phia-bac-1979-2-141783.vna",
+        "https://vov.gov.vn/cuoc-chien-bao-ve-bien-gioi-phia-bac-de-the-he-tre-hieu-ro-ve-lich-su-dtnew-104439?keyDevice=true"
+      ]
+    },
+    {
+      "severity": "citation-gap",
+      "target": "$.subperiodDefinitions[5][4].description and .sourceIds",
+      "old": "Việt Nam tiếp tục hội nhập, phát triển kinh tế, khoa học, công nghệ và cải thiện đời sống nhân dân.",
+      "replacement": "Từ khi gia nhập WTO năm 2007, Việt Nam tiếp tục mở rộng hợp tác quốc tế; EVFTA có hiệu lực năm 2020 và quan hệ Việt Nam–Hoa Kỳ được nâng lên Đối tác chiến lược toàn diện năm 2023.",
+      "reason": "Các nguồn unification1976 và doimoi không chứng minh diễn biến từ năm 2007 đến nay, nhất là nhận định khái quát về khoa học, công nghệ và cải thiện đời sống. Có thể giữ mô tả nếu bổ sung nguồn kết quả phát triển có thời hạn rõ; phương án thay ở đây giới hạn vào các mốc cố định đã được xác nhận. Khi dùng phương án thay, gắn wto, evfta, us2023. Không biến định hướng tương lai thành thành tựu đã đạt.",
+      "sourceIds": [
+        "wto",
+        "evfta",
+        "us2023"
+      ],
+      "sourceUrls": [
+        "https://www.wto.org/english/thewto_e/acc_e/a1_vietnam_e.htm",
+        "https://www.consilium.europa.eu/en/documents/treaties-agreements/agreement/?DocLanguage=en&id=2019016",
+        "https://xaydungchinhsach.chinhphu.vn/toan-van-tuyen-bo-chung-ve-nang-cap-quan-he-viet-nam-hoa-ky-len-doi-tac-chien-luoc-toan-dien-119230911120518326.htm"
+      ]
+    }
+  ],
+  "appliedChanges": [
+    {
+      "target": "periods[0].records[1].sourceIds",
+      "old": [
+        "ankhe",
+        "predongson"
+      ],
+      "new": [
+        "palaeolithic_museum",
+        "hoabinh2021",
+        "hoabinh_economy2023"
+      ],
+      "reason": "Dẫn nguồn trực tiếp cho đúng mốc và phạm vi nội dung."
+    },
+    {
+      "target": "periods[0].records[2].people",
+      "old": "Các cộng đồng nông nghiệp sơ khai.",
+      "new": "Các cộng đồng cư dân thời đá mới; sinh kế khác nhau theo vùng và thời điểm.",
+      "reason": "Không gán nông nghiệp cho mọi cộng đồng ở đầu thời đại đá mới."
+    },
+    {
+      "target": "periods[0].records[2].event",
+      "old": "Công cụ đá mài, trồng trọt, chăn nuôi và làm gốm phát triển.",
+      "new": "Trong thời đại đá mới, công cụ đá mài và đồ gốm phát triển; trồng trọt, chăn nuôi hình thành và mở rộng không đồng thời giữa các vùng.",
+      "reason": "Mốc hiển thị là neo ước lượng cho cả thời kỳ, không phải lúc mọi kỹ thuật đồng loạt xuất hiện."
+    },
+    {
+      "target": "periods[0].records[2].sourceIds",
+      "old": [
+        "predongson",
+        "aulac"
+      ],
+      "new": [
+        "neolithic_museum",
+        "hoabinh2021",
+        "hoabinh_economy2023"
+      ],
+      "reason": "Dẫn nguồn trực tiếp cho đúng mốc và phạm vi nội dung."
+    },
+    {
+      "target": "subperiodDefinitions[0][1].sourceIds",
+      "old": [
+        "predongson",
+        "aulac"
+      ],
+      "new": [
+        "neolithic_museum",
+        "hoabinh_economy2023"
+      ],
+      "reason": "Dẫn nguồn trực tiếp cho đúng mốc và phạm vi nội dung."
+    },
+    {
+      "target": "subperiodDefinitions[0][1].description",
+      "old": "Công cụ đá mài, đồ gốm, trồng trọt, chăn nuôi và đời sống định cư từng bước phát triển.",
+      "new": "Công cụ đá mài, đồ gốm, trồng trọt, chăn nuôi và đời sống định cư từng bước phát triển, không đồng thời giữa các vùng.",
+      "reason": "Làm rõ tính không đồng đều của biến đổi sinh kế."
+    },
+    {
+      "target": "periods[0].records[5].sourceIds",
+      "old": [
+        "predongson",
+        "aulac"
+      ],
+      "new": [
+        "nationalnames",
+        "vanlang_aulac_museum"
+      ],
+      "reason": "Dẫn nguồn trực tiếp cho đúng mốc và phạm vi nội dung."
+    },
+    {
+      "target": "periods[1].records[0].sourceIds",
+      "old": [
+        "earlyindependence",
+        "ngo938"
+      ],
+      "new": [
+        "aulac",
+        "nationalnames"
+      ],
+      "reason": "Dẫn nguồn trực tiếp cho đúng mốc và phạm vi nội dung."
+    },
+    {
+      "target": "periods[1].records[0].event",
+      "old": "Triệu Đà thôn tính Âu Lạc.",
+      "new": "Theo cách phân kỳ đang dùng, Triệu Đà thôn tính Âu Lạc khoảng năm 179 TCN.",
+      "reason": "Đặt điều kiện niên đại cạnh chính phát biểu, giữ giả thuyết được chọn."
+    },
+    {
+      "target": "periods[1].records[1].sourceIds",
+      "old": [
+        "earlyindependence",
+        "ngo938"
+      ],
+      "new": [
+        "han_administration"
+      ],
+      "reason": "Dẫn nguồn trực tiếp cho đúng mốc và phạm vi nội dung."
+    },
+    {
+      "target": "periods[1].records[6].sourceIds",
+      "old": [
+        "earlyindependence",
+        "ngo938"
+      ],
+      "new": [
+        "annam679"
+      ],
+      "reason": "Dẫn nguồn trực tiếp cho đúng mốc và phạm vi nội dung."
+    },
+    {
+      "target": "subperiodDefinitions[2][0].sourceIds",
+      "old": [
+        "nationalnames",
+        "archivesadmin"
+      ],
+      "new": [
+        "ngo938",
+        "ngodinhmuseum"
+      ],
+      "reason": "Dẫn nguồn trực tiếp cho đúng mốc và phạm vi nội dung."
+    },
+    {
+      "target": "periods[2].records[5].sourceIds",
+      "old": [
+        "ly"
+      ],
+      "new": [
+        "ly",
+        "militaryearly"
+      ],
+      "reason": "Dẫn nguồn trực tiếp cho đúng mốc và phạm vi nội dung."
+    },
+    {
+      "target": "periods[2].records[8].sourceIds",
+      "old": [
+        "tran"
+      ],
+      "new": [
+        "tran",
+        "bach1288object"
+      ],
+      "reason": "Dẫn nguồn trực tiếp cho đúng mốc và phạm vi nội dung."
+    },
+    {
+      "target": "periods[2].records[16].culture",
+      "old": "Mốc chuyển tiếp sang giai đoạn thuộc địa.",
+      "new": "Mở đầu quá trình Pháp xâm lược và từng bước áp đặt chế độ thuộc địa, bảo hộ.",
+      "reason": "Phân biệt mở đầu xâm lược với thời điểm thiết lập xong chế độ cai trị."
+    },
+    {
+      "target": "periods[2].records[16].sourceIds",
+      "old": [
+        "invasion1858"
+      ],
+      "new": [
+        "invasion1858",
+        "colonial"
+      ],
+      "reason": "Dẫn nguồn trực tiếp cho đúng mốc và phạm vi nội dung."
+    },
+    {
+      "target": "reading[2,6].life",
+      "old": "Triều đình đo đạc ruộng đất, cải cách thi cử và lập Quảng tế thự để chữa bệnh cho dân.",
+      "new": "Các chính sách của Hồ Quý Ly khởi đầu từ cuối thời Trần; dưới triều Hồ tiếp tục đổi mới thi cử và có Quảng tế thự chữa bệnh cho dân.",
+      "reason": "Phân biệt hoạt động cuối Trần và dưới triều Hồ."
+    },
+    {
+      "target": "reading[2,6].fieldSourceIds.life",
+      "old": [
+        "ho"
+      ],
+      "new": [
+        "horeforms",
+        "hoexams",
+        "ho"
+      ],
+      "reason": "Nguồn chuyên biệt phân biệt đúng thời điểm cải cách."
+    },
+    {
+      "target": "reading[0,1].fieldSourceIds.life",
+      "old": [
+        "neolithic_museum"
+      ],
+      "new": [
+        "neolithic_museum",
+        "hoabinh_economy2023"
+      ],
+      "reason": "Bổ sung nguồn trực tiếp hỗ trợ chi tiết."
+    },
+    {
+      "target": "reading[2,4].fieldSourceIds.people",
+      "old": [
+        "ly",
+        "nationalnames"
+      ],
+      "new": [
+        "ly",
+        "nationalnames",
+        "militaryearly"
+      ],
+      "reason": "Bổ sung nguồn trực tiếp hỗ trợ chi tiết."
+    },
+    {
+      "target": "reading[2,5].fieldSourceIds.people",
+      "old": [
+        "mongol1258",
+        "tran"
+      ],
+      "new": [
+        "mongol1258",
+        "tran",
+        "bach1288object"
+      ],
+      "reason": "Bổ sung nguồn trực tiếp hỗ trợ chi tiết."
+    },
+    {
+      "target": "periods[5].records[9].sourceIds",
+      "old": [
+        "nationalnames"
+      ],
+      "new": [
+        "modern-thanglong2010"
+      ],
+      "reason": "Dẫn nguồn trực tiếp cho đúng mốc và phạm vi nội dung."
+    },
+    {
+      "target": "subperiodDefinitions[5][3].sourceIds",
+      "old": [
+        "unification1976",
+        "doimoi"
+      ],
+      "new": [
+        "asean",
+        "wto"
+      ],
+      "reason": "Dẫn nguồn trực tiếp cho đúng mốc và phạm vi nội dung."
+    },
+    {
+      "target": "subperiodDefinitions[5][4].description",
+      "old": "Việt Nam tiếp tục hội nhập, phát triển kinh tế, khoa học, công nghệ và cải thiện đời sống nhân dân.",
+      "new": "Từ khi gia nhập WTO năm 2007, Việt Nam tiếp tục mở rộng hợp tác quốc tế; EVFTA có hiệu lực năm 2020 và quan hệ Việt Nam–Hoa Kỳ được nâng lên Đối tác chiến lược toàn diện năm 2023.",
+      "reason": "Dùng những mốc lịch sử cố định có nguồn, tránh nguồn năm 1976/1986 cho nhận định về thời kỳ sau 2007."
+    },
+    {
+      "target": "subperiodDefinitions[5][4].sourceIds",
+      "old": [
+        "unification1976",
+        "doimoi"
+      ],
+      "new": [
+        "wto",
+        "evfta",
+        "us2023"
+      ],
+      "reason": "Dẫn nguồn trực tiếp cho đúng mốc và phạm vi nội dung."
+    },
+    {
+      "target": "sources.north1979",
+      "old": {
+        "title": "Bảo vệ biên giới phía Bắc và những năm tiếp theo",
+        "publisher": "Bộ Công an",
+        "url": "https://bocongan.gov.vn/truyen-thong/longform/cung-ca-nuoc-chien-dau-bao-ve-bien-gioi-to-quoc-va-chong-chien-tranh-pha-hoai-nhieu-mat-cua-cac-the-luc-thu-dich-1750844232"
+      },
+      "new": {
+        "title": "Cuộc chiến đấu bảo vệ biên giới phía Bắc 1979",
+        "publisher": "Thông tấn xã Việt Nam — Nhân vật và Sự kiện",
+        "url": "https://nvsk.vnanet.vn/su-kien/cuoc-chien-dau-bao-ve-bien-gioi-phia-bac-1979-2-141783.vna"
+      },
+      "reason": "Đổi sang hồ sơ có đủ ngày 17/2, tháng 3 và diễn biến sau năm 1979."
+    },
+    {
+      "target": "periods[5].records[5].sourceIds",
+      "old": [
+        "north1979"
+      ],
+      "new": [
+        "north1979",
+        "modern-border1979-vov"
+      ],
+      "reason": "Dẫn nguồn trực tiếp cho đúng mốc và phạm vi nội dung."
+    },
+    {
+      "target": "administration.snapshots[2025].dateLabel",
+      "old": "Địa giới từ 01/07/2025; bộ dữ liệu được OCHA rà soát ngày 25/09/2025, phiên bản v02.",
+      "new": "Bộ dữ liệu theo mốc 01/07/2025; OCHA rà soát ngày 25/09/2025, phiên bản v02.",
+      "reason": "Mốc tạo dữ liệu không đồng nhất ngày hiệu lực nghị quyết."
+    },
+    {
+      "target": "administration.snapshots[2025].note",
+      "old": "34 tỉnh, thành theo bộ dữ liệu GSO/OCHA sau sắp xếp năm 2025. Khi tra cứu năm 2025, bản đồ này thể hiện mốc sau ngày 01/07, không đại diện cho sáu tháng đầu năm. Đường ranh được lược bớt đỉnh để hiển thị; không dùng cho đo đạc pháp lý.",
+      "new": "34 tỉnh, thành theo bộ dữ liệu GSO/OCHA sau sắp xếp năm 2025. Nghị quyết sắp xếp có hiệu lực ngày 12/06/2025; chính quyền tại các đơn vị mới chính thức hoạt động từ 01/07/2025. Bản đồ hiển thị theo mốc dữ liệu tháng 7, không đại diện cho mọi thời điểm trong năm. Đường ranh được lược bớt đỉnh để hiển thị; không dùng cho đo đạc pháp lý.",
+      "reason": "Làm rõ ba mốc pháp lý, hoạt động và dữ liệu."
+    }
+  ],
+  "mapReview": {
+    "sourceZipSha256": "20d8e38baf8ea958d149883bc9b8e10f72c703bfdc79cb655b4fe16534c2f003",
+    "rawAreaAndDateChecks": "All51 previously retained rows match source entity, source range and Area values; no numeric provenance mismatch.",
+    "retainedReconstructions": 46,
+    "removedLayerIds": [
+      "clio-vn-23-1534-1539",
+      "clio-vn-24-1534-1539",
+      "clio-vn-45-1709-1756",
+      "clio-vn-46-1709-1712",
+      "clio-vn-47-1713-1774"
+    ],
+    "trimmedLayers": [
+      {
+        "id": "clio-vn-25-1540-1571",
+        "old": [
+          1540,
+          1571
+        ],
+        "new": [
+          1554,
+          1571
+        ]
+      },
+      {
+        "id": "clio-vn-26-1540-1578",
+        "old": [
+          1540,
+          1578
+        ],
+        "new": [
+          1554,
+          1578
+        ]
+      },
+      {
+        "id": "clio-vn-42-1677-1708",
+        "old": [
+          1677,
+          1708
+        ],
+        "new": [
+          1677,
+          1707
+        ]
+      },
+      {
+        "id": "clio-vn-44-1700-1708",
+        "old": [
+          1700,
+          1708
+        ],
+        "new": [
+          1700,
+          1707
+        ]
+      }
+    ],
+    "exclusions": [
+      {
+        "from": 1534,
+        "to": 1553,
+        "reason": "Lớp nguồn tô vùng Thuận Hóa và Hội An thuộc nhà Lê từ năm 1534, sớm hơn quá trình giành lại quyền kiểm soát được tư liệu mô tả. Chưa hiển thị hình tô và diện tích cho khoảng này trong khi đối chiếu lại.",
+        "sourceIds": [
+          "macEarlyControl"
+        ],
+        "checks": [
+          "Các điểm Phú Xuân và Hội An nằm trong vùng Lê Dynasty nguồn1534–1539/1540–1571; tư liệu Viện Sử học mô tả các bước1539,1540,1546 và1554."
+        ]
+      },
+      {
+        "from": 1708,
+        "to": 1802,
+        "reason": "Bản phục dựng hiện có chưa phản ánh phù hợp việc Hà Tiên quy thuộc chúa Nguyễn từ năm 1708, dinh Long Hồ, phạm vi Nam Bộ và các lần chuyển quyền kiểm soát cuối thế kỷ XVIII. Hình tô và diện tích từ hình này tạm chưa hiển thị trong khi đối chiếu lại.",
+        "sourceIds": [
+          "hatien1708",
+          "longho",
+          "landhistory",
+          "tayson"
+        ],
+        "checks": [
+          "Nguồn đặt điểm Hà Tiên trong Cambodia ở các mốc 1708–1731; chưa phản ánh việc Mạc Cửu quy thuộc và nhận chức Tổng binh của chúa Nguyễn năm 1708.",
+          "Nguồn đặt Cái Bè và Vĩnh Long trong Cambodia ở các mốc sau 1732/1757, trái tư liệu hành chính về Long Hồ.",
+          "Nguồn còn đặt Thăng Long trong Qing Dynasty năm 1789 và Phú Xuân trong Tây Sơn năm 1801; không phù hợp diễn biến đã được đối chiếu."
+        ]
+      },
+      {
+        "from": 1973,
+        "to": 1975,
+        "reason": "Sau Hiệp định Paris, vùng kiểm soát tại miền Nam đan xen và có Chính phủ Cách mạng lâm thời. Lớp hai mảng hiện có chưa phản ánh đầy đủ bối cảnh này nên tạm chưa hiển thị.",
+        "sourceIds": [
+          "paris1973",
+          "paristext",
+          "prg"
+        ],
+        "checks": [
+          "Lớp nguồn chỉ có Việt Nam Dân chủ Cộng hòa và Việt Nam Cộng hòa; không thể dùng như bản đồ đầy đủ về kiểm soát miền Nam."
+        ]
+      }
+    ],
+    "spotChecks": {
+      "1534": {
+        "sourceLeIncludes": [
+          "Vinh",
+          "PhuXuan",
+          "HoiAn"
+        ],
+        "sourceMacIncludes": [
+          "ThangLong",
+          "ThanhHoa"
+        ]
+      },
+      "1708": {
+        "sourceNguyenIncludes": [
+          "PhuXuan",
+          "HoiAn",
+          "SaiGon",
+          "BienHoa"
+        ],
+        "sourceCambodiaIncludes": [
+          "MyTho",
+          "HaTien"
+        ]
+      }
+    }
+  },
+  "administrationChecks": {
+    "1466": 13,
+    "1471": 14,
+    "1832": 31,
+    "2009": {
+      "provinces": 58,
+      "cities": 5
+    },
+    "2025": {
+      "provinces": 28,
+      "cities": 6,
+      "resolutionEffective": "2025-06-12",
+      "operationDate": "2025-07-01",
+      "sourceSnapshot": "2025-07-01",
+      "sourceReviewed": "2025-09-25"
+    }
+  },
+  "sources": {
+    "ankhe": {
+      "title": "Kỹ nghệ đá cũ An Khê: nghiên cứu của nhóm khai quật Việt–Nga",
+      "publisher": "Viện Khảo cổ và Dân tộc học, Viện Hàn lâm Khoa học Nga; Viện Khảo cổ học Việt Nam",
+      "url": "https://archaeology.nsc.ru/en/publications/jr-aeae-en/18-46-3/annot-01/"
+    },
+    "predongson": {
+      "title": "Phùng Nguyên, Đồng Đậu và Gò Mun",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/4016/cac-van-hoa-tien-djong-son-phung-nguyen-djong-djau-go-mun-khoang-4-000-2-500-nam-cach-ngay-nay"
+    },
+    "dongson": {
+      "title": "Văn hóa Đông Sơn: phạm vi và niên đại",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/2004/68340/van-hoa-djong-son-phat-hien-va-nghien-cuu.html"
+    },
+    "aulac": {
+      "title": "Giả thuyết về sự thành lập nước Âu Lạc",
+      "publisher": "Ban Quản lý khu di tích Cổ Loa",
+      "url": "https://thanhcoloa.vn/thanh-lap-nha-nuoc-au-lac"
+    },
+    "earlyindependence": {
+      "title": "Cuộc đấu tranh giành độc lập dân tộc thế kỷ I–X",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsuquocgia.vn/vi/Articles/4045/cuoc-djau-tranh-gianh-djoc-lap-dan-toc-the-ky-1-10"
+    },
+    "trieu248": {
+      "title": "Khu di tích Bà Triệu",
+      "publisher": "Cục Di sản văn hóa",
+      "url": "https://dsvh.gov.vn/di-tich-lich-su-va-kien-truc-nghe-thuat-khu-di-tich-ba-trieu-1237"
+    },
+    "vanxuan": {
+      "title": "Vạn Xuân và các chính quyền tự chủ, 544–602",
+      "publisher": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài, Bộ Ngoại giao",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/vii.-nha-tien-ly-va-nha-trieu-58-nam-544-602-quoc-hieu-van-xuan-kinh-do-long-bien.html"
+    },
+    "mai713": {
+      "title": "Khảo cứu lại cuộc khởi nghĩa Mai Thúc Loan — Phan Huy Lê",
+      "publisher": "Khoa Lịch sử, Trường ĐH KHXH&NV, ĐHQG Hà Nội",
+      "url": "https://his.ussh.vnu.edu.vn/vi/news/nguyen-viet-hoang/khao-cuu-lai-cuoc-khoi-nghia-mai-thuc-loan-gs-vs-phan-huy-le-5743.html"
+    },
+    "phunghung": {
+      "title": "Phùng Hưng và vấn đề niên đại cuối thế kỷ VIII",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsuquocgia.vn/vi/Articles/3098/12335/chuyen-ve-phung-hung-cua-djat-djuong-lam-hai-vua.html"
+    },
+    "ngo938": {
+      "title": "Ngô Quyền và chiến thắng Bạch Đằng năm 938",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/3098/13934/ngo-quyen-va-chienthang-bach-dang-nam-938.html"
+    },
+    "nationalnames": {
+      "title": "Quốc hiệu và kinh đô qua các thời kỳ",
+      "publisher": "Bảo tàng Lịch sử Quốc gia — Trịnh Sinh",
+      "url": "https://baotanglichsu.vn/VI/Articles/3101/71478/bau-vat-ke-chuyen-kinh-djo-nuoc-viet.html"
+    },
+    "lehoan": {
+      "title": "Lê Hoàn lên ngôi năm 980 và kháng chiến chống Tống năm 981",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/VI/Articles/3097/15910/mua-xuan-nam-981-khang-chien-chong-quan-tong-lan-thu-nhat-thang-loi.html"
+    },
+    "ly": {
+      "title": "Thời Lý, 1009–1225",
+      "publisher": "Bảo tàng Lịch sử TP. Hồ Chí Minh",
+      "url": "https://www.baotanglichsutphcm.com.vn/trung-bay/trung-bay-thuong-xuyen/lich-su-viet-nam-tu-thoi-nguyen-thuy-den-thoi-nguyen/phong-4-thoi-ly-1009-1225"
+    },
+    "tran": {
+      "title": "Thời Trần–Hồ và cách ghi 1225/1226",
+      "publisher": "Bảo tàng Lịch sử TP. Hồ Chí Minh",
+      "url": "https://www.baotanglichsutphcm.com.vn/phong-5-thoi-tran-ho-1226--1407"
+    },
+    "mongol1258": {
+      "title": "Kháng chiến chống Mông Cổ và Đông Bộ Đầu năm 1258",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/2001/66125/noi-gan-lien-voi-chien-cong-hien-hach-cua-nha-tran.html"
+    },
+    "ho": {
+      "title": "Nhà Hồ, Đại Ngu và cuộc xâm lược của nhà Minh",
+      "publisher": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài, Bộ Ngoại giao",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xv.-nha-ho-1400-1407-quoc-hieu-dai-ngu-kinh-do-tay-do-thanh-hoa-.html"
+    },
+    "leandmac": {
+      "title": "Lê sơ, Mạc, Lê Trung hưng và các cuộc phân tranh",
+      "publisher": "Bảo tàng Lịch sử TP. Hồ Chí Minh",
+      "url": "https://www.baotanglichsutphcm.com.vn/trung-bay/trung-bay-thuong-xuyen/lich-su-viet-nam-tu-thoi-nguyen-thuy-den-thoi-nguyen/phong-9-thoi-le-so-mac-le-trung-hung-1428--1788"
+    },
+    "mac": {
+      "title": "Nhà Mạc tại Thăng Long và ở Cao Bằng",
+      "publisher": "Bảo tàng Lịch sử Quốc gia — nghiên cứu Trần Thị Vinh",
+      "url": "https://baotanglichsuquocgia.vn/vi/Articles/3129/17861/nha-mac-va-thoi-djai-nha-mac-hon-hai-muoi-nam-nghien-cuu-va-nhan-thuc.html"
+    },
+    "tayson": {
+      "title": "Phong trào và triều Tây Sơn, 1771–1802",
+      "publisher": "Bảo tàng Lịch sử TP. Hồ Chí Minh",
+      "url": "https://www.baotanglichsutphcm.com.vn/trung-bay/trung-bay-thuong-xuyen/lich-su-viet-nam-tu-thoi-nguyen-thuy-den-thoi-nguyen/phong-10-thoi-tay-son-1771-1802"
+    },
+    "rachgam": {
+      "title": "Chiến thắng Rạch Gầm–Xoài Mút",
+      "publisher": "Cục Di sản văn hóa",
+      "url": "https://dsvh.gov.vn/di-tich-lich-su-dia-diem-chien-thang-rach-gam-xoai-mut-1209"
+    },
+    "nguyen": {
+      "title": "Triều Nguyễn, 1802–1945",
+      "publisher": "Bảo tàng Lịch sử TP. Hồ Chí Minh",
+      "url": "https://www.baotanglichsutphcm.com.vn/trung-bay/trung-bay-thuong-xuyen/lich-su-viet-nam-tu-thoi-nguyen-thuy-den-thoi-nguyen/phong-12-thoi-nguyen-1802--1945"
+    },
+    "archivesadmin": {
+      "title": "Địa giới hành chính thời quân chủ",
+      "publisher": "Trung tâm Lưu trữ quốc gia I",
+      "url": "https://www.archives.org.vn/gioi-thieu-tai-lieu-nghiep-vu/ky-i-dia-gioi-hanh-chinh-viet-nam-thoi-ky-quan-chu.htm"
+    },
+    "phungthien": {
+      "title": "Trung Đô đổi thành phủ Phụng Thiên năm 1469",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsuquocgia.vn/vi/Articles/3096/6020/thang-long-duoi-thoi-phuc-hung-cua-djai-viet.html"
+    },
+    "longho": {
+      "title": "Dinh Long Hồ từ năm 1732 và những biến động ở Nam Bộ",
+      "publisher": "HĐND tỉnh Vĩnh Long — tư liệu lịch sử địa phương",
+      "url": "https://hdnd.vinhlong.gov.vn/default.aspx?id=200384&tabid=12746"
+    },
+    "landhistory": {
+      "title": "Hà Nội–Huế–Sài Gòn và tiến trình lãnh thổ, 1069–1802",
+      "publisher": "Nguyễn Quang Ngọc, Tạp chí Khoa học Đại học Huế, 2020",
+      "url": "https://jos.hueuni.edu.vn/index.php/hujos-ssh/article/download/6058/1076/19091"
+    },
+    "invasion1858": {
+      "title": "Châu bản về cuộc chống liên quân Pháp–Tây Ban Nha tại Đà Nẵng",
+      "publisher": "Trung tâm Lưu trữ quốc gia I",
+      "url": "https://archives.org.vn/gioi-thieu-tai-lieu-nghiep-vu/chau-ban-trieu-nguyen-ve-cuoc-khang-chien-chong-lien-quan-phap-tay-ban-nha-tai-da-nang-nhung-ngay-dau.htm"
+    },
+    "colonial": {
+      "title": "Địa giới và cơ cấu cai trị thời thuộc địa",
+      "publisher": "Trung tâm Lưu trữ quốc gia I",
+      "url": "https://www.archives.org.vn/gioi-thieu-tai-lieu-nghiep-vu/ky-ii-dia-gioi-hanh-chinh-viet-nam-thoi-ky-thuoc-dia-phap.htm"
+    },
+    "canvuong": {
+      "title": "Dụ Cần Vương và phong trào chống Pháp",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/3096/12032/du-can-vuong-djinh-cao-cua-truyen-thong-yeu-nuoc.html"
+    },
+    "dongdu": {
+      "title": "Đông Du: Phan Bội Châu, Cường Để và các du học sinh",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/3097/14624/phong-trao-djongdu-1905-1908-mot-hinh-thuc-xay-dung-luc-luong-cach-mang-nhung-namdjau-the-ky-xx.html"
+    },
+    "duytan": {
+      "title": "Phan Châu Trinh và hoạt động Duy Tân",
+      "publisher": "Cổng Thông tin điện tử Chính phủ",
+      "url": "https://baochinhphu.vn/quang-nam-to-chuc-hoi-thao-ve-nha-yeu-nuoc-phan-chau-trinh-10222090910065146.htm"
+    },
+    "party1930": {
+      "title": "Thành lập Đảng và phong trào cách mạng 1930–1945",
+      "publisher": "Cổng Thông tin điện tử Chính phủ",
+      "url": "https://baochinhphu.vn/su-hinh-thanh-phat-trien-hoan-thien-duong-loi-chien-luoc-cach-mang-giai-phong-dan-toc-cua-dang-thoi-ky-1930-1945-102299495.htm"
+    },
+    "august1945": {
+      "title": "Từ Ủy ban Dân tộc giải phóng đến Chính phủ lâm thời năm 1945",
+      "publisher": "Cổng Thông tin điện tử Chính phủ",
+      "url": "https://chinhphu.vn/giai-doan-1945-1954-khang-chien-va-kien-quoc/i-tu-uy-ban-dan-toc-giai-phong-den-chinh-phu-lam-thoi-nuoc-viet-nam-dan-chu-cong-hoa-10001588"
+    },
+    "nambo1945": {
+      "title": "Nam Bộ kháng chiến, 23/9/1945",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/3097/61816/ngay-nam-bokhang-chien-23-9-1945.html"
+    },
+    "military1945": {
+      "title": "Lịch sử tư tưởng quân sự Việt Nam, tập 4: 1945–1975",
+      "publisher": "Kho tư liệu, văn kiện Đảng",
+      "url": "https://tulieuvankien.dangcongsan.vn/van-kien-tu-lieu-ve-dang/book/sach-chinh-tri/lich-su-tu-tuong-quan-su-viet-nam-tap-4-tu-nam-1945-den-nam-1975-328"
+    },
+    "border1950": {
+      "title": "Chiến dịch Biên giới Thu–Đông 1950",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/2002/68257/chien-dich-bien-gioi-thu-djong-16-9-17-10-1950-su-thanh-cong-trong-su-dung-ke-hoach-tac-chien.html"
+    },
+    "genevaagreement": {
+      "title": "Hiệp định đình chỉ chiến sự ở Việt Nam, đề ngày 20/7/1954; phụ lục giới tuyến",
+      "publisher": "Office of the Historian — bản văn trong FRUS",
+      "url": "https://history.state.gov/historicaldocuments/frus1952-54v16/d1035"
+    },
+    "genevadeclaration": {
+      "title": "Tuyên bố cuối cùng ngày 21/7/1954, đặc biệt khoản 6",
+      "publisher": "Office of the Historian — bản văn trong FRUS",
+      "url": "https://history.state.gov/historicaldocuments/frus1952-54v16/d1038"
+    },
+    "prg": {
+      "title": "Chính phủ Cách mạng lâm thời Cộng hòa miền Nam Việt Nam, 1969–1976",
+      "publisher": "Cổng Thông tin điện tử Chính phủ",
+      "url": "https://chinhphu.vn/thanh-vien-chinh-phu-qua-cac-thoi-ky-68352?governId=614"
+    },
+    "prgestablished": {
+      "title": "Thành lập Chính phủ Cách mạng lâm thời ngày 6/6/1969",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsuquocgia.vn/vi/Articles/3097/19253/ngay-6-6-1969-thanh-lap-chinh-phu-cach-mang-lam-thoi-cong-hoa-mien-nam-viet-nam.html"
+    },
+    "vietnamstate": {
+      "title": "Tài liệu về Chính phủ Quốc gia Việt Nam năm 1949",
+      "publisher": "Trung tâm Lưu trữ quốc gia IV",
+      "url": "https://mocban.vn/ve-chung-toi/phong-tai-lieu-tieu-bieu/"
+    },
+    "rvn1955": {
+      "title": "Tuyên bố Việt Nam Cộng hòa ngày 26/10/1955",
+      "publisher": "Bộ Ngoại giao Hoa Kỳ — tư liệu lưu trữ",
+      "url": "https://2009-2017.state.gov/outofdate/bgn/vietnam/22742.htm"
+    },
+    "paris1973": {
+      "title": "Hiệp định Paris ngày 27/1/1973: văn bản và các bên ký kết",
+      "publisher": "United Nations Treaty Collection",
+      "url": "https://treaties.un.org/Pages/showDetails.aspx?objid=080000028010e206"
+    },
+    "paristext": {
+      "title": "Toàn văn Hiệp định Paris, UNTS tập 935",
+      "publisher": "Liên Hợp Quốc",
+      "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%20935/v935.pdf"
+    },
+    "unification1976": {
+      "title": "Kỳ họp Quốc hội và thống nhất nhà nước năm 1976",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/3097/74768/48-nam-mot-ky-hop-lich-su-cua-quoc-hoi.html"
+    },
+    "parliament1976": {
+      "title": "Tư liệu Quốc hội về quá trình thống nhất nhà nước",
+      "publisher": "Quốc hội Việt Nam",
+      "url": "https://quochoi.vn/tulieuquochoi/anpham/Pages/anpham.aspx?AnPhamItemID=233"
+    },
+    "southwest": {
+      "title": "Chiến đấu bảo vệ biên giới Tây Nam, 1977–1979",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/2002/68153/cuoc-chien-djau-bao-ve-to-quoc-tren-bien-gioi-tay-nam-cua-nhan-dan-viet-nam-tu-ngay-30-4-1977-djen-7-1-1979.html"
+    },
+    "north1979": {
+      "title": "Cuộc chiến đấu bảo vệ biên giới phía Bắc 1979",
+      "publisher": "Thông tấn xã Việt Nam — Nhân vật và Sự kiện",
+      "url": "https://nvsk.vnanet.vn/su-kien/cuoc-chien-dau-bao-ve-bien-gioi-phia-bac-1979-2-141783.vna"
+    },
+    "un1977": {
+      "title": "Việt Nam gia nhập Liên Hợp Quốc ngày 20/9/1977",
+      "publisher": "Liên Hợp Quốc tại Việt Nam",
+      "url": "https://vietnam.un.org/en/about/about-the-un"
+    },
+    "doimoi": {
+      "title": "Đại hội VI, tháng 12/1986 và đường lối Đổi mới",
+      "publisher": "Kho tư liệu, văn kiện Đảng",
+      "url": "https://tulieuvankien.dangcongsan.vn/ban-chap-hanh-trung-uong-dang/dai-hoi-dang/lan-thu-vi/dai-hoi-dai-bieu-toan-quoc-lan-thu-vi-cua-dang-19"
+    },
+    "asean": {
+      "title": "Việt Nam gia nhập ASEAN, 28/7/1995",
+      "publisher": "ASEAN Secretariat",
+      "url": "https://asean.org/asean-milestone/"
+    },
+    "us1995": {
+      "title": "Tuyên bố bình thường hóa quan hệ Việt Nam–Hoa Kỳ năm 1995",
+      "publisher": "Cục Văn thư và Lưu trữ nhà nước",
+      "url": "https://luutru.gov.vn/cong-bo-gioi-thieu-tai-lieu/tuyen-bo-cua-tong-thong-hoa-ky-bill-clinton-ve-binh-thuong-hoa-quan-he-ngoai-giao-voi-viet-nam-ngay-11-7-1995.htm"
+    },
+    "wto": {
+      "title": "Việt Nam trở thành thành viên WTO ngày 11/1/2007",
+      "publisher": "World Trade Organization",
+      "url": "https://www.wto.org/english/thewto_e/acc_e/a1_vietnam_e.htm"
+    },
+    "evfta": {
+      "title": "EVFTA: ngày có hiệu lực 1/8/2020",
+      "publisher": "Hội đồng Liên minh châu Âu — cơ quan lưu chiểu",
+      "url": "https://www.consilium.europa.eu/en/documents/treaties-agreements/agreement/?DocLanguage=en&id=2019016"
+    },
+    "us2023": {
+      "title": "Tuyên bố chung về Đối tác chiến lược toàn diện Việt Nam–Hoa Kỳ",
+      "publisher": "Cổng Thông tin điện tử Chính phủ",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-tuyen-bo-chung-ve-nang-cap-quan-he-viet-nam-hoa-ky-len-doi-tac-chien-luoc-toan-dien-119230911120518326.htm"
+    },
+    "cliopatria": {
+      "title": "Phương pháp và giới hạn của Cliopatria",
+      "publisher": "Bennett và cộng sự, Scientific Data 12:247, 2025",
+      "url": "https://escholarship.org/content/qt21t5k2gq/qt21t5k2gq.pdf"
+    },
+    "palaeolithic_museum": {
+      "title": "Thời đại đồ đá cũ",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/4038/thoi-djai-djo-dja-cu"
+    },
+    "neolithic_museum": {
+      "title": "Thời đại đồ đá mới",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/4039/thoi-djai-djo-dja-moi"
+    },
+    "vanlang_aulac_museum": {
+      "title": "Nhà nước Văn Lang – Âu Lạc",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/4043/nha-nuoc-van-lang-au-lac"
+    },
+    "culture1_10": {
+      "title": "Cuộc đấu tranh bảo tồn và tiếp thu, phát triển nền văn hóa dân tộc, thế kỷ 1–10",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/4044/cuoc-djau-tranh-bao-ton-va-tiep-thu-phat-trien-nen-van-hoa-dan-toc-the-ky-1-10"
+    },
+    "han_administration": {
+      "title": "Việt Nam sử lược, Quyển II: Bắc thuộc thời đại – Chương I + II",
+      "publisher": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài — bản đăng lại tác phẩm Trần Trọng Kim",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/viet-nam-su-luoc/quyen-ii-bac-thuoc-thoi-dai-chuong-i-ii.html"
+    },
+    "trung40": {
+      "title": "Cuộc khởi nghĩa Hai Bà Trưng (năm 40–43 sau Công nguyên)",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/VI/Articles/3098/13485/cuoc-khoi-nghia-hai-ba-trung-nam-40-43-sau-cong-nguyen.html"
+    },
+    "annam679": {
+      "title": "Giới thiệu một số công trình nghiên cứu của GS. Bửu Cầm về lịch sử, văn hóa Việt Nam",
+      "publisher": "Khoa Văn học, Trường Đại học KHXH&NV, ĐHQG TP. Hồ Chí Minh — Nguyễn Tuấn Cường",
+      "url": "https://www.khoavanhoc-ngonngu.edu.vn/nghien-cuu/h%C3%A1n-n%C3%B4m/7369-gi%E1%BB%9Bi-thi%E1%BB%87u-m%E1%BB%99t-s%E1%BB%91-c%C3%B4ng-tr%C3%ACnh-nghi%C3%AAn-c%E1%BB%A9u-c%E1%BB%A7a-gs-b%E1%BB%ADu-c%E1%BA%A7m-v%E1%BB%81-l%E1%BB%8Bch-s%E1%BB%AD,-v%C4%83n-ho%C3%A1-vi%E1%BB%87t-nam.html"
+    },
+    "khuc_reform": {
+      "title": "Vài nét về cuộc cải cách đầu tiên trong lịch sử Việt Nam",
+      "publisher": "Bảo tàng Lịch sử Quốc gia — Hoài An",
+      "url": "https://baotanglichsu.vn/VI/Articles/3096/19556/vai-net-ve-cuoc-cai-cach-djau-tien-trong-lich-su-viet-nam.html"
+    },
+    "phung_pottery": {
+      "title": "Những nét cơ bản về loại hình gốm trong văn hóa Phùng Nguyên",
+      "publisher": "Bảo tàng Lịch sử Quốc gia — Bùi Thị Thu Phương",
+      "url": "https://baotanglichsu.vn/VI/Articles/3101/69617/nhung-net-co-ban-ve-loai-hinh-gom-trong-van-hoa-phung-nguyen.html"
+    },
+    "phung_spindle": {
+      "title": "Dọi se sợi",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/1002/28040/doi-se-soi.html"
+    },
+    "gomun_fishing": {
+      "title": "Lưỡi câu — văn hóa Gò Mun",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/1002/28049/luoi-cau.html"
+    },
+    "ngodinhmuseum": {
+      "title": "Thời Ngô – Đinh – Tiền Lê: thiết chế nhà nước và di vật",
+      "publisher": "Bảo tàng Lịch sử TP. Hồ Chí Minh",
+      "url": "https://www.baotanglichsutphcm.com.vn/trung-bay/trung-bay-thuong-xuyen/lich-su-viet-nam-tu-thoi-nguyen-thuy-den-thoi-nguyen/phong-3-thoi-ngo-dinh-tien-le-939-1009"
+    },
+    "militaryearly": {
+      "title": "Lịch sử tư tưởng quân sự Việt Nam, tập 1: từ thế kỷ III TCN đến thế kỷ XV",
+      "publisher": "Kho tư liệu, văn kiện Đảng — công trình Viện Lịch sử quân sự Việt Nam",
+      "url": "https://tulieuvankien.dangcongsan.vn/van-kien-tu-lieu-ve-dang/book/sach-chinh-tri/lich-su-tu-tuong-quan-su-viet-nam-tap-1-tu-the-ky-iii-tr-cn-den-the-ky-xv-324"
+    },
+    "dinhunification": {
+      "title": "Nhà Đinh với sự nghiệp thống nhất đất nước",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/VI/Articles/3096/10060/nha-djinh-voi-su-nghiep-thong-nhat-djat-nuoc.html"
+    },
+    "dinhcoin": {
+      "title": "Ghi chú về tiền Thái Bình hưng bảo — Phạm Quốc Quân",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://vnmh.com.vn/vi/Articles/3096/4804/ghi-chu-ve-tien-thai-binh-hung-bao.html"
+    },
+    "letichdien": {
+      "title": "Lê Hoàn, nhà vua đầu tiên cày tịch điền — Tam Mai",
+      "publisher": "Tạp chí Di sản văn hóa số 20; tác giả Bảo tàng Hà Nam",
+      "url": "https://dsvh.gov.vn/Upload/files/Tap%20chi%20DSVH/So%2020/2013_Le%20Hoan%20nha%20vua%20dau%20tien%20cay%20tich%20dien.pdf"
+    },
+    "lelaw": {
+      "title": "Đặc quyền pháp luật của quý tộc thời Lê sơ qua Quốc triều hình luật",
+      "publisher": "Bảo tàng Lịch sử Quốc gia — Phạm Hoàng Mạnh Hà",
+      "url": "https://baotanglichsu.vn/VI/Articles/3096/69672/djac-quyen-phap-luat-cua-quy-toc-thoi-le-so-qua-quoc-trieu-hinh-luat.html"
+    },
+    "lethanhtong": {
+      "title": "Vua Lê Thánh Tông: giáo dục và bia tiến sĩ",
+      "publisher": "Trung tâm Hoạt động Văn hóa Khoa học Văn Miếu – Quốc Tử Giám",
+      "url": "https://vanmieu.gov.vn/vi/visit/notable-figures/le-thanh-tong"
+    },
+    "macceramics": {
+      "title": "Gốm Việt Nam – Một truyền thống riêng biệt",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/VI/Articles/3101/72682/gom-viet-nam-mot-truyen-thong-rieng-biet.html"
+    },
+    "letrunghung": {
+      "title": "Nhà Lê Trung hưng, 1533–1788",
+      "publisher": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài, Bộ Ngoại giao",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xx.-nha-le-trung-hung-255-nam-1533-1788-.html"
+    },
+    "phohienlife": {
+      "title": "Đô thị thương cảng Phố Hiến",
+      "publisher": "Bảo tàng Lịch sử Quốc gia — giới thiệu chuyên khảo Đăng Trường",
+      "url": "https://baotanglichsu.vn/VI/Articles/3129/14646/djo-thi-thuong-cang-pho-hien.html"
+    },
+    "hoianlife": {
+      "title": "Di tích kiến trúc nghệ thuật Đô thị cổ Hội An",
+      "publisher": "Cục Di sản văn hóa",
+      "url": "https://dsvh.gov.vn/di-tich-kien-truc-nghe-thuat-do-thi-co-hoi-an-2942"
+    },
+    "quangtrungdocs": {
+      "title": "Văn bản Quang Trung lưu giữ tại Bảo tàng Lịch sử Quốc gia",
+      "publisher": "Bảo tàng Lịch sử Quốc gia — Đinh Quỳnh Hoa",
+      "url": "https://baotanglichsu.vn/vi/Articles/3101/18710/van-ban-quang-trung-luu-giu-tai-bao-tang-lich-su-quoc-gia.html"
+    },
+    "minhadmin": {
+      "title": "Tổ chức bộ máy chính quyền địa phương nhìn từ cải cách của vua Minh Mệnh",
+      "publisher": "Trung tâm Lưu trữ quốc gia I",
+      "url": "https://www.archives.org.vn/gioi-thieu-tai-lieu-nghiep-vu/to-chuc-bo-may-chinh-quyen-dia-phuong-nhin-tu-cai-cach-cua-vua-minh-menh.htm"
+    },
+    "nguyencongtru": {
+      "title": "Nguyễn Công Trứ – Nhà khẩn hoang kiệt xuất qua tài liệu cổ",
+      "publisher": "Ban Quản lý khu di tích Nguyễn Du — bài Nguyễn Hồng Nhung, Trung tâm Lưu trữ quốc gia I",
+      "url": "https://nguyendu.com.vn/vi/nguyen-cong-tru---nha-khan-hoang-kiet-xuat-qua-tai-lieu-co-5E99EFC17963540A9EC72A12A8740345.html"
+    },
+    "trinhletter": {
+      "title": "Thư của chúa Trịnh Tráng trong Lưu trữ Vatican",
+      "publisher": "Viện Nghiên cứu Hán Nôm, Viện Hàn lâm Khoa học xã hội Việt Nam",
+      "url": "https://hannom.vass.gov.vn/van-hoa-thuong-thuc-han-nom/di-san-han-nom-tren-truong-quoc-te-thu-cua-chua-trinh-trang-trong-luu-tru-vatican-576269"
+    },
+    "division1775": {
+      "title": "Hoạt động của quân đội thời chúa Nguyễn (Phần 2): chiến tranh và chiến dịch 1774–1775",
+      "publisher": "Cổng thông tin Visit Huế — Sở Văn hóa, Thể thao và Du lịch thành phố Huế",
+      "url": "https://visithue.vn/HOAT-DONG-CUA-QUAN-DOI-THOI-CHUA-NGUYEN-Phan-2.html/?pid=MTc3MzV8Y3NkbGRs0"
+    },
+    "modern-truongdinh": {
+      "title": "Trương Định khởi nghĩa chống Pháp ở Gia Định",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/3097/15047/thang-9-1861-truong-djinhtruong-cong-djinh-khoi-nghia-chong-phap-o-gia-djinh.html"
+    },
+    "modern-colonialsociety": {
+      "title": "Đảng Cộng sản Việt Nam ra đời – bối cảnh xã hội thuộc địa và các khuynh hướng yêu nước",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/2002/68220/djang-cong-san-viet-nam-ra-djoi-buoc-ngoat-lich-su-cua-cach-mang-viet-nam.html"
+    },
+    "modern-democraticpress": {
+      "title": "Nhóm báo chí cách mạng thời kỳ 1936–1939",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/4053/nhom-bao-chi-cach-mang-thoi-ky-1936-1939"
+    },
+    "modern-vietminh1941": {
+      "title": "19/5/1941: Thành lập Mặt trận Việt Minh",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/3097/16382/19-5-1941-thanh-lap-mat-tran-viet-minh.html"
+    },
+    "modern-famine1945": {
+      "title": "Nạn đói 1944–1945: Ký ức 70 năm không thể phai mờ",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/2002/68183/nan-djoi-1944-1945-ky-uc-70-nam-khong-the-phai-mo.html"
+    },
+    "modern-literacy1945": {
+      "title": "Bình dân học vụ – thắp sáng tương lai",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/VI/Articles/3090/75718/thong-tin-bao-chi-trung-bay-chuyen-dje-binh-dan-hoc-vu-thap-sang-tuong-lai.html"
+    },
+    "modern-giap": {
+      "title": "Kỷ niệm ngày mất Đại tướng Võ Nguyên Giáp – Tổng Tư lệnh, chỉ huy trưởng Điện Biên Phủ",
+      "publisher": "Bảo tàng Chiến thắng Điện Biên Phủ",
+      "url": "https://btctdbp.svhttdl.dienbien.gov.vn/portal/pages/2021-10-5/Ky-niem-8-nam-ngay-mat-cua-Dai-tuong-Vo-Nguyen-Giabxol8rxhpnr0.aspx"
+    },
+    "modern-wartimeeducation": {
+      "title": "Hồ Chí Minh với việc xây dựng nền giáo dục phục vụ kháng chiến, 1945–1954",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/VI/Articles/3096/18167/chu-tich-ho-chi-minh-voi-viec-xay-dung-nen-giao-duc-phuc-vu-khang-chien-1945-1954.html"
+    },
+    "modern-northernsociety": {
+      "title": "Vai trò của hậu phương miền Bắc trong Đại thắng mùa Xuân năm 1975",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/VI/Articles/3096/73891/vai-tro-cua-hau-phuong-mien-bac-trong-djai-thang-mua-xuan-nam-1975.html"
+    },
+    "modern-recovery1973": {
+      "title": "Khôi phục và phát triển kinh tế, dồn sức chi viện cho miền Nam",
+      "publisher": "Cổng Thông tin điện tử Chính phủ",
+      "url": "https://chinhphu.vn/giai-doan-1955-1975-xay-dung-cnxh-va-dau-tranh-thong-nhat-dat-nuoc/5-khoi-phuc-va-phat-trien-kinh-te-don-suc-chi-vien-cho-mien-nam-2871"
+    },
+    "modern-rationing": {
+      "title": "Hiện vật thời kỳ bao cấp trước năm 1985",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/4087/68961/hien-vat-thoi-ky-bao-cap-truoc-nam-1985.html"
+    },
+    "modern-premiers": {
+      "title": "Thủ tướng Chính phủ các nhiệm kỳ từ năm 1945 – tư liệu các nhiệm kỳ lịch sử",
+      "publisher": "Cổng Thông tin điện tử Chính phủ",
+      "url": "https://chinhphu.vn/thu-tuong-chinh-phu-cac-nhiem-ky-tu-1945-den-nay-70558"
+    },
+    "modern-khoan10": {
+      "title": "Chính phủ nhiệm kỳ Quốc hội khóa VIII, 1987–1992 – triển khai Nghị quyết 10 năm 1988",
+      "publisher": "Cổng Thông tin điện tử Chính phủ",
+      "url": "https://chinhphu.vn/giai-doan-1986-2003-muoi-tam-nam-su-nghiep-doi-moi/i-chinh-phu-nhiem-ky-quoc-hoi-khoa-viii-1987-1992-2916"
+    },
+    "modern-trade1986": {
+      "title": "Giai đoạn 1986–2006: phát triển công thương và hội nhập kinh tế",
+      "publisher": "Bộ Công Thương",
+      "url": "https://moit.gov.vn/gioi-thieu/cac-thoi-ky-phat-trien/giai-doan-1986-2006.html"
+    },
+    "modern-aseantrade": {
+      "title": "Tăng cường hợp tác thương mại Việt Nam–ASEAN, 7/8/2007",
+      "publisher": "Bộ Ngoại giao",
+      "url": "https://mofa.gov.vn/vi/tin-chi-tiet/chi-tiet/tang-cuong-hop-tac-thuong-mai-viet-nam-asean-589.html"
+    },
+    "modern-thanglongunesco": {
+      "title": "Central Sector of the Imperial Citadel of Thang Long – Hanoi",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1328/"
+    },
+    "bronze_chronology2022": {
+      "title": "Copper-base metal supply during the northern Vietnamese Bronze and Iron Ages — Pryce et al.",
+      "publisher": "Archaeological and Anthropological Sciences; institutional record at The Chinese University of Hong Kong",
+      "url": "https://research.cuhk.edu.hk/en/publications/copper-base-metal-supply-during-the-northern-vietnamese-bronze-an-2/"
+    },
+    "hoabinh2021": {
+      "title": "Văn hóa Hòa Bình ở Việt Nam sau gần một thế kỷ phát hiện và nghiên cứu — Nguyễn Khắc Sử",
+      "publisher": "Bảo tàng Lịch sử Quốc gia, Thông báo khoa học 2021",
+      "url": "https://baotanglichsuquocgia.vn/DataFiles/2021/10/News/Ti%E1%BA%BFng%20Vi%E1%BB%87t/12.10.2021/Thong%20bao%20khoa%20hoc/Van%20hoa%20Hoa%20Binh%20sau...%20Nguyen%20Khac%20Su.pdf"
+    },
+    "hoabinh_economy2023": {
+      "title": "Các hoạt động kinh tế của cư dân văn hóa Hòa Bình từ 20.000 đến 7.000 năm BP — Nguyễn Khắc Sử",
+      "publisher": "Bảo tàng Lịch sử Quốc gia, Thông báo khoa học số 1, 2023",
+      "url": "https://baotanglichsu.vn/DataFiles/2023/09/News/Tieng%20Viet/20.9.2023/Thong%20bao%20khoa%20h%E1%BB%8Dc%20s%C3%B3%201%20nam%202023/008.pdf"
+    },
+    "horeforms": {
+      "title": "Những cải cách của Hồ Quý Ly cuối thế kỷ XIV – đầu thế kỷ XV",
+      "publisher": "Bảo tàng Lịch sử Quốc gia — Lê Khiêm tổng hợp từ Nguyễn Quang Ngọc và Phạm Ái Phương",
+      "url": "https://baotanglichsu.vn/VI/Articles/3098/14720/nhung-cai-cach-cua-ho-quy-ly-cuoi-the-ky-xiv-djau-the-ky-xv.html"
+    },
+    "hoexams": {
+      "title": "Những cải cách trong thi cử triều Hồ",
+      "publisher": "Bảo tàng Lịch sử Quốc gia — Đinh Văn Niêm, đăng lại bee.net.vn",
+      "url": "https://baotanglichsu.vn/vi/Articles/3091/6355/nhung-cai-cach-trong-thi-cu-trieu-ho.html"
+    },
+    "bach1288object": {
+      "title": "Cọc Bạch Đằng — hồ sơ hiện vật năm 1288",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/1002/28186/coc-bach-djang.html"
+    },
+    "thanglongexhibit": {
+      "title": "Kinh đô mãi muôn đời",
+      "publisher": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+      "url": "https://trungbayonline.hoangthanhthanglong.vn/GpThuDo/Index"
+    },
+    "modern-thanglong2010": {
+      "title": "Mít tinh, diễu binh, diễu hành kỷ niệm 1000 năm Thăng Long - Hà Nội",
+      "publisher": "Báo Điện tử Chính phủ / Cổng thông tin Hà Nội, 10/10/2010",
+      "url": "https://baochinhphu.vn/mit-tinh-dieu-binh-dieu-hanh-ky-niem-1000-nam-thang-long-ha-noi-10240164.htm"
+    },
+    "modern-border1979-vna": {
+      "title": "Cuộc chiến đấu bảo vệ biên giới phía Bắc 1979",
+      "publisher": "Thông tấn xã Việt Nam — Nhân vật và Sự kiện",
+      "url": "https://nvsk.vnanet.vn/su-kien/cuoc-chien-dau-bao-ve-bien-gioi-phia-bac-1979-2-141783.vna"
+    },
+    "modern-border1979-vov": {
+      "title": "Cuộc chiến bảo vệ biên giới phía Bắc: Để thế hệ trẻ hiểu rõ về lịch sử",
+      "publisher": "Đài Tiếng nói Việt Nam, 25/9/2019; dẫn PGS.TS Đinh Quang Hải, Viện trưởng Viện Sử học",
+      "url": "https://vov.gov.vn/cuoc-chien-bao-ve-bien-gioi-phia-bac-de-the-he-tre-hieu-ro-ve-lich-su-dtnew-104439?keyDevice=true"
+    },
+    "modern-rvn1955-frus": {
+      "title": "Despatch From the Ambassador in Vietnam (Reinhardt) to the Department of State, 29 November 1955",
+      "publisher": "U.S. Department of State, Office of the Historian — FRUS 1955–1957, Vietnam, Volume I, document 278",
+      "url": "https://history.state.gov/historicaldocuments/frus1955-57v01/d278"
+    },
+    "modern-premiers-readable": {
+      "title": "Các Thủ tướng tiền nhiệm",
+      "publisher": "Cổng Thông tin điện tử Chính phủ",
+      "url": "https://phamminhchinh.chinhphu.vn/cac-thu-tuong-tien-nhiem.htm"
+    },
+    "macEarlyControl": {
+      "title": "Lãnh thổ và quá trình giành quyền kiểm soát của Nam–Bắc triều, 1533–1554",
+      "publisher": "Viện Hàn lâm Khoa học xã hội Việt Nam — Viện Sử học",
+      "url": "https://vass.gov.vn/bai-nghien-cuu-khxh/nha-mac-voi-su-nghiep-bao-ve-chu-quyen-lanh-tho-quoc-gia-thoi-ky-dong-do-tai-thang-long-1527-1592-560480"
+    },
+    "hatien1708": {
+      "title": "Mạc Cửu và việc Hà Tiên quy thuộc chúa Nguyễn năm 1708 qua Mộc bản",
+      "publisher": "Cục Văn thư và Lưu trữ nhà nước — Trung tâm Lưu trữ quốc gia IV",
+      "url": "https://luutru.gov.vn/cong-bo-gioi-thieu-tai-lieu/mac-cuu-%E2%80%93-nguoi-co-cong-khai-pha-vung-dat-ha-tien.htm"
+    },
+    "admin2025resolution": {
+      "title": "Nghị quyết 202/2025/QH15 và thời điểm chính quyền mới hoạt động",
+      "publisher": "Cổng Thông tin điện tử Chính phủ / Quốc hội",
+      "url": "https://xaydungchinhsach.chinhphu.vn/quoc-hoi-thong-qua-nghi-quyet-sap-xep-don-vi-hanh-chinh-cap-tinh-119250612101356465.htm"
+    }
+  },
+  "retainedQualifications": [
+    "Âu Lạc khoảng 208–179 TCN là một giả thuyết, không đổi sang 257 TCN như một niên đại duy nhất.",
+    "Không phục dựng biên giới quốc gia cố định cho tiền sử; không đồng nhất văn hóa khảo cổ và triều đại.",
+    "Đông Sơn kéo dài sang đầu Công nguyên và có nơi tới thế kỷ II–III SCN; nguồn dongson trực tiếp xác nhận.",
+    "Mai Thúc Loan khoảng 713–722 được quy thuộc khảo cứu Phan Huy Lê; nguồn trực tiếp kết luận như vậy, có trình bày dị bản 722.",
+    "Phùng Hưng cuối thế kỷ VIII, niên đại tranh luận; không đổi neo 791 thành năm khởi nghĩa chắc chắn.",
+    "542 khởi nghĩa Lý Bí khác với xưng đế/lập Vạn Xuân 544.",
+    "Bạch Đằng 938 khác với Ngô Quyền xưng vương 939.",
+    "Các chi tiết miễn thuế Trưng Vương và dựng chùa Khai Quốc đã được quy thuộc giới thiệu sử liệu; không đổi thành chứng cứ khảo cổ.",
+    "1010 vẫn là Đại Cồ Việt; Lý Thánh Tông đổi quốc hiệu Đại Việt năm 1054.",
+    "Giữ cách ghi chuyển ngôi cuối 1225 âm lịch/đầu 1226 dương lịch, không coi hai niên đại là hai lần chuyển triều.",
+    "1258 là quân Mông Cổ; 1285 và 1287–1288 là quân Nguyên; giữ phạm vi tên gọi chung Mông–Nguyên.",
+    "Nhà Hồ dùng quốc hiệu Đại Ngu; quân Minh tiến công từ 1406, nhà Hồ thất bại 1407.",
+    "Nguyễn Trãi không bị gắn cứng với ngày khởi đầu Lam Sơn 1418; khởi nghĩa thắng lợi1427, Lê Lợi lên ngôi1428.",
+    "Nhà Mạc mất Thăng Long1592; chính quyền Mạc tại Cao Bằng tiếp tục đến1677.",
+    "Lê Trung hưng1533–1788/1789 và Tây Sơn cùng tồn tại; không nối tiếp thành chuỗi độc quyền.",
+    "Các cuộc chiến Trịnh–Nguyễn1627–1672 khác chặng phân chia kéo dài đến chiến dịch1774–1775.",
+    "Phong trào Tây Sơn1771 khác triều Nguyễn Nhạc1778 và Quang Trung1788.",
+    "Triều Nguyễn thành lập1802 và tiếp tục tồn tại sau cuộc tấn công1858.",
+    "Các mô tả Bắc Bộ/Bắc Trung Bộ,1069/1306/1471 và Nam Bộ thế kỷXVII–XVIII đều là khái quát; không đổi thành đường biên chính xác.",
+    "1858 identifies the French–Spanish coalition; 1859 campaign shift and gradual colonial/protectorate formation are retained.",
+    "Đông Du 1905–1909 with 1908 repression and 1909 expulsions is supported by dongdu; distinguish it from Duy Tân and Duy Tân Hội. The 1906 Duy Tân marker is expressly navigational, not an exact inception claim.",
+    "1945 Southern resistance and 19/12/1946 nationwide resistance remain distinct.",
+    "Geneva agreement dated20/7 and final declaration21/7, temporary military line along the described geography, and no national boundary inference remain accurate.",
+    "Quốc gia Việt Nam1949–1955, Việt Nam Cộng hòa from26/10/1955, PRG6/6/1969–1976, and four Paris parties remain accurate.",
+    "1972 is described as a strategic offensive consisting of campaigns; do not collapse it into one campaign.",
+    "30/4/1975 ending the North–South division is distinguished from formal state unification1976 and from actual control of disputed islands.",
+    "March1979 withdrawal does not imply an end to all border clashes; this qualification is correct despite needing a better source link.",
+    "UN20/9/1977; ASEAN28/7/1995; WTO11/1/2007 after2006 approval; EVFTA1/8/2020 distinct from EVIPA are all retained.",
+    "The2024 record is explicitly kind=overview and disclaims simultaneous annual events and unverified later years. The post2007 reading outcome says the period continues, not that its future targets have been reached.",
+    "1945 and1975 stage4 eventNotes have recordLabel disambiguation, preventing September1945 context from attaching to August/September2 and April30 context from attaching to the spring campaign record. Other year-only notes in these stages each correspond to a unique record."
+  ],
+  "limitations": [
+    "No claim of100%accuracy or complete coverage of all Vietnamese history.",
+    "Ancient chronology and political extents remain qualified.",
+    "Retained scholarly polygons are approximate and may omit disputes, dependencies and control changes.",
+    "Statistics retain the source definition; numeric area changes do not prove territorial change."
+  ],
+  "implementationChecks": {
+    "passed": true,
+    "periodChaptersVisited": 41,
+    "milestonesVisited": 79,
+    "reconstructionLayersRetained": 46,
+    "checks": [
+      "All embedded/source references resolve.",
+      "Existing 79 milestone and 41 chapter regression checks passed.",
+      "Neolithic livelihood, reform attribution, 2010 and1979 citation repairs checked.",
+      "Excluded dates1534–1553,1708–1802,1973–1975 draw no polygons or geometric area.",
+      "Adjacent1554,1707,1803,1976 map states remain available.",
+      "2025 administrative date clarification and34 units verified.",
+      "Review date, unique anchors, quiz/profile/settings flows verified."
+    ]
+  }
+}

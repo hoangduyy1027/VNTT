@@ -1,0 +1,44 @@
+[
+  {
+    "stage": 1,
+    "subperiod": 4,
+    "field": "government",
+    "before": "Lý Bí xưng đế năm 544, lập ban văn và ban võ; quyền lực về sau chuyển qua Triệu Quang Phục, Lý Phật Tử.",
+    "after": "Lý Bí xưng đế năm 544, tổ chức chính quyền Vạn Xuân. Về sau, việc duy trì quyền tự chủ gắn với chiến tranh chống nhà Lương và những biến động, tranh chấp quyền lực giữa các lực lượng của Triệu Quang Phục, Lý Phật Tử."
+  },
+  {
+    "stage": 1,
+    "subperiod": 4,
+    "field": "takeaways[0].text",
+    "before": "Lý Bí xưng đế năm 544; quyền lực về sau chuyển qua Triệu Quang Phục và Lý Phật Tử.",
+    "after": "Lý Bí xưng đế, đặt quốc hiệu Vạn Xuân năm 544; chặng tự chủ sau đó trải qua chiến tranh và những biến động quyền lực gắn với Triệu Quang Phục, Lý Phật Tử."
+  },
+  {
+    "stage": 2,
+    "subperiod": 10,
+    "field": "people/Trịnh Tùng/role",
+    "before": "Nắm binh quyền và đưa vua Lê trở lại Thăng Long sau thắng lợi năm 1592.",
+    "after": "Giành lại Thăng Long năm 1592; đón vua Lê Thế Tông về kinh năm 1593."
+  },
+  {
+    "stage": 2,
+    "subperiod": 4,
+    "field": "goal",
+    "before": "Ghi nhớ việc dời đô, đổi quốc hiệu và phát triển giáo dục thời Lý.",
+    "after": "Giải thích việc dời đô, đổi quốc hiệu và phát triển giáo dục phản ánh những mặt nào của công cuộc xây dựng nhà nước thời Lý."
+  },
+  {
+    "stage": 4,
+    "subperiod": 2,
+    "field": "government",
+    "before": "Miền Bắc do Việt Nam Dân chủ Cộng hòa quản lý; ở miền Nam, Quốc gia Việt Nam được thay bằng Việt Nam Cộng hòa năm 1955 và Chính phủ Cách mạng lâm thời ra đời năm 1969.",
+    "after": "Sau quá trình tập kết, miền Bắc do Việt Nam Dân chủ Cộng hòa quản lý. Ở miền Nam, Quốc gia Việt Nam được thay bằng Việt Nam Cộng hòa năm 1955; Chính phủ Cách mạng lâm thời Cộng hòa miền Nam Việt Nam ra đời năm 1969. Phạm vi kiểm soát của các lực lượng ở miền Nam biến động theo chiến tranh, không phải những vùng cố định cho cả giai đoạn."
+  },
+  {
+    "stage": 5,
+    "subperiod": 2,
+    "field": "outcome",
+    "before": "Những chuyển đổi kinh tế đi cùng mở rộng đối ngoại, dẫn tới bình thường hóa quan hệ Việt Nam–Hoa Kỳ và gia nhập ASEAN trong tháng 7/1995.",
+    "after": "Trong quá trình Đổi mới, Việt Nam đồng thời mở rộng quan hệ đối ngoại. Bình thường hóa quan hệ Việt Nam–Hoa Kỳ và gia nhập ASEAN trong tháng 7/1995 là những mốc quan trọng; các kết quả này gắn với lựa chọn chính sách, hoạt động đối ngoại và bối cảnh quốc tế, không chỉ một nguyên nhân kinh tế."
+  }
+]

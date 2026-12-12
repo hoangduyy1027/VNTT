@@ -1,0 +1,3589 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-08",
+  "scope": "200 chi tiết có nguồn: 96 Việt Nam và 104 thế giới. Mốc giai đoạn dùng để tra cứu thời gian, không khẳng định các diễn biến cùng lúc hoặc có quan hệ nhân quả.",
+  "facts": [
+    {
+      "id": "fact-a-ankhe",
+      "stage": 0,
+      "region": "vn",
+      "topic": "science",
+      "from": -800000,
+      "to": -800000,
+      "dateLabel": "Khoảng 80 vạn năm trước",
+      "title": "Đá cuội thành nhiều công cụ",
+      "text": "Ở Gò Đá và Rộc Tưng thuộc An Khê, người xưa chế tác đá cuội thành công cụ ghè hai mặt, mũi nhọn và dụng cụ chặt, nạo. Niên đại khoảng 80 vạn năm được ước lượng từ các mảnh thủy tinh tự nhiên (tektite) tìm thấy cùng tầng di tích.",
+      "sourceIds": [
+        "ankhe"
+      ]
+    },
+    {
+      "id": "fact-a-hoabinh-grinding",
+      "stage": 0,
+      "region": "vn",
+      "topic": "society",
+      "from": -16000,
+      "to": -5000,
+      "dateLabel": "Khoảng 18.000–7.000 năm trước",
+      "title": "Bếp xưa có bàn nghiền",
+      "text": "Bộ hiện vật văn hóa Hòa Bình có cả chày và bàn nghiền thức ăn bằng đá. Bên cạnh công cụ săn bắt, những dụng cụ này mở thêm một góc nhìn về khâu chế biến thực phẩm của cư dân thời đá mới, với niên đại khảo cổ được xác định gần đúng.",
+      "sourceIds": [
+        "neolithic_museum"
+      ]
+    },
+    {
+      "id": "fact-a-xomtham-shells",
+      "stage": 0,
+      "region": "vn",
+      "topic": "culture",
+      "from": -2000,
+      "to": -1000,
+      "dateLabel": "Khoảng 4.000–3.000 năm trước",
+      "title": "Trang sức từ vỏ nhuyễn thể",
+      "text": "Tại di chỉ Xóm Thâm ở Quảng Bình, các nhà khảo cổ tìm được chuỗi hạt làm từ vỏ nhuyễn thể. Hiện vật có niên đại khoảng 4.000–3.000 năm trước cho thấy vật liệu tự nhiên còn được dùng để làm đồ trang sức, bên cạnh những công cụ phục vụ lao động.",
+      "sourceIds": [
+        "neolithic_museum"
+      ]
+    },
+    {
+      "id": "fact-a-phung-spindle",
+      "stage": 0,
+      "region": "vn",
+      "topic": "science",
+      "from": -2000,
+      "to": -1500,
+      "dateLabel": "Khoảng 4.000–3.500 năm trước",
+      "title": "Lỗ nhỏ kể chuyện se sợi",
+      "text": "Dọi se sợi Phùng Nguyên thường là miếng gốm tròn dẹt có lỗ ở giữa, dùng để xe sợi đay và gai. Một số còn vết mòn, xước do sử dụng. Những dấu vết nhỏ ấy là bằng chứng cụ thể về kỹ thuật làm sợi và trang phục của cư dân.",
+      "sourceIds": [
+        "phung_spindle"
+      ]
+    },
+    {
+      "id": "fact-a-phung-squarejar",
+      "stage": 0,
+      "region": "vn",
+      "topic": "culture",
+      "from": -2000,
+      "to": -1500,
+      "dateLabel": "Khoảng 4.000–3.500 năm trước",
+      "title": "Chiếc bình có miệng vuông",
+      "text": "Trong đồ gốm Phùng Nguyên có một kiểu bình miệng vuông tìm thấy trong mộ táng Lũng Hòa. Miệng bình tạo bốn cạnh, hơi võng ở giữa; thân có văn ô vuông cùng nét khắc và chấm dải. Đồ gốm cổ vì thế phong phú hơn hình dung về những chiếc nồi tròn.",
+      "sourceIds": [
+        "phung_pottery",
+        "predongson"
+      ]
+    },
+    {
+      "id": "fact-a-dongdau-animals",
+      "stage": 0,
+      "region": "vn",
+      "topic": "culture",
+      "from": -1500,
+      "to": -1000,
+      "dateLabel": "Khoảng 3.500–3.000 năm trước",
+      "title": "Bò và gà bằng đất nung",
+      "text": "Di vật văn hóa Đồng Đậu có cả tượng bò và gà bằng gốm, niên đại khoảng 3.500–3.000 năm trước. Cùng với công cụ đá, xương và đồng, các hình tượng động vật này giúp người học nhìn thấy một mặt khác của đời sống cư dân ngoài sản xuất và vũ khí.",
+      "sourceIds": [
+        "predongson"
+      ]
+    },
+    {
+      "id": "fact-a-gomun-fishing",
+      "stage": 0,
+      "region": "vn",
+      "topic": "society",
+      "from": -1000,
+      "to": -500,
+      "dateLabel": "Khoảng 3.000–2.500 năm trước",
+      "title": "Đồng đi vào nghề câu cá",
+      "text": "Cư dân Gò Mun dùng lưỡi câu bằng đồng cùng những chì lưới có kích thước đa dạng. Trước đó, chì lưới thường làm bằng đá hoặc gốm. Các hiện vật cho thấy đánh bắt giữ vai trò quan trọng bên cạnh trồng trọt, săn bắn, và kỹ thuật luyện kim đã phục vụ cả việc kiếm ăn.",
+      "sourceIds": [
+        "gomun_fishing"
+      ]
+    },
+    {
+      "id": "fact-a-coloa-moulds",
+      "stage": 0,
+      "region": "vn",
+      "topic": "science",
+      "from": -208,
+      "to": -179,
+      "dateLabel": "Thời Âu Lạc, khoảng 208–179 TCN",
+      "title": "Ba mảnh khuôn cho một mũi tên",
+      "text": "Ở Cổ Loa, mũi tên đồng ba cạnh được tạo bằng khuôn ghép ba mang. Thợ chọn đá sa thạch hạt mịn, gia công mặt trong cẩn thận để định hình vật đúc. Khuôn và dấu tích lò ngay trong thành là bằng chứng khảo cổ về hoạt động chế tạo tại chỗ.",
+      "sourceIds": [
+        "factsrc-a-coloa",
+        "aulac"
+      ]
+    },
+    {
+      "id": "fact-a-catalhoyuk",
+      "stage": 0,
+      "region": "world",
+      "topic": "places",
+      "from": -7400,
+      "to": -6200,
+      "dateLabel": "Khoảng 7400–6200 TCN",
+      "title": "Vào nhà từ mái ở Çatalhöyük",
+      "text": "Tại Çatalhöyük trên cao nguyên Anatolia, nhiều ngôi nhà thời đá mới dựng sát lưng vào nhau và có lối vào từ mái. Khu cư trú không tổ chức đường phố giữa các cụm nhà như đô thị quen thuộc ngày nay. Các lớp khai quật còn giữ tranh tường và phù điêu của cư dân.",
+      "sourceIds": [
+        "factsrc-a-catalhoyuk"
+      ]
+    },
+    {
+      "id": "fact-a-caral",
+      "stage": 0,
+      "region": "world",
+      "topic": "government",
+      "from": -3000,
+      "to": -1800,
+      "dateLabel": "Khoảng 3000–1800 TCN",
+      "title": "Caral ghi nhớ bằng nút dây",
+      "text": "Ở Caral thuộc thung lũng Supe, Peru, khảo cổ học tìm thấy một quipu: hệ dây thắt nút dùng ghi thông tin trong các xã hội Andes. Thành phố còn có sáu công trình dạng kim tự tháp lớn và những sân tròn chìm, phản ánh tổ chức xã hội cùng hoạt động nghi lễ phức tạp.",
+      "sourceIds": [
+        "factsrc-a-caral"
+      ]
+    },
+    {
+      "id": "fact-a-indus-weights",
+      "stage": 0,
+      "region": "world",
+      "topic": "science",
+      "from": -2500,
+      "to": -1900,
+      "dateLabel": "Khoảng 2500–1900 TCN",
+      "title": "Quả cân đá của cư dân Indus",
+      "text": "Một quả cân hình khối ở bảo tàng Ashmolean được làm từ đá chert và có nguồn gốc Mohenjo-daro, thuộc văn minh Indus. Những bộ quả cân tăng dần theo cỡ được tìm thấy trên một vùng rộng. Các dụng cụ nhỏ này cho thấy đo lường là một phần của đời sống cổ đại.",
+      "sourceIds": [
+        "factsrc-a-indus"
+      ]
+    },
+    {
+      "id": "fact-a-umma-rations",
+      "stage": 0,
+      "region": "world",
+      "topic": "society",
+      "from": -2028,
+      "to": -2028,
+      "dateLabel": "Khoảng 2028 TCN",
+      "title": "Khẩu phần của người đưa tin",
+      "text": "Một bảng đất sét từ Umma ở Lưỡng Hà ghi khẩu phần bia, bánh mì, dầu và hành dành cho người đưa tin. Văn bản còn ghi ngày theo năm trị vì của vua Ibbi-Sin. Nhờ những ghi chép hành chính nhỏ như vậy, đời sống lao động hơn bốn nghìn năm trước trở nên cụ thể.",
+      "sourceIds": [
+        "factsrc-a-umma"
+      ]
+    },
+    {
+      "id": "fact-a-rhind",
+      "stage": 0,
+      "region": "world",
+      "topic": "science",
+      "from": -1650,
+      "to": -1650,
+      "dateLabel": "Khoảng 1650 TCN",
+      "title": "Bài toán chia một trăm ổ bánh",
+      "text": "Giấy cói Rhind của Ai Cập là bản chép khoảng năm 1650 TCN từ một văn bản cũ hơn khoảng hai thế kỷ. Trong đó có bài toán chia một trăm ổ bánh cho năm người theo điều kiện về phần nhận. Tư liệu cho thấy toán học cổ gắn với những tình huống phân chia cụ thể.",
+      "sourceIds": [
+        "factsrc-a-rhind"
+      ]
+    },
+    {
+      "id": "fact-a-hatshepsut",
+      "stage": 0,
+      "region": "world",
+      "topic": "people",
+      "from": -1473,
+      "to": -1458,
+      "dateLabel": "Khoảng 1473–1458 TCN",
+      "title": "Nữ quân vương mang râu giả",
+      "text": "Tượng quỳ của Hatshepsut tại đền Deir el-Bahri thể hiện bà trong hình thức một vị vua nam: mặc váy ngắn, đội vương miện và mang râu giả. Hai tay cầm bình dâng lễ cho thần Amun. Những chi tiết ấy thuộc ngôn ngữ biểu tượng của vương quyền Ai Cập trên tác phẩm điêu khắc.",
+      "sourceIds": [
+        "factsrc-a-hatshepsut"
+      ]
+    },
+    {
+      "id": "fact-a-nok",
+      "stage": 0,
+      "region": "world",
+      "topic": "culture",
+      "from": -500,
+      "to": -500,
+      "dateLabel": "Từ khoảng thế kỷ V TCN",
+      "title": "Tượng đất nung rỗng của Nok",
+      "text": "Trong truyền thống Nok ở Nigeria, được bảo tàng Met giới thiệu từ khoảng 500 TCN, phần lớn tượng đất nung có lòng rỗng và được dựng bằng các dải đất như làm gốm. Tóc và trang sức được thể hiện cầu kỳ. Nhiều mảnh đầu tượng còn lại vốn thuộc những pho tượng có cả thân người.",
+      "sourceIds": [
+        "factsrc-a-nok"
+      ]
+    },
+    {
+      "id": "fact-a-qin",
+      "stage": 0,
+      "region": "world",
+      "topic": "government",
+      "from": -246,
+      "to": -210,
+      "dateLabel": "246–210 TCN",
+      "title": "Một kinh đô thu nhỏ dưới đất",
+      "text": "Khu lăng Tần Thủy Hoàng được khởi dựng năm 246 TCN, với bố cục gợi lại kinh đô Hàm Dương. Ngoài tượng lính bằng đất nung, các hố chôn còn chứa ngựa, xe và vũ khí. Tổ hợp này cung cấp tư liệu về tổ chức quân đội, nghề gốm và kỹ thuật chế tác đồng thời Tần.",
+      "sourceIds": [
+        "factsrc-a-qin"
+      ]
+    },
+    {
+      "id": "fact-a-trung-tax",
+      "stage": 1,
+      "region": "vn",
+      "topic": "people",
+      "from": 40,
+      "to": 43,
+      "dateLabel": "40–43",
+      "title": "Trưng Vương và hai năm miễn thuế",
+      "text": "Sau thắng lợi khởi nghĩa năm 40, Trưng Trắc được suy tôn làm vua và đặt trung tâm chính quyền ở Mê Linh. Theo giới thiệu của Bảo tàng Lịch sử Quốc gia, Trưng Vương ra lệnh miễn thuế trong hai năm. Chi tiết này cho thấy giai đoạn tự chủ còn có những quyết sách về đời sống dân cư.",
+      "sourceIds": [
+        "trung40"
+      ]
+    },
+    {
+      "id": "fact-a-oceo-coins",
+      "stage": 1,
+      "region": "vn",
+      "topic": "society",
+      "from": 101,
+      "to": 700,
+      "dateLabel": "Khoảng thế kỷ II–VII",
+      "title": "Dấu La Mã trong di tích Óc Eo",
+      "text": "Trong các phát hiện thuộc văn hóa Óc Eo có hiện vật vàng mang hình hoàng đế La Mã Antoninus Pius và Marcus Aurelius, cùng những loại tiền khác. Đây là dấu tích của mạng lưới giao lưu xa. Chúng không tự chứng minh thương nhân La Mã đã trực tiếp đi đến từng địa điểm tìm thấy.",
+      "sourceIds": [
+        "factsrc-a-oceo"
+      ]
+    },
+    {
+      "id": "fact-a-vanxuan-court",
+      "stage": 1,
+      "region": "vn",
+      "topic": "government",
+      "from": 544,
+      "to": 544,
+      "dateLabel": "544",
+      "title": "Vạn Xuân có cả ban văn và võ",
+      "text": "Năm 544, Lý Bí xưng hoàng đế, lấy hiệu Lý Nam Đế và đặt quốc hiệu Vạn Xuân. Triều đình được tổ chức thành hai ban văn, võ; Tinh Thiều đứng đầu hàng quan văn, Phạm Tu đứng đầu hàng quan võ. Chi tiết tổ chức ấy cho thấy mục tiêu xây dựng chính quyền sau khởi nghĩa.",
+      "sourceIds": [
+        "vanxuan"
+      ]
+    },
+    {
+      "id": "fact-a-truongxuan",
+      "stage": 1,
+      "region": "vn",
+      "topic": "culture",
+      "from": 618,
+      "to": 618,
+      "dateLabel": "618",
+      "title": "Niên hiệu nằm trên bia đá",
+      "text": "Bia Trường Xuân ở Thanh Hóa được dựng vào năm Đại Nghiệp thứ 14 triều Tùy, tương ứng năm 618. Cách ghi niên hiệu của vua giúp đối chiếu mốc thời gian trên hiện vật. Tấm bia là một chứng tích cụ thể cho việc sử dụng văn tự trong đời sống văn hóa đương thời.",
+      "sourceIds": [
+        "culture1_10"
+      ]
+    },
+    {
+      "id": "fact-a-tamtho-chicken",
+      "stage": 1,
+      "region": "vn",
+      "topic": "society",
+      "from": 601,
+      "to": 800,
+      "dateLabel": "Thế kỷ VII–VIII",
+      "title": "Ấm gốm có vòi hình đầu gà",
+      "text": "Một chiếc ấm gốm men từ lò Tam Thọ ở Thanh Hóa có vòi tạo hình đầu gà và được định niên đại thế kỷ VII–VIII. Đồ dùng này cho thấy người thợ kết hợp công năng của vật đựng với tạo hình động vật, trong giai đoạn kỹ thuật sản xuất gốm tiếp tục biến đổi.",
+      "sourceIds": [
+        "culture1_10"
+      ]
+    },
+    {
+      "id": "fact-a-myson-e1",
+      "stage": 1,
+      "region": "vn",
+      "topic": "culture",
+      "from": 601,
+      "to": 800,
+      "dateLabel": "Khoảng thế kỷ VII–VIII",
+      "title": "Đài thờ ghép từ mười hai khối đá",
+      "text": "Đài thờ Mỹ Sơn E1 của Champa được ghép từ mười hai khối sa thạch và trang trí ở cả bốn mặt. Các ô chạm nổi có người, động vật, thực vật và những cảnh được giới nghiên cứu phỏng đoán là sinh hoạt của tu sĩ. Hiện vật mở một cửa sổ vào nghệ thuật và tín ngưỡng đương thời.",
+      "sourceIds": [
+        "factsrc-a-myson-e1"
+      ]
+    },
+    {
+      "id": "fact-a-khuc-registers",
+      "stage": 1,
+      "region": "vn",
+      "topic": "government",
+      "from": 907,
+      "to": 907,
+      "dateLabel": "Từ năm 907",
+      "title": "Cải cách bắt đầu từ hộ tịch",
+      "text": "Dưới thời Khúc Hạo, chính quyền lập hộ tịch, kê rõ họ tên và quê quán của dân cư, đồng thời điều chỉnh thuế và giảm lực dịch. Việc tổ chức quản lý xuống các đơn vị giáp, xã cho thấy củng cố tự chủ còn cần công việc hành chính thường ngày, bên cạnh hoạt động quân sự.",
+      "sourceIds": [
+        "khuc_reform"
+      ]
+    },
+    {
+      "id": "fact-a-bach-dang-tides",
+      "stage": 1,
+      "region": "vn",
+      "topic": "events",
+      "from": 938,
+      "to": 938,
+      "dateLabel": "938",
+      "title": "Thủy triều là một phần thế trận",
+      "text": "Trong trận Bạch Đằng năm 938, Ngô Quyền kết hợp bãi cọc với lực lượng mai phục. Thuyền nhẹ nhử quân Nam Hán tiến vào khi nước triều lên; lúc thủy triều thay đổi, trận địa cọc giúp khóa đường rút. Hiệu quả của kế hoạch phụ thuộc vào việc phối hợp địa hình, thời điểm và các lực lượng.",
+      "sourceIds": [
+        "ngo938"
+      ]
+    },
+    {
+      "id": "fact-a-antikythera",
+      "stage": 1,
+      "region": "world",
+      "topic": "science",
+      "from": -150,
+      "to": -100,
+      "dateLabel": "Khoảng 150–100 TCN",
+      "title": "Bánh răng theo dõi bầu trời",
+      "text": "Cơ cấu Antikythera bằng đồng, thường được định niên đại khoảng 150–100 TCN, dùng tính chuyển động Mặt Trời và Mặt Trăng. Thiết bị còn hỗ trợ dự báo nhật thực, nguyệt thực và theo dõi lịch lễ hội Hy Lạp. Các mảnh tìm thấy trong tàu đắm cho thấy sự kết hợp giữa thiên văn và cơ khí.",
+      "sourceIds": [
+        "factsrc-a-antikythera"
+      ]
+    },
+    {
+      "id": "fact-a-vindolanda",
+      "stage": 1,
+      "region": "world",
+      "topic": "people",
+      "from": 97,
+      "to": 103,
+      "dateLabel": "Khoảng 97–103",
+      "title": "Lời mời sinh nhật trên gỗ",
+      "text": "Claudia Severa gửi Sulpicia Lepidina lời mời dự sinh nhật ngày 11 tháng Chín bằng chữ Latin trên một tấm gỗ mỏng ở Vindolanda, thuộc Anh thời La Mã. Phần lớn thư do người chép viết, nhưng những dòng cuối là nét chữ của chính Severa, lưu lại tiếng nói thân tình của một phụ nữ cổ đại.",
+      "sourceIds": [
+        "factsrc-a-vindolanda"
+      ]
+    },
+    {
+      "id": "fact-a-aksum",
+      "stage": 1,
+      "region": "world",
+      "topic": "places",
+      "from": 201,
+      "to": 400,
+      "dateLabel": "Khoảng thế kỷ III–IV",
+      "title": "Bia đá trông như nhà nhiều tầng",
+      "text": "Ở Aksum, Ethiopia ngày nay, một số bia đá nguyên khối được chạm như những tòa nhà nhiều tầng. Có cửa giả, cửa sổ giả và chi tiết mô phỏng đầu xà gỗ. Những công trình tưởng niệm gắn với khu mộ này vừa thể hiện địa vị người đã mất, vừa lưu lại hình ảnh kiến trúc đương thời.",
+      "sourceIds": [
+        "factsrc-a-aksum"
+      ]
+    },
+    {
+      "id": "fact-a-sutton-purse",
+      "stage": 1,
+      "region": "world",
+      "topic": "culture",
+      "from": 600,
+      "to": 650,
+      "dateLabel": "Khoảng 600–650",
+      "title": "Nắp túi đựng tiền thành tác phẩm",
+      "text": "Nắp túi từ mộ thuyền Sutton Hoo ở Anh từng phủ lên một túi da chứa tiền vàng, treo ở thắt lưng bằng ba dây có bản lề. Bảy mảng trang trí kết hợp vàng, ngọc hồng lựu và thủy tinh nhiều màu. Vật dụng cá nhân này cho thấy kỹ nghệ tinh xảo thời Anglo-Saxon.",
+      "sourceIds": [
+        "factsrc-a-suttonhoo"
+      ]
+    },
+    {
+      "id": "fact-a-palenque",
+      "stage": 1,
+      "region": "world",
+      "topic": "places",
+      "from": 615,
+      "to": 683,
+      "dateLabel": "Khoảng 615–683",
+      "title": "Ngôi đền đồng thời là lăng mộ",
+      "text": "Đền Văn Khắc tại Palenque ở Mexico được xây trong triều vua Maya K’inich Janaab’ Pakal để chứa di hài của ông. Tên ngôi đền xuất phát từ các bảng khắc chữ lớn bên trong. Công trình kết hợp kiến trúc nghi lễ, việc tưởng niệm người cai trị và truyền thống ghi chép bằng chữ của người Maya.",
+      "sourceIds": [
+        "factsrc-a-palenque"
+      ]
+    },
+    {
+      "id": "fact-a-borobudur",
+      "stage": 1,
+      "region": "world",
+      "topic": "culture",
+      "from": 701,
+      "to": 900,
+      "dateLabel": "Thế kỷ VIII–IX",
+      "title": "Bảy mươi hai tháp quanh đỉnh đền",
+      "text": "Borobudur ở miền trung Java, Indonesia, được xây trong thế kỷ VIII–IX với các tầng vuông phía dưới và ba sân tròn phía trên. Quanh phần sân tròn có 72 tháp dạng lưới, mỗi tháp chứa một tượng Phật. Bố cục đi lên của công trình thể hiện quan niệm vũ trụ trong Phật giáo.",
+      "sourceIds": [
+        "factsrc-a-borobudur"
+      ]
+    },
+    {
+      "id": "fact-a-diamond-sutra",
+      "stage": 1,
+      "region": "world",
+      "topic": "culture",
+      "from": 868,
+      "to": 868,
+      "dateLabel": "11 tháng 5 năm 868",
+      "title": "Bảy tờ giấy thành cuộn kinh dài",
+      "text": "Bản Kinh Kim Cương hoàn thành ngày 11 tháng 5 năm 868 được in bằng ván khắc trên bảy tờ giấy nhuộm vàng rồi nối thành cuộn dài khoảng năm mét. Lời ghi cuối cuộn nêu người tài trợ Vương Giới làm việc này thay mặt cha mẹ, cho thấy tín ngưỡng gắn với hoạt động in và lưu truyền văn bản.",
+      "sourceIds": [
+        "factsrc-a-diamond"
+      ]
+    },
+    {
+      "id": "fact-a-astrolabe",
+      "stage": 1,
+      "region": "world",
+      "topic": "science",
+      "from": 927,
+      "to": 928,
+      "dateLabel": "927–928",
+      "title": "Bầu trời trên một mặt phẳng",
+      "text": "Một tinh bàn Hồi giáo còn tồn tại được ghi niên đại 927–928. Loại dụng cụ này biểu diễn bầu trời trên mặt phẳng, có phần bản đồ sao quay trên các phiến tọa độ. Người dùng có thể xác định giờ, tính độ dài ngày đêm và mô phỏng chuyển động của thiên thể bằng các bộ phận cơ học.",
+      "sourceIds": [
+        "factsrc-a-astrolabe"
+      ]
+    },
+    {
+      "id": "fact-m-vn2-tichdien",
+      "stage": 2,
+      "region": "vn",
+      "topic": "society",
+      "from": 987,
+      "to": 987,
+      "dateLabel": "987",
+      "title": "Nhà vua xuống ruộng cày",
+      "text": "Năm 987, Lê Hoàn thực hiện lễ cày tịch điền ở Đọi Sơn. Việc nhà vua trực tiếp cầm cày đặt hoạt động trồng trọt vào một nghi lễ của triều đình, thể hiện sự coi trọng nghề nông và khuyến khích việc chăm lo sản xuất trên đồng ruộng.",
+      "sourceIds": [
+        "letichdien"
+      ]
+    },
+    {
+      "id": "fact-m-vn2-quoc-tu-giam",
+      "stage": 2,
+      "region": "vn",
+      "topic": "government",
+      "from": 1070,
+      "to": 1076,
+      "dateLabel": "1070–1076",
+      "title": "Từ Văn Miếu đến Quốc Tử Giám",
+      "text": "Năm 1070, Lý Thánh Tông cho dựng Văn Miếu, thờ Khổng Tử cùng các bậc tiên hiền và cho Hoàng thái tử đến học. Đến năm 1076, Quốc Tử Giám được lập. Quần thể này kết hợp việc thờ tự Nho học với chức năng đào tạo trí thức cho triều đình.",
+      "sourceIds": [
+        "factsrc-m-vanmieu"
+      ]
+    },
+    {
+      "id": "fact-m-vn2-ho-citadel",
+      "stage": 2,
+      "region": "vn",
+      "topic": "places",
+      "from": 1397,
+      "to": 1397,
+      "dateLabel": "1397",
+      "title": "Thành đá giữa hai dòng sông",
+      "text": "Thành nhà Hồ được xây dựng năm 1397 trong vùng cảnh quan giữa sông Mã và sông Bưởi. Tường thành nội dùng những khối đá vôi lớn. Cách bố trí công trình dựa vào địa thế và quan niệm phong thủy cho thấy quy hoạch kinh thành gắn chặt với môi trường tự nhiên.",
+      "sourceIds": [
+        "factsrc-m-ho-citadel"
+      ]
+    },
+    {
+      "id": "fact-m-vn2-doctoral-stelae",
+      "stage": 2,
+      "region": "vn",
+      "topic": "culture",
+      "from": 1484,
+      "to": 1484,
+      "dateLabel": "1484",
+      "title": "Khoa thi 1442 được ghi lên bia năm 1484",
+      "text": "Năm 1484, dưới triều Lê Thánh Tông, những bia đề danh tiến sĩ bắt đầu được dựng tại Văn Miếu. Một bia ghi lại khoa thi năm 1442, nghĩa là năm thi và năm dựng bia khác nhau. Trên bia có tên tuổi, quê quán người đỗ cùng bài ký về giáo dục.",
+      "sourceIds": [
+        "factsrc-m-vanmieu",
+        "factsrc-m-stelae"
+      ]
+    },
+    {
+      "id": "fact-m-vn2-hoian",
+      "stage": 2,
+      "region": "vn",
+      "topic": "society",
+      "from": 1601,
+      "to": 1700,
+      "dateLabel": "Khoảng thế kỷ XVII",
+      "title": "Hội An có phố Nhật và phố Khách",
+      "text": "Trong thế kỷ XVII, Hội An có phố Nhật, phố Khách và thương điếm Hà Lan. Các đoàn tàu nước ngoài cập cảng để trao đổi hàng hóa; hội chợ có thể kéo dài nhiều tháng. Một số thương nhân Hoa, Nhật được phép định cư, mở cửa hàng và duy trì phong tục riêng.",
+      "sourceIds": [
+        "hoianlife"
+      ]
+    },
+    {
+      "id": "fact-m-vn2-le-huu-trac",
+      "stage": 2,
+      "region": "vn",
+      "topic": "science",
+      "from": 1770,
+      "to": 1770,
+      "dateLabel": "Khoảng 1770",
+      "title": "Một bộ sách thuốc còn tiếp tục được bổ sung",
+      "text": "Lê Hữu Trác cơ bản hoàn thành Y tông tâm lĩnh vào khoảng năm 1770 rồi tiếp tục bổ sung trong nhiều năm. Bộ sách bao quát chữa bệnh, dược liệu, chăm sóc phụ nữ và trẻ em, đồng thời bàn về y đức và vệ sinh phòng bệnh.",
+      "sourceIds": [
+        "factsrc-m-le-huu-trac"
+      ]
+    },
+    {
+      "id": "fact-m-vn2-translation",
+      "stage": 2,
+      "region": "vn",
+      "topic": "culture",
+      "from": 1792,
+      "to": 1792,
+      "dateLabel": "1792",
+      "title": "Vua Quang Trung thúc việc dịch sách",
+      "text": "Các văn bản năm 1792 cho thấy triều Quang Trung theo sát việc dịch sách. Có tờ trách công việc dịch Tiểu học sơ lược và Tứ Thư chậm trễ; một chiếu khác khen kết quả rồi giục dịch thêm kinh sách. Giáo dục vì thế hiện ra qua những nhiệm vụ cụ thể.",
+      "sourceIds": [
+        "quangtrungdocs"
+      ]
+    },
+    {
+      "id": "fact-m-vn2-reclamation",
+      "stage": 2,
+      "region": "vn",
+      "topic": "people",
+      "from": 1828,
+      "to": 1829,
+      "dateLabel": "1828–1829",
+      "title": "Nguyễn Công Trứ tổ chức làng trên đất mới",
+      "text": "Nguyễn Công Trứ tổ chức khai khẩn, lập huyện Tiền Hải năm 1828 và Kim Sơn năm 1829. Ngoài việc chia ruộng, dân nghèo được hỗ trợ nhà ở, lương thực, trâu cày và nông cụ. Ông còn đề nghị dựng nhà học, lập kho thóc tại các làng mới.",
+      "sourceIds": [
+        "nguyencongtru"
+      ]
+    },
+    {
+      "id": "fact-m-world2-genji",
+      "stage": 2,
+      "region": "world",
+      "topic": "culture",
+      "from": 1008,
+      "to": 1008,
+      "dateLabel": "1008",
+      "title": "Truyện Genji đã có độc giả khi còn đang viết",
+      "text": "Nhật ký năm 1008 của Murasaki Shikibu cho thấy Truyện Genji đã được biết đến trong cung đình Nhật Bản khi tác phẩm còn đang hình thành. Bà viết bằng tiếng Nhật và chữ kana. Những bản truyện được chép tay, trao đổi và đọc trong môi trường quý tộc thời Heian.",
+      "sourceIds": [
+        "factsrc-m-genji"
+      ]
+    },
+    {
+      "id": "fact-m-world2-su-song",
+      "stage": 2,
+      "region": "world",
+      "topic": "science",
+      "from": 1080,
+      "to": 1100,
+      "dateLabel": "Khoảng cuối thế kỷ XI",
+      "title": "Tháp đồng hồ chạy bằng sức nước",
+      "text": "Cuối thế kỷ XI, công trình đồng hồ thiên văn gắn với Tô Tụng ở Trung Quốc kết hợp quan sát bầu trời, mô phỏng chuyển động thiên thể và báo giờ. Sức nước vận hành cơ cấu truyền động; tầng trên đặt dụng cụ thiên văn, còn bộ phận báo giờ nằm bên dưới.",
+      "sourceIds": [
+        "factsrc-m-su-song"
+      ]
+    },
+    {
+      "id": "fact-m-world2-angkor",
+      "stage": 2,
+      "region": "world",
+      "topic": "places",
+      "from": 1101,
+      "to": 1150,
+      "dateLabel": "Khoảng đầu thế kỷ XII",
+      "title": "Angkor Wat kết hợp đền núi và hành lang",
+      "text": "Angkor Wat được xây dựng dưới thời Suryavarman II vào đầu thế kỷ XII, ban đầu dành để thờ thần Vishnu. Kiến trúc kết hợp mô hình đền núi với các hành lang bao quanh. Những tầng nền cao dần và cụm tháp trung tâm diễn đạt hình tượng núi Meru trong tín ngưỡng Hindu.",
+      "sourceIds": [
+        "factsrc-m-angkor"
+      ]
+    },
+    {
+      "id": "fact-m-world2-mansa-musa",
+      "stage": 2,
+      "region": "world",
+      "topic": "diplomacy",
+      "from": 1324,
+      "to": 1325,
+      "dateLabel": "1324–1325",
+      "title": "Hành trình của Mansa Musa đưa Mali ra thế giới",
+      "text": "Trong chuyến hành hương đến Mecca năm 1324–1325, vua Mansa Musa dừng tại Cairo. Hành trình làm sự giàu có của Mali được biết đến rộng hơn ở Bắc Phi, Arabia và châu Âu. Ông cũng bảo trợ các công trình Hồi giáo, trong bối cảnh thương mại và học thuật kết nối vùng Tây Phi.",
+      "sourceIds": [
+        "factsrc-m-mansa-musa"
+      ]
+    },
+    {
+      "id": "fact-m-world2-zheng-he",
+      "stage": 2,
+      "region": "world",
+      "topic": "diplomacy",
+      "from": 1405,
+      "to": 1433,
+      "dateLabel": "1405–1433",
+      "title": "Đội thuyền Trịnh Hòa có cả thông ngôn và thầy thuốc",
+      "text": "Từ 1405 đến 1433, Trịnh Hòa tổ chức một chuỗi bảy chuyến hải hành của nhà Minh. Trên thuyền có thủy thủ, binh lính, người làm ngoại giao, thầy thuốc và người am hiểu thiên văn. Các hành trình nối Đông Nam Á với Ấn Độ Dương, vịnh Ba Tư và bờ biển Đông Phi.",
+      "sourceIds": [
+        "factsrc-m-zheng-he"
+      ]
+    },
+    {
+      "id": "fact-m-world2-christine",
+      "stage": 2,
+      "region": "world",
+      "topic": "people",
+      "from": 1410,
+      "to": 1414,
+      "dateLabel": "Khoảng 1410–1414",
+      "title": "Christine de Pizan giám sát việc làm sách",
+      "text": "Khoảng năm 1410–1414, một tuyển tập tác phẩm của Christine de Pizan được thực hiện cho Hoàng hậu Isabeau của Pháp dưới sự giám sát của chính tác giả. Bản chép tay có tranh thu nhỏ, chữ cái trang trí bằng màu và vàng, cho thấy viết văn còn gắn với việc tổ chức sản xuất sách.",
+      "sourceIds": [
+        "factsrc-m-christine"
+      ]
+    },
+    {
+      "id": "fact-m-world2-gutenberg",
+      "stage": 2,
+      "region": "world",
+      "topic": "culture",
+      "from": 1454,
+      "to": 1455,
+      "dateLabel": "Khoảng 1454–1455",
+      "title": "Sách in Gutenberg vẫn cần bàn tay nghệ nhân",
+      "text": "Kinh Thánh Gutenberg được in tại Mainz khoảng năm 1454–1455, nhưng từng bản vẫn cần hoàn thiện bằng tay. Nghệ nhân bổ sung chữ cái đầu, tiêu đề và trang trí sau khi in. Bởi vậy, những cuốn cùng một bản in có thể khác nhau về màu sắc, hoa văn và cách đóng sách.",
+      "sourceIds": [
+        "factsrc-m-gutenberg"
+      ]
+    },
+    {
+      "id": "fact-m-world2-merian",
+      "stage": 2,
+      "region": "world",
+      "topic": "people",
+      "from": 1705,
+      "to": 1705,
+      "dateLabel": "1705",
+      "title": "Merian vẽ côn trùng cùng cây chúng sống nhờ",
+      "text": "Năm 1705, Maria Sibylla Merian xuất bản sách về côn trùng Suriname sau chuyến đi nghiên cứu cùng con gái. Bà quan sát sinh vật sống, nuôi sâu và ghi lại các giai đoạn biến thái. Tranh của bà đặt côn trùng bên những loài cây nuôi dưỡng chúng, kết hợp quan sát khoa học với hội họa.",
+      "sourceIds": [
+        "factsrc-m-merian"
+      ]
+    },
+    {
+      "id": "fact-m-vn3-gia-dinh-bao",
+      "stage": 3,
+      "region": "vn",
+      "topic": "culture",
+      "from": 1865,
+      "to": 1865,
+      "dateLabel": "1865",
+      "title": "Báo chữ Quốc ngữ có cả thơ và chuyện cổ tích",
+      "text": "Gia Định Báo ra số đầu tại Sài Gòn ngày 15/4/1865. Bên cạnh công văn và nghị định, báo còn đăng tin tức, bài lịch sử, thơ và chuyện cổ tích. Ban đầu mỗi tháng có một số, cho thấy báo chí chữ Quốc ngữ hình thành cùng nhu cầu thông tin và đọc giải trí.",
+      "sourceIds": [
+        "factsrc-m-gia-dinh-bao"
+      ]
+    },
+    {
+      "id": "fact-m-vn3-pasteur",
+      "stage": 3,
+      "region": "vn",
+      "topic": "science",
+      "from": 1895,
+      "to": 1895,
+      "dateLabel": "1895",
+      "title": "Một cơ sở nghiên cứu y học ở Nha Trang",
+      "text": "Alexandre Yersin thành lập Viện Pasteur Nha Trang năm 1895. Trong quá trình nghiên cứu tại đây, ông quan tâm đến chăn nuôi phục vụ điều chế huyết thanh chống dịch hạch và thử trồng cây cao su. Hoạt động của ông nối nghiên cứu vi khuẩn với những công việc thực nghiệm về cây trồng, vật nuôi.",
+      "sourceIds": [
+        "factsrc-m-yersin"
+      ]
+    },
+    {
+      "id": "fact-m-vn3-dong-kinh",
+      "stage": 3,
+      "region": "vn",
+      "topic": "society",
+      "from": 1907,
+      "to": 1907,
+      "dateLabel": "1907",
+      "title": "Một trường học hướng đến kiến thức thực dụng",
+      "text": "Đông Kinh Nghĩa Thục hoạt động tại Hà Nội năm 1907, gắn với Lương Văn Can và nhiều trí thức đương thời. Trường cổ vũ học chữ Quốc ngữ, xuất bản sách và tổ chức diễn thuyết. Việc học được hướng vào vệ sinh, sinh kế và trách nhiệm đối với xã hội.",
+      "sourceIds": [
+        "factsrc-m-dong-kinh"
+      ]
+    },
+    {
+      "id": "fact-m-vn3-opera",
+      "stage": 3,
+      "region": "vn",
+      "topic": "places",
+      "from": 1901,
+      "to": 1911,
+      "dateLabel": "1901–1911",
+      "title": "Nhà hát Lớn được xây qua nhiều đợt công việc",
+      "text": "Nhà hát Lớn Hà Nội khởi công năm 1901 và sơ bộ hoàn thành năm 1911. Hồ sơ xây dựng ghi các đợt đấu thầu riêng cho đồ mộc, mái kính, nội thất và buồng chiếu. Những bản vẽ cùng công văn tài chính cho thấy công trình được hình thành qua nhiều khâu chuyên môn.",
+      "sourceIds": [
+        "factsrc-m-hanoi-opera"
+      ]
+    },
+    {
+      "id": "fact-m-vn3-suong-nguyet-anh",
+      "stage": 3,
+      "region": "vn",
+      "topic": "people",
+      "from": 1918,
+      "to": 1918,
+      "dateLabel": "1918",
+      "title": "Sương Nguyệt Anh làm chủ bút Nữ giới chung",
+      "text": "Nữ giới chung ra số đầu ngày 1/2/1918 tại Sài Gòn, do Sương Nguyệt Anh làm chủ bút. Tờ tuần báo bàn về đời sống, thương mại, nghề thủ công và các vấn đề của phụ nữ. Công việc của bà cho thấy phụ nữ tham gia trực tiếp vào việc định hướng một diễn đàn báo chí.",
+      "sourceIds": [
+        "factsrc-m-suong-nguyet-anh"
+      ]
+    },
+    {
+      "id": "fact-m-vn3-fine-arts",
+      "stage": 3,
+      "region": "vn",
+      "topic": "culture",
+      "from": 1924,
+      "to": 1926,
+      "dateLabel": "1924–1926",
+      "title": "Học mỹ thuật bằng tác phẩm và xưởng thực hành",
+      "text": "Trường Mỹ thuật Đông Dương được thành lập theo nghị định năm 1924, với Victor Tardieu làm hiệu trưởng. Chương trình ban đầu kết hợp hội họa, điêu khắc, trang trí và lịch sử nghệ thuật. Kết quả học tập được đánh giá qua tác phẩm; đến năm 1926, thời gian đào tạo tăng lên năm năm.",
+      "sourceIds": [
+        "factsrc-m-fine-arts"
+      ]
+    },
+    {
+      "id": "fact-m-vn3-duong-kach-menh",
+      "stage": 3,
+      "region": "vn",
+      "topic": "people",
+      "from": 1927,
+      "to": 1927,
+      "dateLabel": "1927",
+      "title": "Bài giảng được tập hợp thành Đường Kách mệnh",
+      "text": "Đường Kách mệnh xuất bản năm 1927 từ các bài giảng Nguyễn Ái Quốc dùng trong những lớp huấn luyện tại Quảng Châu. Sách viết bằng chữ Quốc ngữ, bàn về đạo đức, tổ chức và đường lối cách mạng. Những bản in được bí mật chuyển về Việt Nam để phục vụ việc đào tạo cán bộ.",
+      "sourceIds": [
+        "factsrc-m-duong-kach-menh"
+      ]
+    },
+    {
+      "id": "fact-m-vn3-famine",
+      "stage": 3,
+      "region": "vn",
+      "topic": "society",
+      "from": 1944,
+      "to": 1945,
+      "dateLabel": "1944–1945",
+      "title": "Nạn đói được lưu lại trong ảnh tư liệu",
+      "text": "Nạn đói 1944–1945 gây thảm họa đặc biệt nghiêm trọng tại Bắc Kỳ và Bắc Trung Kỳ. Mất mùa, việc vơ vét lương thực và chiến tranh làm nguồn sống của cư dân suy kiệt. Ảnh của Võ An Ninh ghi lại người đói và cảnh thu gom thi thể, trở thành chứng tích về thảm cảnh này.",
+      "sourceIds": [
+        "modern-famine1945"
+      ]
+    },
+    {
+      "id": "fact-m-world3-red-cross",
+      "stage": 3,
+      "region": "world",
+      "topic": "society",
+      "from": 1863,
+      "to": 1863,
+      "dateLabel": "1863",
+      "title": "Một cuốn sách thúc đẩy tổ chức cứu trợ",
+      "text": "Tháng 2/1863, nhóm năm người họp tại Geneva, đặt nền móng cho Ủy ban Chữ thập đỏ quốc tế. Một thành viên là Henry Dunant, người đã viết sách kêu gọi chăm sóc thương binh tốt hơn. Cuối năm, nhóm vận động đại diện các chính phủ ủng hộ việc lập hội cứu trợ quốc gia.",
+      "sourceIds": [
+        "factsrc-m-red-cross"
+      ]
+    },
+    {
+      "id": "fact-m-world3-suez",
+      "stage": 3,
+      "region": "world",
+      "topic": "places",
+      "from": 1869,
+      "to": 1869,
+      "dateLabel": "1869",
+      "title": "Hai biển được nối bằng kênh Suez",
+      "text": "Kênh Suez được khánh thành ngày 17/11/1869 sau khoảng mười năm đào xây. Nước Địa Trung Hải và Biển Đỏ đã thông nhau từ tháng 8 cùng năm. Công trình tạo một tuyến hàng hải xuyên qua Ai Cập, với lễ mở cửa có đoàn tàu đi qua và nhiều khách quốc tế tham dự.",
+      "sourceIds": [
+        "factsrc-m-suez"
+      ]
+    },
+    {
+      "id": "fact-m-world3-nz-vote",
+      "stage": 3,
+      "region": "world",
+      "topic": "government",
+      "from": 1893,
+      "to": 1893,
+      "dateLabel": "1893",
+      "title": "Phụ nữ New Zealand đi bỏ phiếu",
+      "text": "Luật bầu cử được phê chuẩn ngày 19/9/1893 trao quyền bỏ phiếu nghị viện cho phụ nữ New Zealand. Hơn 90.000 phụ nữ tham gia cuộc bầu cử tháng 11. Kết quả này nối tiếp nhiều năm vận động, trong đó các tổ chức phụ nữ thu thập chữ ký và gửi kiến nghị đến nghị viện.",
+      "sourceIds": [
+        "factsrc-m-nz-vote"
+      ]
+    },
+    {
+      "id": "fact-m-world3-curie",
+      "stage": 3,
+      "region": "world",
+      "topic": "people",
+      "from": 1898,
+      "to": 1898,
+      "dateLabel": "1898",
+      "title": "Bản công bố radium có ba người ký tên",
+      "text": "Năm 1898, Marie và Pierre Curie công bố polonium rồi tiếp tục nghiên cứu một chất phóng xạ khác trong quặng pitchblend. Bản thông báo radium tháng 12 mang tên hai người cùng nhà hóa học Gustave Bémont. Văn bản trình bày các tính chất hóa học và bằng chứng cho sự tồn tại của nguyên tố mới.",
+      "sourceIds": [
+        "factsrc-m-curie-paper",
+        "factsrc-m-curie-loc"
+      ]
+    },
+    {
+      "id": "fact-m-world3-wright",
+      "stage": 3,
+      "region": "world",
+      "topic": "science",
+      "from": 1903,
+      "to": 1903,
+      "dateLabel": "1903",
+      "title": "Bốn chuyến bay thử trong một buổi sáng",
+      "text": "Ngày 17/12/1903, anh em Wright thực hiện bốn chuyến bay bằng Flyer tại Kitty Hawk. Chuyến đầu kéo dài 12 giây; chuyến cuối đạt 59 giây. Thành quả dựa trên nhiều năm thử tàu lượn, điều chỉnh hệ thống điều khiển và chế tạo động cơ với sự giúp sức của thợ máy Charlie Taylor.",
+      "sourceIds": [
+        "factsrc-m-wright",
+        "factsrc-m-wright-nps"
+      ]
+    },
+    {
+      "id": "fact-m-world3-bauhaus",
+      "stage": 3,
+      "region": "world",
+      "topic": "culture",
+      "from": 1919,
+      "to": 1919,
+      "dateLabel": "1919",
+      "title": "Bauhaus đưa nghệ thuật trở lại xưởng thủ công",
+      "text": "Bauhaus mở tại Weimar tháng 4/1919 với Walter Gropius làm giám đốc sáng lập. Nhà trường muốn kết nối kiến trúc, mỹ thuật và thủ công trong một chương trình đào tạo chung. Hình nhà thờ trên bản tuyên ngôn tượng trưng cho lý tưởng nhiều ngành nghề cùng tạo nên một công trình thống nhất.",
+      "sourceIds": [
+        "factsrc-m-bauhaus"
+      ]
+    },
+    {
+      "id": "fact-m-world3-league",
+      "stage": 3,
+      "region": "world",
+      "topic": "diplomacy",
+      "from": 1920,
+      "to": 1920,
+      "dateLabel": "1920",
+      "title": "Hội Quốc Liên còn bàn về y tế và giao thông",
+      "text": "Hội Quốc Liên chính thức ra đời ngày 10/1/1920. Ngoài giải quyết tranh chấp và ngăn ngừa xung đột, khuôn khổ hợp tác của tổ chức còn đề cập y tế, giao thông, thông tin liên lạc và chống buôn người. Kỳ họp Đại hội đồng khai mạc tại Geneva tháng 11 với 41 nước tham dự.",
+      "sourceIds": [
+        "factsrc-m-league"
+      ]
+    },
+    {
+      "id": "fact-m-world3-penicillin",
+      "stage": 3,
+      "region": "world",
+      "topic": "science",
+      "from": 1928,
+      "to": 1928,
+      "dateLabel": "1928",
+      "title": "Từ đĩa nuôi cấy đến một hướng nghiên cứu thuốc",
+      "text": "Năm 1928, Alexander Fleming nhận thấy nấm mốc mọc trong đĩa nuôi cấy đã tiêu diệt vi khuẩn xung quanh và gọi hoạt chất là penicillin. Phát hiện này mới là một bước của quá trình: nghiên cứu về sau của Howard Florey, Ernst Chain và cộng sự giúp đưa chất ấy đến sản xuất thuốc quy mô lớn.",
+      "sourceIds": [
+        "factsrc-m-penicillin"
+      ]
+    },
+    {
+      "id": "fact-n-4-vn-literacy",
+      "stage": 4,
+      "region": "vn",
+      "topic": "society",
+      "from": 1945,
+      "to": 1945,
+      "dateLabel": "8/9/1945",
+      "title": "Học chữ trở thành một chiến dịch toàn dân",
+      "text": "Ngày 8/9/1945, Chính phủ lâm thời lập Nha Bình dân học vụ để chống nạn mù chữ. Phong trào cuốn hút người học thuộc nhiều lứa tuổi và tầng lớp. Những bảng, bút, bàn ghế và đèn học được bảo tàng lưu giữ giúp hình dung lớp học của phong trào.",
+      "sourceIds": [
+        "modern-literacy1945"
+      ]
+    },
+    {
+      "id": "fact-n-4-vn-women-vote",
+      "stage": 4,
+      "region": "vn",
+      "topic": "government",
+      "from": 1946,
+      "to": 1946,
+      "dateLabel": "1946",
+      "title": "Phụ nữ có quyền bầu cử và ứng cử",
+      "text": "Trong cuộc Tổng tuyển cử năm 1946, phụ nữ Việt Nam trực tiếp cầm lá phiếu lựa chọn đại biểu. Nền tảng pháp lý đã được nêu trong Sắc lệnh 14 năm 1945: công dân nam và nữ từ 18 tuổi có quyền bầu cử, ứng cử, với những ngoại lệ được quy định.",
+      "sourceIds": [
+        "factsrc-n-vote1946"
+      ]
+    },
+    {
+      "id": "fact-n-4-vn-nghia",
+      "stage": 4,
+      "region": "vn",
+      "topic": "science",
+      "from": 1947,
+      "to": 1947,
+      "dateLabel": "1947",
+      "title": "Bài toán kỹ thuật của Trần Đại Nghĩa",
+      "text": "Đầu năm 1947, Trần Đại Nghĩa cùng cán bộ quân giới nghiên cứu chế tạo bazooka trong nước. Một bài toán là tính lại các thông số khi dùng thuốc phóng khác loại của Mỹ. Cuối tháng hai, nhóm chế tạo thành công vũ khí này theo tư liệu của Viện Hàn lâm Khoa học và Công nghệ Việt Nam.",
+      "sourceIds": [
+        "factsrc-n-nghia1947"
+      ]
+    },
+    {
+      "id": "fact-n-4-vn-music",
+      "stage": 4,
+      "region": "vn",
+      "topic": "culture",
+      "from": 1956,
+      "to": 1956,
+      "dateLabel": "Tháng 9/1956",
+      "title": "Ngôi trường âm nhạc ở phố Nguyễn Thái Học",
+      "text": "Tháng 9/1956, Trường Âm nhạc Việt Nam tuyển khóa học sinh đầu tiên tại số 32 Nguyễn Thái Học, Hà Nội. Nhạc sĩ Tạ Phước đứng đầu nhà trường. Các nghệ sĩ, nhà giáo như Thái Thị Liên và Nguyễn Xuân Khoát cùng góp sức xây dựng nền đào tạo âm nhạc chuyên nghiệp.",
+      "sourceIds": [
+        "factsrc-n-music1956"
+      ]
+    },
+    {
+      "id": "fact-n-4-vn-cinema",
+      "stage": 4,
+      "region": "vn",
+      "topic": "culture",
+      "from": 1959,
+      "to": 1959,
+      "dateLabel": "1959",
+      "title": "Chung một dòng sông và bước phát triển phim truyện",
+      "text": "Năm 1959, bộ phim Chung một dòng sông ra đời, gắn với sự hình thành Xưởng Phim truyện Việt Nam. Bộ phim trở thành một dấu mốc của điện ảnh cách mạng. Sau đó, những tác phẩm như Vợ chồng A Phủ và Con chim vành khuyên tiếp tục phát triển nghệ thuật kể chuyện bằng hình ảnh.",
+      "sourceIds": [
+        "factsrc-n-cinema1959"
+      ]
+    },
+    {
+      "id": "fact-n-4-vn-dinh",
+      "stage": 4,
+      "region": "vn",
+      "topic": "people",
+      "from": 1960,
+      "to": 1960,
+      "dateLabel": "1960",
+      "title": "Nguyễn Thị Định và phong trào phụ nữ Bến Tre",
+      "text": "Năm 1960, Nguyễn Thị Định là một trong những người lãnh đạo chủ chốt cuộc Đồng khởi Bến Tre. Nhiều phụ nữ tham gia lực lượng đấu tranh thường được gọi là Đội quân tóc dài. Tư liệu này cho thấy phụ nữ giữ vai trò tổ chức và lãnh đạo trong lịch sử cách mạng miền Nam.",
+      "sourceIds": [
+        "factsrc-n-dinh1960"
+      ]
+    },
+    {
+      "id": "fact-n-4-vn-tung",
+      "stage": 4,
+      "region": "vn",
+      "topic": "science",
+      "from": 1963,
+      "to": 1963,
+      "dateLabel": "1963",
+      "title": "Một phương pháp mổ gan mang tên bác sĩ Việt Nam",
+      "text": "Năm 1963, Tôn Thất Tùng và Nguyễn Dương Quang công bố phương pháp mới về phẫu thuật gan trên tạp chí The Lancet. Điểm cốt lõi là nhận diện và kiểm soát các cuống mạch ngay trong nhu mô gan, dựa trên hiểu biết chính xác về cấu trúc mạch máu và đường mật.",
+      "sourceIds": [
+        "factsrc-n-tung1963"
+      ]
+    },
+    {
+      "id": "fact-n-4-vn-binh",
+      "stage": 4,
+      "region": "vn",
+      "topic": "diplomacy",
+      "from": 1969,
+      "to": 1973,
+      "dateLabel": "1969–1973",
+      "title": "Nguyễn Thị Bình dẫn đầu một phái đoàn đàm phán",
+      "text": "Từ năm 1969, Nguyễn Thị Bình giữ chức Bộ trưởng Ngoại giao Chính phủ Cách mạng lâm thời Cộng hòa miền Nam Việt Nam. Bà đồng thời dẫn đầu phái đoàn của chính phủ này tại Hội nghị Paris đến năm 1973. Vai trò ấy đặt một nữ chính khách Việt Nam ở trung tâm hoạt động ngoại giao quốc tế.",
+      "sourceIds": [
+        "factsrc-n-binh1969"
+      ]
+    },
+    {
+      "id": "fact-n-4-world-un",
+      "stage": 4,
+      "region": "world",
+      "topic": "diplomacy",
+      "from": 1945,
+      "to": 1945,
+      "dateLabel": "1945",
+      "title": "Bốn phụ nữ trong lễ ký Hiến chương Liên Hợp Quốc",
+      "text": "Hiến chương Liên Hợp Quốc được ký tại San Francisco ngày 26/6/1945 và có hiệu lực ngày 24/10. Minerva Bernardino của Cộng hòa Dominica là một trong chỉ bốn phụ nữ ký văn kiện. Bà còn góp phần đưa yêu cầu không phân biệt giới tính vào nguyên tắc tôn trọng quyền con người.",
+      "sourceIds": [
+        "factsrc-n-uncharter",
+        "factsrc-n-uncharterdates"
+      ]
+    },
+    {
+      "id": "fact-n-4-world-bug",
+      "stage": 4,
+      "region": "world",
+      "topic": "science",
+      "from": 1947,
+      "to": 1947,
+      "dateLabel": "1947",
+      "title": "Con bướm đêm được dán vào sổ máy tính",
+      "text": "Năm 1947, các kỹ sư làm việc với máy tính Mark II tại Harvard phát hiện một con bướm đêm mắc trong linh kiện rồi dán nó vào sổ nhật ký. Grace Hopper thuộc nhóm làm việc ấy. Tuy nhiên, từ bug để chỉ lỗi máy móc đã được dùng từ trước khi máy tính ra đời.",
+      "sourceIds": [
+        "factsrc-n-bug1947"
+      ]
+    },
+    {
+      "id": "fact-n-4-world-udhr",
+      "stage": 4,
+      "region": "world",
+      "topic": "people",
+      "from": 1948,
+      "to": 1948,
+      "dateLabel": "1948",
+      "title": "Hansa Mehta và cách gọi bao quát mọi con người",
+      "text": "Trong quá trình xây dựng Tuyên ngôn Quốc tế Nhân quyền năm 1948, đại biểu Ấn Độ Hansa Mehta góp phần thay đổi cách diễn đạt ở Điều 1. Thay vì cách gọi có thể được hiểu là chỉ nam giới, câu văn cuối cùng nhấn mạnh rằng mọi con người sinh ra đều tự do và bình đẳng.",
+      "sourceIds": [
+        "factsrc-n-udhr1948"
+      ]
+    },
+    {
+      "id": "fact-n-4-world-polio",
+      "stage": 4,
+      "region": "world",
+      "topic": "science",
+      "from": 1955,
+      "to": 1955,
+      "dateLabel": "12/4/1955",
+      "title": "Ngày công bố kết quả vaccine bại liệt của Salk",
+      "text": "Ngày 12/4/1955, kết quả thử nghiệm vaccine bại liệt do Jonas Salk phát triển được công bố; vaccine cũng được cấp phép trong ngày ấy. Đây là vaccine dùng virus bất hoạt. Thử nghiệm quy mô lớn trước đó đã có trẻ em tại Canada, Phần Lan và Hoa Kỳ tham gia.",
+      "sourceIds": [
+        "factsrc-n-polio1955"
+      ]
+    },
+    {
+      "id": "fact-n-4-world-decolon",
+      "stage": 4,
+      "region": "world",
+      "topic": "events",
+      "from": 1960,
+      "to": 1960,
+      "dateLabel": "1960",
+      "title": "Quyền tự quyết được đặt vào một tuyên bố quốc tế",
+      "text": "Năm 1960, Đại hội đồng Liên Hợp Quốc thông qua Tuyên bố về trao trả độc lập cho các nước và dân tộc thuộc địa. Văn kiện khẳng định quyền tự quyết của các dân tộc và yêu cầu chấm dứt chủ nghĩa thực dân, giữa làn sóng giành độc lập đang làm thay đổi châu Phi.",
+      "sourceIds": [
+        "factsrc-n-decolon1960"
+      ]
+    },
+    {
+      "id": "fact-n-4-world-tereshkova",
+      "stage": 4,
+      "region": "world",
+      "topic": "people",
+      "from": 1963,
+      "to": 1963,
+      "dateLabel": "16/6/1963",
+      "title": "Từ công nhân dệt đến người phụ nữ đầu tiên vào vũ trụ",
+      "text": "Trước khi được tuyển vào chương trình vũ trụ Liên Xô, Valentina Tereshkova làm công nhân nhà máy dệt và chơi nhảy dù. Ngày 16/6/1963, bà bay trên tàu Vostok 6, trở thành người phụ nữ đầu tiên vào không gian. Chuyến bay kéo dài gần ba ngày và thực hiện 48 vòng quanh Trái Đất.",
+      "sourceIds": [
+        "factsrc-n-tereshkova1963"
+      ]
+    },
+    {
+      "id": "fact-n-4-world-tokyo",
+      "stage": 4,
+      "region": "world",
+      "topic": "culture",
+      "from": 1964,
+      "to": 1964,
+      "dateLabel": "Tháng 10/1964",
+      "title": "Olympic đến châu Á và đón hai môn mới",
+      "text": "Tokyo 1964 là kỳ Thế vận hội đầu tiên tổ chức tại châu Á. Judo và bóng chuyền lần đầu xuất hiện trong chương trình thi đấu Olympic. Đội bóng chuyền nữ Nhật Bản giành huy chương vàng sau khi thắng Liên Xô ba hiệp trắng trong trận chung kết, một dấu ấn thể thao của nước chủ nhà.",
+      "sourceIds": [
+        "factsrc-n-tokyo1964"
+      ]
+    },
+    {
+      "id": "fact-n-4-world-apollo",
+      "stage": 4,
+      "region": "world",
+      "topic": "science",
+      "from": 1969,
+      "to": 1969,
+      "dateLabel": "Tháng 7/1969",
+      "title": "Apollo 11 có một người ở lại trên quỹ đạo",
+      "text": "Khi Neil Armstrong và Buzz Aldrin xuống bề mặt Mặt Trăng tháng 7/1969, Michael Collins tiếp tục điều khiển tàu Columbia trên quỹ đạo. Hai người đồng đội trở lại gặp ông sau chuyến thám hiểm. Cả ba cùng về Trái Đất ngày 24/7, hoàn thành hành trình chứ không chỉ riêng cuộc đổ bộ.",
+      "sourceIds": [
+        "factsrc-n-apollo1969"
+      ]
+    },
+    {
+      "id": "fact-n-5-vn-train",
+      "stage": 5,
+      "region": "vn",
+      "topic": "society",
+      "from": 1976,
+      "to": 1976,
+      "dateLabel": "31/12/1976",
+      "title": "Chuyến tàu Thống Nhất phải nghỉ ban đêm",
+      "text": "Ngày 31/12/1976, hai đoàn tàu Thống Nhất xuất phát từ ga Hà Nội và ga Sài Gòn. Đoàn đi từ Hà Nội có sáu toa, trong đó bốn toa giường nằm. Tàu chỉ chạy ban ngày và nghỉ buổi tối để bảo đảm an toàn; hành trình Bắc–Nam khi ấy kéo dài khoảng 80 giờ.",
+      "sourceIds": [
+        "factsrc-n-train1976"
+      ]
+    },
+    {
+      "id": "fact-n-5-vn-un",
+      "stage": 5,
+      "region": "vn",
+      "topic": "diplomacy",
+      "from": 1977,
+      "to": 1977,
+      "dateLabel": "20/9/1977",
+      "title": "Gia nhập Liên Hợp Quốc trong những năm tái thiết",
+      "text": "Việt Nam trở thành thành viên Liên Hợp Quốc ngày 20/9/1977. Trong giai đoạn đầu sau chiến tranh, sự hỗ trợ của các tổ chức Liên Hợp Quốc tập trung vào tái thiết và nhu cầu nhân đạo. Mốc ngoại giao này gắn với những công việc thiết thực để phục hồi đời sống trong nước.",
+      "sourceIds": [
+        "un1977"
+      ]
+    },
+    {
+      "id": "fact-n-5-vn-phamtuan",
+      "stage": 5,
+      "region": "vn",
+      "topic": "science",
+      "from": 1980,
+      "to": 1980,
+      "dateLabel": "23/7/1980",
+      "title": "Phạm Tuân mang một nắm đất Ba Đình vào vũ trụ",
+      "text": "Ngày 23/7/1980, Phạm Tuân cùng Viktor Gorbatko bay vào vũ trụ trên tàu Soyuz 37. Ngoài các thí nghiệm khoa học, hành trang của ông có một nắm đất Quảng trường Ba Đình và bản Tuyên ngôn Độc lập. Những vật kỷ niệm được đóng dấu trạm vũ trụ rồi mang trở về Trái Đất.",
+      "sourceIds": [
+        "factsrc-n-phamtuan1980"
+      ]
+    },
+    {
+      "id": "fact-n-5-vn-chopin",
+      "stage": 5,
+      "region": "vn",
+      "topic": "culture",
+      "from": 1980,
+      "to": 1980,
+      "dateLabel": "1980",
+      "title": "Lần đầu chơi cùng dàn nhạc là chung kết Chopin",
+      "text": "Tại cuộc thi Chopin năm 1980 ở Warszawa, Đặng Thái Sơn là nghệ sĩ duy nhất đại diện Việt Nam và giành giải nhất. Theo lịch sử chính thức của cuộc thi, vòng chung kết còn là lần đầu ông biểu diễn cùng một dàn nhạc. Ông cũng nhận các giải cho phần trình diễn mazurka, polonaise và concerto.",
+      "sourceIds": [
+        "factsrc-n-chopin1980"
+      ]
+    },
+    {
+      "id": "fact-n-5-vn-hue",
+      "stage": 5,
+      "region": "vn",
+      "topic": "places",
+      "from": 1993,
+      "to": 1993,
+      "dateLabel": "1993",
+      "title": "Di sản Huế gồm cả cung điện và cảnh quan",
+      "text": "Năm 1993, Quần thể di tích Cố đô Huế được ghi vào Danh sách Di sản Thế giới. Giá trị di sản không chỉ nằm ở các cung điện: quy hoạch kinh thành, lăng tẩm, sông Hương và núi Ngự Bình cùng tạo nên bối cảnh của một kinh đô gắn với điều kiện tự nhiên.",
+      "sourceIds": [
+        "factsrc-n-hue1993",
+        "factsrc-n-huedecision1993"
+      ]
+    },
+    {
+      "id": "fact-n-5-vn-internet",
+      "stage": 5,
+      "region": "vn",
+      "topic": "society",
+      "from": 1997,
+      "to": 1997,
+      "dateLabel": "19/11/1997",
+      "title": "Lên mạng từng đồng nghĩa điện thoại tạm bận",
+      "text": "Việt Nam chính thức kết nối Internet toàn cầu ngày 19/11/1997. Dịch vụ truy cập lúc đầu dùng đường dây điện thoại cố định, thường gọi là dial-up. Mỗi khi kết nối mạng, người dùng không thể nghe hoặc gọi điện trên chính đường dây ấy; trải nghiệm trực tuyến vì thế rất khác hiện nay.",
+      "sourceIds": [
+        "factsrc-n-internet1997"
+      ]
+    },
+    {
+      "id": "fact-n-5-vn-ngo",
+      "stage": 5,
+      "region": "vn",
+      "topic": "people",
+      "from": 2010,
+      "to": 2010,
+      "dateLabel": "2010",
+      "title": "Bổ đề cơ bản đưa Ngô Bảo Châu đến huy chương Fields",
+      "text": "Năm 2010, Ngô Bảo Châu nhận huy chương Fields nhờ chứng minh Bổ đề cơ bản trong lý thuyết dạng tự đẳng cấu. Công trình sử dụng những phương pháp mới của hình học đại số. Dù tên gọi là bổ đề, bài toán này từng là trở ngại quan trọng trong chương trình Langlands.",
+      "sourceIds": [
+        "factsrc-n-ngo2010"
+      ]
+    },
+    {
+      "id": "fact-n-5-vn-vinh",
+      "stage": 5,
+      "region": "vn",
+      "topic": "people",
+      "from": 2016,
+      "to": 2016,
+      "dateLabel": "Olympic Rio 2016",
+      "title": "Phát bắn cuối mang về huy chương vàng Olympic",
+      "text": "Tại Olympic Rio 2016, Hoàng Xuân Vinh giành huy chương vàng nội dung súng ngắn hơi nam 10 mét, huy chương vàng Olympic đầu tiên của Việt Nam. Phát bắn cuối đạt 10,7 điểm, đưa tổng điểm của anh lên 202,5, hơn người đoạt huy chương bạc của Brazil đúng 0,4 điểm.",
+      "sourceIds": [
+        "factsrc-n-vinh2016"
+      ]
+    },
+    {
+      "id": "fact-n-5-world-ivf",
+      "stage": 5,
+      "region": "world",
+      "topic": "science",
+      "from": 1978,
+      "to": 1978,
+      "dateLabel": "25/7/1978",
+      "title": "Em bé thụ tinh trong ống nghiệm bắt đầu từ đĩa nuôi cấy",
+      "text": "Louise Brown ra đời ngày 25/7/1978, trở thành em bé đầu tiên được sinh ra nhờ thụ tinh trong ống nghiệm. Tên gọi quen thuộc ấy dễ gây hình dung sai: quá trình thụ tinh ban đầu diễn ra trong đĩa nuôi cấy, chứ không phải một ống nghiệm như cách báo chí từng mô tả.",
+      "sourceIds": [
+        "factsrc-n-ivf1978"
+      ]
+    },
+    {
+      "id": "fact-n-5-world-smallpox",
+      "stage": 5,
+      "region": "world",
+      "topic": "society",
+      "from": 1980,
+      "to": 1980,
+      "dateLabel": "8/5/1980",
+      "title": "Một chiến dịch toàn cầu đi đến tuyên bố xóa sổ đậu mùa",
+      "text": "Ngày 8/5/1980, Đại hội đồng Y tế Thế giới đưa ra tuyên bố về việc thanh toán bệnh đậu mùa trên toàn cầu. Thành quả ấy nối tiếp chiến dịch tiêm chủng quốc tế kéo dài 12 năm do WHO dẫn dắt. Đây là câu chuyện hợp tác y tế vượt qua biên giới quốc gia.",
+      "sourceIds": [
+        "factsrc-n-smallpox1980",
+        "factsrc-n-whomilestones"
+      ]
+    },
+    {
+      "id": "fact-n-5-world-web",
+      "stage": 5,
+      "region": "world",
+      "topic": "science",
+      "from": 1989,
+      "to": 1993,
+      "dateLabel": "1989–1993",
+      "title": "Web khởi đầu từ nhu cầu chia sẻ của giới khoa học",
+      "text": "Tim Berners-Lee phát minh World Wide Web tại CERN năm 1989 để giúp các nhà khoa học chia sẻ thông tin. Website đầu tiên giới thiệu chính dự án Web và chạy trên máy tính NeXT của ông. Ngày 30/4/1993, CERN đưa phần mềm Web vào phạm vi công cộng, tạo điều kiện phổ biến rộng rãi.",
+      "sourceIds": [
+        "factsrc-n-web"
+      ]
+    },
+    {
+      "id": "fact-n-5-world-wall",
+      "stage": 5,
+      "region": "world",
+      "topic": "events",
+      "from": 1989,
+      "to": 1989,
+      "dateLabel": "9/11/1989",
+      "title": "Một cuộc họp báo trước đêm mở cửa Bức tường Berlin",
+      "text": "Tối 9/11/1989, Günter Schabowski thông báo quy định đi lại mới của Đông Đức và nói rằng nó có hiệu lực ngay, dù kế hoạch là ngày hôm sau. Sau bản tin truyền hình, hàng nghìn người tới các cửa khẩu Berlin. Trước sức ép của đám đông, lính biên phòng cuối cùng mở các rào chắn.",
+      "sourceIds": [
+        "factsrc-n-wall1989"
+      ]
+    },
+    {
+      "id": "fact-n-5-world-womenfootball",
+      "stage": 5,
+      "region": "world",
+      "topic": "culture",
+      "from": 1991,
+      "to": 1991,
+      "dateLabel": "1991",
+      "title": "World Cup nữ đầu tiên chỉ có 12 đội",
+      "text": "Giải vô địch bóng đá nữ thế giới đầu tiên của FIFA diễn ra tại Trung Quốc năm 1991 với 12 đội và 26 trận. Trong trận chung kết, Michelle Akers ghi cả hai bàn giúp Hoa Kỳ thắng Na Uy 2–1. Giải đấu mở đầu lịch sử World Cup nữ cấp đội tuyển do FIFA tổ chức.",
+      "sourceIds": [
+        "factsrc-n-womenfootball1991"
+      ]
+    },
+    {
+      "id": "fact-n-5-world-rio",
+      "stage": 5,
+      "region": "world",
+      "topic": "diplomacy",
+      "from": 1992,
+      "to": 1992,
+      "dateLabel": "Tháng 6/1992",
+      "title": "Hội nghị Trái Đất tạo ra một chương trình hành động",
+      "text": "Hội nghị Trái Đất diễn ra tại Rio de Janeiro tháng 6/1992. Một kết quả lớn là Chương trình nghị sự 21, đề xuất hành động về giáo dục, tài nguyên và phát triển bền vững. Hội nghị cũng gắn với Công ước khung về biến đổi khí hậu và Công ước về đa dạng sinh học.",
+      "sourceIds": [
+        "factsrc-n-rio1992"
+      ]
+    },
+    {
+      "id": "fact-n-5-world-mandela",
+      "stage": 5,
+      "region": "world",
+      "topic": "people",
+      "from": 1994,
+      "to": 1994,
+      "dateLabel": "1994",
+      "title": "Mandela lần đầu bỏ phiếu trước khi trở thành tổng thống",
+      "text": "Ngày 27/4/1994, Nelson Mandela lần đầu trong đời được bỏ phiếu. Chưa đầy hai tuần sau, Quốc hội bầu ông làm tổng thống của nước Nam Phi dân chủ; lễ nhậm chức diễn ra ngày 10/5. Hai mốc gần nhau cho thấy bước chuyển lớn về quyền tham gia chính trị tại quốc gia này.",
+      "sourceIds": [
+        "factsrc-n-mandela1994"
+      ]
+    },
+    {
+      "id": "fact-n-5-world-tu",
+      "stage": 5,
+      "region": "world",
+      "topic": "people",
+      "from": 2015,
+      "to": 2015,
+      "dateLabel": "2015",
+      "title": "Giải Nobel gắn với một gợi ý trong sách thuốc cổ",
+      "text": "Tu Youyou nhận giải Nobel Y sinh năm 2015 cho khám phá liệu pháp chống sốt rét. Khi nghiên cứu thanh hao hoa vàng, bà tìm gợi ý trong sách thuốc cổ để thay đổi cách chiết xuất ở nhiệt độ thấp. Bước cải tiến ấy góp phần dẫn đến việc phân lập artemisinin.",
+      "sourceIds": [
+        "factsrc-n-tu2015"
+      ]
+    },
+    {
+      "id": "fact-expand-world-gobekli-pillars",
+      "stage": 0,
+      "region": "world",
+      "topic": "science",
+      "from": -10000,
+      "to": -8000,
+      "dateLabel": "Khoảng thiên niên kỷ X–IX TCN",
+      "title": "Cột đá chữ T có trước đồ gốm",
+      "text": "Ở Göbekli Tepe tại Thổ Nhĩ Kỳ ngày nay, các cộng đồng săn bắt, hái lượm dựng những công trình đá lớn trong thời đồ đá mới trước gốm. Những cột chữ T nguyên khối được đẽo từ cao nguyên đá vôi gần đó, cho thấy kỹ năng tổ chức xây dựng rất sớm.",
+      "sourceIds": [
+        "exp-world-gobekli"
+      ]
+    },
+    {
+      "id": "fact-expand-world-gobekli-animals",
+      "stage": 0,
+      "region": "world",
+      "topic": "culture",
+      "from": -10000,
+      "to": -8000,
+      "dateLabel": "Khoảng thiên niên kỷ X–IX TCN",
+      "title": "Động vật hoang dã trên những cột đá",
+      "text": "Các cột đá ở Göbekli Tepe mang nhiều hình chạm động vật hoang dã. Giới nghiên cứu diễn giải những quần thể này có thể gắn với nghi lễ chung của cộng đồng; đó vẫn là cách giải thích khảo cổ, không phải một chức năng đã biết chắc hoàn toàn.",
+      "sourceIds": [
+        "exp-world-gobekli"
+      ]
+    },
+    {
+      "id": "fact-expand-world-lascaux-animal-art",
+      "stage": 0,
+      "region": "world",
+      "topic": "culture",
+      "from": -400000,
+      "to": -10000,
+      "dateLabel": "Thời đồ đá cũ · niên đại khái quát của quần thể Vézère",
+      "title": "Họa sĩ thời đồ đá quan sát động vật rất kỹ",
+      "text": "Các bức vẽ ở hang Lascaux thuộc thung lũng Vézère, Pháp, thể hiện nhiều động vật với dáng chuyển động và màu sắc phong phú. UNESCO nhấn mạnh độ tinh tế trong quan sát của người vẽ, cho thấy nghệ thuật thời đồ đá cũ không chỉ gồm những nét ký hiệu đơn giản.",
+      "sourceIds": [
+        "exp-world-vezere"
+      ]
+    },
+    {
+      "id": "fact-expand-world-cap-blanc-horses",
+      "stage": 0,
+      "region": "world",
+      "topic": "culture",
+      "from": -400000,
+      "to": -10000,
+      "dateLabel": "Thời đồ đá cũ · niên đại khái quát của quần thể Vézère",
+      "title": "Ngựa được tạc nổi trên vách đá",
+      "text": "Ở Cap-Blanc trong quần thể Vézère, nghệ nhân thời đồ đá cũ tạo một dải phù điêu ngựa bằng cách chạm vào đá. Đây là kỹ thuật tạo hình khác với tranh vẽ bằng màu ở Lascaux, dù cả hai đều thuộc di sản nghệ thuật tiền sử của vùng.",
+      "sourceIds": [
+        "exp-world-vezere"
+      ]
+    },
+    {
+      "id": "fact-expand-world-dholavira-water",
+      "stage": 0,
+      "region": "world",
+      "topic": "science",
+      "from": -3000,
+      "to": -1500,
+      "dateLabel": "Khoảng 3000–1500 TCN",
+      "title": "Thành phố cổ biết giữ từng mùa nước",
+      "text": "Dholavira phát triển trên đảo Khadir khô hạn ở Gujarat, Ấn Độ ngày nay. Cư dân khai thác nước từ hai dòng chảy theo mùa và xây dựng hệ thống quản lý nước phức tạp để duy trì một đô thị có thành lũy, đường phố và nhà ở.",
+      "sourceIds": [
+        "exp-world-dholavira"
+      ]
+    },
+    {
+      "id": "fact-expand-world-dholavira-beads",
+      "stage": 0,
+      "region": "world",
+      "topic": "society",
+      "from": -3000,
+      "to": -1500,
+      "dateLabel": "Khoảng 3000–1500 TCN",
+      "title": "Xưởng hạt chuỗi nối với những tuyến buôn xa",
+      "text": "Khảo cổ tại Dholavira tìm thấy xưởng chế tác hạt chuỗi cùng đồ làm từ đá, vỏ sò, đồng và nhiều vật liệu khác. Dấu tích trao đổi với các đô thị Harappa, Lưỡng Hà và bán đảo Oman cho thấy đời sống thủ công của thành phố gắn với thương mại liên vùng.",
+      "sourceIds": [
+        "exp-world-dholavira"
+      ]
+    },
+    {
+      "id": "fact-expand-world-chavin-galleries",
+      "stage": 0,
+      "region": "world",
+      "topic": "science",
+      "from": -1500,
+      "to": -500,
+      "dateLabel": "Khoảng thế kỷ XV–V TCN",
+      "title": "Bên trong đền có cả đường thông gió",
+      "text": "Quần thể nghi lễ Chavín ở vùng Andes của Peru có các hành lang bên trong công trình đá. Mạng lưới này kết hợp với lỗ thông gió và hệ thống thoát nước, cho thấy kiến trúc nghi lễ cũng đòi hỏi những giải pháp kỹ thuật thực tế.",
+      "sourceIds": [
+        "exp-world-chavin"
+      ]
+    },
+    {
+      "id": "fact-expand-world-chavin-pilgrims",
+      "stage": 0,
+      "region": "world",
+      "topic": "society",
+      "from": -1500,
+      "to": -500,
+      "dateLabel": "Khoảng thế kỷ XV–V TCN",
+      "title": "Một trung tâm đón người hành hương nhiều vùng",
+      "text": "Chavín từng là nơi hành hương, thu hút những cộng đồng khác nhau về địa bàn và ngôn ngữ trong thế giới Andes. Hình tượng người và động vật được chạm trên cột, bia và tượng đá là một phần ngôn ngữ biểu tượng của trung tâm tôn giáo này.",
+      "sourceIds": [
+        "exp-world-chavin"
+      ]
+    },
+    {
+      "id": "fact-expand-world-persepolis-platform",
+      "stage": 0,
+      "region": "world",
+      "topic": "places",
+      "from": -518,
+      "to": -424,
+      "dateLabel": "Từ khoảng năm 518 TCN",
+      "title": "Cung điện đứng trên nền vừa tự nhiên vừa nhân tạo",
+      "text": "Darius I khởi dựng Persepolis trên một nền cao kết hợp địa hình tự nhiên với phần do con người xây đắp. Các đời vua kế tiếp bổ sung cung điện, đại sảnh và cầu thang, tạo thành một không gian thể hiện quyền lực của đế quốc Achaemenid.",
+      "sourceIds": [
+        "exp-world-persepolis"
+      ]
+    },
+    {
+      "id": "fact-expand-world-persepolis-bull-capitals",
+      "stage": 0,
+      "region": "world",
+      "topic": "science",
+      "from": -518,
+      "to": -424,
+      "dateLabel": "Thế kỷ VI–V TCN",
+      "title": "Hai đầu bò đá cùng đỡ mái cung điện",
+      "text": "Một dạng đầu cột đặc trưng ở Persepolis chạm hai phần thân trước của bò quỳ, đặt lưng vào nhau bên dưới dầm mái. Kết hợp mái được làm nhẹ và dầm gỗ giúp kiến trúc sư tạo những đại sảnh rộng với các cột đá thanh mảnh.",
+      "sourceIds": [
+        "exp-world-persepolis"
+      ]
+    },
+    {
+      "id": "fact-expand-world-kuk-highland-crops",
+      "stage": 0,
+      "region": "world",
+      "topic": "society",
+      "from": -5000,
+      "to": -4400,
+      "dateLabel": "Khoảng 7.000–6.400 năm trước",
+      "title": "Nông nghiệp cũng phát triển ở cao nguyên New Guinea",
+      "text": "Dấu tích tại Kuk, ở độ cao khoảng 1.500 mét trên đảo New Guinea, cho thấy một quá trình phát triển nông nghiệp độc lập. Cư dân sử dụng cách nhân giống sinh dưỡng cho chuối, khoai môn và khoai từ; lịch sử trồng trọt không chỉ gắn với các đồng bằng sông lớn.",
+      "sourceIds": [
+        "exp-world-kuk"
+      ]
+    },
+    {
+      "id": "fact-expand-world-kuk-wooden-drains",
+      "stage": 0,
+      "region": "world",
+      "topic": "science",
+      "from": -2000,
+      "to": -179,
+      "dateLabel": "Từ khoảng 4.000 năm trước · mốc quy đổi gần đúng",
+      "title": "Dụng cụ gỗ giúp cải tạo vùng đầm lầy",
+      "text": "Tại Kuk, dấu tích canh tác cho thấy sự chuyển đổi từ những mô đất trồng ở rìa đầm lầy sang hệ thống mương thoát nước. Người xưa đào mương bằng dụng cụ gỗ; những đường mương còn lưu trong lòng đất giúp khảo cổ học nhận diện thay đổi kỹ thuật canh tác.",
+      "sourceIds": [
+        "exp-world-kuk"
+      ]
+    },
+    {
+      "id": "fact-expand-world-petra-caravans",
+      "stage": 1,
+      "region": "world",
+      "topic": "diplomacy",
+      "from": -100,
+      "to": 100,
+      "dateLabel": "Những thế kỷ quanh đầu Công nguyên",
+      "title": "Một ngã tư của hương liệu, lụa và gia vị",
+      "text": "Petra, thành phố của người Nabataean, là điểm giao thương giữa Arabia, Ai Cập và vùng Syria–Phoenicia. Hương liệu Arabia, lụa Trung Hoa và gia vị Ấn Độ từng đi qua trung tâm caravan này, cho thấy các mạng lưới thương mại cổ nối những vùng rất xa nhau.",
+      "sourceIds": [
+        "exp-world-petra"
+      ]
+    },
+    {
+      "id": "fact-expand-world-petra-rainwater",
+      "stage": 1,
+      "region": "world",
+      "topic": "science",
+      "from": -100,
+      "to": 500,
+      "dateLabel": "Thời Nabataean, La Mã và Byzantine",
+      "title": "Sống giữa vùng khô nhờ điều khiển nước mưa",
+      "text": "Petra có các kênh, đường hầm, đập chuyển dòng và mạng bể chứa để kiểm soát, tích trữ mưa theo mùa. Hệ thống ấy giúp duy trì khu dân cư lớn trong môi trường khô hạn, bên cạnh những mặt tiền công trình được tạc trực tiếp vào núi đá.",
+      "sourceIds": [
+        "exp-world-petra"
+      ]
+    },
+    {
+      "id": "fact-expand-world-teotihuacan-river",
+      "stage": 1,
+      "region": "world",
+      "topic": "science",
+      "from": 1,
+      "to": 700,
+      "dateLabel": "Thế kỷ I–VII",
+      "title": "Một dòng sông được đưa vào quy hoạch đô thị",
+      "text": "Ở Teotihuacan tại Mexico ngày nay, dòng San Juan được điều chỉnh để cắt qua trục đường chính của thành phố. Trục Bắc–Nam này gắn với các quần thể công trình lớn, cho thấy quy hoạch đô thị cổ đại có thể bao gồm cả việc tổ chức lại cảnh quan tự nhiên.",
+      "sourceIds": [
+        "exp-world-teotihuacan"
+      ]
+    },
+    {
+      "id": "fact-expand-world-teotihuacan-neighbourhoods",
+      "stage": 1,
+      "region": "world",
+      "topic": "society",
+      "from": 1,
+      "to": 700,
+      "dateLabel": "Thế kỷ I–VII",
+      "title": "Thành phố rộng hơn khu kim tự tháp",
+      "text": "Dù nổi tiếng với các kim tự tháp Mặt Trời và Mặt Trăng, khu nghi lễ chỉ chiếm một phần của Teotihuacan. Các cuộc khai quật còn phát hiện những khu nhà ở và cung điện bên ngoài trung tâm, giúp nghiên cứu thành phố như một không gian sinh sống chứ không chỉ là tập hợp đền đài.",
+      "sourceIds": [
+        "exp-world-teotihuacan"
+      ]
+    },
+    {
+      "id": "fact-expand-world-sanchi-gateways",
+      "stage": 1,
+      "region": "world",
+      "topic": "culture",
+      "from": 1,
+      "to": 100,
+      "dateLabel": "Thế kỷ I",
+      "title": "Cổng đá của một bảo tháp được trang trí qua nhiều đời",
+      "text": "Các cổng torana quanh Bảo tháp số 1 ở Sanchi được trang trí dưới triều Satavahana trong thế kỷ I. Công trình không ra đời hoàn chỉnh trong một lần xây dựng; nhiều triều đại đã nối tiếp mở rộng và bổ sung các bộ phận của nó.",
+      "sourceIds": [
+        "exp-world-sanchi"
+      ]
+    },
+    {
+      "id": "fact-expand-world-sanchi-four-shrines",
+      "stage": 1,
+      "region": "world",
+      "topic": "government",
+      "from": 400,
+      "to": 500,
+      "dateLabel": "Thế kỷ V",
+      "title": "Bốn lối vào được bổ sung nơi thờ dưới thời Gupta",
+      "text": "Trong thế kỷ V, dưới triều Gupta, Bảo tháp lớn ở Sanchi được bổ sung bốn nơi thờ ở các cửa theo bốn hướng. Dấu tích của những lần xây thêm giúp người nghiên cứu theo dõi hoạt động bảo trợ Phật giáo qua nhiều chính quyền khác nhau.",
+      "sourceIds": [
+        "exp-world-sanchi"
+      ]
+    },
+    {
+      "id": "fact-expand-world-koguryo-everyday-murals",
+      "stage": 1,
+      "region": "world",
+      "topic": "society",
+      "from": 300,
+      "to": 600,
+      "dateLabel": "Khoảng thế kỷ IV–VI",
+      "title": "Bữa ăn và trang phục đi vào tranh trong mộ",
+      "text": "Tranh tường trong một số mộ Koguryo mô tả trang phục, thức ăn, nơi ở và nghi thức mai táng. Vì vậy, công trình dành cho người đã mất lại trở thành nguồn tư liệu quan trọng về cuộc sống của người đang sống trong xã hội đương thời.",
+      "sourceIds": [
+        "exp-world-koguryo"
+      ]
+    },
+    {
+      "id": "fact-expand-world-koguryo-stone-ceilings",
+      "stage": 1,
+      "region": "world",
+      "topic": "science",
+      "from": 300,
+      "to": 600,
+      "dateLabel": "Khoảng thế kỷ IV–VI",
+      "title": "Mái buồng mộ phải đỡ sức nặng của cả gò đất",
+      "text": "Các mộ Koguryo có một, hai hoặc nhiều buồng bằng đá, phủ bên ngoài bằng gò đất hay đá. Thiết kế trần được tính để chịu sức nặng phía trên, phản ánh những giải pháp kỹ thuật trong xây dựng công trình ngầm.",
+      "sourceIds": [
+        "exp-world-koguryo"
+      ]
+    },
+    {
+      "id": "fact-expand-world-mogao-camel-cart",
+      "stage": 1,
+      "region": "world",
+      "topic": "diplomacy",
+      "from": 581,
+      "to": 618,
+      "dateLabel": "Thời Tùy · 581–618",
+      "title": "Xe do lạc đà kéo xuất hiện trên tranh hang động",
+      "text": "Hang số 302 tại Mogao lưu lại cảnh một con lạc đà kéo xe gắn với hoạt động giao thương thời Tùy. Bức tranh là một chi tiết cụ thể về trao đổi trên Con đường Tơ lụa, giữa một quần thể nổi tiếng chủ yếu vì nghệ thuật Phật giáo.",
+      "sourceIds": [
+        "exp-world-mogao"
+      ]
+    },
+    {
+      "id": "fact-expand-world-mogao-farm-workers",
+      "stage": 1,
+      "region": "world",
+      "topic": "society",
+      "from": 618,
+      "to": 907,
+      "dateLabel": "Thời Đường · 618–907",
+      "title": "Vách hang Phật giáo còn vẽ người làm ruộng",
+      "text": "Hang số 23 tại Mogao có cảnh người lao động ngoài đồng thời Đường. Những hình ảnh đời thường như vậy giúp tranh tường trở thành tư liệu về kinh tế và xã hội, bên cạnh giá trị tôn giáo và nghệ thuật của chúng.",
+      "sourceIds": [
+        "exp-world-mogao"
+      ]
+    },
+    {
+      "id": "fact-expand-world-meroe-pyramids",
+      "stage": 1,
+      "region": "world",
+      "topic": "culture",
+      "from": -100,
+      "to": 400,
+      "dateLabel": "Những thế kỷ cuối TCN–thế kỷ IV",
+      "title": "Kim tự tháp cũng thuộc di sản vương quốc Kush",
+      "text": "Meroe ở Sudan ngày nay bảo tồn các kim tự tháp gắn với khu mai táng hoàng gia Kush. Kiến trúc tại đây kết hợp những yếu tố địa phương với ảnh hưởng từ Ai Cập, Hy Lạp và La Mã; kim tự tháp không phải loại công trình chỉ xuất hiện ở Ai Cập.",
+      "sourceIds": [
+        "exp-world-meroe"
+      ]
+    },
+    {
+      "id": "fact-expand-world-meroe-water-reservoirs",
+      "stage": 1,
+      "region": "world",
+      "topic": "science",
+      "from": -100,
+      "to": 400,
+      "dateLabel": "Những thế kỷ cuối TCN–thế kỷ IV",
+      "title": "Hồ chứa kể chuyện thích nghi ở vùng bán hoang mạc",
+      "text": "Các địa điểm Meroe, Naqa và Musawwarat es-Sufra còn lưu dấu những công trình quản lý nước trong môi trường bán hoang mạc. Các hồ chứa giúp nghiên cứu cách cư dân Kush thích nghi với khu vực nằm giữa lưu vực sông Nile và vùng nội địa khô hạn.",
+      "sourceIds": [
+        "exp-world-meroe"
+      ]
+    },
+    {
+      "id": "fact-expand-world-timbuktu-books-trade",
+      "stage": 2,
+      "region": "world",
+      "topic": "society",
+      "from": 1400,
+      "to": 1600,
+      "dateLabel": "Thế kỷ XV–XVI",
+      "title": "Bản chép tay cũng là hàng hóa ở Timbuktu",
+      "text": "Timbuktu từng là một thị trường trao đổi bản chép tay, bên cạnh muối, vàng, gia súc và ngũ cốc. Cùng mạng lưới trường học và trung tâm Sankore, hoạt động mua bán sách cho thấy thương mại và đời sống học thuật có thể phát triển gắn bó với nhau.",
+      "sourceIds": [
+        "exp-world-timbuktu"
+      ]
+    },
+    {
+      "id": "fact-expand-world-timbuktu-earth-building",
+      "stage": 2,
+      "region": "world",
+      "topic": "culture",
+      "from": 1570,
+      "to": 1583,
+      "dateLabel": "Các đợt tu bổ trong thế kỷ XVI",
+      "title": "Công trình đất được gìn giữ bằng việc chăm sóc liên tục",
+      "text": "Ba thánh đường Djingareyber, Sankore và Sidi Yahia ở Timbuktu là những ví dụ nổi bật của kiến trúc đất. Các lần sửa chữa, mở rộng trong thế kỷ XVI và kỹ thuật bảo trì truyền thống cho thấy tuổi thọ của công trình phụ thuộc cả vào công sức gìn giữ của cộng đồng.",
+      "sourceIds": [
+        "exp-world-timbuktu"
+      ]
+    },
+    {
+      "id": "fact-expand-world-kilwa-minted-money",
+      "stage": 2,
+      "region": "world",
+      "topic": "government",
+      "from": 1000,
+      "to": 1400,
+      "dateLabel": "Thế kỷ XI–XIV",
+      "title": "Một cảng Đông Phi đúc đồng tiền riêng",
+      "text": "Kilwa Kisiwani từng đúc tiền riêng trong thời kỳ từ thế kỷ XI đến XIV. Thành phố Swahili này tham gia mạng thương mại Ấn Độ Dương nối Đông Phi với Arabia, Ấn Độ và Trung Hoa, cho thấy vai trò chủ động của các đô thị châu Phi trong trao đổi quốc tế.",
+      "sourceIds": [
+        "exp-world-kilwa"
+      ]
+    },
+    {
+      "id": "fact-expand-world-kilwa-coral-architecture",
+      "stage": 2,
+      "region": "world",
+      "topic": "culture",
+      "from": 1310,
+      "to": 1333,
+      "dateLabel": "Đầu thế kỷ XIV",
+      "title": "Cung điện ven biển xây từ đá san hô",
+      "text": "Cung điện Husuni Kubwa tại Kilwa được xây khoảng 1310–1333 và có một bể tắm lớn hình bát giác. Các di tích trong thành phố sử dụng đá san hô và vữa vôi, gắn kỹ thuật xây dựng với vật liệu của môi trường ven biển Đông Phi.",
+      "sourceIds": [
+        "exp-world-kilwa"
+      ]
+    },
+    {
+      "id": "fact-expand-world-nanmadol-artificial-islets",
+      "stage": 2,
+      "region": "world",
+      "topic": "science",
+      "from": 1200,
+      "to": 1500,
+      "dateLabel": "Khoảng 1200–1500",
+      "title": "Hơn một trăm đảo nhỏ được con người kiến tạo",
+      "text": "Nan Madol ngoài khơi Pohnpei ở Micronesia gồm hơn một trăm đảo nhỏ nhân tạo dựng bằng các khối bazan và san hô. Trên đó còn dấu tích cung điện, đền, mộ và nơi ở, cho thấy quy mô tổ chức xây dựng của các xã hội đảo Thái Bình Dương.",
+      "sourceIds": [
+        "exp-world-nanmadol"
+      ]
+    },
+    {
+      "id": "fact-expand-world-nanmadol-saudeleur",
+      "stage": 2,
+      "region": "world",
+      "topic": "government",
+      "from": 1200,
+      "to": 1500,
+      "dateLabel": "Khoảng 1200–1500",
+      "title": "Trung tâm quyền lực đặt giữa những đảo đá",
+      "text": "Các công trình của Nan Madol tạo thành trung tâm nghi lễ của triều Saudeleur. Sự tập trung những công trình đá lớn, không gian cư trú và khu mai táng cho phép khảo cổ học nghiên cứu tổ chức xã hội cùng thực hành tôn giáo của thời kỳ này.",
+      "sourceIds": [
+        "exp-world-nanmadol"
+      ]
+    },
+    {
+      "id": "fact-expand-world-qhapaq-terrains",
+      "stage": 2,
+      "region": "world",
+      "topic": "science",
+      "from": 1400,
+      "to": 1500,
+      "dateLabel": "Phát triển mạnh nhất trong thế kỷ XV",
+      "title": "Đường Inca nối núi tuyết với bờ biển",
+      "text": "Mạng đường Qhapaq Ñan dài khoảng 30.000 kilômét, đi qua nhiều địa hình từ núi Andes cao đến rừng, thung lũng và hoang mạc. Người Inca xây dựng mạng lưới qua nhiều thế kỷ, đồng thời tận dụng một phần hạ tầng của những cộng đồng có trước.",
+      "sourceIds": [
+        "exp-world-qhapaq"
+      ]
+    },
+    {
+      "id": "fact-expand-world-qhapaq-stations",
+      "stage": 2,
+      "region": "world",
+      "topic": "government",
+      "from": 1400,
+      "to": 1500,
+      "dateLabel": "Thế kỷ XV",
+      "title": "Con đường có cả nơi nghỉ và kho chứa",
+      "text": "Qhapaq Ñan không chỉ gồm mặt đường mà còn có những công trình phục vụ lưu trú, dự trữ và trao đổi hàng hóa. Hệ thống đảm nhận thông tin, thương mại và phòng thủ, giúp kết nối những vùng địa lý rất khác nhau trong thế giới Andes.",
+      "sourceIds": [
+        "exp-world-qhapaq"
+      ]
+    },
+    {
+      "id": "fact-expand-world-ranikivav-inverted-temple",
+      "stage": 2,
+      "region": "world",
+      "topic": "culture",
+      "from": 1000,
+      "to": 1100,
+      "dateLabel": "Thế kỷ XI",
+      "title": "Một giếng nước được thiết kế như ngôi đền đảo ngược",
+      "text": "Rani-ki-Vav ở Gujarat, Ấn Độ, có bảy tầng bậc thang đi xuống lòng đất. Công trình được thiết kế như một ngôi đền đảo ngược, kết hợp việc tiếp cận nguồn nước với quan niệm về tính thiêng của nước.",
+      "sourceIds": [
+        "exp-world-ranikivav"
+      ]
+    },
+    {
+      "id": "fact-expand-world-ranikivav-sculptures",
+      "stage": 2,
+      "region": "world",
+      "topic": "places",
+      "from": 1000,
+      "to": 1100,
+      "dateLabel": "Thế kỷ XI",
+      "title": "Đi xuống giếng cũng là đi qua một không gian điêu khắc",
+      "text": "Các tầng của Rani-ki-Vav mang hơn 500 tượng chính cùng nhiều hình trang trí nhỏ. Đề tài kết hợp tôn giáo, thần thoại và đời sống, cho thấy một công trình chứa nước cũng có thể trở thành tác phẩm nghệ thuật quy mô lớn.",
+      "sourceIds": [
+        "exp-world-ranikivav"
+      ]
+    },
+    {
+      "id": "fact-expand-world-coalbrookdale-coke",
+      "stage": 2,
+      "region": "world",
+      "topic": "science",
+      "from": 1709,
+      "to": 1709,
+      "dateLabel": "Năm 1709",
+      "title": "Than cốc thay đổi cách luyện sắt",
+      "text": "Tại Coalbrookdale năm 1709, Abraham Darby I phát triển kỹ thuật luyện sắt bằng than cốc. Bước chuyển trong lựa chọn nhiên liệu là một phần của những thay đổi lớn về sản xuất sắt trong thế kỷ XVIII.",
+      "sourceIds": [
+        "exp-world-ironbridge"
+      ]
+    },
+    {
+      "id": "fact-expand-world-ironbridge-three-generations",
+      "stage": 2,
+      "region": "world",
+      "topic": "science",
+      "from": 1779,
+      "to": 1779,
+      "dateLabel": "Năm 1779",
+      "title": "Một cây cầu mang dấu ấn đời Darby thứ ba",
+      "text": "Cầu Iron Bridge được dựng năm 1779 bởi Abraham Darby III, nhiều thập niên sau bước tiến luyện sắt của Abraham Darby I. Cây cầu sắt nổi tiếng vừa là một công trình giao thông, vừa cho thấy khả năng ứng dụng vật liệu của thời công nghiệp.",
+      "sourceIds": [
+        "exp-world-ironbridge"
+      ]
+    },
+    {
+      "id": "fact-expand-vn-many-stone-communities",
+      "stage": 0,
+      "region": "vn",
+      "topic": "society",
+      "to": -8000,
+      "dateLabel": "Thời đồ đá cũ · niên đại gần đúng",
+      "title": "Bốn tên di tích không phải bốn kinh đô",
+      "text": "An Khê, Núi Đọ, Ngườm và Sơn Vi phản ánh những cộng đồng và kỹ nghệ đá khác nhau trên đất Việt Nam ngày nay. Các tên này là đầu mối khảo cổ để tìm hiểu cư dân, không phải danh sách kinh đô của một triều vua.",
+      "sourceIds": [
+        "ankhe",
+        "palaeolithic_museum"
+      ],
+      "from": -800000
+    },
+    {
+      "id": "fact-expand-vn-farming-and-foraging",
+      "stage": 0,
+      "region": "vn",
+      "topic": "society",
+      "to": -2000,
+      "dateLabel": "Thời đồ đá mới · khoảng 8000–2000 TCN",
+      "title": "Trồng trọt không làm săn bắt biến mất ngay",
+      "text": "Nông nghiệp sơ khai xuất hiện cùng săn bắt, đánh cá và hái lượm. Cư dân kết hợp nhiều nguồn sống; quá trình thay đổi sinh kế diễn ra khác nhau giữa hang động, thềm sông và ven biển.",
+      "sourceIds": [
+        "neolithic_museum",
+        "predongson",
+        "hoabinh_economy2023"
+      ],
+      "from": -8000
+    },
+    {
+      "id": "fact-expand-vn-pottery-before-state",
+      "stage": 0,
+      "region": "vn",
+      "topic": "culture",
+      "to": -2000,
+      "dateLabel": "Thời đồ đá mới · niên đại gần đúng",
+      "title": "Có đồ gốm chưa đồng nghĩa đã có một nhà nước",
+      "text": "Công cụ đá mài, đồ gốm và tập tục mai táng giúp tìm hiểu kỹ thuật, đời sống của cư dân. Những dấu tích ấy chưa đủ để xác lập một bộ máy cai trị thống nhất hay tên người đứng đầu.",
+      "sourceIds": [
+        "neolithic_museum",
+        "predongson",
+        "hoabinh_economy2023"
+      ],
+      "from": -8000
+    },
+    {
+      "id": "fact-expand-vn-dongdau-patterns",
+      "stage": 0,
+      "region": "vn",
+      "topic": "culture",
+      "to": -1000,
+      "dateLabel": "Văn hóa Đồng Đậu · khoảng 1500–1000 TCN",
+      "title": "Hoa văn gốm trông như những khuông nhạc",
+      "text": "Đồ gốm Đồng Đậu có các dạng hoa văn được mô tả như sóng nước, khuông nhạc và vòng tròn đồng tâm. Kiểu trang trí là một trong những dấu hiệu giúp khảo cổ học nhận diện một văn hóa, bên cạnh công cụ và bối cảnh di tích.",
+      "sourceIds": [
+        "predongson"
+      ],
+      "from": -1500
+    },
+    {
+      "id": "fact-expand-vn-stone-and-bronze",
+      "stage": 0,
+      "region": "vn",
+      "topic": "science",
+      "to": -1000,
+      "dateLabel": "Văn hóa Đồng Đậu · niên đại gần đúng",
+      "title": "Có đồ đồng rồi, người xưa vẫn dùng đá và xương",
+      "text": "Tư liệu Đồng Đậu cho thấy công cụ đồng được dùng bên cạnh hiện vật đá, xương và gốm. Tên một thời đại vật liệu không có nghĩa mọi vật liệu khác lập tức bị thay thế.",
+      "sourceIds": [
+        "predongson"
+      ],
+      "from": -1500
+    },
+    {
+      "id": "fact-expand-vn-culture-outlasts-rulers",
+      "stage": 0,
+      "region": "vn",
+      "topic": "culture",
+      "to": -179,
+      "dateLabel": "Văn Lang–Âu Lạc · các mốc là ước lượng",
+      "title": "Một nền văn hóa có thể tồn tại qua nhiều chính quyền",
+      "text": "Văn hóa Đông Sơn tiếp tục qua các mốc chuyển từ Văn Lang sang Âu Lạc và những thay đổi quyền lực về sau. Vì vậy, niên đại văn hóa khảo cổ không nhất thiết trùng với thời gian tồn tại của một nhà nước.",
+      "sourceIds": [
+        "nationalnames",
+        "vanlang_aulac_museum",
+        "dongson",
+        "aulac"
+      ],
+      "from": -700
+    },
+    {
+      "id": "fact-expand-vn-thucphan-name",
+      "stage": 0,
+      "region": "vn",
+      "topic": "people",
+      "to": -179,
+      "dateLabel": "Âu Lạc · theo giả thuyết niên đại đang dùng",
+      "title": "Thục Phán và An Dương Vương là hai cách gọi cùng nhân vật",
+      "text": "Theo cách dựng lại lịch sử được bài học sử dụng, Thục Phán xưng An Dương Vương, gắn với nhà nước Âu Lạc và trung tâm Cổ Loa. Các mốc khoảng 208–179 TCN cần được đọc như một giả thuyết niên đại, không phải lịch trình chắc chắn đến từng năm.",
+      "sourceIds": [
+        "aulac",
+        "nationalnames"
+      ],
+      "from": -208
+    },
+    {
+      "id": "fact-expand-vn-aulac-communities",
+      "stage": 0,
+      "region": "vn",
+      "topic": "government",
+      "to": -179,
+      "dateLabel": "Âu Lạc · niên đại còn được thảo luận",
+      "title": "Tên Âu Lạc gợi một sự liên kết cư dân",
+      "text": "Bài học giới thiệu Âu Lạc gắn với sự liên kết giữa cư dân Âu Việt và Lạc Việt. Cổ Loa, thành lũy và dấu tích thủ công giúp nghiên cứu tổ chức của trung tâm này; chúng không tự cho phép vẽ một đường biên chính xác.",
+      "sourceIds": [
+        "aulac",
+        "nationalnames"
+      ],
+      "from": -208
+    },
+    {
+      "id": "fact-expand-vn-namviet-before-annexation",
+      "stage": 1,
+      "region": "vn",
+      "topic": "government",
+      "to": -111,
+      "dateLabel": "Khoảng 179–111 TCN",
+      "title": "Nam Việt đã tồn tại trước mốc Âu Lạc thất thủ",
+      "text": "Mốc khoảng 179 TCN trong cách phân kỳ của web chỉ việc chuyển quyền đối với Âu Lạc. Nam Việt do các vua họ Triệu cai trị đã tồn tại trước mốc ấy, rồi bị nhà Hán đánh bại năm 111 TCN.",
+      "sourceIds": [
+        "aulac",
+        "dongson",
+        "han_administration",
+        "nationalnames"
+      ],
+      "from": -179
+    },
+    {
+      "id": "fact-expand-vn-two-bce-milestones",
+      "stage": 1,
+      "region": "vn",
+      "topic": "events",
+      "to": -111,
+      "dateLabel": "179 TCN và 111 TCN · phân biệt hai sự kiện",
+      "title": "Hai mốc TCN dễ bị gộp làm một",
+      "text": "Khoảng 179 TCN gắn với việc Âu Lạc bị Triệu Đà thôn tính theo giả thuyết đang dùng; năm 111 TCN là cuộc chinh phục Nam Việt của nhà Hán. Hai mốc có chủ thể và phạm vi sự kiện khác nhau.",
+      "sourceIds": [
+        "han_administration",
+        "trung40",
+        "dongson",
+        "earlyindependence"
+      ],
+      "from": -179
+    },
+    {
+      "id": "fact-expand-vn-local-offices",
+      "stage": 1,
+      "region": "vn",
+      "topic": "government",
+      "to": 40,
+      "dateLabel": "Buổi đầu thời Hán",
+      "title": "Bộ máy cai trị mới không xóa ngay mọi vai trò địa phương",
+      "text": "Nhà Hán tổ chức quận và cử quan cai trị, nhưng thư tịch vẫn ghi nhận Lạc tướng ở địa phương trong buổi đầu. Khi đọc một cuộc chuyển quyền, cần nhìn cả bộ máy mới lẫn những yếu tố còn tiếp tục.",
+      "sourceIds": [
+        "han_administration",
+        "trung40",
+        "dongson",
+        "earlyindependence"
+      ],
+      "from": -111
+    },
+    {
+      "id": "fact-expand-vn-different-northern-dynasties",
+      "stage": 1,
+      "region": "vn",
+      "topic": "people",
+      "to": 544,
+      "dateLabel": "Thế kỷ III–VI",
+      "title": "Bà Triệu và Lý Bí không chống cùng một triều đại",
+      "text": "Lực lượng Bà Triệu chống Đông Ngô, còn Lý Bí khởi nghĩa chống nhà Lương. Khoảng thời gian thường gọi chung là Bắc thuộc trải qua nhiều thay đổi chính quyền, không phải một bộ máy bất biến.",
+      "sourceIds": [
+        "earlyindependence",
+        "trieu248",
+        "vanxuan",
+        "culture1_10"
+      ],
+      "from": 248
+    },
+    {
+      "id": "fact-expand-vn-khaiquoc",
+      "stage": 1,
+      "region": "vn",
+      "topic": "culture",
+      "to": 602,
+      "dateLabel": "Giai đoạn Vạn Xuân",
+      "title": "Một ngôi chùa cũng là dấu tích của đời sống chính trị",
+      "text": "Việc Lý Nam Đế dựng chùa Khai Quốc, theo sử liệu được bài học dẫn, phản ánh vị trí của Phật giáo trong giai đoạn Vạn Xuân. Lịch sử thời kỳ này có cả hoạt động xây dựng chính quyền và đời sống tôn giáo, bên cạnh chiến tranh.",
+      "sourceIds": [
+        "vanxuan"
+      ],
+      "from": 544
+    },
+    {
+      "id": "fact-expand-vn-glazed-pottery",
+      "stage": 1,
+      "region": "vn",
+      "topic": "culture",
+      "to": 799,
+      "dateLabel": "Thế kỷ VII–VIII",
+      "title": "Gốm men còn kể chuyện đời sống trong thời đô hộ",
+      "text": "Tư liệu về gốm men thế kỷ VII–VIII cho phép tìm hiểu kỹ thuật thủ công và đời sống văn hóa. Nhìn qua hiện vật giúp thấy thời đô hộ không chỉ có tên quan cai trị hay các cuộc nổi dậy.",
+      "sourceIds": [
+        "vanxuan",
+        "annam679",
+        "mai713",
+        "phunghung",
+        "culture1_10",
+        "earlyindependence"
+      ],
+      "from": 600
+    },
+    {
+      "id": "fact-expand-vn-duongdinhnghe",
+      "stage": 1,
+      "region": "vn",
+      "topic": "people",
+      "to": 931,
+      "dateLabel": "Các năm 930–931",
+      "title": "Trước Bạch Đằng còn có một lần khôi phục tự chủ",
+      "text": "Năm 930, Nam Hán tiến đánh và chính quyền họ Khúc thất bại. Dương Đình Nghệ khôi phục quyền tự chủ năm 931, một bước quan trọng trước chiến thắng Bạch Đằng năm 938.",
+      "sourceIds": [
+        "earlyindependence",
+        "khuc_reform",
+        "ngo938"
+      ],
+      "from": 930
+    },
+    {
+      "id": "fact-expand-vn-938-939",
+      "stage": 1,
+      "region": "vn",
+      "topic": "events",
+      "to": 939,
+      "dateLabel": "Các năm 938–939",
+      "title": "Chiến thắng và xưng vương là hai mốc kế tiếp",
+      "text": "Ngô Quyền đánh bại Nam Hán trên sông Bạch Đằng năm 938 rồi xưng vương năm 939. Hai mốc cho thấy một thắng lợi quân sự có thể mở đường cho việc xây dựng chính quyền độc lập.",
+      "sourceIds": [
+        "earlyindependence",
+        "khuc_reform",
+        "ngo938"
+      ],
+      "from": 938
+    },
+    {
+      "id": "fact-expand-vn-coloango",
+      "stage": 2,
+      "region": "vn",
+      "topic": "places",
+      "to": 944,
+      "dateLabel": "Đầu triều Ngô",
+      "title": "Cổ Loa trở lại vai trò kinh đô sau nhiều thế kỷ",
+      "text": "Ngô Quyền đóng đô ở Cổ Loa khi xưng vương năm 939. Địa danh từng gắn với Âu Lạc lại xuất hiện trong một hoàn cảnh nhà nước khác, cho thấy cần đọc một nơi chốn theo từng mốc lịch sử.",
+      "sourceIds": [
+        "ngo938",
+        "ngodinhmuseum",
+        "militaryearly"
+      ],
+      "from": 939
+    },
+    {
+      "id": "fact-expand-vn-dinh-coin",
+      "stage": 2,
+      "region": "vn",
+      "topic": "society",
+      "to": 979,
+      "dateLabel": "Thời Đinh",
+      "title": "Một đồng tiền là dấu vết của việc tổ chức nhà nước",
+      "text": "Tiền đồng thường được gọi là Thái Bình hưng bảo là di vật tiêu biểu của hoạt động đúc tiền thời Đinh. Hiện vật giúp tìm hiểu kinh tế và quyền lực; tên đọc quen thuộc cần được đối chiếu cùng tư liệu chuyên môn.",
+      "sourceIds": [
+        "dinhunification",
+        "nationalnames",
+        "ngodinhmuseum",
+        "dinhcoin",
+        "lehoan"
+      ],
+      "from": 968
+    },
+    {
+      "id": "fact-expand-vn-daiviet-1054",
+      "stage": 2,
+      "region": "vn",
+      "topic": "government",
+      "to": 1054,
+      "dateLabel": "1010 và 1054",
+      "title": "Dời đô và đổi quốc hiệu không diễn ra cùng năm",
+      "text": "Lý Thái Tổ dời đô ra Thăng Long năm 1010. Việc đổi quốc hiệu từ Đại Cồ Việt thành Đại Việt thuộc mốc năm 1054; hai thay đổi quan trọng của nhà Lý cần được đặt ở hai vị trí riêng trên dòng thời gian.",
+      "sourceIds": [
+        "ly",
+        "nationalnames",
+        "tran",
+        "militaryearly"
+      ],
+      "from": 1010
+    },
+    {
+      "id": "fact-expand-vn-nom-tran",
+      "stage": 2,
+      "region": "vn",
+      "topic": "culture",
+      "to": 1400,
+      "dateLabel": "Thời Trần",
+      "title": "Lịch sử thời Trần còn có Quốc học viện và chữ Nôm",
+      "text": "Bên cạnh các cuộc kháng chiến, thời Trần còn có hoạt động giáo dục với Quốc học viện và sự sử dụng chữ Nôm trong văn học. Đọc cả hai mặt giúp nhìn một vương triều qua đời sống xã hội lẫn việc bảo vệ đất nước.",
+      "sourceIds": [
+        "tran",
+        "mongol1258",
+        "ho",
+        "bach1288object"
+      ],
+      "from": 1226
+    },
+    {
+      "id": "fact-expand-vn-quangte",
+      "stage": 2,
+      "region": "vn",
+      "topic": "society",
+      "to": 1407,
+      "dateLabel": "Thời Hồ",
+      "title": "Quảng tế thự gắn với việc chữa bệnh cho dân",
+      "text": "Bài học giới thiệu Quảng tế thự như một thiết chế chữa bệnh cho dân dưới triều Hồ. Các chính sách thời kỳ này còn liên quan thi cử và nhiều cải cách bắt đầu từ cuối thời Trần; không phải mọi thay đổi đều khởi đầu đúng năm 1400.",
+      "sourceIds": [
+        "ho",
+        "horeforms",
+        "hoexams"
+      ],
+      "from": 1400
+    },
+    {
+      "id": "fact-expand-vn-mac-ceramic-inscriptions",
+      "stage": 2,
+      "region": "vn",
+      "topic": "culture",
+      "to": 1592,
+      "dateLabel": "Thời Mạc",
+      "title": "Đồ gốm có thể ghi cả người làm lẫn người cung tiến",
+      "text": "Một số đồ thờ gốm thời Mạc có minh văn ghi năm sản xuất, người làm và người cung tiến. Vì thế, một hiện vật không chỉ cho biết kiểu dáng mà còn lưu dấu người thợ và hoạt động tín ngưỡng của cộng đồng.",
+      "sourceIds": [
+        "mac",
+        "leandmac",
+        "macceramics"
+      ],
+      "from": 1527
+    },
+    {
+      "id": "fact-expand-vn-mac-caobang",
+      "stage": 2,
+      "region": "vn",
+      "topic": "government",
+      "to": 1677,
+      "dateLabel": "1592–1677",
+      "title": "Mất Thăng Long chưa phải kết thúc mọi chính quyền Mạc",
+      "text": "Nhà Mạc mất Thăng Long năm 1592, nhưng các chính quyền Mạc tiếp tục tồn tại ở Cao Bằng đến năm 1677. Khi ghi năm kết thúc một triều đại, cần phân biệt mất kinh đô với chấm dứt toàn bộ lực lượng chính trị.",
+      "sourceIds": [
+        "mac",
+        "leandmac",
+        "macceramics"
+      ],
+      "from": 1592
+    },
+    {
+      "id": "fact-expand-vn-phohien",
+      "stage": 2,
+      "region": "vn",
+      "topic": "places",
+      "to": 1799,
+      "dateLabel": "Thế kỷ XVII–XVIII",
+      "title": "Không chỉ Hội An mới có một thời buôn bán sầm uất",
+      "text": "Phố Hiến là một trung tâm giao thương và tiếp xúc văn hóa trong thế kỷ XVII–XVIII. Lịch sử đô thị và thương mại cho thấy đời sống thời Lê Trung hưng không chỉ có tranh chấp quyền lực hay chiến tranh.",
+      "sourceIds": [
+        "letrunghung",
+        "leandmac",
+        "landhistory",
+        "phohienlife",
+        "tayson"
+      ],
+      "from": 1600
+    },
+    {
+      "id": "fact-expand-vn-truongdinh",
+      "stage": 3,
+      "region": "vn",
+      "topic": "people",
+      "to": 1864,
+      "dateLabel": "Sau Hòa ước Nhâm Tuất 1862",
+      "title": "Một hòa ước không khép lại mọi cuộc kháng chiến",
+      "text": "Trương Định tiếp tục lãnh đạo nghĩa quân ở Gò Công sau Hòa ước Nhâm Tuất năm 1862. Tư liệu về nhân vật cho thấy cần phân biệt quyết định của triều đình với lựa chọn và hoạt động của các lực lượng tại địa phương.",
+      "sourceIds": [
+        "invasion1858",
+        "colonial",
+        "modern-truongdinh",
+        "party1930"
+      ],
+      "from": 1862
+    },
+    {
+      "id": "fact-expand-vn-two-phans",
+      "stage": 3,
+      "region": "vn",
+      "topic": "people",
+      "to": 1908,
+      "dateLabel": "Đầu thế kỷ XX",
+      "title": "Hai nhà yêu nước họ Phan có những trọng tâm khác nhau",
+      "text": "Phan Bội Châu gắn với Đông Du và việc đưa thanh niên sang Nhật học tập. Phan Châu Trinh cổ vũ Duy Tân, mở mang dân trí, dân sinh và cải cách xã hội; không nên gộp hai khuynh hướng thành cùng một tổ chức.",
+      "sourceIds": [
+        "canvuong",
+        "dongdu",
+        "duytan",
+        "colonial",
+        "modern-colonialsociety",
+        "party1930"
+      ],
+      "from": 1905
+    },
+    {
+      "id": "fact-expand-vn-danchung",
+      "stage": 3,
+      "region": "vn",
+      "topic": "culture",
+      "to": 1939,
+      "dateLabel": "Phong trào dân chủ 1936–1939",
+      "title": "Một tờ báo có thể là một phần của phong trào chính trị",
+      "text": "Nguyễn Văn Cừ sáng lập báo Dân Chúng trong phong trào dân chủ. Báo chí công khai tạo diễn đàn truyền bá tư tưởng và vận động quần chúng, bên cạnh những hình thức hoạt động khác.",
+      "sourceIds": [
+        "party1930",
+        "modern-colonialsociety",
+        "modern-democraticpress"
+      ],
+      "from": 1936
+    },
+    {
+      "id": "fact-expand-vn-two-press-languages",
+      "stage": 3,
+      "region": "vn",
+      "topic": "culture",
+      "to": 1939,
+      "dateLabel": "Thập niên 1930",
+      "title": "Báo chí cách mạng công khai không chỉ dùng tiếng Việt",
+      "text": "Trong thập niên 1930, báo chí công khai bằng tiếng Việt và tiếng Pháp được sử dụng để truyền bá tư tưởng, vận động quần chúng. Ngôn ngữ của một tờ báo là một đầu mối để tìm hiểu đối tượng và cách thức hoạt động.",
+      "sourceIds": [
+        "party1930",
+        "modern-colonialsociety",
+        "modern-democraticpress"
+      ],
+      "from": 1930
+    },
+    {
+      "id": "fact-expand-vn-youth1925",
+      "stage": 3,
+      "region": "vn",
+      "topic": "government",
+      "to": 1927,
+      "dateLabel": "Các năm 1925–1927",
+      "title": "Huấn luyện và làm báo đi cùng việc xây dựng tổ chức",
+      "text": "Tại Quảng Châu năm 1925, Nguyễn Ái Quốc thành lập Hội Việt Nam Cách mạng Thanh niên, tổ chức huấn luyện và xuất bản báo Thanh niên. Truyền bá tư tưởng gắn với đào tạo người hoạt động và gây dựng mạng lưới.",
+      "sourceIds": [
+        "depth-hcm-youth1925"
+      ],
+      "from": 1925
+    },
+    {
+      "id": "fact-expand-vn-tours-hongkong",
+      "stage": 3,
+      "region": "vn",
+      "topic": "events",
+      "to": 1930,
+      "dateLabel": "1920 và 1930",
+      "title": "Hai mốc thành lập đảng dễ bị nhầm lẫn",
+      "text": "Năm 1920, Nguyễn Ái Quốc tham gia thành lập Đảng Cộng sản Pháp tại Đại hội Tours. Năm 1930, ông chủ trì hội nghị hợp nhất thành lập Đảng Cộng sản Việt Nam; hai mốc nói về hai tổ chức khác nhau.",
+      "sourceIds": [
+        "depth-hcm-bio2020",
+        "depth-hcm-chronology1930"
+      ],
+      "from": 1920
+    },
+    {
+      "id": "fact-expand-vn-vietminh-not-party",
+      "stage": 3,
+      "region": "vn",
+      "topic": "government",
+      "to": 1945,
+      "dateLabel": "1941–1945",
+      "title": "Mặt trận không đồng nghĩa với chính đảng",
+      "text": "Việt Minh ra đời năm 1941 để tập hợp rộng rãi các tầng lớp cho nhiệm vụ giải phóng dân tộc. Mặt trận có tổ chức và chức năng riêng, nên không đồng nhất với Đảng hoặc bộ máy Chính phủ.",
+      "sourceIds": [
+        "modern-vietminh1941",
+        "depth-hcm-roles"
+      ],
+      "from": 1941
+    },
+    {
+      "id": "fact-expand-vn-japan-two-dates",
+      "stage": 3,
+      "region": "vn",
+      "topic": "events",
+      "to": 1945,
+      "dateLabel": "1940 và tháng 3/1945",
+      "title": "Quân Nhật vào Đông Dương và đảo chính Pháp là hai chuyện khác nhau",
+      "text": "Quân Nhật vào Đông Dương từ năm 1940, trong khi bộ máy thuộc địa Pháp còn tồn tại dưới sức ép quân sự Nhật. Đến tháng 3/1945, cuộc đảo chính Nhật–Pháp làm thay đổi cục diện cai trị.",
+      "sourceIds": [
+        "party1930",
+        "august1945",
+        "modern-vietminh1941",
+        "modern-famine1945"
+      ],
+      "from": 1940
+    },
+    {
+      "id": "fact-expand-vn-three-urgent-tasks",
+      "stage": 4,
+      "region": "vn",
+      "topic": "government",
+      "to": 1946,
+      "dateLabel": "1945–1946",
+      "title": "Nhà nước mới phải làm nhiều việc cùng lúc",
+      "text": "Sau khi tuyên bố độc lập, Chính phủ vừa tổ chức bộ máy, chống đói, chống mù chữ, vừa bảo vệ chính quyền. Những công việc về đời sống và giáo dục là một phần của lịch sử xây dựng nhà nước, không phải phần phụ của chiến trận.",
+      "sourceIds": [
+        "august1945",
+        "modern-literacy1945",
+        "nambo1945",
+        "military1945"
+      ],
+      "from": 1945
+    },
+    {
+      "id": "fact-expand-vn-preliminary-signers",
+      "stage": 4,
+      "region": "vn",
+      "topic": "diplomacy",
+      "to": 1946,
+      "dateLabel": "Ngày 6/3/1946",
+      "title": "Hiệp định Sơ bộ có hai đại diện Việt Nam được nêu trong tư liệu",
+      "text": "Hồ Chí Minh và Vũ Hồng Khanh đại diện Chính phủ Việt Nam ký Hiệp định Sơ bộ ngày 6/3/1946 với đại diện Pháp. Đây là cuộc thương lượng trong tình thế nhiều sức ép, có điều khoản và giới hạn cụ thể.",
+      "sourceIds": [
+        "depth-preliminary1946"
+      ],
+      "from": 1946
+    },
+    {
+      "id": "fact-expand-vn-giap-command",
+      "stage": 4,
+      "region": "vn",
+      "topic": "people",
+      "to": 1954,
+      "dateLabel": "Chiến dịch Điện Biên Phủ 1954",
+      "title": "Chức trách của một vị chỉ huy cần được gọi đúng",
+      "text": "Võ Nguyên Giáp là Tổng Tư lệnh và chỉ huy trưởng Chiến dịch Điện Biên Phủ. Phân biệt chức trách này với vai trò lãnh đạo nhà nước giúp hiểu sự phối hợp của nhiều cơ quan, lực lượng trong kháng chiến.",
+      "sourceIds": [
+        "modern-giap"
+      ],
+      "from": 1954
+    },
+    {
+      "id": "fact-expand-vn-education-during-war",
+      "stage": 4,
+      "region": "vn",
+      "topic": "society",
+      "to": 1954,
+      "dateLabel": "Kháng chiến chống Pháp",
+      "title": "Những lớp học vẫn tiếp tục giữa chiến tranh",
+      "text": "Bình dân học vụ và trường học tiếp tục hoạt động trong kháng chiến chống Pháp. Việc học gắn với sản xuất, phục vụ kháng chiến, cho thấy xây dựng đời sống xã hội không chỉ bắt đầu sau khi hết chiến sự.",
+      "sourceIds": [
+        "modern-wartimeeducation"
+      ],
+      "from": 1946
+    },
+    {
+      "id": "fact-expand-vn-temporary-line",
+      "stage": 4,
+      "region": "vn",
+      "topic": "diplomacy",
+      "to": 1954,
+      "dateLabel": "Các văn kiện Genève 1954",
+      "title": "Một đường trên bản đồ chưa chắc là biên giới quốc gia",
+      "text": "Giới tuyến gần vĩ tuyến 17 trong các văn kiện Genève là giới tuyến quân sự tạm thời để đình chiến và tập kết quân. Tuyên bố cuối cùng không coi đường này là ranh giới chính trị hay lãnh thổ.",
+      "sourceIds": [
+        "genevaagreement",
+        "genevadeclaration"
+      ],
+      "from": 1954
+    },
+    {
+      "id": "fact-expand-vn-huynhtanphat",
+      "stage": 4,
+      "region": "vn",
+      "topic": "people",
+      "to": 1975,
+      "dateLabel": "Từ năm 1969",
+      "title": "Chủ tịch và Bộ trưởng Ngoại giao là hai chức trách khác nhau",
+      "text": "Huỳnh Tấn Phát là Chủ tịch Chính phủ Cách mạng lâm thời, còn Nguyễn Thị Bình là Bộ trưởng Ngoại giao của chính phủ này. Cùng một thiết chế, mỗi nhân vật đảm nhiệm một vai trò riêng trong hoạt động chính trị và ngoại giao.",
+      "sourceIds": [
+        "prg",
+        "prgestablished"
+      ],
+      "from": 1969
+    },
+    {
+      "id": "fact-expand-vn-hcm-1969-limit",
+      "stage": 4,
+      "region": "vn",
+      "topic": "people",
+      "to": 1969,
+      "dateLabel": "Ngày 2/9/1969",
+      "title": "Tên một chiến dịch không có nghĩa người mang tên trực tiếp chỉ huy",
+      "text": "Hồ Chí Minh mất ngày 2/9/1969, trước Hiệp định Paris 1973 và chiến dịch năm 1975. Tên Chiến dịch Hồ Chí Minh thể hiện sự tưởng niệm, cần phân biệt với sự tham gia trực tiếp vào những sự kiện sau ngày mất.",
+      "sourceIds": [
+        "depth-hcm-roles",
+        "paris1973",
+        "military1945"
+      ],
+      "from": 1969
+    },
+    {
+      "id": "fact-expand-vn-recovery1973",
+      "stage": 4,
+      "region": "vn",
+      "topic": "society",
+      "to": 1975,
+      "dateLabel": "1973–1975",
+      "title": "Khôi phục giao thông cũng là một phần của lịch sử cuối chiến tranh",
+      "text": "Sau chiến tranh phá hoại, miền Bắc khôi phục cơ sở sản xuất và giao thông, đồng thời tiếp tục chi viện miền Nam. Tư liệu hậu phương giúp nhìn thấy lao động, vận tải và phục hồi đời sống bên cạnh các mốc chiến dịch.",
+      "sourceIds": [
+        "modern-recovery1973"
+      ],
+      "from": 1973
+    },
+    {
+      "id": "fact-expand-vn-election-council",
+      "stage": 5,
+      "region": "vn",
+      "topic": "people",
+      "to": 1976,
+      "dateLabel": "Tổng tuyển cử năm 1976",
+      "title": "Cuộc bầu cử chung cần cả một bộ máy tổ chức",
+      "text": "Trường Chinh là Chủ tịch Hội đồng bầu cử toàn quốc năm 1976; Phạm Hùng là Phó Chủ tịch. Những chức trách này gắn với việc chuẩn bị Tổng tuyển cử chung trong tiến trình thống nhất Nhà nước.",
+      "sourceIds": [
+        "unification1976"
+      ],
+      "from": 1976
+    },
+    {
+      "id": "fact-expand-vn-country-name",
+      "stage": 5,
+      "region": "vn",
+      "topic": "government",
+      "to": 1976,
+      "dateLabel": "Ngày 2/7/1976",
+      "title": "Quốc hiệu hiện nay gắn với một quyết định của Quốc hội",
+      "text": "Ngày 2/7/1976, Quốc hội khóa VI quyết định quốc hiệu Cộng hòa xã hội chủ nghĩa Việt Nam. Đây là một mốc của việc hoàn thành thống nhất về mặt Nhà nước, khác với ngày chiến tranh kết thúc năm 1975.",
+      "sourceIds": [
+        "unification1976",
+        "parliament1976"
+      ],
+      "from": 1976
+    },
+    {
+      "id": "fact-expand-vn-rationing-life",
+      "stage": 5,
+      "region": "vn",
+      "topic": "society",
+      "to": 1986,
+      "dateLabel": "Thời kỳ bao cấp sau chiến tranh",
+      "title": "Một mảnh tem phiếu gắn với bữa ăn và sinh hoạt gia đình",
+      "text": "Nhiều nhu yếu phẩm trong thời bao cấp được phân phối bằng tem phiếu. Những hiện vật nhỏ này giúp tìm hiểu cách cung cấp hàng hóa và đời sống gia đình, thay vì chỉ nhìn lịch sử qua các quyết định lớn.",
+      "sourceIds": [
+        "modern-rationing"
+      ],
+      "from": 1976
+    },
+    {
+      "id": "fact-expand-vn-doi-moi-many-steps",
+      "stage": 5,
+      "region": "vn",
+      "topic": "events",
+      "to": 1988,
+      "dateLabel": "1986–1988",
+      "title": "Đổi mới có một mốc khởi xướng, nhưng không hoàn thành trong một năm",
+      "text": "Đại hội VI năm 1986 khởi xướng đường lối Đổi mới; Nghị quyết 10 năm 1988 tiếp tục đổi mới quản lý nông nghiệp. Đặt các mốc cạnh nhau giúp thấy chủ trương và những bước triển khai cụ thể.",
+      "sourceIds": [
+        "doimoi",
+        "modern-khoan10"
+      ],
+      "from": 1986
+    },
+    {
+      "id": "fact-expand-vn-household-labour",
+      "stage": 5,
+      "region": "vn",
+      "topic": "society",
+      "to": 1988,
+      "dateLabel": "Nghị quyết 10 năm 1988",
+      "title": "Động lực sản xuất được nhìn từ từng hộ nông dân",
+      "text": "Khoán 10 đổi mới quản lý nông nghiệp, khuyến khích hộ nông dân đầu tư lao động và vốn. Một chủ trương kinh tế có thể được tìm hiểu qua vai trò và lựa chọn của người trực tiếp sản xuất.",
+      "sourceIds": [
+        "modern-khoan10"
+      ],
+      "from": 1988
+    },
+    {
+      "id": "fact-expand-vn-wto-two-dates",
+      "stage": 5,
+      "region": "vn",
+      "topic": "diplomacy",
+      "to": 2007,
+      "dateLabel": "1995–2007",
+      "title": "Nộp đơn gia nhập WTO không đồng nghĩa đã là thành viên",
+      "text": "Việt Nam nộp đơn gia nhập WTO năm 1995, nhưng tư cách thành viên chỉ có hiệu lực từ ngày 11/1/2007. Giữa hai mốc là quá trình đàm phán và hoàn tất hồ sơ.",
+      "sourceIds": [
+        "wto"
+      ],
+      "from": 1995
+    },
+    {
+      "id": "fact-expand-vn-thanglong-2010",
+      "stage": 5,
+      "region": "vn",
+      "topic": "places",
+      "to": 2010,
+      "dateLabel": "Năm 2010",
+      "title": "Di sản còn là công việc gìn giữ của cộng đồng",
+      "text": "Khu trung tâm Hoàng thành Thăng Long được UNESCO ghi danh Di sản thế giới năm 2010. Trong bài học, cộng đồng bảo tồn di sản cũng xuất hiện như một chủ thể góp phần giữ gìn các giá trị văn hóa.",
+      "sourceIds": [
+        "modern-thanglongunesco"
+      ],
+      "from": 2010
+    },
+    {
+      "id": "fact-expand-vn-evfta-treaty",
+      "stage": 5,
+      "region": "vn",
+      "topic": "diplomacy",
+      "to": 2020,
+      "dateLabel": "2019–2020",
+      "title": "EVFTA là một hiệp định, không phải một tổ chức",
+      "text": "EVFTA được ký năm 2019 và có hiệu lực ngày 1/8/2020. Đây là hiệp định thương mại tự do Việt Nam–Liên minh châu Âu; cần phân biệt ký một hiệp định với gia nhập một tổ chức.",
+      "sourceIds": [
+        "evfta"
+      ],
+      "from": 2019
+    },
+    {
+      "id": "fact-expand-world-new-monalisa-theft",
+      "stage": 3,
+      "region": "world",
+      "topic": "culture",
+      "to": 1913,
+      "dateLabel": "1911–1913",
+      "title": "Mona Lisa từng biến mất khỏi Louvre hơn hai năm",
+      "text": "Bức Mona Lisa bị đánh cắp khỏi Louvre ngày 21/8/1911. Theo bảo tàng, vụ việc và cuộc tìm lại bức tranh khiến danh tiếng của nó còn lan rộng hơn.",
+      "sourceIds": [
+        "exp-world-new-monalisa-theft"
+      ],
+      "from": 1911
+    },
+    {
+      "id": "fact-expand-world-new-monalisa-panel",
+      "stage": 5,
+      "region": "world",
+      "topic": "culture",
+      "to": 2005,
+      "dateLabel": "Từ năm 2005",
+      "title": "Mona Lisa được vẽ trên gỗ, không phải vải toan",
+      "text": "Louvre cho biết Mona Lisa được vẽ trên một tấm gỗ dương, vật liệu đã cong và xuất hiện vết nứt theo thời gian. Tủ kính bảo vệ được sử dụng từ năm 2005 còn giúp kiểm soát nhiệt độ và độ ẩm để bảo tồn tác phẩm.",
+      "sourceIds": [
+        "exp-world-new-monalisa-panel"
+      ],
+      "from": 2005
+    },
+    {
+      "id": "fact-expand-world-new-voyager-greetings",
+      "stage": 5,
+      "region": "world",
+      "topic": "science",
+      "to": 1977,
+      "dateLabel": "Năm 1977",
+      "title": "Một chiếc đĩa mang lời chào bằng 55 ngôn ngữ vào vũ trụ",
+      "text": "Hai tàu Voyager mang theo đĩa ghi âm mạ vàng với hình ảnh, âm nhạc và âm thanh từ Trái Đất. Trong bộ lời chào có 55 ngôn ngữ, được chuẩn bị để giới thiệu sự đa dạng của con người.",
+      "sourceIds": [
+        "exp-world-new-voyager-greetings"
+      ],
+      "from": 1977
+    },
+    {
+      "id": "fact-expand-world-new-apollo13",
+      "stage": 4,
+      "region": "world",
+      "topic": "science",
+      "to": 1970,
+      "dateLabel": "Tháng 4/1970",
+      "title": "Khoang đổ bộ Mặt Trăng trở thành nơi trú ẩn trên đường về",
+      "text": "Sau sự cố trên Apollo 13, phi hành đoàn dùng khoang đổ bộ làm nơi hỗ trợ sự sống thay vì xuống Mặt Trăng. Họ cùng đội điều khiển còn chế bộ nối để bộ lọc khí của khoang chỉ huy dùng được trong khoang đổ bộ; cả ba trở về an toàn ngày 17/4/1970.",
+      "sourceIds": [
+        "exp-world-new-apollo13"
+      ],
+      "from": 1970
+    },
+    {
+      "id": "fact-expand-world-new-hodgkin",
+      "stage": 4,
+      "region": "world",
+      "topic": "people",
+      "to": 1964,
+      "dateLabel": "Nobel Hóa học 1964",
+      "title": "Tia X giúp đọc cấu trúc của những phân tử phức tạp",
+      "text": "Dorothy Crowfoot Hodgkin được trao Nobel Hóa học năm 1964 cho việc xác định cấu trúc các chất sinh hóa quan trọng bằng kỹ thuật tia X. Công việc của bà và cộng sự bao gồm cấu trúc penicillin và vitamin B12, cho thấy lịch sử phát hiện thuốc còn có những bước nghiên cứu cấu trúc phân tử.",
+      "sourceIds": [
+        "exp-world-new-hodgkin"
+      ],
+      "from": 1964
+    },
+    {
+      "id": "fact-expand-world-new-maathai",
+      "stage": 5,
+      "region": "world",
+      "topic": "people",
+      "to": 2004,
+      "dateLabel": "Từ năm 1977 · Nobel Hòa bình 2004",
+      "title": "Trồng cây gắn với sinh kế và vai trò của phụ nữ",
+      "text": "Wangari Maathai khởi xướng phong trào Vành đai xanh tại Kenya năm 1977, khuyến khích phụ nữ trồng cây trong cộng đồng. Năm 2004, bà trở thành người phụ nữ châu Phi đầu tiên nhận Nobel Hòa bình, với những đóng góp nối môi trường, dân chủ và hòa bình.",
+      "sourceIds": [
+        "exp-world-new-maathai"
+      ],
+      "from": 1977
+    },
+    {
+      "id": "fact-expand-world-new-malala",
+      "stage": 5,
+      "region": "world",
+      "topic": "people",
+      "to": 2014,
+      "dateLabel": "2013–2014",
+      "title": "Một cuộc vận động vì quyền được đến trường",
+      "text": "Malala Yousafzai và cha đồng sáng lập Malala Fund năm 2013 để vận động cho giáo dục của trẻ em gái. Năm 2014, bà được trao Nobel Hòa bình và trở thành người trẻ nhất nhận giải Nobel Hòa bình theo giới thiệu của Liên Hợp Quốc.",
+      "sourceIds": [
+        "exp-world-new-malala"
+      ],
+      "from": 2013
+    },
+    {
+      "id": "fact-expand-world-new-women1975",
+      "stage": 4,
+      "region": "world",
+      "topic": "society",
+      "to": 1975,
+      "dateLabel": "Ngày 8/3/1975",
+      "title": "Liên Hợp Quốc bắt đầu kỷ niệm 8/3 trong Năm Quốc tế Phụ nữ",
+      "text": "Năm 1975, Liên Hợp Quốc bắt đầu kỷ niệm Ngày Quốc tế Phụ nữ vào 8/3. Phong trào và những ngày vận động cho quyền phụ nữ đã có lịch sử từ trước đó; mốc của Liên Hợp Quốc không phải điểm khởi đầu duy nhất.",
+      "sourceIds": [
+        "exp-world-new-women1975"
+      ],
+      "from": 1975
+    },
+    {
+      "id": "fact-expand-world-new-barcode",
+      "stage": 4,
+      "region": "world",
+      "topic": "society",
+      "to": 1974,
+      "dateLabel": "Ngày 26/6/1974",
+      "title": "Một gói kẹo cao su mở đầu lịch sử quét UPC ở siêu thị",
+      "text": "Ngày 26/6/1974, một gói kẹo cao su Wrigley được quét bằng hệ thống UPC tại siêu thị Marsh ở Troy, Ohio. Hiện vật máy quét được Smithsonian dùng để kể chuyện thay đổi trong thanh toán và quản lý hàng hóa.",
+      "sourceIds": [
+        "exp-world-new-barcode"
+      ],
+      "from": 1974
+    },
+    {
+      "id": "fact-expand-world-new-athens1896",
+      "stage": 3,
+      "region": "world",
+      "topic": "events",
+      "to": 1896,
+      "dateLabel": "Năm 1896",
+      "title": "Olympic hiện đại khởi đầu ở Athens",
+      "text": "Kỳ Thế vận hội hiện đại đầu tiên được tổ chức tại Athens, Hy Lạp, năm 1896. Đây là mốc của phong trào Olympic hiện đại, cần phân biệt với các cuộc thi cổ đại đã tồn tại từ nhiều thế kỷ trước.",
+      "sourceIds": [
+        "exp-world-new-athens1896"
+      ],
+      "from": 1896
+    },
+    {
+      "id": "fact-expand-world-new-chamonix1924",
+      "stage": 3,
+      "region": "world",
+      "topic": "events",
+      "to": 1924,
+      "dateLabel": "Năm 1924",
+      "title": "Olympic mùa đông có một điểm khởi đầu riêng",
+      "text": "Kỳ Olympic mùa đông đầu tiên được tổ chức tại Chamonix, Pháp, năm 1924. Dòng lịch sử Olympic vì thế có hai mốc khởi đầu khác nhau cho các kỳ hiện đại mùa hè và mùa đông.",
+      "sourceIds": [
+        "exp-world-new-chamonix1924"
+      ],
+      "from": 1924
+    },
+    {
+      "id": "fact-expand-world-new-heritage1972",
+      "stage": 4,
+      "region": "world",
+      "topic": "culture",
+      "to": 1972,
+      "dateLabel": "Ngày 16/11/1972",
+      "title": "Một công ước nối bảo tồn văn hóa với thiên nhiên",
+      "text": "UNESCO thông qua Công ước Di sản thế giới ngày 16/11/1972. Văn kiện kết hợp việc bảo vệ di sản văn hóa với bảo tồn thiên nhiên, nên danh sách di sản không chỉ gồm cung điện, đền và thành cổ.",
+      "sourceIds": [
+        "exp-world-new-heritage1972"
+      ],
+      "from": 1972
+    },
+    {
+      "id": "fact-expand-world-new-ipcc1988",
+      "stage": 5,
+      "region": "world",
+      "topic": "government",
+      "to": 1988,
+      "dateLabel": "Năm 1988",
+      "title": "Một cơ chế hợp tác khí hậu do hai tổ chức cùng lập",
+      "text": "IPCC được Chương trình Môi trường Liên Hợp Quốc và Tổ chức Khí tượng Thế giới thành lập năm 1988. Tên đầy đủ là Ủy ban Liên chính phủ về biến đổi khí hậu, gắn việc tổng hợp tri thức khoa học với nhu cầu hợp tác quốc tế.",
+      "sourceIds": [
+        "exp-world-new-ipcc1988"
+      ],
+      "from": 1988
+    },
+    {
+      "id": "fact-expand-world-new-hubble1993",
+      "stage": 5,
+      "region": "world",
+      "topic": "science",
+      "to": 1993,
+      "dateLabel": "Tháng 12/1993",
+      "title": "Hubble được cải thiện thị lực ngay trên quỹ đạo",
+      "text": "Trong chuyến bảo dưỡng đầu tiên năm 1993, các phi hành gia lắp thiết bị quang học hiệu chỉnh COSTAR và máy ảnh mới có hệ quang học bù lỗi. Giải pháp giúp kính Hubble khắc phục vấn đề ảnh mờ mà không phải mang kính trở về Trái Đất.",
+      "sourceIds": [
+        "exp-world-new-hubble1993"
+      ],
+      "from": 1993
+    },
+    {
+      "id": "fact-expand-world-new-deepblue1997",
+      "stage": 5,
+      "region": "world",
+      "topic": "science",
+      "to": 1997,
+      "dateLabel": "Tháng 5/1997",
+      "title": "Một cuộc đấu cờ sáu ván trở thành dấu mốc của máy tính",
+      "text": "Máy tính Deep Blue của IBM thắng trận đấu sáu ván trước nhà vô địch cờ vua Garry Kasparov năm 1997. Dấu mốc này thuộc lịch sử tính toán cho một nhiệm vụ chuyên biệt; không có nghĩa máy tính đã hiểu mọi lĩnh vực như con người.",
+      "sourceIds": [
+        "exp-world-new-deepblue1997"
+      ],
+      "from": 1997
+    },
+    {
+      "id": "fact-expand-world-new-bombe1940",
+      "stage": 3,
+      "region": "world",
+      "topic": "science",
+      "to": 1940,
+      "dateLabel": "Năm 1940",
+      "title": "Giải mã Enigma là công sức của nhiều người và nhiều thế hệ",
+      "text": "Thiết bị Bombe đi vào công việc giải mã tại Bletchley Park năm 1940, gắn với Alan Turing và Gordon Welchman. Lịch sử do bảo tàng giới thiệu còn ghi nhận những nghiên cứu trước chiến tranh của các nhà mật mã Ba Lan, thay vì quy toàn bộ thành quả cho một người.",
+      "sourceIds": [
+        "exp-world-new-bombe1940"
+      ],
+      "from": 1940
+    },
+    {
+      "id": "fact-expand-world-new-lego-wood",
+      "stage": 3,
+      "region": "world",
+      "topic": "culture",
+      "to": 1939,
+      "dateLabel": "Thập niên 1930",
+      "title": "Trước những viên gạch nhựa là đồ chơi bằng gỗ",
+      "text": "Hoạt động làm đồ chơi của Ole Kirk Kristiansen trong thập niên 1930 bắt đầu với các sản phẩm gỗ như ô tô, máy bay và con quay. Tên LEGO được ghép từ hai từ tiếng Đan Mạch mang nghĩa chơi hay, gắn một câu chuyện ngôn ngữ với lịch sử đồ chơi.",
+      "sourceIds": [
+        "exp-world-new-lego-wood"
+      ],
+      "from": 1932
+    },
+    {
+      "id": "fact-expand-world-new-nintendo-cards",
+      "stage": 3,
+      "region": "world",
+      "topic": "culture",
+      "to": 1889,
+      "dateLabel": "Năm 1889",
+      "title": "Nguồn gốc Nintendo nằm ở những lá bài, không phải màn hình",
+      "text": "Năm 1889, Fusajiro Yamauchi bắt đầu sản xuất và bán bài hanafuda tại Kyoto. Hoạt động này nằm ở đầu niên biểu chính thức của Nintendo, rất lâu trước những máy chơi trò chơi điện tử của hãng.",
+      "sourceIds": [
+        "exp-world-new-nintendo-cards"
+      ],
+      "from": 1889
+    },
+    {
+      "id": "fact-expand-world-new-unicef1946",
+      "stage": 4,
+      "region": "world",
+      "topic": "government",
+      "to": 1946,
+      "dateLabel": "Ngày 11/12/1946",
+      "title": "UNICEF ra đời từ nhu cầu cứu trợ trẻ em sau chiến tranh",
+      "text": "Đại hội đồng Liên Hợp Quốc lập UNICEF ngày 11/12/1946 để cung cấp thực phẩm và chăm sóc y tế khẩn cấp cho trẻ em, bà mẹ ở những nước bị chiến tranh tàn phá. Tên gọi ban đầu của tổ chức còn mang dấu ấn của nhiệm vụ cứu trợ khẩn cấp ấy.",
+      "sourceIds": [
+        "exp-world-new-unicef1946"
+      ],
+      "from": 1946
+    },
+    {
+      "id": "fact-expand-world-new-philae2014",
+      "stage": 5,
+      "region": "world",
+      "topic": "science",
+      "to": 2014,
+      "dateLabel": "Ngày 12/11/2014",
+      "title": "Con tàu nhỏ lần đầu chạm xuống một sao chổi",
+      "text": "Tàu đổ bộ Philae của sứ mệnh Rosetta chạm xuống sao chổi 67P/Churyumov–Gerasimenko ngày 12/11/2014. Đây là lần đầu một tàu thăm dò hạ cánh lên bề mặt sao chổi; tín hiệu xác nhận được truyền về qua tàu quỹ đạo Rosetta.",
+      "sourceIds": [
+        "exp-world-new-philae2014"
+      ],
+      "from": 2014
+    }
+  ],
+  "sources": {
+    "factsrc-a-coloa": {
+      "title": "Nét độc đáo bộ sưu tập khuôn đúc Cổ Loa",
+      "publisher": "Ban Quản lý khu di tích Cổ Loa",
+      "url": "https://thanhcoloa.vn/net-doc-dao-bo-suu-tap-khuon-duc-co-loa-bao-vat-quoc-gia"
+    },
+    "factsrc-a-catalhoyuk": {
+      "title": "Neolithic Site of Çatalhöyük",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1405/"
+    },
+    "factsrc-a-caral": {
+      "title": "Sacred City of Caral-Supe",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1269"
+    },
+    "factsrc-a-indus": {
+      "title": "Cubical weight, Mohenjo-daro, 2500–1900 BC",
+      "publisher": "Ashmolean Museum, University of Oxford",
+      "url": "https://jameelcentre.ashmolean.org/collection/8/object/11117"
+    },
+    "factsrc-a-umma": {
+      "title": "Cuneiform tablet: record of rations of beer, bread, oil, and onions for messengers",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/327069"
+    },
+    "factsrc-a-rhind": {
+      "title": "Egyptian mathematics: 1.1.1 The Rhind papyrus",
+      "publisher": "The Open University",
+      "url": "https://www.open.edu/openlearn/science-maths-technology/mathematics-statistics/egyptian-mathematics/content-section-1.1.1"
+    },
+    "factsrc-a-hatshepsut": {
+      "title": "Large Kneeling Statue of Hatshepsut",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/544448"
+    },
+    "factsrc-a-nok": {
+      "title": "Nok Terracottas (500 B.C.–200 A.D.)",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/essays/nok-terracottas-500-b-c-200-a-d"
+    },
+    "factsrc-a-qin": {
+      "title": "Mausoleum of the First Qin Emperor",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/441"
+    },
+    "factsrc-a-oceo": {
+      "title": "Tiền cổ và những hiện vật La Mã trong mối liên hệ giữa văn hóa Óc Eo với vùng Địa Trung Hải",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/VI/Articles/3101/12180/tien-co-va-nhung-hien-vat-la-ma-trong-moi-lien-he-giua-van-hoa-oc-eo-voi-vung-djia-trung-hai.html"
+    },
+    "factsrc-a-myson-e1": {
+      "title": "Đài thờ Mỹ Sơn E1",
+      "publisher": "Cục Di sản văn hóa",
+      "url": "https://dsvh.gov.vn/dai-tho-my-son-e1-3102"
+    },
+    "factsrc-a-antikythera": {
+      "title": "The Antikythera Mechanism",
+      "publisher": "Ministry of Culture, Greece",
+      "url": "https://olympicgames.culture.gov.gr/en/texnologia/1_Mixanismos-Antikithirwn.html"
+    },
+    "factsrc-a-vindolanda": {
+      "title": "Writing-tablet with a letter inviting Sulpicia Lepidina to a birthday party",
+      "publisher": "British Museum, via Google Arts & Culture",
+      "url": "https://artsandculture.google.com/asset/writing-tablet-with-a-letter-inviting-sulpicia-lepidina-the-commander-s-wife-to-a-birthday-party/kAHBJkxO7nDWsw"
+    },
+    "factsrc-a-aksum": {
+      "title": "The Monumental Stelae of Aksum (3rd–4th Century)",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/essays/the-monumental-stelae-of-aksum-3rd-4th-century"
+    },
+    "factsrc-a-suttonhoo": {
+      "title": "Purse lid from the ship-burial at Sutton Hoo",
+      "publisher": "British Museum, via Google Arts & Culture",
+      "url": "https://artsandculture.google.com/asset/purse-lid-from-the-ship-burial-at-sutton-hoo/2gEt0nsMJ7_S7w?hl=en"
+    },
+    "factsrc-a-palenque": {
+      "title": "Ciudad prehispánica y parque nacional de Palenque",
+      "publisher": "Instituto Nacional de Antropología e Historia, Mexico",
+      "url": "https://lugares.inah.gob.mx/es/node/6121"
+    },
+    "factsrc-a-borobudur": {
+      "title": "Borobudur Temple Compounds",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/592/"
+    },
+    "factsrc-a-diamond": {
+      "title": "Buddhism on the Silk Roads — Collection items: Diamond Sutra",
+      "publisher": "International Dunhuang Programme, British Library",
+      "url": "https://idp.bl.uk/discover/learning/buddhism-on-the-silk-roads/collection-items/"
+    },
+    "factsrc-a-astrolabe": {
+      "title": "Epact: Astrolabe",
+      "publisher": "Museum of the History of Science, University of Oxford",
+      "url": "https://www.mhs.ox.ac.uk/epact/article.php?ArticleID=2"
+    },
+    "factsrc-m-vanmieu": {
+      "title": "Bia Đề danh tiến sĩ tại Văn Miếu – Quốc Tử Giám (Hà Nội)",
+      "publisher": "Cục Di sản văn hóa",
+      "url": "https://dsvh.gov.vn/bia-de-danh-tien-si-tai-van-mieu-quoc-tu-giam-ha-noi-3109"
+    },
+    "factsrc-m-stelae": {
+      "title": "Khu Vườn Bia Tiến Sĩ và Giếng Thiên Quang",
+      "publisher": "Trung tâm Hoạt động Văn hóa Khoa học Văn Miếu – Quốc Tử Giám",
+      "url": "https://vanmieu.gov.vn/vi/doctoral-stelae-garden"
+    },
+    "factsrc-m-ho-citadel": {
+      "title": "Citadel of the Ho Dynasty",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1358"
+    },
+    "factsrc-m-le-huu-trac": {
+      "title": "Hải thượng lãn ông Lê Hữu Trác: Đại danh y của dân tộc",
+      "publisher": "Bảo tàng Lịch sử Quốc gia — Nguyễn Hữu Giới",
+      "url": "https://baotanglichsu.vn/VI/Articles/3098/76230/hai-thuong-lan-ong-le-huu-trac-djai-danh-y-cua-dan-toc.html"
+    },
+    "factsrc-m-genji": {
+      "title": "The Tale of Genji: A Japanese Classic Illuminated (2019)",
+      "publisher": "The Metropolitan Museum of Art — Melissa McCormick",
+      "url": "https://resources.metmuseum.org/resources/metpublications/pdf/The_Tale_of_Genji_A_Japanese_Classic_Illuminated.pdf"
+    },
+    "factsrc-m-su-song": {
+      "title": "Su Song and the Water-driven Astronomical Clock-tower",
+      "publisher": "Hong Kong Space Museum",
+      "url": "https://hk.space.museum/en/web/spm/resources/curators-blog/2020/12/su-song-and-the-water-driven-astronomical-clock-tower.html"
+    },
+    "factsrc-m-angkor": {
+      "title": "Angkor Wat",
+      "publisher": "Angkor Enterprise, Royal Government of Cambodia",
+      "url": "https://www.angkorenterprise.gov.kh/en/explore/685a10149b66c0d6db9be5d3"
+    },
+    "factsrc-m-mansa-musa": {
+      "title": "Western and Central Sudan, 1000–1400 A.D.",
+      "publisher": "The Metropolitan Museum of Art, Heilbrunn Timeline of Art History",
+      "url": "https://www.metmuseum.org/ru/toah/ht/07/afu.html"
+    },
+    "factsrc-m-zheng-he": {
+      "title": "The Ming Voyages",
+      "publisher": "Columbia University, Asia for Educators",
+      "url": "https://afe.easia.columbia.edu/special/china_1000ce_mingvoyages.htm"
+    },
+    "factsrc-m-christine": {
+      "title": "Harley MS 4431: Christine de Pizan, Collected works ('The Book of the Queen')",
+      "publisher": "British Library, Archives and Manuscripts Catalogue",
+      "url": "https://searcharchives.bl.uk/catalog/040-002050268"
+    },
+    "factsrc-m-gutenberg": {
+      "title": "The Gutenberg Bible at the Library of Congress: A Resource Guide — Introduction",
+      "publisher": "Library of Congress",
+      "url": "https://guides.loc.gov/gutenberg"
+    },
+    "factsrc-m-merian": {
+      "title": "Maria Sibylla Merian: Metamorphosis unmasked by art and science",
+      "publisher": "Natural History Museum, London — Kerry Lotzof",
+      "url": "https://www.nhm.ac.uk/discover/maria-sibylla-merian-metamorphosis-art-and-science.html"
+    },
+    "factsrc-m-gia-dinh-bao": {
+      "title": "“GIA ĐỊNH BÁO” – Tờ báo chữ Quốc ngữ đầu tiên ở Việt Nam",
+      "publisher": "Bảo tàng Lịch sử Quốc gia — Trần Thị Thu Hà",
+      "url": "https://baotanglichsu.vn/VI/Articles/3097/13409/gia-djinh-bao-to-bao-chu-quoc-ngu-djau-tien-o-viet-nam.html"
+    },
+    "factsrc-m-yersin": {
+      "title": "Alexandre Yersin, the man who discovered the bacterium responsible for the plague",
+      "publisher": "Institut Pasteur",
+      "url": "https://www.pasteur.fr/en/whats-new/latest-news/news/alexandre-yersin-man-who-discovered-bacterium-responsible-plague"
+    },
+    "factsrc-m-dong-kinh": {
+      "title": "Đông Kinh Nghĩa Thục và tư tưởng cải cách giáo dục",
+      "publisher": "Bảo tàng Lịch sử Quốc gia — Vương Tâm",
+      "url": "https://baotanglichsu.vn/VI/Articles/3096/12524/djong-kinh-nghia-thuc-va-tu-tuong-cai-cach-giao-duc.html"
+    },
+    "factsrc-m-hanoi-opera": {
+      "title": "Giới thiệu tài liệu lưu trữ về công trình Nhà hát lớn Hà Nội",
+      "publisher": "Cục Văn thư và Lưu trữ nhà nước — Trung tâm Lưu trữ quốc gia I",
+      "url": "https://luutru.gov.vn/gioi-thieu-tai-lieu-luu-tru-ve-cong-trinh-nha-hat-lon-ha-noi-212-vtlt.htm"
+    },
+    "factsrc-m-suong-nguyet-anh": {
+      "title": "Phụ nữ xưa cầm bút",
+      "publisher": "Bảo tàng Phụ nữ Nam Bộ",
+      "url": "https://baotangphunu.com/phu-nu-xua-cam-but/"
+    },
+    "factsrc-m-fine-arts": {
+      "title": "Trường Mỹ thuật Đông Dương – khởi nguồn của nền mỹ thuật Việt Nam hiện đại",
+      "publisher": "Trung tâm Lưu trữ quốc gia I",
+      "url": "https://www.archives.org.vn/gioi-thieu-tai-lieu-nghiep-vu/truong-my-thuat-dong-duong-khoi-nguon-cua-nen-my-thuat-viet-nam.htm"
+    },
+    "factsrc-m-duong-kach-menh": {
+      "title": "Cuốn Đường Kách mệnh của lãnh tụ Nguyễn Ái Quốc",
+      "publisher": "Bảo tàng Lịch sử Quốc gia, trưng bày số Bảo vật quốc gia",
+      "url": "https://baovatquocgia.baotangso.com/bao-vat/cuon-duong-kach-menh-cua-lanh-tu-nguyen-ai-quoc"
+    },
+    "factsrc-m-red-cross": {
+      "title": "History of the ICRC",
+      "publisher": "International Committee of the Red Cross",
+      "url": "https://www.icrc.org/en/document/history-icrc"
+    },
+    "factsrc-m-suez": {
+      "title": "Canal History",
+      "publisher": "Suez Canal Authority",
+      "url": "https://www.suezcanal.gov.eg/English/About/SuezCanal/Pages/CanalHistory.aspx"
+    },
+    "factsrc-m-nz-vote": {
+      "title": "Women win the right to vote",
+      "publisher": "Manatū Taonga — Ministry for Culture and Heritage, New Zealand",
+      "url": "https://nzhistory.govt.nz/womens-suffrage-day"
+    },
+    "factsrc-m-curie-paper": {
+      "title": "Sur une nouvelle substance fortement radioactive contenue dans la pechblende — séance du 26 décembre 1898",
+      "publisher": "Académie des sciences — Pierre Curie, Marie Skłodowska Curie et Gustave Bémont",
+      "url": "https://www.academie-sciences.fr/pdf/dossiers/Curie/Curie_pdf/Curie_1898lm.pdf"
+    },
+    "factsrc-m-wright": {
+      "title": "The Wright Brothers Made History at Kitty Hawk",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/stories/editorial/wright-brothers-made-history-kitty-hawk"
+    },
+    "factsrc-m-bauhaus": {
+      "title": "The Bauhaus: The Idea Behind the School and Its Educational Programme",
+      "publisher": "Bauhaus-Archiv / Museum für Gestaltung",
+      "url": "https://www.bauhaus.de/en/discover/article/the-bauhaus-idea-and-programme/"
+    },
+    "factsrc-m-league": {
+      "title": "The League of Nations",
+      "publisher": "United Nations Office at Geneva",
+      "url": "https://www.ungeneva.org/en/about/league-of-nations/overview"
+    },
+    "factsrc-m-penicillin": {
+      "title": "Alexander Fleming 1881–1955",
+      "publisher": "Science Museum Group",
+      "url": "https://collection.sciencemuseumgroup.org.uk/people/cp93672/alexander-fleming%E2%80%AF"
+    },
+    "factsrc-m-curie-loc": {
+      "title": "Marie Curie: Topics in Chronicling America — Introduction",
+      "publisher": "Library of Congress",
+      "url": "https://guides.loc.gov/chronicling-america-marie-curie"
+    },
+    "factsrc-m-wright-nps": {
+      "title": "How the 1903 Wright Flyer Worked",
+      "publisher": "U.S. National Park Service, Wright Brothers National Memorial",
+      "url": "https://www.nps.gov/wrbr/learn/historyculture/how-the-1903-wright-flyer-worked.htm"
+    },
+    "factsrc-n-vote1946": {
+      "title": "Mạch nguồn tư tưởng của Đảng và Nhà nước về bình đẳng, bình quyền trong bầu cử, ứng cử",
+      "publisher": "Quốc hội Việt Nam",
+      "url": "https://quochoi.vn/vanphongquochoi/cocautochuc/Pages/trang-chu.aspx?ItemID=55285"
+    },
+    "factsrc-n-nghia1947": {
+      "title": "Trần Đại Nghĩa: người Anh hùng Lao động trí óc đầu tiên của Việt Nam",
+      "publisher": "Viện Hàn lâm Khoa học và Công nghệ Việt Nam",
+      "url": "https://vast.gov.vn/web/guest/tin-chi-tiet/-/chi-tiet/tran-%C4%91ai-nghia-nguoi-anh-hung-lao-%C4%91ong-tri-oc-%C4%91au-tien-cua-viet-nam-29817-1804.html"
+    },
+    "factsrc-n-music1956": {
+      "title": "Giới thiệu: hành trình hình thành Trường Âm nhạc Việt Nam",
+      "publisher": "Học viện Âm nhạc Quốc gia Việt Nam",
+      "url": "https://www.vnam.edu.vn/gioi-thieu"
+    },
+    "factsrc-n-cinema1959": {
+      "title": "Điện ảnh Cách mạng Việt Nam: Thành tựu, cơ hội, thách thức",
+      "publisher": "Báo Điện tử Chính phủ",
+      "url": "https://baochinhphu.vn/dien-anh-cach-mang-viet-nam-thanh-tuu-co-hoi-thach-thuc-102139842.htm"
+    },
+    "factsrc-n-dinh1960": {
+      "title": "Nữ tướng Nguyễn Thị Định: Cuộc đời cách mạng và những hy sinh thầm lặng",
+      "publisher": "Cục Văn thư và Lưu trữ nhà nước, Bộ Nội vụ",
+      "url": "https://luutru.moha.gov.vn/cong-bo-gioi-thieu-tai-lieu/nu-tuong-nguyen-thi-dinh-cuoc-doi-cach-mang-va-nhung-hy-sinh-tham-lang.htm"
+    },
+    "factsrc-n-tung1963": {
+      "title": "Hepatectomy using a combination of extrafascial extrahepatic and extrafascial intrahepatic pedicle approaches",
+      "publisher": "Oxford University Press / Journal of Surgical Case Reports; bản lập chỉ mục tại PubMed, National Library of Medicine",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34616541/"
+    },
+    "factsrc-n-binh1969": {
+      "title": "Chủ tịch nước trao Huy hiệu 70 năm tuổi Đảng cho nguyên Phó Chủ tịch nước Nguyễn Thị Bình",
+      "publisher": "Báo Điện tử Chính phủ",
+      "url": "https://baochinhphu.vn/chu-tich-nuoc-trao-huy-hieu-70-nam-tuoi-dang-cho-nguyen-pho-chu-tich-nuoc-nguyen-thi-binh-102226350.htm"
+    },
+    "factsrc-n-uncharter": {
+      "title": "United Nations at 70: From Aspirations to Actions",
+      "publisher": "United Nations Archives and Records Management Section",
+      "url": "https://archives.un.org/en/content/united-nations-70-aspirations-actions"
+    },
+    "factsrc-n-uncharterdates": {
+      "title": "UN Charter",
+      "publisher": "United Nations",
+      "url": "https://www.un.org/en/about-us/un-charter/"
+    },
+    "factsrc-n-udhr1948": {
+      "title": "Universal Declaration of Human Rights: Women Who Shaped the Declaration",
+      "publisher": "United Nations",
+      "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights"
+    },
+    "factsrc-n-bug1947": {
+      "title": "Log Book With Computer Bug",
+      "publisher": "Smithsonian Institution, National Postal Museum / National Museum of American History",
+      "url": "https://postalmuseum.si.edu/object/nmah_334663"
+    },
+    "factsrc-n-polio1955": {
+      "title": "History of polio vaccination",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/news-room/spotlight/history-of-vaccination/history-of-polio-vaccination"
+    },
+    "factsrc-n-decolon1960": {
+      "title": "From Independence to Long-term Stability: United Nations Efforts in Africa",
+      "publisher": "United Nations Chronicle",
+      "url": "https://www.un.org/en/chronicle/article/independence-long-term-stability-united-nations-efforts-africa"
+    },
+    "factsrc-n-tereshkova1963": {
+      "title": "Valentina Tereshkova",
+      "publisher": "NASA Goddard Space Flight Center, StarChild",
+      "url": "https://starchild.gsfc.nasa.gov/docs/StarChild/whos_who_level2/tereshkova.html"
+    },
+    "factsrc-n-tokyo1964": {
+      "title": "Tokyo 1964 Olympic Games",
+      "publisher": "Japanese Olympic Committee",
+      "url": "https://www.joc.or.jp/english/historyjapan/tokyo1964.html"
+    },
+    "factsrc-n-apollo1969": {
+      "title": "Apollo 11 Mission Overview",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/missions/apollo/apollo-11/apollo-11-mission-overview/"
+    },
+    "factsrc-n-train1976": {
+      "title": "Quán thanh xuân: Tái hiện sân ga và những chuyến tàu ký ức",
+      "publisher": "Đường sắt Việt Nam; tư liệu chương trình Đài Truyền hình Việt Nam",
+      "url": "https://vr.com.vn/tin-tuc--su-kien/quan-thanh-xuan-tai-hien-san-ga-va-nhung-chuyen-tau-ky-uc.html"
+    },
+    "factsrc-n-phamtuan1980": {
+      "title": "Ngày này 35 năm trước: Dấu chân Việt Nam in vào vũ trụ",
+      "publisher": "Báo Điện tử Chính phủ; phỏng vấn Phạm Tuân",
+      "url": "https://baochinhphu.vn/ngay-nay-35-nam-truoc-dau-chan-viet-nam-in-vao-vu-tru-102187128.htm"
+    },
+    "factsrc-n-chopin1980": {
+      "title": "Chopin Competition: 10th edition, 1980",
+      "publisher": "Fryderyk Chopin Institute, International Fryderyk Chopin Piano Competition",
+      "url": "https://www.chopincompetition.pl/en/edition/409"
+    },
+    "factsrc-n-hue1993": {
+      "title": "Complex of Hué Monuments",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/678"
+    },
+    "factsrc-n-huedecision1993": {
+      "title": "Decision 17 COM XI: Inscription, The Complex of Hue Monuments",
+      "publisher": "UNESCO World Heritage Committee",
+      "url": "https://whc.unesco.org/en/decisions/3361"
+    },
+    "factsrc-n-internet1997": {
+      "title": "VNPT cùng 25 năm kết nối toàn cầu",
+      "publisher": "Tập đoàn Bưu chính Viễn thông Việt Nam (VNPT)",
+      "url": "https://vnpt.vn/tin-tuc/vnpt-cung-25-nam-ket-noi-toan-cau"
+    },
+    "factsrc-n-ngo2010": {
+      "title": "Fields Medal – Ngô Bảo Châu, ICM 2010",
+      "publisher": "International Mathematical Union",
+      "url": "https://www.mathunion.org/fileadmin/IMU/ICM2010/offline/www.icm2010.in/prize-winners-2010/fields-medal-ngo-bao-chau.html"
+    },
+    "factsrc-n-vinh2016": {
+      "title": "VN wins first Olympic gold medal",
+      "publisher": "Báo Điện tử Chính phủ",
+      "url": "https://en.baochinhphu.vn/vn-wins-first-olympic-gold-medal-11126640.htm"
+    },
+    "factsrc-n-ivf1978": {
+      "title": "Happy Birthday Louise Brown!",
+      "publisher": "Science Museum, London",
+      "url": "https://blog.sciencemuseum.org.uk/happy-birthday-louise-brown/"
+    },
+    "factsrc-n-smallpox1980": {
+      "title": "WHA33.3: Declaration of global eradication of smallpox",
+      "publisher": "World Health Organization / World Health Assembly",
+      "url": "https://www.who.int/publications/i/item/WHA33-3"
+    },
+    "factsrc-n-whomilestones": {
+      "title": "Public health milestones through the years",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/campaigns/75-years-of-improving-public-health/milestones/"
+    },
+    "factsrc-n-web": {
+      "title": "Where the web was born",
+      "publisher": "CERN",
+      "url": "https://home.cern/science/computing/the-birth-of-the-web/where-web-was-born/"
+    },
+    "factsrc-n-wall1989": {
+      "title": "Original Schabowski-Zettel",
+      "publisher": "Haus der Geschichte der Bundesrepublik Deutschland, LeMO",
+      "url": "https://www.hdg.de/lemo/bestand/objekt/dokument-notizzettel-schabowski.html"
+    },
+    "factsrc-n-womenfootball1991": {
+      "title": "All previous FIFA Women’s World Cup Finals and highlights",
+      "publisher": "FIFA",
+      "url": "https://www.fifa.com/en/tournaments/womens/womensworldcup/articles/every-final-highlights"
+    },
+    "factsrc-n-rio1992": {
+      "title": "United Nations Conference on Environment and Development, Rio de Janeiro, 3–14 June 1992",
+      "publisher": "United Nations",
+      "url": "https://www.un.org/conferences/environment/rio1992"
+    },
+    "factsrc-n-mandela1994": {
+      "title": "Timeline: Nelson Mandela",
+      "publisher": "Nelson Mandela Foundation",
+      "url": "https://www.nelsonmandela.org/timeline-2"
+    },
+    "factsrc-n-tu2015": {
+      "title": "Tu Youyou: Winners Profile",
+      "publisher": "National Office for Science & Technology Awards, China",
+      "url": "https://www.nosta.gov.cn/pc/en/awards/awardees1/1456.shtml"
+    },
+    "exp-world-gobekli": {
+      "title": "Göbekli Tepe — Statement of Outstanding Universal Value",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/decisions/7148"
+    },
+    "exp-world-vezere": {
+      "title": "Prehistoric Sites and Decorated Caves of the Vézère Valley",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/85"
+    },
+    "exp-world-dholavira": {
+      "title": "Dholavira: a Harappan City",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1645"
+    },
+    "exp-world-chavin": {
+      "title": "Chavin (Archaeological Site)",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/330"
+    },
+    "exp-world-persepolis": {
+      "title": "Persepolis",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/114"
+    },
+    "exp-world-kuk": {
+      "title": "Kuk Early Agricultural Site",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/887"
+    },
+    "exp-world-petra": {
+      "title": "Petra",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/326"
+    },
+    "exp-world-teotihuacan": {
+      "title": "Pre-Hispanic City of Teotihuacan",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/414"
+    },
+    "exp-world-sanchi": {
+      "title": "Buddhist Monuments at Sanchi",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/524"
+    },
+    "exp-world-koguryo": {
+      "title": "Complex of Koguryo Tombs",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1091"
+    },
+    "exp-world-mogao": {
+      "title": "Mogao Caves",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/440"
+    },
+    "exp-world-meroe": {
+      "title": "Archaeological Sites of the Island of Meroe",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1336"
+    },
+    "exp-world-timbuktu": {
+      "title": "Timbuktu",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/119"
+    },
+    "exp-world-kilwa": {
+      "title": "Ruins of Kilwa Kisiwani and Ruins of Songo Mnara",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/144"
+    },
+    "exp-world-nanmadol": {
+      "title": "Nan Madol: Ceremonial Centre of Eastern Micronesia",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1503"
+    },
+    "exp-world-qhapaq": {
+      "title": "Qhapaq Ñan, Andean Road System",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1459"
+    },
+    "exp-world-ranikivav": {
+      "title": "Rani-ki-Vav (the Queen’s Stepwell) at Patan, Gujarat",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/922"
+    },
+    "exp-world-ironbridge": {
+      "title": "Ironbridge Gorge",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/371"
+    },
+    "exp-world-new-monalisa-theft": {
+      "title": "From the Mona Lisa to The Wedding Feast at Cana",
+      "publisher": "Musée du Louvre",
+      "url": "https://www.louvre.fr/en/explore/the-palace/from-the-mona-lisa-to-the-wedding-feast-at-cana"
+    },
+    "exp-world-new-monalisa-panel": {
+      "title": "From the Mona Lisa to The Wedding Feast at Cana",
+      "publisher": "Musée du Louvre",
+      "url": "https://www.louvre.fr/en/explore/the-palace/from-the-mona-lisa-to-the-wedding-feast-at-cana"
+    },
+    "exp-world-new-voyager-greetings": {
+      "title": "Greetings to the Universe in 55 Different Languages",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/voyager/golden-record-contents/greetings/"
+    },
+    "exp-world-new-apollo13": {
+      "title": "Apollo 13 Launch",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/image-article/apollo-13-launch/"
+    },
+    "exp-world-new-hodgkin": {
+      "title": "Nobel Prize in Chemistry 1964 — Dorothy Crowfoot Hodgkin",
+      "publisher": "International Union of Crystallography",
+      "url": "https://www.iucr.org/what-we-do/awards-and-prizes/nobel-prize/hodgkin"
+    },
+    "exp-world-new-maathai": {
+      "title": "Wangari Maathai — Nobel Peace Prize 2004",
+      "publisher": "Norwegian Nobel Institute",
+      "url": "https://www.nobelpeaceprize.org/laureates/2004"
+    },
+    "exp-world-new-malala": {
+      "title": "Malala Yousafzai — UN Messenger of Peace",
+      "publisher": "United Nations",
+      "url": "https://www.un.org/en/messengers-peace/malala-yousafzai"
+    },
+    "exp-world-new-women1975": {
+      "title": "History of International Women’s Day",
+      "publisher": "United Nations",
+      "url": "https://www.un.org/womenwatch/feature/iwd/history.html"
+    },
+    "exp-world-new-barcode": {
+      "title": "Supermarket Scanner",
+      "publisher": "Smithsonian Institution",
+      "url": "https://www.si.edu/object/supermarket-scanner:nmah_892778"
+    },
+    "exp-world-new-athens1896": {
+      "title": "Olympic Games — Summer and Winter editions",
+      "publisher": "International Olympic Committee",
+      "url": "https://www.olympics.com/ioc/celebrate-olympic-games"
+    },
+    "exp-world-new-chamonix1924": {
+      "title": "Olympic Games — Summer and Winter editions",
+      "publisher": "International Olympic Committee",
+      "url": "https://www.olympics.com/ioc/celebrate-olympic-games"
+    },
+    "exp-world-new-heritage1972": {
+      "title": "The World Heritage Convention",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/convention"
+    },
+    "exp-world-new-ipcc1988": {
+      "title": "History of the IPCC",
+      "publisher": "Intergovernmental Panel on Climate Change",
+      "url": "https://www.ipcc.ch/about/history/"
+    },
+    "exp-world-new-hubble1993": {
+      "title": "Servicing Mission 1 — Hubble",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/hubble/observatory/missions-to-hubble/servicing-mission-1/"
+    },
+    "exp-world-new-deepblue1997": {
+      "title": "Deep Blue",
+      "publisher": "IBM",
+      "url": "https://www.ibm.com/history/deep-blue"
+    },
+    "exp-world-new-bombe1940": {
+      "title": "The Turing–Welchman Bombe",
+      "publisher": "The National Museum of Computing",
+      "url": "https://www.tnmoc.org/bombe"
+    },
+    "exp-world-new-lego-wood": {
+      "title": "The beginning of the LEGO Group",
+      "publisher": "LEGO Group",
+      "url": "https://www.lego.com/en-us/history/articles/b-the-beginning-of-the-lego-group"
+    },
+    "exp-world-new-nintendo-cards": {
+      "title": "Company History",
+      "publisher": "Nintendo",
+      "url": "https://www.nintendo.co.jp/corporate/en/history/index.html"
+    },
+    "exp-world-new-unicef1946": {
+      "title": "Conferences — Children and the establishment of UNICEF",
+      "publisher": "United Nations",
+      "url": "https://www.un.org/en/conferences/children"
+    },
+    "exp-world-new-philae2014": {
+      "title": "Touchdown! Rosetta’s Philae probe lands on comet",
+      "publisher": "European Space Agency",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/rosetta/touchdown-rosetta-s-philae-probe-lands-on-comet"
+    }
+  },
+  "previousFactIds": [
+    "fact-a-ankhe",
+    "fact-a-hoabinh-grinding",
+    "fact-a-xomtham-shells",
+    "fact-a-phung-spindle",
+    "fact-a-phung-squarejar",
+    "fact-a-dongdau-animals",
+    "fact-a-gomun-fishing",
+    "fact-a-coloa-moulds",
+    "fact-a-catalhoyuk",
+    "fact-a-caral",
+    "fact-a-indus-weights",
+    "fact-a-umma-rations",
+    "fact-a-rhind",
+    "fact-a-hatshepsut",
+    "fact-a-nok",
+    "fact-a-qin",
+    "fact-a-trung-tax",
+    "fact-a-oceo-coins",
+    "fact-a-vanxuan-court",
+    "fact-a-truongxuan",
+    "fact-a-tamtho-chicken",
+    "fact-a-myson-e1",
+    "fact-a-khuc-registers",
+    "fact-a-bach-dang-tides",
+    "fact-a-antikythera",
+    "fact-a-vindolanda",
+    "fact-a-aksum",
+    "fact-a-sutton-purse",
+    "fact-a-palenque",
+    "fact-a-borobudur",
+    "fact-a-diamond-sutra",
+    "fact-a-astrolabe",
+    "fact-m-vn2-tichdien",
+    "fact-m-vn2-quoc-tu-giam",
+    "fact-m-vn2-ho-citadel",
+    "fact-m-vn2-doctoral-stelae",
+    "fact-m-vn2-hoian",
+    "fact-m-vn2-le-huu-trac",
+    "fact-m-vn2-translation",
+    "fact-m-vn2-reclamation",
+    "fact-m-world2-genji",
+    "fact-m-world2-su-song",
+    "fact-m-world2-angkor",
+    "fact-m-world2-mansa-musa",
+    "fact-m-world2-zheng-he",
+    "fact-m-world2-christine",
+    "fact-m-world2-gutenberg",
+    "fact-m-world2-merian",
+    "fact-m-vn3-gia-dinh-bao",
+    "fact-m-vn3-pasteur",
+    "fact-m-vn3-dong-kinh",
+    "fact-m-vn3-opera",
+    "fact-m-vn3-suong-nguyet-anh",
+    "fact-m-vn3-fine-arts",
+    "fact-m-vn3-duong-kach-menh",
+    "fact-m-vn3-famine",
+    "fact-m-world3-red-cross",
+    "fact-m-world3-suez",
+    "fact-m-world3-nz-vote",
+    "fact-m-world3-curie",
+    "fact-m-world3-wright",
+    "fact-m-world3-bauhaus",
+    "fact-m-world3-league",
+    "fact-m-world3-penicillin",
+    "fact-n-4-vn-literacy",
+    "fact-n-4-vn-women-vote",
+    "fact-n-4-vn-nghia",
+    "fact-n-4-vn-music",
+    "fact-n-4-vn-cinema",
+    "fact-n-4-vn-dinh",
+    "fact-n-4-vn-tung",
+    "fact-n-4-vn-binh",
+    "fact-n-4-world-un",
+    "fact-n-4-world-bug",
+    "fact-n-4-world-udhr",
+    "fact-n-4-world-polio",
+    "fact-n-4-world-decolon",
+    "fact-n-4-world-tereshkova",
+    "fact-n-4-world-tokyo",
+    "fact-n-4-world-apollo",
+    "fact-n-5-vn-train",
+    "fact-n-5-vn-un",
+    "fact-n-5-vn-phamtuan",
+    "fact-n-5-vn-chopin",
+    "fact-n-5-vn-hue",
+    "fact-n-5-vn-internet",
+    "fact-n-5-vn-ngo",
+    "fact-n-5-vn-vinh",
+    "fact-n-5-world-ivf",
+    "fact-n-5-world-smallpox",
+    "fact-n-5-world-web",
+    "fact-n-5-world-wall",
+    "fact-n-5-world-womenfootball",
+    "fact-n-5-world-rio",
+    "fact-n-5-world-mandela",
+    "fact-n-5-world-tu"
+  ]
+}

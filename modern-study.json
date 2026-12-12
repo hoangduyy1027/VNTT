@@ -1,0 +1,1435 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-01",
+  "topics": [
+    {
+      "id": "revolution-state-1945-1946",
+      "title": "Từ Cách mạng tháng Tám đến bảo vệ nhà nước mới, 1945–1946",
+      "summary": "Đọc liền mạch quá trình giành chính quyền, tuyên bố độc lập và xây dựng năng lực bảo vệ chính quyền trong tình thế nhiều khó khăn.",
+      "stages": [
+        4
+      ],
+      "periods": [
+        {
+          "stage": 4,
+          "subperiod": 0
+        }
+      ],
+      "blocks": [
+        {
+          "heading": "Bối cảnh: thời cơ gặp quá trình chuẩn bị",
+          "paragraphs": [
+            "Nhật đầu hàng Đồng minh tháng 8/1945 tạo biến động quyền lực thuận lợi cho khởi nghĩa. Tuy nhiên, thời cơ quốc tế chỉ trở thành kết quả nhờ quá trình xây dựng tổ chức, lực lượng chính trị và vũ trang từ trước. Nạn đói 1944–1945 càng làm xã hội khủng hoảng; không thể quy thắng lợi cho một nguyên nhân riêng lẻ."
+          ],
+          "sourceIds": [
+            "august1945",
+            "depth-august-uprising",
+            "modern-famine1945"
+          ]
+        },
+        {
+          "heading": "Mục tiêu và lực lượng: độc lập, chính quyền mới",
+          "paragraphs": [
+            "Mục tiêu trực tiếp là giành chính quyền và độc lập dân tộc. Đảng Cộng sản Đông Dương lãnh đạo, Việt Minh tập hợp lực lượng rộng rãi; quần chúng và lực lượng vũ trang cùng tham gia. Quốc dân Đại hội Tân Trào tán thành tổng khởi nghĩa, cử Ủy ban Dân tộc giải phóng làm cơ quan lãnh đạo lâm thời."
+          ],
+          "sourceIds": [
+            "depth-august-manifesto",
+            "august1945"
+          ]
+        },
+        {
+          "heading": "Diễn biến: khởi nghĩa rồi tuyên bố độc lập",
+          "paragraphs": [
+            "Các cuộc giành chính quyền tiêu biểu diễn ra tại Hà Nội ngày 19/8, Huế ngày 23/8 và Sài Gòn ngày 25/8. Phương thức kết hợp huy động quần chúng với lực lượng vũ trang hỗ trợ. Ngày 2/9/1945, Hồ Chí Minh đọc Tuyên ngôn Độc lập, công bố nước Việt Nam Dân chủ Cộng hòa ra đời."
+          ],
+          "sourceIds": [
+            "depth-august-uprising"
+          ]
+        },
+        {
+          "heading": "Kiến quốc: củng cố cơ sở xã hội và pháp lý",
+          "paragraphs": [
+            "Chính phủ đồng thời chống đói, chống mù chữ và xây dựng bộ máy. Tổng tuyển cử ngày 6/1/1946 bầu Quốc hội khóa I; ngày 9/11/1946, Quốc hội thông qua Hiến pháp đầu tiên. Đây là những bước chuyển từ chính quyền lâm thời sang thiết chế đại diện và khuôn khổ pháp lý của nhà nước mới."
+          ],
+          "sourceIds": [
+            "august1945",
+            "modern-literacy1945",
+            "depth-constitution1946",
+            "depth-election1946"
+          ]
+        },
+        {
+          "heading": "Bảo vệ chính quyền: đấu tranh và hòa hoãn",
+          "paragraphs": [
+            "Nam Bộ kháng chiến từ 23/9/1945 khi Pháp trở lại xâm lược. Chính phủ vừa chuẩn bị lực lượng, vừa thương lượng để giảm sức ép. Hiệp định Sơ bộ 6/3/1946 là một thỏa thuận có giới hạn, chưa phải công nhận độc lập hoàn toàn. Toàn quốc kháng chiến bùng nổ ngày 19/12/1946."
+          ],
+          "sourceIds": [
+            "nambo1945",
+            "depth-preliminary1946",
+            "military1945"
+          ]
+        },
+        {
+          "heading": "Kết quả và bài học: giành được phải giữ được",
+          "paragraphs": [
+            "Chế độ thuộc địa và quân chủ bị thay thế bằng nhà nước cộng hòa, nhưng nền độc lập còn bị đe dọa. Giai đoạn này cho thấy việc huy động xã hội, chăm lo nhu cầu cấp bách, xây dựng thể chế và xử lý đối ngoại phải gắn với nhau; tuyên bố độc lập không tự động giải quyết mọi khó khăn."
+          ],
+          "sourceIds": [
+            "august1945",
+            "depth-preliminary1946",
+            "depth-constitution1946"
+          ]
+        }
+      ],
+      "confusions": [
+        {
+          "mistake": "Cách mạng tháng Tám và lễ ngày 2/9 là cùng một sự kiện.",
+          "clarification": "Cách mạng tháng Tám là quá trình giành chính quyền ở nhiều địa phương. Ngày 2/9/1945 là lễ công bố Tuyên ngôn Độc lập và ra mắt Chính phủ lâm thời; hai mốc liên hệ chặt chẽ nhưng khác nội dung.",
+          "sourceIds": [
+            "depth-august-uprising",
+            "august1945"
+          ],
+          "id": "revolution-state-1945-1946-confusion-1"
+        },
+        {
+          "mistake": "Kháng chiến chống Pháp chỉ bắt đầu ngày 19/12/1946.",
+          "clarification": "Nam Bộ đã kháng chiến từ ngày 23/9/1945. Ngày 19/12/1946 đánh dấu Toàn quốc kháng chiến, tức bước mở rộng cuộc kháng chiến trên phạm vi cả nước.",
+          "sourceIds": [
+            "nambo1945",
+            "military1945"
+          ],
+          "id": "revolution-state-1945-1946-confusion-2"
+        }
+      ]
+    },
+    {
+      "id": "resistance-france-1946-1954",
+      "title": "Kháng chiến toàn quốc chống Pháp, 1946–1954",
+      "summary": "Theo dõi cách cuộc kháng chiến phát triển từ giữ lực lượng, xây dựng hậu phương đến các chiến dịch lớn và giải pháp đình chiến Genève.",
+      "stages": [
+        4
+      ],
+      "periods": [
+        {
+          "stage": 4,
+          "subperiod": 1
+        }
+      ],
+      "blocks": [
+        {
+          "heading": "Bối cảnh và mục tiêu: bảo vệ nền độc lập",
+          "paragraphs": [
+            "Sau chiến sự ở Nam Bộ năm 1945, quan hệ Việt–Pháp tiếp tục căng thẳng dù đã có thương lượng. Cuối năm 1946, xung đột ở Hải Phòng, Hà Nội và yêu sách của phía Pháp đẩy tình hình tới chiến tranh toàn quốc. Mục tiêu của Việt Nam Dân chủ Cộng hòa là bảo vệ chính quyền, giành độc lập và thống nhất."
+          ],
+          "sourceIds": [
+            "military1945",
+            "depth-state-resistance"
+          ]
+        },
+        {
+          "heading": "Lực lượng và đường lối: huy động toàn xã hội",
+          "paragraphs": [
+            "Đường lối toàn dân, toàn diện, trường kỳ gắn chiến đấu với xây dựng nhà nước và hậu phương. Bộ đội chủ lực, bộ đội địa phương, dân quân du kích là nòng cốt; dân công, người sản xuất, cán bộ, giáo viên góp sức bảo đảm chiến tranh. Tự lực là nền tảng, đồng thời tranh thủ sự ủng hộ quốc tế."
+          ],
+          "sourceIds": [
+            "military1945",
+            "modern-wartimeeducation"
+          ]
+        },
+        {
+          "heading": "1946–1950: giữ lực lượng, mở thế liên lạc",
+          "paragraphs": [
+            "Chiến đấu ở các đô thị cuối 1946–đầu 1947 góp phần giữ chân quân Pháp, tạo điều kiện di chuyển cơ quan và dân cư. Việt Bắc thu–đông 1947 bảo vệ căn cứ, làm thất bại ý định kết thúc chiến tranh nhanh chóng. Chiến dịch Biên giới năm 1950 mở đường liên lạc quốc tế và tạo điều kiện phát triển tác chiến tập trung."
+          ],
+          "sourceIds": [
+            "depth-state-resistance",
+            "depth-vietbac1947",
+            "depth-border-turningpoint"
+          ]
+        },
+        {
+          "heading": "1953–1954: phối hợp chiến trường và chọn trận quyết định",
+          "paragraphs": [
+            "Trong Đông–Xuân 1953–1954, các đòn tiến công trên nhiều hướng buộc Pháp phân tán lực lượng cơ động. Điện Biên Phủ trở thành điểm quyết chiến. Chiến dịch từ 13/3 đến 7/5/1954 kết hợp bộ binh, pháo binh, công binh và bảo đảm hậu cần lớn; phương châm đánh chắc, tiến chắc phù hợp với thực tế chiến trường."
+          ],
+          "sourceIds": [
+            "depth-winter1953",
+            "depth-state-resistance",
+            "depth-dbp-campaign",
+            "depth-dbp-developments"
+          ]
+        },
+        {
+          "heading": "Kết quả: thắng lợi quân sự và đình chiến",
+          "paragraphs": [
+            "Điện Biên Phủ tác động mạnh tới đàm phán. Cần phân biệt Hiệp định đình chỉ chiến sự ở Việt Nam đề ngày 20/7/1954 với Tuyên bố cuối cùng của Hội nghị ngày 21/7. Các văn kiện đặt khuôn khổ đình chiến, tập kết quân và giải quyết chính trị; miền Bắc được giải phóng, nhưng đất nước chưa thống nhất ngay."
+          ],
+          "sourceIds": [
+            "depth-dbp-campaign",
+            "genevaagreement",
+            "genevadeclaration"
+          ]
+        },
+        {
+          "heading": "Ý nghĩa và bài học: sức mạnh được tích lũy",
+          "paragraphs": [
+            "Cuộc kháng chiến chống thực dân Pháp kết thúc thắng lợi, cổ vũ phong trào giải phóng dân tộc. Kết quả đến từ sự phối hợp lãnh đạo, quân đội, hậu phương, đóng góp của nhân dân và hỗ trợ quốc tế. Bài học là xây dựng lực lượng lâu dài, lựa chọn cách đánh phù hợp và kết hợp quân sự với ngoại giao."
+          ],
+          "sourceIds": [
+            "depth-dbp-campaign",
+            "military1945",
+            "depth-border-turningpoint"
+          ]
+        }
+      ],
+      "confusions": [
+        {
+          "mistake": "Genève năm 1954 chia Việt Nam thành hai quốc gia ở vĩ tuyến 17.",
+          "clarification": "Giới tuyến gần vĩ tuyến 17 là giới tuyến quân sự tạm thời để đình chiến và tập kết quân. Khoản 6 của Tuyên bố ngày 21/7 nói rõ đây không phải ranh giới chính trị hay lãnh thổ; không được đọc như một đường biên quốc gia.",
+          "sourceIds": [
+            "genevaagreement",
+            "genevadeclaration"
+          ],
+          "id": "resistance-france-1946-1954-confusion-1"
+        }
+      ]
+    },
+    {
+      "id": "resistance-us-1954-1975",
+      "title": "Kháng chiến chống Mỹ và quá trình thống nhất, 1954–1975",
+      "summary": "Đặt hoạt động ở hai miền trong cùng tiến trình, phân biệt thay đổi chiến lược chiến tranh với các bước đàm phán, rút quân và kết thúc chiến tranh.",
+      "stages": [
+        4
+      ],
+      "periods": [
+        {
+          "stage": 4,
+          "subperiod": 2
+        },
+        {
+          "stage": 4,
+          "subperiod": 3
+        }
+      ],
+      "blocks": [
+        {
+          "heading": "Bối cảnh: đình chiến nhưng chưa có thống nhất",
+          "paragraphs": [
+            "Sau Genève, việc tập kết quân tạo ra hai vùng quản lý trong điều kiện Chiến tranh lạnh. Giải pháp tổng tuyển cử thống nhất không được thực hiện theo dự kiến. Hoa Kỳ tăng hỗ trợ chính quyền miền Nam. Vì vậy, đình chiến năm 1954 mở một giai đoạn đấu tranh mới chứ chưa khép lại vấn đề độc lập và thống nhất."
+          ],
+          "sourceIds": [
+            "genevadeclaration",
+            "depth-us-strategies"
+          ]
+        },
+        {
+          "heading": "Mục tiêu và lực lượng: quan hệ giữa hai miền",
+          "paragraphs": [
+            "Phía cách mạng xác định bảo vệ, xây dựng miền Bắc và đấu tranh giải phóng miền Nam, thống nhất đất nước. Miền Bắc vừa sản xuất, vừa chiến đấu chống phá hoại và chi viện. Ở miền Nam, lực lượng chính trị, Quân Giải phóng, bộ đội địa phương, du kích cùng hoạt động; sự hỗ trợ quốc tế góp phần bổ sung nguồn lực."
+          ],
+          "sourceIds": [
+            "modern-northernsociety",
+            "military1945"
+          ]
+        },
+        {
+          "heading": "1954–1965: từ giữ lực lượng đến chiến tranh cách mạng",
+          "paragraphs": [
+            "Đấu tranh chính trị, đòi thi hành Genève và chống đàn áp chuyển dần sang kết hợp với đấu tranh vũ trang; Đồng khởi 1959–1960 là bước chuyển tiêu biểu. Trong chiến tranh đặc biệt, Mỹ tăng cố vấn và phương tiện, dựa chủ yếu vào quân đội Sài Gòn. Phong trào chống ấp chiến lược kết hợp tác chiến và vận động quần chúng."
+          ],
+          "sourceIds": [
+            "depth-us-strategies",
+            "depth-special-war"
+          ]
+        },
+        {
+          "heading": "1965–1973: leo thang, chuyển chiến lược và đàm phán",
+          "paragraphs": [
+            "Từ 1965, Mỹ đưa quân chiến đấu quy mô lớn vào miền Nam, đánh phá miền Bắc. Mậu Thân 1968 tác động tới chiến lược Mỹ và đàm phán. Từ 1969, Việt Nam hóa chuyển dần vai trò chiến đấu cho quân đội Sài Gòn; quân Mỹ rút từng bước. Tiến công chiến lược 1972 và chiến đấu chống không kích miền Bắc tiếp tục tác động tới thương lượng Paris."
+          ],
+          "sourceIds": [
+            "depth-local-war",
+            "depth-us-strategies",
+            "depth-us-ending"
+          ]
+        },
+        {
+          "heading": "1973–1975: rút quân và kết thúc chiến tranh",
+          "paragraphs": [
+            "Hiệp định Paris 27/1/1973 có bốn bên: Việt Nam Dân chủ Cộng hòa, Hoa Kỳ, Việt Nam Cộng hòa và Chính phủ Cách mạng lâm thời Cộng hòa miền Nam Việt Nam. Hiệp định quy định rút quân Mỹ trong 60 ngày, nhưng chiến sự tiếp diễn. Năm 1975, các chiến dịch Tây Nguyên, Huế–Đà Nẵng và Hồ Chí Minh dẫn tới thắng lợi ngày 30/4."
+          ],
+          "sourceIds": [
+            "paris1973",
+            "paristext",
+            "depth-us-ending",
+            "depth-spring1975"
+          ]
+        },
+        {
+          "heading": "Ý nghĩa và bài học: phân biệt kết thúc chiến tranh với xây dựng hòa bình",
+          "paragraphs": [
+            "Thắng lợi năm 1975 chấm dứt chiến tranh và cục diện chia cắt, mở đường thống nhất Nhà nước năm 1976. Bài học là phối hợp tiền tuyến, hậu phương và ngoại giao. Cần nhìn cả tổn thất xã hội, nhiệm vụ khôi phục và xây dựng hòa bình khi đánh giá tiến trình."
+          ],
+          "sourceIds": [
+            "depth-spring1975",
+            "unification1976",
+            "modern-recovery1973",
+            "modern-northernsociety"
+          ]
+        }
+      ],
+      "confusions": [
+        {
+          "mistake": "Ký Hiệp định Paris năm 1973 nghĩa là chiến tranh lập tức chấm dứt.",
+          "clarification": "Hiệp định quy định ngừng bắn và rút quân Mỹ cùng các lực lượng nước ngoài liên quan trong 60 ngày. Thực tế chiến sự ở miền Nam tiếp tục; không thể gộp mốc rút quân năm 1973 với kết thúc chiến tranh năm 1975.",
+          "sourceIds": [
+            "paristext",
+            "depth-us-ending"
+          ],
+          "id": "resistance-us-1954-1975-confusion-1"
+        },
+        {
+          "mistake": "Ngày 30/4/1975 đã hoàn thành mọi thủ tục thống nhất nhà nước.",
+          "clarification": "Năm 1975 kết thúc chiến tranh và cục diện chia cắt. Hai chính phủ còn tồn tại trong thời kỳ chuyển tiếp. Tổng tuyển cử chung và Quốc hội khóa VI năm 1976 mới hoàn thành thống nhất về mặt Nhà nước.",
+          "sourceIds": [
+            "unification1976"
+          ],
+          "id": "unification-1975-1976"
+        }
+      ]
+    },
+    {
+      "id": "thong-nhat-tai-thiet-1975-1986",
+      "title": "1975–1986: thống nhất Nhà nước, tái thiết và bảo vệ biên giới",
+      "summary": "Hòa bình và thống nhất mở ra khả năng xây dựng cả nước, nhưng hậu quả chiến tranh, xung đột biên giới và những hạn chế quản lý đặt ra nhiều thử thách.",
+      "stages": [
+        5
+      ],
+      "periods": [
+        {
+          "stage": 5,
+          "subperiod": 0
+        },
+        {
+          "stage": 5,
+          "subperiod": 1
+        }
+      ],
+      "blocks": [
+        {
+          "heading": "Từ thống nhất đất nước đến thống nhất Nhà nước",
+          "paragraphs": [
+            "Thắng lợi ngày 30/4/1975 chấm dứt cục diện chia cắt Bắc–Nam; hai chính phủ còn tồn tại trong thời gian chuyển tiếp. Sau hiệp thương tháng 11/1975 và Tổng tuyển cử ngày 25/4/1976, Quốc hội chung quyết định quốc hiệu Cộng hòa xã hội chủ nghĩa Việt Nam ngày 2/7/1976, hoàn thành thống nhất về mặt Nhà nước."
+          ],
+          "sourceIds": [
+            "unification1976",
+            "parliament1976"
+          ]
+        },
+        {
+          "heading": "Tái thiết trong điều kiện thiếu thốn",
+          "paragraphs": [
+            "Nhiệm vụ trước mắt là khắc phục hậu quả chiến tranh, phục hồi sản xuất và ổn định đời sống. Xuất phát điểm kinh tế thấp, thiếu vật tư, thiên tai và nhu cầu quốc phòng gây sức ép lớn. Kế hoạch 1976–1980 đặt nhiều chỉ tiêu vượt khả năng thực tế; hàng thiết yếu vẫn thiếu."
+          ],
+          "sourceIds": [
+            "depth-postwar-moit"
+          ]
+        },
+        {
+          "heading": "Cơ chế quản lý và đời sống hằng ngày",
+          "paragraphs": [
+            "Kinh tế chủ yếu vận hành theo kế hoạch tập trung; Nhà nước phân phối nhiều hàng hóa bằng tem phiếu và định giá hành chính. Việc duy trì quá lâu cơ chế bao cấp làm giảm tính chủ động của cơ sở sản xuất. Tem phiếu phản ánh chế độ phân phối, không có nghĩa mọi trao đổi ngoài nhà nước đều biến mất."
+          ],
+          "sourceIds": [
+            "modern-rationing",
+            "depth-postwar-moit"
+          ]
+        },
+        {
+          "heading": "Tái thiết đồng thời với bảo vệ Tổ quốc",
+          "paragraphs": [
+            "Ở biên giới Tây Nam, quân Khmer Đỏ tiến công và tàn sát dân thường; Việt Nam chiến đấu bảo vệ lãnh thổ, sau đó cùng lực lượng Campuchia đánh đổ chế độ diệt chủng tháng 1/1979. Ngày 17/2/1979, Trung Quốc tiến công biên giới phía Bắc. Giao tranh còn kéo dài trong thập niên 1980, vượt ngoài đợt chiến sự tháng 2–3/1979."
+          ],
+          "sourceIds": [
+            "southwest",
+            "modern-border1979-vov"
+          ]
+        },
+        {
+          "heading": "Một bước mở rộng vị thế quốc tế",
+          "paragraphs": [
+            "Việt Nam gia nhập Liên Hợp Quốc ngày 20/9/1977. Hỗ trợ ban đầu của tổ chức này tập trung vào tái thiết và nhân đạo. Tuy vậy, quan hệ kinh tế đối ngoại còn gặp cấm vận và khó khăn, nên không thể hiểu việc gia nhập là mọi trở ngại đã được tháo gỡ."
+          ],
+          "sourceIds": [
+            "un1977",
+            "depth-postwar-moit"
+          ]
+        },
+        {
+          "heading": "Tìm đường tháo gỡ trước năm 1986",
+          "paragraphs": [
+            "Chủ trương khuyến khích sản xuất năm 1979 và Chỉ thị 100 năm 1981 về khoán sản phẩm cho nhóm, người lao động là những tìm tòi ban đầu. Khó khăn vẫn gay gắt, đòi hỏi đổi mới toàn diện. Bài học được Đại hội VI nêu là xuất phát từ thực tế, tôn trọng quy luật và lấy dân làm gốc."
+          ],
+          "sourceIds": [
+            "depth-pre1986-vna",
+            "doimoi"
+          ]
+        }
+      ],
+      "confusions": [
+        {
+          "mistake": "Thống nhất đất nước năm 1975 đồng nghĩa đã có ngay một bộ máy Nhà nước chung.",
+          "clarification": "Ngày 30/4/1975 chấm dứt cục diện chia cắt. Thống nhất về mặt Nhà nước là tiến trình tiếp theo, qua hiệp thương, Tổng tuyển cử và kỳ họp Quốc hội năm 1976; cần phân biệt hai nội dung của thống nhất.",
+          "sourceIds": [
+            "unification1976",
+            "parliament1976"
+          ],
+          "id": "unification-1975-1976"
+        },
+        {
+          "mistake": "Sau tháng 3/1979, xung đột ở biên giới phía Bắc đã hoàn toàn chấm dứt.",
+          "clarification": "Đợt tiến công tháng 2–3/1979 là một mốc lớn; giao tranh tại một số khu vực, đặc biệt Vị Xuyên, còn tiếp diễn trong thập niên 1980. Mốc kết thúc một đợt chiến sự không bao quát toàn bộ quá trình bảo vệ biên giới.",
+          "sourceIds": [
+            "modern-border1979-vov"
+          ],
+          "id": "thong-nhat-tai-thiet-1975-1986-confusion-2"
+        }
+      ]
+    },
+    {
+      "id": "doi-moi-tu-1986",
+      "title": "Đổi mới từ năm 1986: thay đổi cách phát triển đất nước",
+      "summary": "Đổi mới là quá trình điều chỉnh tư duy, cơ chế và chính sách trên nhiều lĩnh vực, lấy kinh tế làm trọng tâm, từng bước mở rộng hội nhập và cải thiện đời sống.",
+      "stages": [
+        5
+      ],
+      "periods": [
+        {
+          "stage": 5,
+          "subperiod": 2
+        },
+        {
+          "stage": 5,
+          "subperiod": 3
+        },
+        {
+          "stage": 5,
+          "subperiod": 4
+        }
+      ],
+      "blocks": [
+        {
+          "heading": "Vì sao phải đổi mới?",
+          "paragraphs": [
+            "Giữa thập niên 1980, sản xuất tăng chậm, phân phối rối ren, đời sống khó khăn; cơ chế quản lý bộc lộ nhiều bất cập. Biến đổi quốc tế cũng đặt ra yêu cầu thích ứng. Đại hội VI tháng 12/1986 đề ra đường lối đổi mới, kế thừa những thử nghiệm trước đó để tìm cách vượt khủng hoảng."
+          ],
+          "sourceIds": [
+            "doimoi",
+            "depth-postwar-moit",
+            "depth-pre1986-vna"
+          ]
+        },
+        {
+          "heading": "Mục tiêu và chuyển đổi kinh tế",
+          "paragraphs": [
+            "Mục tiêu là phát triển sản xuất, ổn định kinh tế và cải thiện đời sống trong định hướng xã hội chủ nghĩa. Từ ba chương trình lương thực–thực phẩm, hàng tiêu dùng và xuất khẩu, chính sách từng bước mở rộng quyền chủ động kinh doanh, thừa nhận nhiều thành phần kinh tế và vận dụng thị trường có Nhà nước quản lý."
+          ],
+          "sourceIds": [
+            "doimoi",
+            "depth-daihoi7"
+          ]
+        },
+        {
+          "heading": "Chính trị, văn hóa và xã hội",
+          "paragraphs": [
+            "Đổi mới bao gồm cải cách tổ chức, hoạt động của Nhà nước, phát huy dân chủ và tăng cường pháp chế dưới sự lãnh đạo của Đảng. Phát triển kinh tế đi cùng giáo dục, khoa học, văn hóa, việc làm và công bằng xã hội. Đây là các định hướng cần triển khai lâu dài, không phải thành tựu tự động của tăng trưởng."
+          ],
+          "sourceIds": [
+            "depth-daihoi9"
+          ]
+        },
+        {
+          "heading": "Thực hiện từng bước, mở rộng đối ngoại",
+          "paragraphs": [
+            "Khoán 10 năm 1988 đổi mới quản lý nông nghiệp, khuyến khích nông dân đầu tư lao động và vốn. Đối ngoại chuyển dần theo hướng đa phương hóa, đa dạng hóa, kết hợp nội lực với nguồn lực bên ngoài. Gia nhập ASEAN năm 1995 và WTO năm 2007 là những mốc hội nhập khác nhau trong tiến trình này."
+          ],
+          "sourceIds": [
+            "modern-khoan10",
+            "depth-daihoi7",
+            "asean",
+            "wto"
+          ]
+        },
+        {
+          "heading": "Đọc thành tựu bằng mốc đã xác nhận",
+          "paragraphs": [
+            "Đại hội VIII năm 1996 đánh giá đất nước đã ra khỏi khủng hoảng kinh tế–xã hội, đồng thời nhấn mạnh một số mặt chưa vững chắc. Báo cáo World Bank năm 2022 xác nhận giảm nghèo đáng kể giai đoạn 2010–2020. EVFTA có hiệu lực ngày 1/8/2020 tiếp tục mở rộng khuôn khổ hợp tác thương mại."
+          ],
+          "sourceIds": [
+            "depth-daihoi8",
+            "depth-poverty2022",
+            "evfta"
+          ]
+        },
+        {
+          "heading": "Giới hạn và bài học",
+          "paragraphs": [
+            "Chênh lệch cơ hội, việc làm thiếu ổn định và nguy cơ tái nghèo vẫn tồn tại; lợi ích phát triển không phân bố đồng đều. Bài học là đổi mới đồng bộ, có bước đi phù hợp, dựa vào nhân dân, giữ mục tiêu độc lập dân tộc và chủ nghĩa xã hội. Giai đoạn hiện nay còn tiếp diễn, nên chưa có kết quả cuối cùng."
+          ],
+          "sourceIds": [
+            "depth-poverty2022",
+            "depth-reform-curriculum"
+          ]
+        }
+      ],
+      "confusions": [
+        {
+          "mistake": "Đổi mới nghĩa là từ bỏ mục tiêu độc lập dân tộc và chủ nghĩa xã hội.",
+          "clarification": "Các văn kiện xác định tiếp tục mục tiêu đó, đồng thời thay đổi nhận thức, cơ chế và cách thực hiện phù hợp thực tiễn. Sử dụng thị trường và nhiều thành phần kinh tế được đặt trong mô hình có Nhà nước quản lý và định hướng xã hội chủ nghĩa.",
+          "sourceIds": [
+            "depth-reform-curriculum",
+            "depth-daihoi7"
+          ],
+          "id": "doi-moi-tu-1986-confusion-1"
+        },
+        {
+          "mistake": "Năm 1986 là lần đầu có sáng kiến kinh tế mới và mọi cơ chế thay đổi ngay lập tức.",
+          "clarification": "Trước Đại hội VI đã có chủ trương năm 1979 và khoán sản phẩm năm 1981. Năm 1986 đánh dấu đường lối đổi mới toàn diện; Khoán 10 năm 1988 và việc xác định mô hình kinh tế thị trường định hướng xã hội chủ nghĩa tại Đại hội IX năm 2001 cho thấy quá trình tiếp tục phát triển.",
+          "sourceIds": [
+            "depth-pre1986-vna",
+            "modern-khoan10",
+            "depth-daihoi9"
+          ],
+          "id": "doi-moi-tu-1986-confusion-2"
+        },
+        {
+          "mistake": "GDP tăng chứng minh mọi người đều được hưởng lợi như nhau và nghèo đói đã hết.",
+          "clarification": "GDP đo quy mô sản xuất, không cho biết riêng phân phối thu nhập hay mức an toàn sinh kế của từng hộ. Báo cáo World Bank năm 2022 ghi nhận giảm nghèo nhưng còn chênh lệch theo địa bàn, dân tộc, điều kiện giáo dục và nguy cơ tụt xuống nhóm kinh tế thấp hơn.",
+          "sourceIds": [
+            "depth-poverty2022"
+          ],
+          "id": "doi-moi-tu-1986-confusion-3"
+        }
+      ]
+    },
+    {
+      "id": "ho-chi-minh-1911-1945",
+      "title": "Hồ Chí Minh, 1911–1945: từ hoạt động ở nước ngoài đến xây dựng lực lượng trong nước",
+      "summary": "Bốn mốc 1911, 1920, 1930 và 1941 đánh dấu những chuyển biến khác nhau về trải nghiệm, lựa chọn chính trị, tổ chức và phương thức vận động.",
+      "stages": [
+        3,
+        4
+      ],
+      "periods": [
+        {
+          "stage": 3,
+          "subperiod": 1
+        },
+        {
+          "stage": 3,
+          "subperiod": 2
+        },
+        {
+          "stage": 3,
+          "subperiod": 3
+        },
+        {
+          "stage": 4,
+          "subperiod": 0
+        }
+      ],
+      "blocks": [
+        {
+          "heading": "1911–1920: trải nghiệm và lựa chọn chính trị",
+          "paragraphs": [
+            "Ngày 5/6/1911, Nguyễn Tất Thành rời cảng Nhà Rồng, bắt đầu thời gian sinh sống và hoạt động ở nước ngoài. Năm 1919, với tên Nguyễn Ái Quốc, ông thay mặt nhóm người Việt Nam yêu nước tại Pháp gửi bản yêu sách tám điểm đến Hội nghị Versailles, nêu các quyền tự do, dân chủ. Tháng 7/1920, ông đọc luận cương của Lênin về dân tộc và thuộc địa; tháng 12 tham dự Đại hội Tours, tán thành Quốc tế Cộng sản và tham gia thành lập Đảng Cộng sản Pháp. Đây là bước chuyển về khuynh hướng chính trị."
+          ],
+          "sourceIds": [
+            "depth-hcm-bio2020"
+          ]
+        },
+        {
+          "heading": "1925–1939: chuẩn bị tổ chức, liên kết các lực lượng",
+          "paragraphs": [
+            "Tại Quảng Châu năm 1925, Nguyễn Ái Quốc thành lập Hội Việt Nam Cách mạng Thanh niên, tổ chức huấn luyện và xuất bản báo Thanh niên. Việc truyền bá lý luận gắn với đào tạo người hoạt động, xây dựng mạng lưới. Năm 1930, ông chủ trì hội nghị hợp nhất các tổ chức cộng sản ở Hồng Kông và khởi thảo những văn kiện được hội nghị thông qua. Trong thập niên 1930, ông tiếp tục hoạt động ở nước ngoài, từng bị giam tại Hồng Kông rồi học tập, nghiên cứu ở Liên Xô; không nên hình dung ông trực tiếp hiện diện tại mọi phong trào trong nước."
+          ],
+          "sourceIds": [
+            "depth-hcm-youth1925",
+            "depth-hcm-chronology1930"
+          ]
+        },
+        {
+          "heading": "1941–1945: mặt trận và tổng khởi nghĩa",
+          "paragraphs": [
+            "Trở về năm 1941, Nguyễn Ái Quốc chủ trì Hội nghị Trung ương VIII, đặt giải phóng dân tộc lên hàng đầu. Việt Minh ra đời nhằm tập hợp rộng rãi các tầng lớp; mặt trận có tổ chức riêng, không đồng nhất với Đảng. Việc xây dựng cơ sở, các hội cứu quốc và lực lượng vũ trang tạo nền tảng vận động. Tháng 8/1945, quyết định tổng khởi nghĩa gắn với các hội nghị của Đảng, Quốc dân Đại hội và hoạt động của nhân dân ở nhiều địa phương. Ngày 2/9, Hồ Chí Minh đọc Tuyên ngôn Độc lập với tư cách người đứng đầu Chính phủ lâm thời."
+          ],
+          "sourceIds": [
+            "modern-vietminh1941",
+            "depth-hcm-chronology1930",
+            "depth-hcm-roles"
+          ]
+        }
+      ],
+      "confusions": [
+        {
+          "mistake": "Năm 1920 là năm Nguyễn Ái Quốc thành lập Đảng Cộng sản Việt Nam.",
+          "clarification": "Năm 1920 gắn với Đại hội Tours và việc tham gia thành lập Đảng Cộng sản Pháp. Năm 1930 mới là mốc hội nghị hợp nhất, thành lập Đảng Cộng sản Việt Nam do Nguyễn Ái Quốc chủ trì. Hai mốc khác nhau về tổ chức và ý nghĩa.",
+          "sourceIds": [
+            "depth-hcm-bio2020",
+            "depth-hcm-chronology1930"
+          ],
+          "id": "ho-chi-minh-1911-1945-confusion-1"
+        }
+      ]
+    },
+    {
+      "id": "ho-chi-minh-1945-1969",
+      "title": "Hồ Chí Minh, 1945–1969: chức trách nhà nước, lãnh đạo và bối cảnh tập thể",
+      "summary": "Vai trò của Hồ Chí Minh thay đổi theo nhiệm vụ xây dựng chính quyền, kháng chiến và đấu tranh thống nhất; cần đọc cùng hoạt động của các thiết chế và xã hội.",
+      "stages": [
+        4
+      ],
+      "periods": [
+        {
+          "stage": 4,
+          "subperiod": 0
+        },
+        {
+          "stage": 4,
+          "subperiod": 1
+        },
+        {
+          "stage": 4,
+          "subperiod": 2
+        }
+      ],
+      "blocks": [
+        {
+          "heading": "1945–1946: xây dựng chính quyền và thương lượng",
+          "paragraphs": [
+            "Sau khi đứng đầu Chính phủ lâm thời năm 1945, Hồ Chí Minh được Quốc hội khóa I bầu làm Chủ tịch nước năm 1946. Chức trách này gắn với việc hình thành bộ máy nhà nước, tổng tuyển cử và Hiến pháp. Bên cạnh bảo vệ chính quyền, Chính phủ phải xử lý thiếu thốn kinh tế và mở rộng giáo dục; Bình dân học vụ huy động nhiều người dạy, người học. Ngày 6/3/1946, Hồ Chí Minh cùng Vũ Hồng Khanh đại diện Chính phủ Việt Nam ký Hiệp định Sơ bộ với đại diện Pháp. Đây là thương lượng trong hoàn cảnh nhiều sức ép, với những điều khoản và giới hạn cụ thể."
+          ],
+          "sourceIds": [
+            "depth-hcm-governmentbio",
+            "modern-wartimeeducation",
+            "depth-preliminary1946"
+          ]
+        },
+        {
+          "heading": "1946–1954: lãnh đạo kháng chiến và kiến quốc",
+          "paragraphs": [
+            "Ngày 19/12/1946, Hồ Chí Minh ra Lời kêu gọi Toàn quốc kháng chiến. Ông đồng thời giữ chức Chủ tịch nước và đứng đầu Chính phủ trong thời kỳ kháng chiến; năm 1951 được bầu làm Chủ tịch Đảng Lao động Việt Nam. Hoạt động lãnh đạo bao gồm định hướng chính trị, động viên và tổ chức nguồn lực. Kháng chiến còn dựa vào cơ quan Đảng, Chính phủ, quân đội, mạng lưới hậu cần và nhân dân. Giáo dục tiếp tục phục vụ kháng chiến, cho thấy kiến quốc diễn ra ngay trong chiến tranh; chiến thắng năm 1954 là kết quả của nhiều lực lượng và điều kiện phối hợp."
+          ],
+          "sourceIds": [
+            "depth-hcm-roles",
+            "modern-wartimeeducation",
+            "depth-hcm-governmentbio"
+          ]
+        },
+        {
+          "heading": "1954–1969: hai miền và giới hạn niên đại",
+          "paragraphs": [
+            "Sau Genève, miền Bắc và miền Nam có điều kiện chính trị, quân sự khác nhau. Hồ Chí Minh tiếp tục làm Chủ tịch nước Việt Nam Dân chủ Cộng hòa và Chủ tịch Đảng, cùng Trung ương lãnh đạo xây dựng miền Bắc và đấu tranh thống nhất. Các nhiệm vụ ấy được thực hiện qua bộ máy nhà nước, tổ chức chính trị, lực lượng vũ trang và cộng đồng dân cư. Ông mất ngày 2/9/1969. Vì vậy, ảnh hưởng tư tưởng và biểu tượng của ông trong các năm sau cần phân biệt với sự tham gia trực tiếp vào quyết định, đàm phán hay chỉ huy những sự kiện xảy ra sau ngày mất."
+          ],
+          "sourceIds": [
+            "depth-hcm-governmentbio",
+            "depth-hcm-roles"
+          ]
+        }
+      ],
+      "confusions": [
+        {
+          "mistake": "Hồ Chí Minh trực tiếp lãnh đạo ký Hiệp định Paris 1973 và chiến dịch năm 1975.",
+          "clarification": "Hồ Chí Minh mất ngày 2/9/1969, trước hai sự kiện này. Hiệp định Paris là kết quả đàm phán của các phái đoàn và những quyết định lãnh đạo đương thời; tên Chiến dịch Hồ Chí Minh năm 1975 thể hiện sự tưởng niệm, không có nghĩa ông trực tiếp chỉ huy chiến dịch.",
+          "sourceIds": [
+            "depth-hcm-roles",
+            "paris1973",
+            "military1945"
+          ],
+          "id": "ho-chi-minh-1945-1969-confusion-1"
+        }
+      ]
+    },
+    {
+      "id": "doi-ngoai-the-ky-xx-hoi-nhap",
+      "title": "Quan hệ đối ngoại: từ vận động cứu nước đến đàm phán hòa bình và hội nhập",
+      "summary": "Đối ngoại đầu thế kỷ XX, ngoại giao nhà nước sau 1945 và hội nhập từ Đổi mới khác nhau về chủ thể, mục tiêu và công cụ.",
+      "stages": [
+        3,
+        4,
+        5
+      ],
+      "periods": [
+        {
+          "stage": 3,
+          "subperiod": 1
+        },
+        {
+          "stage": 3,
+          "subperiod": 3
+        },
+        {
+          "stage": 4,
+          "subperiod": 0
+        },
+        {
+          "stage": 4,
+          "subperiod": 1
+        },
+        {
+          "stage": 4,
+          "subperiod": 2
+        },
+        {
+          "stage": 4,
+          "subperiod": 3
+        },
+        {
+          "stage": 5,
+          "subperiod": 0
+        },
+        {
+          "stage": 5,
+          "subperiod": 2
+        },
+        {
+          "stage": 5,
+          "subperiod": 3
+        },
+        {
+          "stage": 5,
+          "subperiod": 4
+        }
+      ],
+      "blocks": [
+        {
+          "heading": "Đầu thế kỷ XX: nhiều cách tìm kiếm nguồn lực bên ngoài",
+          "paragraphs": [
+            "Năm 1905, Phan Bội Châu sang Nhật tìm sự giúp đỡ rồi chuyển sang đưa thanh niên đi học, hình thành Đông Du với nòng cốt Duy Tân Hội. Phan Châu Trinh cùng những người vận động Duy Tân chú trọng học mới, thực nghiệp và cải cách xã hội; các khuynh hướng có liên hệ nhưng khác phương pháp. Nguyễn Ái Quốc về sau hoạt động trong mạng lưới người Việt tại Pháp, phong trào chống thực dân và các tổ chức cộng sản quốc tế. Đây là hoạt động của các nhóm cứu nước trong hoàn cảnh thuộc địa, chưa phải quan hệ ngoại giao của một chính phủ Việt Nam độc lập."
+          ],
+          "sourceIds": [
+            "dongdu",
+            "depth-duytan-museum",
+            "depth-hcm-youth1925"
+          ]
+        },
+        {
+          "heading": "1945–1975: ngoại giao gắn với chiến tranh và giải pháp chính trị",
+          "paragraphs": [
+            "Nhà nước Việt Nam Dân chủ Cộng hòa ra đời năm 1945 mở một bối cảnh đối ngoại mới. Hiệp định Sơ bộ 6/3/1946 là một cuộc thương lượng với Pháp. Năm 1954, thắng lợi Điện Biên Phủ và Hội nghị Genève là những bước ngoặt có liên hệ nhưng khác sự kiện. Các văn kiện Genève đình chỉ chiến sự và dự kiến giải pháp chính trị, không lập biên giới quốc gia chia đôi Việt Nam. Hiệp định Paris ngày 27/1/1973 có bốn bên tham gia, quy định ngừng bắn và rút quân Mỹ cùng các lực lượng nước ngoài liên quan. Chiến tranh tiếp diễn đến năm 1975; thống nhất nhà nước hoàn thành năm 1976."
+          ],
+          "sourceIds": [
+            "depth-preliminary1946",
+            "military1945",
+            "genevadeclaration",
+            "paris1973",
+            "paristext",
+            "unification1976"
+          ]
+        },
+        {
+          "heading": "Từ Đổi mới đến các khuôn khổ hội nhập",
+          "paragraphs": [
+            "Đại hội VI tháng 12/1986 đánh dấu việc đề ra đường lối Đổi mới trong hoàn cảnh kinh tế, xã hội khó khăn. Những mốc hội nhập sau đó thuộc các khuôn khổ khác nhau: ngày 28/7/1995, Việt Nam gia nhập ASEAN, một hiệp hội khu vực; ngày 11/1/2007, trở thành thành viên WTO, tổ chức thương mại toàn cầu. EVFTA được ký năm 2019 và có hiệu lực ngày 1/8/2020, là hiệp định thương mại tự do giữa Việt Nam với Liên minh châu Âu. Đọc theo từng mốc giúp thấy quá trình mở rộng hợp tác, đồng thời phân biệt tư cách thành viên tổ chức với việc thực hiện một hiệp định."
+          ],
+          "sourceIds": [
+            "doimoi",
+            "asean",
+            "wto",
+            "evfta"
+          ]
+        }
+      ],
+      "confusions": [
+        {
+          "mistake": "Đông Du và phong trào Duy Tân là một tổ chức do cùng một người lãnh đạo.",
+          "clarification": "Đông Du gắn với Phan Bội Châu, Cường Để và Duy Tân Hội, đưa thanh niên sang Nhật học tập. Phong trào Duy Tân gắn với Phan Châu Trinh, Huỳnh Thúc Kháng, Trần Quý Cáp và hoạt động học mới, thực nghiệp. Có quan hệ giữa các lực lượng nhưng không thể đồng nhất hai phong trào hoặc nhầm Duy Tân Hội với phong trào Duy Tân.",
+          "sourceIds": [
+            "dongdu",
+            "depth-duytan-museum"
+          ],
+          "id": "doi-ngoai-the-ky-xx-hoi-nhap-confusion-1"
+        },
+        {
+          "mistake": "Genève 1954 và Paris 1973 là hai bản hiệp định giống nhau, cùng lập hai quốc gia Việt Nam.",
+          "clarification": "Genève gồm nhiều văn kiện về đình chiến ở Đông Dương và một Tuyên bố cuối cùng không có chữ ký; giới tuyến quân sự ở Việt Nam là tạm thời. Paris là thỏa thuận năm 1973 có bốn bên tham gia về chấm dứt chiến tranh, lập lại hòa bình. Văn bản Paris tiếp tục khẳng định độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ Việt Nam.",
+          "sourceIds": [
+            "depth-geneva-documenttypes",
+            "genevadeclaration",
+            "paris1973",
+            "paristext"
+          ],
+          "id": "doi-ngoai-the-ky-xx-hoi-nhap-confusion-2"
+        },
+        {
+          "mistake": "Việt Nam gia nhập ASEAN và WTO cùng năm 1995.",
+          "clarification": "Ngày gia nhập ASEAN là 28/7/1995. Việt Nam nộp đơn gia nhập WTO năm 1995 nhưng chỉ chính thức trở thành thành viên ngày 11/1/2007 sau quá trình đàm phán; nộp đơn và gia nhập là hai mốc khác nhau.",
+          "sourceIds": [
+            "asean",
+            "wto"
+          ],
+          "id": "doi-ngoai-the-ky-xx-hoi-nhap-confusion-3"
+        },
+        {
+          "mistake": "Năm 2020, Việt Nam gia nhập tổ chức EVFTA.",
+          "clarification": "EVFTA là tên một hiệp định thương mại tự do giữa Việt Nam và Liên minh châu Âu. Hiệp định được ký ngày 30/6/2019 và có hiệu lực ngày 1/8/2020; đây không phải việc gia nhập một tổ chức quốc tế mới.",
+          "sourceIds": [
+            "evfta"
+          ],
+          "id": "doi-ngoai-the-ky-xx-hoi-nhap-confusion-4"
+        }
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "id": "compare-france-us-resistances",
+      "title": "So sánh kháng chiến chống Pháp và chống Mỹ",
+      "summary": "So sánh cùng tiêu chí để nhận ra sự tiếp nối của mục tiêu độc lập và những khác biệt về bối cảnh, lực lượng, cách tiến hành và kết quả.",
+      "stages": [
+        4
+      ],
+      "periods": [
+        {
+          "stage": 4,
+          "subperiod": 1
+        },
+        {
+          "stage": 4,
+          "subperiod": 2
+        },
+        {
+          "stage": 4,
+          "subperiod": 3
+        }
+      ],
+      "columns": [
+        "Tiêu chí",
+        "Chống Pháp · toàn quốc 1946–1954",
+        "Chống Mỹ · 1954–1975"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "Mục tiêu và hoàn cảnh",
+            "Bảo vệ nhà nước mới, chống tái lập ách thuộc địa, giành độc lập và thống nhất; kế tiếp Nam Bộ kháng chiến từ 1945.",
+            "Trong cục diện tạm thời chia cắt sau Genève: bảo vệ miền Bắc, giải phóng miền Nam, tiến tới thống nhất đất nước."
+          ],
+          "sourceIds": [
+            "nambo1945",
+            "depth-state-resistance",
+            "depth-local-war"
+          ]
+        },
+        {
+          "cells": [
+            "Lực lượng chủ yếu",
+            "Nhân dân, lực lượng vũ trang ba thứ quân và bộ máy kháng chiến; Việt Minh–Liên Việt tập hợp lực lượng.",
+            "Lực lượng chính trị và vũ trang ở miền Nam phối hợp với hậu phương miền Bắc; có chi viện và hỗ trợ quốc tế."
+          ],
+          "sourceIds": [
+            "depth-state-resistance",
+            "modern-northernsociety"
+          ]
+        },
+        {
+          "cells": [
+            "Cách tiến hành",
+            "Chiến tranh nhân dân; du kích kết hợp tác chiến tập trung ngày càng lớn; vừa kháng chiến vừa kiến quốc.",
+            "Kết hợp đấu tranh chính trị, quân sự, ngoại giao; phối hợp hai miền, tác chiến chủ lực với hoạt động tại chỗ và nổi dậy."
+          ],
+          "sourceIds": [
+            "depth-border-turningpoint",
+            "military1945",
+            "depth-local-war"
+          ]
+        },
+        {
+          "cells": [
+            "Bước chuyển quân sự tiêu biểu",
+            "Việt Bắc 1947 → Biên giới 1950 → Đông–Xuân 1953–1954 và Điện Biên Phủ.",
+            "Đồng khởi 1959–1960 → Mậu Thân 1968 → tiến công chiến lược và chống không kích năm 1972 → Tổng tiến công và nổi dậy Xuân 1975."
+          ],
+          "sourceIds": [
+            "depth-vietbac1947",
+            "depth-border-turningpoint",
+            "depth-winter1953",
+            "depth-dbp-campaign",
+            "depth-us-strategies",
+            "depth-spring1975"
+          ]
+        },
+        {
+          "cells": [
+            "Ngoại giao và kết quả trực tiếp",
+            "Điện Biên Phủ tạo thuận lợi cho Genève: đình chỉ chiến sự, tập kết quân; miền Bắc được giải phóng, đất nước chưa thống nhất.",
+            "Paris 1973 tạo khuôn khổ ngừng bắn, rút quân Mỹ; chiến sự tiếp diễn đến thắng lợi năm 1975. Thống nhất nhà nước hoàn thành năm 1976."
+          ],
+          "sourceIds": [
+            "depth-dbp-campaign",
+            "genevaagreement",
+            "genevadeclaration",
+            "paristext",
+            "depth-us-ending",
+            "unification1976"
+          ]
+        },
+        {
+          "cells": [
+            "Ý nghĩa và điều kiện thắng lợi",
+            "Kết thúc kháng chiến chống thực dân Pháp; sức mạnh đến từ chiến đấu, hậu phương, tổ chức nhà nước và tranh thủ quốc tế.",
+            "Kết thúc chiến tranh, mở đường thống nhất; phối hợp hai miền và nhiều mặt đấu tranh là yếu tố quan trọng trong sức mạnh tổng hợp."
+          ],
+          "sourceIds": [
+            "depth-dbp-campaign",
+            "modern-northernsociety",
+            "depth-spring1975"
+          ]
+        }
+      ],
+      "takeaway": "Cả hai cuộc kháng chiến đều kết hợp nhiều mặt đấu tranh. Kết quả năm 1954 và năm 1975 khác nhau: đình chiến và tập kết quân chưa phải thống nhất; kết thúc chiến tranh cũng cần được phân biệt với hoàn thành thống nhất nhà nước."
+    },
+    {
+      "id": "compare-us-war-strategies",
+      "title": "Bốn chiến lược chiến tranh của Mỹ: khác nhau ở lực lượng và cách tiến hành",
+      "summary": "Các khoảng 1954–1960, 1961–1965, 1965–1968 và 1969–1973 là khung phân kỳ học tập phổ biến trong sử học Việt Nam. Chính sách chuyển đổi có quá trình, không đồng loạt thay đổi vào ngày đầu hoặc cuối năm.",
+      "stages": [
+        4
+      ],
+      "periods": [
+        {
+          "stage": 4,
+          "subperiod": 2
+        }
+      ],
+      "columns": [
+        "Tiêu chí",
+        "Đơn phương · 1954–1960",
+        "Đặc biệt · 1961–1965",
+        "Cục bộ · 1965–1968",
+        "Việt Nam hóa · 1969–1973"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "Lực lượng nòng cốt",
+            "Chính quyền và lực lượng vũ trang miền Nam, được Mỹ hỗ trợ.",
+            "Quân đội Sài Gòn là lực lượng chủ yếu; Mỹ tăng cố vấn, tài chính và phương tiện.",
+            "Quân chiến đấu Mỹ cùng quân đồng minh tham chiến trực tiếp với quân đội Sài Gòn.",
+            "Tăng vai trò quân đội Sài Gòn, rút dần quân Mỹ; quân Mỹ vẫn hiện diện và tác chiến trong quá trình chuyển giao."
+          ],
+          "sourceIds": [
+            "depth-special-war",
+            "depth-local-war",
+            "depth-us-ending",
+            "depth-us-strategies"
+          ]
+        },
+        {
+          "cells": [
+            "Biện pháp nổi bật",
+            "Củng cố chính quyền, đàn áp lực lượng cách mạng và kiểm soát dân cư.",
+            "Bình định, lập ấp chiến lược, hành quân cơ động với phương tiện và hệ thống cố vấn Mỹ.",
+            "Hành quân tìm diệt kết hợp bình định; đồng thời mở rộng chiến tranh phá hoại miền Bắc.",
+            "Xây dựng năng lực quân đội Sài Gòn, tiếp tục hỏa lực không quân–hải quân và kết hợp sức ép quân sự với thương lượng."
+          ],
+          "sourceIds": [
+            "depth-us-strategies",
+            "depth-special-war",
+            "depth-local-war",
+            "depth-us-ending"
+          ]
+        },
+        {
+          "cells": [
+            "Chuyển biến cần nhớ",
+            "Đấu tranh chính trị và Đồng khởi 1959–1960 tạo bước chuyển ở miền Nam.",
+            "Chống ấp chiến lược và tác chiến góp phần làm chiến lược suy yếu; Mỹ chuyển sang đưa quân chiến đấu quy mô lớn.",
+            "Mậu Thân 1968 tác động mạnh tới chiến lược Mỹ và tiến trình đàm phán; cần phân biệt tác động chính trị với kết quả từng trận.",
+            "Quá trình rút quân dẫn tới Hiệp định Paris 1973; cuộc chiến ở miền Nam tiếp tục đến 1975."
+          ],
+          "sourceIds": [
+            "depth-us-strategies",
+            "depth-special-war",
+            "depth-local-war",
+            "depth-us-ending"
+          ]
+        }
+      ],
+      "takeaway": "Chìa khóa so sánh là ai trực tiếp gánh vai trò chiến đấu và Mỹ can dự bằng cách nào. Việt Nam hóa không có nghĩa Mỹ rút hết quân ngay từ 1969; mốc 1973 ở bảng chỉ chặng rút quân và ký Paris, trong khi chiến tranh tiếp diễn đến 1975."
+    },
+    {
+      "id": "truoc-va-trong-doi-moi",
+      "title": "Trước Đổi mới và quá trình Đổi mới khác nhau thế nào?",
+      "summary": "Bảng so sánh xu hướng chủ yếu; thời kỳ trước 1986 đã có tìm tòi cải tiến, còn những chuyển đổi sau 1986 diễn ra từng bước.",
+      "stages": [
+        5
+      ],
+      "periods": [
+        {
+          "stage": 5,
+          "subperiod": 1
+        },
+        {
+          "stage": 5,
+          "subperiod": 2
+        },
+        {
+          "stage": 5,
+          "subperiod": 3
+        },
+        {
+          "stage": 5,
+          "subperiod": 4
+        }
+      ],
+      "columns": [
+        "Tiêu chí",
+        "Trước Đổi mới",
+        "Trong quá trình Đổi mới"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "Cơ chế quản lý kinh tế",
+            "Chủ yếu kế hoạch tập trung, bao cấp; đã có những bước cải tiến từ năm 1979 và khoán sản phẩm năm 1981.",
+            "Từng bước xóa cơ chế bao cấp, mở quyền tự chủ sản xuất và kinh doanh; chính sách tiếp tục được điều chỉnh sau năm 1986."
+          ],
+          "sourceIds": [
+            "modern-rationing",
+            "depth-pre1986-vna",
+            "modern-khoan10"
+          ]
+        },
+        {
+          "cells": [
+            "Sở hữu và thành phần kinh tế",
+            "Ưu tiên mở rộng kinh tế quốc doanh và tập thể; chủ trương thu hẹp nhanh kinh tế tư nhân bộc lộ hạn chế.",
+            "Phát triển nhiều thành phần và hình thức sở hữu; kinh tế nhà nước tiếp tục có vai trò chủ đạo, các khu vực khác tham gia sản xuất, kinh doanh theo pháp luật."
+          ],
+          "sourceIds": [
+            "depth-daihoi7"
+          ]
+        },
+        {
+          "cells": [
+            "Nhà nước và thị trường",
+            "Quản lý bằng chỉ tiêu, giá và phân phối hành chính giữ vai trò lớn; quan hệ hàng hóa vẫn tồn tại.",
+            "Vận dụng cơ chế thị trường; Nhà nước quản lý bằng pháp luật, kế hoạch, chính sách và điều tiết vĩ mô. Năm 2001, Đại hội IX xác định mô hình kinh tế thị trường định hướng xã hội chủ nghĩa."
+          ],
+          "sourceIds": [
+            "depth-postwar-moit",
+            "depth-daihoi7",
+            "depth-daihoi9"
+          ]
+        },
+        {
+          "cells": [
+            "Quan hệ kinh tế đối ngoại",
+            "Ngoại thương tập trung chủ yếu với các nước xã hội chủ nghĩa, đồng thời chịu cấm vận và trở ngại bên ngoài.",
+            "Mở rộng, đa phương hóa, đa dạng hóa quan hệ; tham gia ASEAN năm 1995, WTO năm 2007 và các khuôn khổ thương mại khác."
+          ],
+          "sourceIds": [
+            "depth-postwar-moit",
+            "depth-daihoi7",
+            "asean",
+            "wto"
+          ]
+        },
+        {
+          "cells": [
+            "Mục tiêu và giới hạn",
+            "Khôi phục, xây dựng chủ nghĩa xã hội, bảo vệ Tổ quốc; nguồn lực thiếu và chỉ tiêu quá cao gây mất cân đối.",
+            "Tiếp tục mục tiêu độc lập và chủ nghĩa xã hội, nâng đời sống; cần xử lý hiệu quả, công bằng, chất lượng việc làm và nguy cơ tái nghèo."
+          ],
+          "sourceIds": [
+            "doimoi",
+            "depth-daihoi9",
+            "depth-poverty2022"
+          ]
+        }
+      ],
+      "takeaway": "Đổi mới thay đổi cách huy động nguồn lực và quản lý phát triển qua nhiều bước; không nên vẽ ranh giới năm 1986 như một sự thay thế hoàn tất trong một ngày."
+    },
+    {
+      "id": "ba-giai-doan-doi-moi",
+      "title": "Ba chặng của công cuộc Đổi mới",
+      "summary": "Bảng dùng ba giai đoạn học tập: 1986–1995, 1996–2006 và từ 2006. Năm 2006 xuất hiện ở hai nhãn để thể hiện chuyển tiếp; cần phân biệt cách phân kỳ với ngày diễn ra hoặc có hiệu lực của từng sự kiện.",
+      "stages": [
+        5
+      ],
+      "periods": [
+        {
+          "stage": 5,
+          "subperiod": 2
+        },
+        {
+          "stage": 5,
+          "subperiod": 3
+        },
+        {
+          "stage": 5,
+          "subperiod": 4
+        }
+      ],
+      "columns": [
+        "Tiêu chí",
+        "Trọng tâm của giai đoạn",
+        "Mốc và cách đọc"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "1986–1995: khởi đầu",
+            "Triển khai đổi mới, giải quyết khó khăn cấp bách; từng bước đổi cơ chế quản lý và phát triển kinh tế nhiều thành phần.",
+            "Đại hội VI tháng 12/1986; Khoán 10 năm 1988; gia nhập ASEAN ngày 28/7/1995."
+          ],
+          "sourceIds": [
+            "depth-reform-curriculum",
+            "doimoi",
+            "modern-khoan10",
+            "asean"
+          ]
+        },
+        {
+          "cells": [
+            "1996–2006: đẩy mạnh công nghiệp hóa, hiện đại hóa",
+            "Gắn công nghiệp hóa, hiện đại hóa với hội nhập kinh tế quốc tế và tiếp tục hoàn thiện cơ chế thị trường có Nhà nước quản lý.",
+            "Đại hội VIII năm 1996 mở ra trọng tâm mới; Đại hội IX năm 2001 xác định mô hình kinh tế thị trường định hướng xã hội chủ nghĩa. Đàm phán WTO hoàn tất năm 2006; tư cách thành viên có hiệu lực năm 2007."
+          ],
+          "sourceIds": [
+            "depth-reform-curriculum",
+            "depth-daihoi8",
+            "depth-daihoi9",
+            "wto"
+          ]
+        },
+        {
+          "cells": [
+            "Từ 2006: tiếp tục đẩy mạnh và hội nhập sâu rộng",
+            "Tiếp tục công nghiệp hóa, hiện đại hóa và mở rộng hội nhập quốc tế; quá trình vẫn đang diễn ra.",
+            "Thành viên WTO từ ngày 11/1/2007; EVFTA có hiệu lực ngày 1/8/2020. Đây là các kết quả pháp lý đã xác nhận, không phải bằng chứng mọi mục tiêu phát triển đã hoàn thành."
+          ],
+          "sourceIds": [
+            "depth-reform-curriculum",
+            "wto",
+            "evfta"
+          ]
+        }
+      ],
+      "takeaway": "Đối chiếu ba lớp thông tin: cách phân kỳ trong tài liệu học tập, năm chuyển tiếp và ngày hiệu lực của sự kiện. Không gộp mốc thông qua hồ sơ WTO năm 2006 với ngày gia nhập năm 2007."
+    },
+    {
+      "id": "ho-chi-minh-bon-moc",
+      "title": "1911, 1920, 1930, 1941: bốn bước chuyển khác nhau",
+      "summary": "Không dùng một sự kiện để thay thế ý nghĩa của cả quá trình hoạt động.",
+      "stages": [
+        3,
+        4
+      ],
+      "periods": [
+        {
+          "stage": 3,
+          "subperiod": 1
+        },
+        {
+          "stage": 3,
+          "subperiod": 2
+        },
+        {
+          "stage": 3,
+          "subperiod": 3
+        },
+        {
+          "stage": 4,
+          "subperiod": 0
+        }
+      ],
+      "columns": [
+        "Tiêu chí",
+        "Hoạt động và vai trò",
+        "Ý nghĩa cần phân biệt"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "1911 · khởi đầu hành trình",
+            "Nguyễn Tất Thành rời cảng Nhà Rồng ngày 5/6, bắt đầu thời gian ở nước ngoài.",
+            "Mốc ra đi và tích lũy trải nghiệm; chưa phải mốc thành lập một đảng cộng sản."
+          ],
+          "sourceIds": [
+            "depth-hcm-bio2020"
+          ]
+        },
+        {
+          "cells": [
+            "1920 · lựa chọn khuynh hướng",
+            "Nguyễn Ái Quốc dự Đại hội Tours, tán thành Quốc tế Cộng sản, tham gia thành lập Đảng Cộng sản Pháp.",
+            "Bước chuyển chính trị; phân biệt Đảng Cộng sản Pháp với Đảng Cộng sản Việt Nam."
+          ],
+          "sourceIds": [
+            "depth-hcm-bio2020"
+          ]
+        },
+        {
+          "cells": [
+            "1930 · hợp nhất tổ chức",
+            "Chủ trì hội nghị tại Hồng Kông; khởi thảo các văn kiện được hội nghị thông qua khi thành lập Đảng Cộng sản Việt Nam.",
+            "Vai trò kết nối, thống nhất và xây dựng cương lĩnh; có đại biểu các tổ chức tham dự và quyết định tại hội nghị."
+          ],
+          "sourceIds": [
+            "depth-hcm-chronology1930"
+          ]
+        },
+        {
+          "cells": [
+            "1941 · trở về, xây dựng mặt trận",
+            "Trở về nước, chủ trì Hội nghị Trung ương VIII; hội nghị quyết định thành lập Việt Minh.",
+            "Đặt nhiệm vụ giải phóng dân tộc lên hàng đầu, mở rộng tập hợp lực lượng; Việt Minh là mặt trận, không đồng nhất với Đảng."
+          ],
+          "sourceIds": [
+            "modern-vietminh1941",
+            "depth-hcm-roles"
+          ]
+        }
+      ],
+      "takeaway": "Theo dõi lần lượt trải nghiệm, lựa chọn chính trị, tổ chức chính đảng và mặt trận sẽ thấy rõ sự thay đổi của vai trò qua thời gian."
+    },
+    {
+      "id": "geneve-paris-doi-chieu",
+      "title": "Genève 1954 và Paris 1973: văn kiện, điều khoản và giới hạn",
+      "summary": "Cùng hướng đến hòa bình nhưng diễn ra trong các cuộc chiến, với thành phần và cấu trúc văn kiện khác nhau.",
+      "stages": [
+        4
+      ],
+      "periods": [
+        {
+          "stage": 4,
+          "subperiod": 1
+        },
+        {
+          "stage": 4,
+          "subperiod": 2
+        },
+        {
+          "stage": 4,
+          "subperiod": 3
+        }
+      ],
+      "columns": [
+        "Tiêu chí",
+        "Genève · tháng 7/1954",
+        "Paris · 27/1/1973"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "Bối cảnh và mục tiêu",
+            "Sau chiến thắng Điện Biên Phủ, thương lượng nhằm đình chỉ chiến sự ở Đông Dương và tạo cơ sở giải quyết chính trị.",
+            "Trong cuộc chiến tranh có sự tham chiến của Hoa Kỳ, thỏa thuận nhằm chấm dứt chiến tranh, lập lại hòa bình ở Việt Nam."
+          ],
+          "sourceIds": [
+            "military1945",
+            "genevadeclaration",
+            "paristext"
+          ]
+        },
+        {
+          "cells": [
+            "Các bên và loại văn kiện",
+            "Hội nghị có chín đoàn tham dự. Hiệp định đình chỉ chiến sự ở Việt Nam là văn kiện giữa đại diện hai bộ tổng tư lệnh Quân đội nhân dân Việt Nam và lực lượng Liên hiệp Pháp. Tuyên bố cuối cùng ngày 21/7 không có chữ ký, không phải điều ước do cả chín bên ký.",
+            "Hiệp định có bốn bên tham gia: Việt Nam Dân chủ Cộng hòa, Hoa Kỳ, Việt Nam Cộng hòa và Chính phủ Cách mạng lâm thời Cộng hòa miền Nam Việt Nam. Hồ sơ Liên Hợp Quốc còn đăng bản ký giữa Hoa Kỳ và Việt Nam Dân chủ Cộng hòa."
+          ],
+          "sourceIds": [
+            "genevaagreement",
+            "genevadeclaration",
+            "depth-geneva-documenttypes",
+            "paris1973",
+            "depth-paris-englishtext"
+          ]
+        },
+        {
+          "cells": [
+            "Các điều khoản quân sự chính",
+            "Ngừng bắn; tập kết lực lượng về hai phía giới tuyến quân sự tạm thời; hoàn tất chuyển quân trong tối đa 300 ngày. Quân đội nhân dân Việt Nam tập kết phía bắc, lực lượng Liên hiệp Pháp phía nam.",
+            "Ngừng bắn ở miền Nam; Hoa Kỳ chấm dứt hoạt động quân sự chống miền Bắc; rút quân Mỹ và lực lượng nước ngoài thuộc diện quy định trong 60 ngày; trao trả người bị bắt theo điều khoản liên quan."
+          ],
+          "sourceIds": [
+            "genevaagreement",
+            "depth-paris-englishtext"
+          ]
+        },
+        {
+          "cells": [
+            "Ý nghĩa và giới hạn",
+            "Chấm dứt chiến sự với Pháp theo các điều khoản đình chiến. Tuyên bố cuối cùng dự kiến tổng tuyển cử tháng 7/1956; giới tuyến tạm thời không là ranh giới chính trị hay lãnh thổ. Thống nhất chưa được thực hiện.",
+            "Tạo cơ sở pháp lý cho chấm dứt can thiệp quân sự và rút quân Hoa Kỳ; vấn đề chính trị miền Nam và thống nhất còn cần giải quyết. Chiến sự vẫn tiếp tục sau hiệp định; hiệp định không chấm dứt ngay chiến sự."
+          ],
+          "sourceIds": [
+            "genevadeclaration",
+            "depth-paris-englishtext",
+            "military1945"
+          ]
+        }
+      ],
+      "takeaway": "Đọc riêng hiệp định đình chiến, tuyên bố hội nghị và những diễn biến thực tế sau đó; một văn kiện hòa bình không tự động hoàn thành mọi mục tiêu chính trị."
+    }
+  ],
+  "sources": {
+    "depth-august-uprising": {
+      "title": "Tổng khởi nghĩa Cách mạng tháng Tám năm 1945",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/VI/Articles/3097/18473/tong-khoi-nghia-cach-mang-thang-tam-nam-1945.html"
+    },
+    "depth-august-manifesto": {
+      "title": "Tuyên ngôn của Ủy ban Dân tộc Giải phóng Việt Nam — hiện vật gốc",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/1002/72196/tuyen-ngon-cua-uy-ban-dan-toc-giai-phong-viet-nam.html"
+    },
+    "depth-constitution1946": {
+      "title": "Hiến pháp nước Việt Nam Dân chủ Cộng hòa năm 1946",
+      "publisher": "Quốc hội Việt Nam — Tư liệu Quốc hội",
+      "url": "https://quochoi.vn/tulieuquochoi/anpham/Pages/anpham.aspx?AnPhamItemID=314"
+    },
+    "depth-preliminary1946": {
+      "title": "Hiệp định Sơ bộ ngày 6 tháng 3 năm 1946 — toàn văn",
+      "publisher": "Bộ Ngoại giao — Cơ sở dữ liệu điều ước quốc tế",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/943db446-9edf-4eac-9873-3a3a41fe290b"
+    },
+    "depth-state-resistance": {
+      "title": "Vai trò của Nhà nước dân chủ nhân dân trong cuộc kháng chiến chống thực dân Pháp và chiến thắng Điện Biên Phủ",
+      "publisher": "Ban Nội chính Trung ương",
+      "url": "https://noichinh.vn/nghien-cuu-trao-doi/201406/vai-tro-cua-nha-nuoc-dan-chu-nhan-dan-trong-cuoc-khang-chien-chong-thuc-dan-phap-va-chien-thang-dien-bien-phu-295007/"
+    },
+    "depth-border-turningpoint": {
+      "title": "Bước ngoặt cơ bản của cuộc kháng chiến chống thực dân Pháp và sự trưởng thành của Quân đội nhân dân Việt Nam",
+      "publisher": "Báo Điện tử Chính phủ — bài của Bộ trưởng Bộ Quốc phòng Phùng Quang Thanh",
+      "url": "https://baochinhphu.vn/buoc-ngoat-co-ban-cua-cuoc-khang-chien-chong-thuc-dan-phap-va-su-truong-thanh-cua-quan-doi-nhan-dan-viet-nam-10241536.htm"
+    },
+    "depth-winter1953": {
+      "title": "Đông Xuân 1953–1954",
+      "publisher": "Cục Khoáng sản Việt Nam — cổng thông tin cơ quan nhà nước",
+      "url": "https://dmrv.mae.gov.vn/dong-xuan-1953--1954-1411.htm"
+    },
+    "depth-dbp-campaign": {
+      "title": "Thông cáo của Bộ Tổng Tư lệnh về Chiến dịch Điện Biên Phủ, đăng Báo Nhân Dân ngày 12–15/5/1954",
+      "publisher": "Bộ Tổng Tư lệnh Quân đội nhân dân Việt Nam — bản văn do Báo Nhân Dân công bố",
+      "url": "https://special.nhandan.vn/thong-cao-cua-Bo-Tong-Tu-lenh-ve-chien-dich-Dien-Bien-Phu/index.html"
+    },
+    "depth-us-strategies": {
+      "title": "Kỷ niệm 50 năm giải phóng miền Nam, thống nhất đất nước — các giai đoạn 1954–1975",
+      "publisher": "Bộ Công an",
+      "url": "https://mps.gov.vn/bai-viet/nhiet-liet-chao-mung-50-nam-ngay-giai-phong-mien-nam-thong-nhat-dat-nuoc-3041975---3042025-d2-t44627"
+    },
+    "depth-special-war": {
+      "title": "Chữ và nghĩa: Làm phá sản chiến tranh đặc biệt — dẫn Từ điển bách khoa quân sự Việt Nam",
+      "publisher": "Báo Quân đội nhân dân Cuối tuần",
+      "url": "https://ct.qdnd.vn/clb-chien-si/chu-va-nghia-lam-pha-san-chien-tranh-dac-biet-528077"
+    },
+    "depth-local-war": {
+      "title": "Cuộc Tổng tiến công và nổi dậy Tết Mậu Thân 1968, đánh thắng chiến lược Chiến tranh cục bộ của Mỹ (1965–1968)",
+      "publisher": "Cổng Thông tin điện tử Chính phủ",
+      "url": "https://chinhphu.vn/giai-doan-1955-1975-xay-dung-cnxh-va-dau-tranh-thong-nhat-dat-nuoc/3-cuoc-tong-tien-cong-va-noi-day-tet-mau-than-1968-danh-thang-chien-luoc-chien-tranh-cuc-bo-cua--10001024"
+    },
+    "depth-us-ending": {
+      "title": "Ending the Vietnam War, 1969–1973",
+      "publisher": "U.S. Department of State — Office of the Historian",
+      "url": "https://history.state.gov/milestones/1969-1976/ending-vietnam"
+    },
+    "depth-spring1975": {
+      "title": "Chiến thắng mùa xuân 1975 — những mốc son lịch sử",
+      "publisher": "Báo Điện tử Chính phủ",
+      "url": "https://baochinhphu.vn/chien-thang-mua-xuan-1975-nhung-moc-son-lich-su-10274124.htm"
+    },
+    "depth-vietbac1947": {
+      "title": "Chiến thắng Việt Bắc Thu–Đông năm 1947 — chiến lược đánh nhanh thắng nhanh của Pháp bị thất bại",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/3097/15198/chien-thang-viet-bac-thu-djong-nam-1947-chien-luoc-djanh-nhanh-thang-nhanh-cua-thuc-dan-phap-bi-that-bai.html"
+    },
+    "depth-dbp-developments": {
+      "title": "Chiến dịch Điện Biên Phủ: 3 đợt tấn công ác liệt",
+      "publisher": "Báo Điện tử Chính phủ",
+      "url": "https://baochinhphu.vn/chien-dich-dien-bien-phu-3-dot-tan-cong-ac-liet-10224050209051285.htm"
+    },
+    "depth-election1946": {
+      "title": "Tổng tuyển cử 1946: Kết quả tinh thần đoàn kết của dân tộc Việt Nam",
+      "publisher": "Báo Điện tử Chính phủ",
+      "url": "https://baochinhphu.vn/tong-tuyen-cu-1946-ket-qua-tinh-than-doan-ket-cua-dan-toc-viet-nam-102196060.htm"
+    },
+    "depth-postwar-moit": {
+      "title": "Giai đoạn 1975–1985",
+      "publisher": "Bộ Công Thương",
+      "url": "https://moit.gov.vn/gioi-thieu/cac-thoi-ky-phat-trien/giai-doan-1975-1985.html"
+    },
+    "depth-pre1986-vna": {
+      "title": "Những chủ trương khởi đầu quá trình tìm con đường đổi mới",
+      "publisher": "Thông tấn xã Việt Nam — Nhân vật và Sự kiện, 6/6/2023",
+      "url": "https://nvsk.vnanet.vn/print/nhung-chu-truong-khoi-dau-qua-trinh-tim-con-duong-doi-moi-32241.vna"
+    },
+    "depth-daihoi7": {
+      "title": "Báo cáo của Ban Chấp hành Trung ương khóa VI về các văn kiện trình Đại hội VII",
+      "publisher": "Kho tư liệu, văn kiện Đảng",
+      "url": "https://tulieuvankien.dangcongsan.vn/ban-chap-hanh-trung-uong-dang/dai-hoi-dang/lan-thu-vii/bao-cao-cua-ban-chap-hanh-trung-uong-khoa-vi-ve-cac-van-kien-trinh-dai-hoi-vii-cua-dang-1560"
+    },
+    "depth-daihoi8": {
+      "title": "Đại hội đại biểu toàn quốc lần thứ VIII của Đảng",
+      "publisher": "Kho tư liệu, văn kiện Đảng",
+      "url": "https://tulieuvankien.dangcongsan.vn/ban-chap-hanh-trung-uong-dang/dai-hoi-dang/lan-thu-viii/dai-hoi-dai-bieu-toan-quoc-lan-thu-viii-cua-dang-13"
+    },
+    "depth-daihoi9": {
+      "title": "Đại hội đại biểu toàn quốc lần thứ IX của Đảng",
+      "publisher": "Kho tư liệu, văn kiện Đảng",
+      "url": "https://tulieuvankien.dangcongsan.vn/ban-chap-hanh-trung-uong-dang/dai-hoi-dang/lan-thu-ix/dai-hoi-dai-bieu-toan-quoc-lan-thu-ix-cua-dang-11"
+    },
+    "depth-reform-curriculum": {
+      "title": "Khối lượng kiến thức môn Lịch sử — Công cuộc Đổi mới từ năm 1986 đến nay, trang 25–26",
+      "publisher": "Bộ Giáo dục và Đào tạo",
+      "url": "https://moet.gov.vn/content/vanban/Lists/VBPQ/Attachments/1471/phu-luc-i---lich-su.pdf#page=25"
+    },
+    "depth-poverty2022": {
+      "title": "2022 Vietnam Poverty and Equity Assessment Report",
+      "publisher": "World Bank",
+      "url": "https://www.worldbank.org/en/country/vietnam/publication/2022-vietnam-poverty-and-equity-assessment-report"
+    },
+    "depth-hcm-bio2020": {
+      "title": "Đề cương tuyên truyền kỷ niệm 130 năm ngày sinh Chủ tịch Hồ Chí Minh — các mốc 1911–1920",
+      "publisher": "Bảo tàng Hồ Chí Minh, đăng Đề cương Ban Tuyên giáo Trung ương, 30/3/2020",
+      "url": "https://baotanghochiminh.vn/de-cuong-tuyen-truyen-ky-niem-130-nam-ngay-sinh-chu-tich-ho-chi-minh.htm"
+    },
+    "depth-hcm-youth1925": {
+      "title": "Nguyễn Ái Quốc với việc thành lập Hội Việt Nam Cách mạng Thanh niên",
+      "publisher": "Trang tin Điện tử Đảng bộ Thành phố Hồ Chí Minh",
+      "url": "https://hcmcpv.org.vn/tin-tuc/nguyen-ai-quoc-voi-viecthanh-lap-hoi-viet-nam-cach-mang-thanh-nien-1491879067"
+    },
+    "depth-hcm-chronology1930": {
+      "title": "Hồ Chí Minh — Biên niên tiểu sử, tập 2 (1930–9/1945)",
+      "publisher": "Trang thông tin điện tử Hồ Chí Minh — Tư liệu văn kiện Đảng",
+      "url": "https://hochiminh.vn/book/cuoc-doi-su-nghiep/bien-nien-tieu-su-ho-chi-minh/ho-chi-minh-bien-nien-tieu-su-tap-2-1930-9-1945-22"
+    },
+    "depth-hcm-governmentbio": {
+      "title": "Tiểu sử Chủ tịch Hồ Chí Minh (1890–1969)",
+      "publisher": "Cổng Thông tin điện tử Chính phủ",
+      "url": "https://chinhphu.vn/default.aspx?catname=chu-tich-ho-chi-minh-68380"
+    },
+    "depth-hcm-roles": {
+      "title": "Hồ Chí Minh — dữ liệu nhân sự và quá trình hoạt động",
+      "publisher": "Thông tấn xã Việt Nam — Lịch sử các kỳ Đại hội Đảng",
+      "url": "https://lichsu.daihoidang.vn/nhan-su/ho-chi-minh-1110.html"
+    },
+    "depth-duytan-museum": {
+      "title": "Phong trào Duy Tân đầu thế kỷ XX",
+      "publisher": "Bảo tàng Lịch sử Quốc gia — PGS.TS. Chương Thâu, Viện Sử học",
+      "url": "https://baotanglichsuquocgia.vn/vi/Articles/2001/65506/phong-trao-duy-tan-djau-the-ky-xx.html"
+    },
+    "depth-geneva-documenttypes": {
+      "title": "Editorial Note — các hiệp định đình chiến song phương và Tuyên bố cuối cùng không có chữ ký, tháng 7/1954",
+      "publisher": "U.S. Department of State — Office of the Historian, FRUS 1952–1954, XIII, Part 2, document 1073",
+      "url": "https://history.state.gov/historicaldocuments/frus1952-54v13p2/d1073"
+    },
+    "depth-paris-englishtext": {
+      "title": "Agreement on ending the war and restoring peace in Viet-Nam — bản văn và hồ sơ đăng ký",
+      "publisher": "United Nations Treaty Series, volume 935, No. 13295",
+      "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%20935/volume-935-I-13295-English.pdf"
+    }
+  }
+}

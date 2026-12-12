@@ -1,0 +1,100 @@
+{
+  "reviewedScopes": [
+    "$.periods[2].records[0..16]: all 17 milestone records, chronology, government, territory prose, people, culture and sourceIds",
+    "$.subperiodDefinitions[2][0..13]: all 14 definitions, boundaries, descriptions and sourceIds",
+    "$['subperiod-reading-data'].entries[14..27]: all stage=2 entries, context/government/people/life/outcome and fieldSourceIds",
+    "$.staticText[48..61]: stage 2 headings, summary, dynastic sequence, territorial summary, notable people and heritage"
+  ],
+  "findings": [
+    {
+      "severity": "misleading",
+      "target": "$['subperiod-reading-data'].entries[20].life (stage 2, subperiod 6)",
+      "old": "Triều đình đo đạc ruộng đất, cải cách thi cử và lập Quảng tế thự để chữa bệnh cho dân.",
+      "replacement": "Nhà Hồ tiếp tục các cải cách đã khởi đầu khi Hồ Quý Ly còn nắm quyền dưới triều Trần; năm 1404 sửa quy chế thi cử, bổ sung thi viết chữ và toán, đồng thời có Quảng tế thự chữa bệnh cho dân.",
+      "reason": "Trong mục 1400–1407, câu hiện tại dễ khiến người đọc quy toàn bộ quá trình đo đạc và cải cách thi cử cho triều Hồ. Các biện pháp hạn điền/đo đạc đã khởi đầu cuối triều Trần (nguồn bảo tàng nêu hạn điền 1397); chấn chỉnh thi cử từ 1396, tiếp tục sau 1400. Nguồn ho đang gộp cải cách của cá nhân Hồ Quý Ly qua hai triều; cần bổ sung horeforms và hoexams vào sourceIds/fieldSourceIds.life. Không cần thêm một năm đo đạc cụ thể khi sửa câu.",
+      "sourceIds": ["horeforms", "hoexams", "ho"],
+      "sourceUrls": ["https://baotanglichsu.vn/VI/Articles/3098/14720/nhung-cai-cach-cua-ho-quy-ly-cuoi-the-ky-xiv-djau-the-ky-xv.html", "https://baotanglichsu.vn/vi/Articles/3091/6355/nhung-cai-cach-trong-thi-cu-trieu-ho.html", "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xv.-nha-ho-1400-1407-quoc-hieu-dai-ngu-kinh-do-tay-do-thanh-hoa-.html"]
+    },
+    {
+      "severity": "misleading",
+      "target": "$.periods[2].records[16].culture (1858)",
+      "old": "Mốc chuyển tiếp sang giai đoạn thuộc địa.",
+      "replacement": "Mở đầu quá trình Pháp xâm lược và từng bước áp đặt chế độ thuộc địa, bảo hộ.",
+      "reason": "Ưu tiên thấp: đây có thể được hiểu là nhãn phân kỳ, nhưng câu ngắn dễ làm mốc mở đầu xâm lược 1858 thành thời điểm chế độ thuộc địa đã được xác lập. Châu bản được dẫn trực tiếp chứng minh cuộc tấn công; việc cắt nhượng và thiết lập các chế độ cai trị diễn ra về sau. Giữ nguyên event, government, people và mốc 1/9/1858.",
+      "sourceIds": ["invasion1858", "colonial"],
+      "sourceUrls": ["https://archives.org.vn/gioi-thieu-tai-lieu-nghiep-vu/chau-ban-trieu-nguyen-ve-cuoc-khang-chien-chong-lien-quan-phap-tay-ban-nha-tai-da-nang-nhung-ngay-dau.htm", "https://www.archives.org.vn/gioi-thieu-tai-lieu-nghiep-vu/ky-ii-dia-gioi-hanh-chinh-viet-nam-thoi-ky-thuoc-dia-phap.htm"]
+    },
+    {
+      "severity": "citation-gap",
+      "target": "$.subperiodDefinitions[2][0].sourceIds",
+      "old": "[\"nationalnames\",\"archivesadmin\"]",
+      "replacement": "[\"ngo938\",\"ngodinhmuseum\"]",
+      "reason": "Không sửa nội dung. Hai nguồn hiện gắn cho bước ngoặt Bạch Đằng và triều Ngô không trình bày mốc 939/Cổ Loa; nationalnames chuyển từ Bắc thuộc sang Đinh và archivesadmin tập trung địa giới từ Đinh. Nguồn ngo938 nêu rõ Ngô Quyền xưng vương mùa xuân 939 và chọn Cổ Loa, ngodinhmuseum hỗ trợ thiết chế triều Ngô.",
+      "sourceIds": ["ngo938", "ngodinhmuseum"],
+      "sourceUrls": ["https://baotanglichsu.vn/vi/Articles/3098/13934/ngo-quyen-va-chienthang-bach-dang-nam-938.html", "https://www.baotanglichsutphcm.com.vn/trung-bay/trung-bay-thuong-xuyen/lich-su-viet-nam-tu-thoi-nguyen-thuy-den-thoi-nguyen/phong-3-thoi-ngo-dinh-tien-le-939-1009"]
+    },
+    {
+      "severity": "citation-gap",
+      "target": "$.periods[2].records[5].sourceIds; also $['subperiod-reading-data'].entries[18].fieldSourceIds.people",
+      "old": "[\"ly\"]",
+      "replacement": "[\"ly\",\"militaryearly\"]",
+      "reason": "Không sửa các sự kiện 1075–1077. Nguồn ly chỉ là tổng quan phòng trưng bày, nêu đánh Tống năm 1077, không có tên Lý Thường Kiệt hoặc phòng tuyến Như Nguyệt và không trình bày chiến dịch 1075. militaryearly đã có trong hệ thống và trực tiếp nêu cuộc tiến công cuối 1075, vai trò Lý Thường Kiệt, phòng tuyến và phản công 1077. Ở reading entry18, thêm militaryearly vào mảng people đang là [ly,nationalnames], không thay cả mảng bằng replacement của milestone.",
+      "sourceIds": ["ly", "militaryearly"],
+      "sourceUrls": ["https://www.baotanglichsutphcm.com.vn/trung-bay/trung-bay-thuong-xuyen/lich-su-viet-nam-tu-thoi-nguyen-thuy-den-thoi-nguyen/phong-4-thoi-ly-1009-1225", "https://tulieuvankien.dangcongsan.vn/van-kien-tu-lieu-ve-dang/book/sach-chinh-tri/lich-su-tu-tuong-quan-su-viet-nam-tap-1-tu-the-ky-iii-tr-cn-den-the-ky-xv-324"]
+    },
+    {
+      "severity": "citation-gap",
+      "target": "$.periods[2].records[8].sourceIds; also $['subperiod-reading-data'].entries[19].fieldSourceIds.people",
+      "old": "[\"tran\"]",
+      "replacement": "[\"tran\",\"bach1288object\"]",
+      "reason": "Không sửa nội dung Bạch Đằng 1288 hoặc vai trò Trần Hưng Đạo. Nguồn tran chỉ nêu tổng quát ba lần chống Mông–Nguyên, không có trận Bạch Đằng hoặc tên người chỉ huy. Hồ sơ hiện vật Cọc Bạch Đằng của bảo tàng trực tiếp nêu niên đại 1288, trận địa cọc và Trần Hưng Đạo. Có thể thêm bach1288object vào fieldSourceIds.people/sourceIds của reading entry19 (hiện people là [mongol1258,tran]).",
+      "sourceIds": ["tran", "bach1288object"],
+      "sourceUrls": ["https://www.baotanglichsutphcm.com.vn/phong-5-thoi-tran-ho-1226--1407", "https://baotanglichsu.vn/vi/Articles/1002/28186/coc-bach-djang.html"]
+    }
+  ],
+  "sources": {
+    "horeforms": {"title": "Những cải cách của Hồ Quý Ly cuối thế kỷ XIV – đầu thế kỷ XV", "publisher": "Bảo tàng Lịch sử Quốc gia — Lê Khiêm tổng hợp từ Nguyễn Quang Ngọc và Phạm Ái Phương", "url": "https://baotanglichsu.vn/VI/Articles/3098/14720/nhung-cai-cach-cua-ho-quy-ly-cuoi-the-ky-xiv-djau-the-ky-xv.html"},
+    "hoexams": {"title": "Những cải cách trong thi cử triều Hồ", "publisher": "Bảo tàng Lịch sử Quốc gia — Đinh Văn Niêm, đăng lại bee.net.vn", "url": "https://baotanglichsu.vn/vi/Articles/3091/6355/nhung-cai-cach-trong-thi-cu-trieu-ho.html"},
+    "bach1288object": {"title": "Cọc Bạch Đằng — hồ sơ hiện vật năm 1288", "publisher": "Bảo tàng Lịch sử Quốc gia", "url": "https://baotanglichsu.vn/vi/Articles/1002/28186/coc-bach-djang.html"},
+    "thanglongexhibit": {"title": "Kinh đô mãi muôn đời", "publisher": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội", "url": "https://trungbayonline.hoangthanhthanglong.vn/GpThuDo/Index"}
+  },
+  "retainedQualifications": [
+    "1010 vẫn là Đại Cồ Việt; Lý Thánh Tông đổi quốc hiệu Đại Việt năm 1054.",
+    "Giữ cách ghi chuyển ngôi cuối 1225 âm lịch/đầu 1226 dương lịch, không coi hai niên đại là hai lần chuyển triều.",
+    "1258 là quân Mông Cổ; 1285 và 1287–1288 là quân Nguyên; giữ phạm vi tên gọi chung Mông–Nguyên.",
+    "Nhà Hồ dùng quốc hiệu Đại Ngu; quân Minh tiến công từ 1406, nhà Hồ thất bại 1407.",
+    "Nguyễn Trãi không bị gắn cứng với ngày khởi đầu Lam Sơn 1418; khởi nghĩa thắng lợi1427, Lê Lợi lên ngôi1428.",
+    "Nhà Mạc mất Thăng Long1592; chính quyền Mạc tại Cao Bằng tiếp tục đến1677.",
+    "Lê Trung hưng1533–1788/1789 và Tây Sơn cùng tồn tại; không nối tiếp thành chuỗi độc quyền.",
+    "Các cuộc chiến Trịnh–Nguyễn1627–1672 khác chặng phân chia kéo dài đến chiến dịch1774–1775.",
+    "Phong trào Tây Sơn1771 khác triều Nguyễn Nhạc1778 và Quang Trung1788.",
+    "Triều Nguyễn thành lập1802 và tiếp tục tồn tại sau cuộc tấn công1858.",
+    "Các mô tả Bắc Bộ/Bắc Trung Bộ,1069/1306/1471 và Nam Bộ thế kỷXVII–XVIII đều là khái quát; không đổi thành đường biên chính xác."
+  ],
+  "checkedClaims": [
+    "17/17 milestone records reviewed: 939,968,981,1010,1054,1075–77,1258,1285,1288,1407,1418,1427,1471,1785,1789,1802,1858; no new certain event-date error found.",
+    "Ngô: ngo938 trực tiếp nêu xưng vương939/Cổ Loa; reading đặt quan và triều nghi có ngodinhmuseum hỗ trợ. Cát cứ sau944/suy yếu rõ965 phù hợp militaryearly; thủ lĩnh Trần Lãm ở Bố Hải Khẩu và liên kết Đinh Bộ Lĩnh được nêu trực tiếp.",
+    "Đinh: dinhunification hỗ trợ968/Hoa Lư/Đại Cồ Việt, Đinh Liễn đi sứ972–73. dinhcoin là nghiên cứu trực tiếp hiện vật: cách gọi thường là Thái Bình hưng bảo đã cẩn trọng trước tranh luận đọc Đại Bình.",
+    "Tiền Lê: lehoan trực tiếp nêu lên ngôi980, thể chế quân chủ, Dương Thái hậu và chiến thắng981. Đã đọc cả3 trang PDF letichdien bằng ảnh: mốc987/Đọi Sơn có trong bài.",
+    "Lý: dời đô1010, đổi quốc hiệu1054, giáo dục/đê điều/nông nghiệp được hỗ trợ bởi nationalnames,ly và triển lãm Thăng Long; chi tiết1075–77 cần bổ sung nguồn đã chỉ rõ ở finding.",
+    "Trần: tran hỗ trợ nông nghiệp/công thương nghiệp, Quốc học viện và chữ Nôm; mongol1258 nêu Trần Thái Tông chỉ huy Đông Bộ Đầu. Bạch Đằng1288 và Trần Hưng Đạo được đối chiếu hồ sơ hiện vật bảo tàng.",
+    "Hồ: quốc hiệu/Tây Đô1400–07, Hồ Hán Thương1401–07 và Hồ Quý Ly thượng hoàng có ho hỗ trợ; cần tách quá trình cải cách qua cuốiTrần–Hồ như finding.",
+    "Minh thuộc/Lam Sơn: militaryearly trực tiếp hỗ trợ bộ máy cai trị, thuế/lao dịch/bắt thợ, Nguyễn Trãi tham mưu và viết thư từ; leandmac hỗ trợ1418–27/1428.",
+    "Lê sơ: lelaw dựa trên Quốc triều hình luật; lethanhtong trực tiếp hỗ trợ bia tiến sĩ đầu tiên1484. archivesadmin hỗ trợ mở thừa tuyên Quảng Nam1471; phạm vi Bình Định khái quát không cần sửa.",
+    "Mạc: mac nêu trực tiếp1527–1592 ở Thăng Long và đến1677 ở Cao Bằng. macceramics hỗ trợ Đặng Huyền Thông và minh văn người làm/người cung tiến/niên đại.",
+    "Lê Trung hưng/phân tranh: Nguyễn Kim phục Lê1533 và Trịnh Tùng có letrunghung; phohienlife hỗ trợ đô thị/giao thương thế kỷXVII–XVIII; hoianlife trực tiếp nêu Hội An thịnh đạtXVII–XVIII; trinhletter hỗ trợ Trịnh Tráng cai quản Đàng Ngoài và thư1627.",
+    "Tây Sơn: tayson hỗ trợ1771/1778/1788; rachgam trực tiếp hỗ trợ Nguyễn Huệ/chốngXiêm1785; quangtrungdocs liệt kê chiếu khuyến nông và văn bản dịch sách1791–92; không phát hiện nhân vật hoặc vai trò sai.",
+    "Nguyễn trước1858: minhadmin trực tiếp hỗ trợ cải cách1831–32. nguyencongtru trích Đại Nam thực lục, hỗ trợ Dinh điền sứ1828, Tiền Hải/Kim Sơn, cấp ruộng/nông cụ/lương thực. nationalnames hỗ trợ Huế làm kinh đô; invasion1858 là công bố Châu bản trực tiếp của ngày1/9/1858.",
+    "Relevant staticText48–61: no additional factual correction found; qualified multi-government summary and medieval capital names are appropriately broad."
+  ],
+  "limitations": [
+    "Research-only audit; no repository files modified. Report saved only at parent-requested output path.",
+    "Not a full audit of territory polygons, administration snapshots or source publication metadata; those are outside this delegated scope.",
+    "Existing institutional overviews sometimes contain their own date/name simplifications. In particular ngodinhmuseum uses981 for TiềnLê accession, while current app correctly uses980 supported by lehoan; do not regress to981.",
+    "The existing mongol1258 article is a museum-hosted repost and itself uses Nguyên inconsistently for1258; current app's explicit MôngCổ qualification is correct and retained.",
+    "The ho source conflates personal reforms across lateTrần/triềuHồ; horeforms also has incidental problematic biographical details, so use only the explicitly dated reform claims, checked against militaryearly/hoexams.",
+    "colonial is a broad retrospective administrative overview with overbroad wording about1884/toàncõiĐôngDương; it should not supply the precise1858 attack claim. Use invasion1858 for that claim.",
+    "Some later reopens of letrunghung timed out after initial successful retrieval; no unsupported new date about the1593 court return was introduced.",
+    "Source excerpts were consulted for all periods; no claim of having read every page of long militaryearly/landhistory publications. All three pages of letichdien were inspected visually."
+  ]
+}

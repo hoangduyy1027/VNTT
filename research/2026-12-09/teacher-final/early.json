@@ -1,0 +1,393 @@
+{
+  "findings": [
+    {
+      "severity": "medium",
+      "file": "subperiod-reading.json",
+      "pathOrId": "entries(stage=1,subperiod=4).government",
+      "issue": "Cách viết quyền lực “chuyển qua” ba nhân vật dễ tạo cảm giác kế vị thẳng, yên ổn; nguồn được dẫn cho thấy chiến tranh, phân chia và tranh chấp giữa các lực lượng.",
+      "proposedText": "Lý Bí xưng đế năm 544, tổ chức chính quyền Vạn Xuân. Về sau, quyền tự chủ được duy trì qua chiến tranh với nhà Lương và những biến động, tranh chấp quyền lực gắn với Triệu Quang Phục, Lý Phật Tử.",
+      "sourceUrls": [
+        "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/vii.-nha-tien-ly-va-nha-trieu-58-nam-544-602-quoc-hieu-van-xuan-kinh-do-long-bien.html"
+      ]
+    },
+    {
+      "severity": "low",
+      "file": "beginner-content.json",
+      "pathOrId": "lessons(stage=1,subperiod=4).takeaways[0].text",
+      "issue": "Ý cần nhớ thứ nhất lặp cách kể tuyến tính “quyền lực chuyển qua”, nên cần cùng chỉnh với bài đọc để không có hai cách hiểu.",
+      "proposedText": "Lý Bí xưng đế, đặt quốc hiệu Vạn Xuân năm 544; chặng tự chủ sau đó trải qua chiến tranh và những biến động quyền lực gắn với Triệu Quang Phục, Lý Phật Tử.",
+      "sourceUrls": [
+        "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/vii.-nha-tien-ly-va-nha-trieu-58-nam-544-602-quoc-hieu-van-xuan-kinh-do-long-bien.html"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "stage": 0,
+      "subperiod": 0,
+      "leadQuestion": "Dựa vào đâu để tìm hiểu đời sống con người khi chưa có chữ viết?",
+      "connections": [
+        "Di tích và công cụ là những chứng cứ chính của bài này.",
+        "Vật liệu, hình dáng và dấu vết chế tác giúp nhận diện kỹ thuật cùng hoạt động của cư dân.",
+        "Từ công cụ có thể tìm hiểu đời sống, nhưng chưa thể xác định tên thủ lĩnh hoặc đường biên một quốc gia."
+      ],
+      "distinction": {
+        "title": "Chứng cứ và giới hạn của chứng cứ",
+        "text": "Niên đại khảo cổ là khoảng ước lượng; vị trí phát hiện hiện vật không đồng nghĩa với lãnh thổ quốc gia."
+      },
+      "selfExplain": {
+        "prompt": "Một chiếc rìu tay giúp em biết điều gì, và chưa giúp em biết điều gì?",
+        "expectedPoints": [
+          "Nêu được chứng cứ về hoạt động chế tác và sử dụng công cụ.",
+          "Phân biệt suy luận về đời sống với những thông tin chưa đủ căn cứ như tên người cầm quyền hay biên giới."
+        ]
+      },
+      "sourceIds": [
+        "ankhe",
+        "palaeolithic_museum"
+      ]
+    },
+    {
+      "stage": 0,
+      "subperiod": 1,
+      "leadQuestion": "Đời sống cư dân thay đổi thế nào khi công cụ, đồ gốm và cách kiếm sống đa dạng hơn?",
+      "connections": [
+        "Các cộng đồng sống ở những môi trường khác nhau nên cách khai thác nguồn lợi không giống nhau.",
+        "Công cụ đá mài, đồ gốm và nông nghiệp sơ khai cùng hiện diện với những hoạt động kiếm sống đã có.",
+        "Có biến đổi trong sản xuất và sinh hoạt, nhưng quá trình ấy không diễn ra đồng thời ở mọi vùng."
+      ],
+      "distinction": {
+        "title": "Có nông nghiệp không có nghĩa bỏ hết cách kiếm sống cũ",
+        "text": "Trồng trọt có thể kết hợp với săn bắt, đánh cá và hái lượm; không nên đọc đồ đá mới như một thay đổi xảy ra trong một ngày."
+      },
+      "selfExplain": {
+        "prompt": "Vì sao không thể chỉ nhìn thấy công cụ đá mài rồi kết luận mọi cư dân đều sống bằng trồng lúa?",
+        "expectedPoints": [
+          "Cần phối hợp nhiều loại dấu tích và bối cảnh địa phương.",
+          "Bài học cho thấy nhiều nguồn sống tồn tại đồng thời, không chỉ một phương thức sản xuất."
+        ]
+      },
+      "sourceIds": [
+        "neolithic_museum",
+        "hoabinh_economy2023"
+      ]
+    },
+    {
+      "stage": 0,
+      "subperiod": 2,
+      "leadQuestion": "Hiện vật giúp nhận diện văn hóa Phùng Nguyên như thế nào?",
+      "connections": [
+        "Phùng Nguyên là tên một văn hóa khảo cổ, được nghiên cứu qua các di chỉ và tập hợp hiện vật.",
+        "Đá, gốm, trang sức, dọi se sợi và dấu tích với đồng cho thấy nhiều hoạt động thủ công.",
+        "Sự phong phú ấy giúp tìm hiểu kỹ thuật và sinh hoạt, không cung cấp sẵn một danh sách vua hoặc quan."
+      ],
+      "distinction": {
+        "title": "Văn hóa khảo cổ và triều đại",
+        "text": "Tên Phùng Nguyên dùng để phân loại dấu tích khảo cổ; không phải tên một nhà nước hay một triều vua."
+      },
+      "selfExplain": {
+        "prompt": "Hãy dùng hai loại hiện vật để giải thích vì sao đời sống Phùng Nguyên không chỉ được biết qua công cụ lao động.",
+        "expectedPoints": [
+          "Chọn đúng hai nhóm như đồ gốm, trang sức hoặc dọi se sợi.",
+          "Nối mỗi hiện vật với một mặt sinh hoạt hay hoạt động thủ công, không suy ra bộ máy nhà nước."
+        ]
+      },
+      "sourceIds": [
+        "predongson",
+        "phung_pottery",
+        "phung_spindle"
+      ]
+    },
+    {
+      "stage": 0,
+      "subperiod": 3,
+      "leadQuestion": "Sự hiện diện của công cụ đồng làm thay đổi cách nhìn về đời sống Đồng Đậu ra sao?",
+      "connections": [
+        "Đồng Đậu được đặt sau Phùng Nguyên trong phân kỳ khảo cổ của bài.",
+        "Công cụ và vũ khí bằng đồng xuất hiện bên cạnh đồ đá, xương và gốm.",
+        "Sự thay đổi của tập hợp hiện vật cho thấy kỹ thuật và cách sử dụng vật liệu biến đổi, không phải mọi vật liệu cũ đều mất đi."
+      ],
+      "distinction": {
+        "title": "Đổi mới kỹ thuật và sự cùng tồn tại",
+        "text": "Có thêm công cụ đồng không đồng nghĩa mọi người lập tức ngừng sử dụng đồ đá, xương hoặc gốm."
+      },
+      "selfExplain": {
+        "prompt": "Nếu một di chỉ có cả hiện vật đá, xương và đồng, vì sao chưa thể gọi tập hợp ấy là mâu thuẫn?",
+        "expectedPoints": [
+          "Các vật liệu có thể cùng được sử dụng trong một cộng đồng.",
+          "Phải xét loại hình, công dụng và bối cảnh phát hiện thay vì áp một nhãn vật liệu cho toàn bộ đời sống."
+        ]
+      },
+      "sourceIds": [
+        "predongson"
+      ]
+    },
+    {
+      "stage": 0,
+      "subperiod": 4,
+      "leadQuestion": "Làm thế nào để nối công cụ Gò Mun với hoạt động kiếm sống của cư dân?",
+      "connections": [
+        "Gò Mun được đặt giữa Đồng Đậu và Đông Sơn trong phân kỳ đang dùng.",
+        "Công cụ đồng cùng lưỡi câu và chì lưới cho thấy nhiều kỹ thuật phục vụ đời sống.",
+        "Đánh bắt cần được đặt bên cạnh trồng trọt, săn bắn và môi trường cư trú, không tách thành nghề duy nhất."
+      ],
+      "distinction": {
+        "title": "Công dụng hiện vật và cơ cấu sinh kế",
+        "text": "Một nhóm dụng cụ đánh bắt chứng minh có hoạt động đánh bắt; riêng nhóm đó chưa đủ để xác định toàn bộ nguồn sống của cộng đồng."
+      },
+      "selfExplain": {
+        "prompt": "Vì sao lưỡi câu và chì lưới là bằng chứng quan trọng nhưng chưa đủ để mô tả trọn vẹn đời sống Gò Mun?",
+        "expectedPoints": [
+          "Chúng trực tiếp gắn với hoạt động đánh bắt.",
+          "Cần đối chiếu thêm dấu tích của các hoạt động khác và môi trường cư trú."
+        ]
+      },
+      "sourceIds": [
+        "predongson",
+        "gomun_fishing"
+      ]
+    },
+    {
+      "stage": 0,
+      "subperiod": 5,
+      "leadQuestion": "Vì sao cần học Văn Lang cùng văn hóa Đông Sơn nhưng không đồng nhất hai khái niệm?",
+      "connections": [
+        "Văn Lang được giới thiệu như một nhà nước sơ khai gắn với truyền thống các vua Hùng.",
+        "Hiện vật Đông Sơn giúp tìm hiểu nông nghiệp, nghề đúc đồng và đời sống vật chất, nghệ thuật của cư dân.",
+        "Sự tồn tại của một nền văn hóa vật chất có thể vượt qua các mốc thay đổi chính quyền."
+      ],
+      "distinction": {
+        "title": "Nhà nước và nền tảng văn hóa",
+        "text": "Văn Lang là khái niệm lịch sử chính trị; Đông Sơn là khái niệm khảo cổ. Phạm vi và niên đại của chúng không tự động trùng nhau."
+      },
+      "selfExplain": {
+        "prompt": "Một trống đồng Đông Sơn có thể giúp tìm hiểu Văn Lang ở mặt nào, và vì sao không dùng nó để vẽ ngay biên giới Văn Lang?",
+        "expectedPoints": [
+          "Nêu được giá trị tìm hiểu kỹ thuật, nghệ thuật hoặc đời sống cư dân.",
+          "Phân bố hiện vật và phạm vi quyền lực chính trị là hai loại thông tin khác nhau."
+        ]
+      },
+      "sourceIds": [
+        "nationalnames",
+        "vanlang_aulac_museum",
+        "dongson",
+        "aulac"
+      ]
+    },
+    {
+      "stage": 0,
+      "subperiod": 6,
+      "leadQuestion": "Cổ Loa cho thấy những nhu cầu và khả năng tổ chức nào của Âu Lạc?",
+      "connections": [
+        "Âu Lạc được trình bày gắn với cư dân Âu Việt, Lạc Việt và Thục Phán – An Dương Vương.",
+        "Thành Cổ Loa, mũi tên và khuôn đúc đồng cho thấy hoạt động xây dựng và kỹ thuật phục vụ phòng thủ.",
+        "Sự chuyển tiếp sang Nam Việt cần được giải thích bằng sử liệu và giả thuyết niên đại, không chỉ bằng truyện kể."
+      ],
+      "distinction": {
+        "title": "Khảo cổ, sử liệu và truyền thuyết",
+        "text": "Bài dùng khoảng 208–179 TCN theo một giả thuyết. Không biến niên đại ấy hoặc các chi tiết truyền thuyết thành kết luận được mọi nguồn thống nhất."
+      },
+      "selfExplain": {
+        "prompt": "Hãy giải thích vì sao có thành và vũ khí không đồng nghĩa mọi chi tiết trong truyền thuyết Cổ Loa đã được chứng minh.",
+        "expectedPoints": [
+          "Chứng cứ vật chất trực tiếp hỗ trợ nhận định về xây dựng và phòng thủ.",
+          "Chi tiết truyện kể và niên đại chính quyền cần được kiểm tra bằng những loại tư liệu phù hợp."
+        ]
+      },
+      "sourceIds": [
+        "aulac",
+        "nationalnames"
+      ]
+    },
+    {
+      "stage": 1,
+      "subperiod": 0,
+      "leadQuestion": "Hai mốc khoảng 179 TCN và 111 TCN đánh dấu những thay đổi chính trị khác nhau thế nào?",
+      "connections": [
+        "Theo giả thuyết bài chọn, Âu Lạc bị thôn tính khoảng 179 TCN vào phạm vi Nam Việt đã tồn tại từ trước.",
+        "Năm 111 TCN, nhà Hán đánh bại Nam Việt và tổ chức cai trị các vùng đất chiếm được.",
+        "Trong những thay đổi quyền lực ấy, các truyền thống vật chất không nhất thiết mất đi ngay."
+      ],
+      "distinction": {
+        "title": "Một vùng đổi chủ và một chính quyền ra đời",
+        "text": "Khoảng 179 TCN không phải mốc thành lập toàn bộ Nam Việt; cũng không được dùng thay cho mốc nhà Hán chinh phục năm 111 TCN."
+      },
+      "selfExplain": {
+        "prompt": "Vì sao không thể gộp hai mốc này thành cùng một sự kiện?",
+        "expectedPoints": [
+          "Chủ thể và hình thức thay đổi quyền lực ở hai mốc khác nhau.",
+          "Cần tách diễn biến chính trị khỏi sự tiếp nối của đời sống và văn hóa vật chất."
+        ]
+      },
+      "sourceIds": [
+        "aulac",
+        "han_administration",
+        "dongson"
+      ]
+    },
+    {
+      "stage": 1,
+      "subperiod": 1,
+      "leadQuestion": "Dưới sự cai trị của nhà Hán, điều gì thay đổi và điều gì vẫn có thể tiếp tục?",
+      "connections": [
+        "Từ năm 111 TCN, chính quyền Hán tổ chức cai trị vùng đất Âu Lạc cũ qua các quận và quan lại.",
+        "Thư tịch vẫn ghi nhận vai trò địa phương trong buổi đầu; truyền thống vật chất cũng có sự tiếp nối.",
+        "Sự phản kháng trước chính quyền đô hộ dẫn tới những cuộc đấu tranh, tiêu biểu là khởi nghĩa năm 40."
+      ],
+      "distinction": {
+        "title": "Thay đổi chính quyền và thay thế văn hóa",
+        "text": "Việc có bộ máy cai trị mới không tự động có nghĩa toàn bộ dân cư, kỹ thuật và sinh hoạt cũ đều bị thay thế."
+      },
+      "selfExplain": {
+        "prompt": "Hãy nêu một thay đổi chính trị và một biểu hiện tiếp nối văn hóa trong bài, rồi giải thích vì sao chúng có thể cùng tồn tại.",
+        "expectedPoints": [
+          "Thay đổi: bộ máy quận và quan lại của nhà Hán.",
+          "Tiếp nối: công cụ, đồ dùng hoặc nghệ thuật đúc đồng Đông Sơn ở một số vùng."
+        ]
+      },
+      "sourceIds": [
+        "han_administration",
+        "trung40",
+        "dongson"
+      ]
+    },
+    {
+      "stage": 1,
+      "subperiod": 2,
+      "leadQuestion": "Thắng lợi năm 40 và thất bại năm 43 giúp hiểu điều gì về giành và giữ quyền tự chủ?",
+      "connections": [
+        "Khởi nghĩa năm 40 tập hợp sự hưởng ứng của nhiều địa phương chống chính quyền Đông Hán.",
+        "Sau thắng lợi, Trưng Trắc làm vua và đặt trung tâm chính quyền ở Mê Linh.",
+        "Cuộc phản công của Đông Hán chấm dứt chính quyền ấy năm 43; kết quả ngắn hạn cần tách với ý nghĩa lịch sử của cuộc đấu tranh."
+      ],
+      "distinction": {
+        "title": "Kết quả trực tiếp và ý nghĩa lịch sử",
+        "text": "Một chính quyền tồn tại ngắn không có nghĩa cuộc đấu tranh không có ý nghĩa; ngược lại, ý nghĩa lớn không làm thời gian tồn tại của nó dài hơn thực tế."
+      },
+      "selfExplain": {
+        "prompt": "Hãy phân biệt việc Hai Bà Trưng giành quyền năm 40 với nhiệm vụ giữ quyền trước phản công của Đông Hán.",
+        "expectedPoints": [
+          "Giành quyền tạo điều kiện tổ chức chính quyền tự chủ.",
+          "Giữ quyền đòi hỏi đối phó cuộc phản công; chính quyền thất bại năm 43 chứ chưa mở một thời kỳ độc lập liên tục."
+        ]
+      },
+      "sourceIds": [
+        "trung40",
+        "earlyindependence"
+      ]
+    },
+    {
+      "stage": 1,
+      "subperiod": 3,
+      "leadQuestion": "Vì sao các cuộc đấu tranh từ Bà Triệu đến Lý Bí cần được đặt trong những bối cảnh riêng?",
+      "connections": [
+        "Sau năm 43, bộ máy đô hộ thay đổi qua nhiều triều đại phương Bắc.",
+        "Bà Triệu chống Đông Ngô năm 248; Lý Bí khởi nghĩa chống nhà Lương từ năm 542.",
+        "Thắng lợi của lực lượng Lý Bí mở đường cho việc xưng đế và đặt quốc hiệu Vạn Xuân năm 544."
+      ],
+      "distinction": {
+        "title": "Một giai đoạn dài không phải một cuộc khởi nghĩa duy nhất",
+        "text": "Nhãn Bắc thuộc giúp khái quát thời gian; khi giải thích từng cuộc đấu tranh vẫn phải xác định chủ thể, đối phương và hoàn cảnh."
+      },
+      "selfExplain": {
+        "prompt": "Hãy nối đúng Bà Triệu và Lý Bí với đối phương, rồi giải thích vì sao không chỉ học cả hai dưới một nhãn chung.",
+        "expectedPoints": [
+          "Bà Triệu – Đông Ngô – năm 248; Lý Bí – nhà Lương – từ năm 542.",
+          "Các cuộc đấu tranh cách nhau nhiều thế kỷ và có kết quả, bối cảnh riêng."
+        ]
+      },
+      "sourceIds": [
+        "earlyindependence",
+        "trieu248",
+        "vanxuan",
+        "culture1_10"
+      ]
+    },
+    {
+      "stage": 1,
+      "subperiod": 4,
+      "leadQuestion": "Việc lập Vạn Xuân năm 544 có tự bảo đảm quyền tự chủ được giữ vững về sau không?",
+      "connections": [
+        "Lý Bí xưng đế và đặt quốc hiệu Vạn Xuân năm 544, thể hiện việc xây dựng chính quyền tự chủ.",
+        "Chiến tranh với nhà Lương và những biến động, tranh chấp quyền lực tiếp tục đặt chính quyền trước thử thách.",
+        "Năm 602, quân Tùy tiến đánh và Lý Phật Tử đầu hàng, chấm dứt chặng tự chủ được giới thiệu trong bài."
+      ],
+      "distinction": {
+        "title": "Lập quốc và giữ vững chính quyền",
+        "text": "Không đọc các tên Lý Bí, Triệu Quang Phục, Lý Phật Tử như một chuỗi kế vị yên ổn; cần đặt họ trong chiến tranh và biến động quyền lực."
+      },
+      "selfExplain": {
+        "prompt": "Vì sao nên tách mốc lập quốc 544 khỏi câu hỏi quyền tự chủ được duy trì bằng cách nào?",
+        "expectedPoints": [
+          "Xưng đế và đặt quốc hiệu là bước thiết lập chính quyền.",
+          "Việc duy trì quyền lực còn chịu tác động của chiến tranh, tổ chức kháng chiến và tranh chấp bên trong."
+        ]
+      },
+      "sourceIds": [
+        "vanxuan"
+      ]
+    },
+    {
+      "stage": 1,
+      "subperiod": 5,
+      "leadQuestion": "Vì sao thời kỳ từ sau 602 đến 905 không chỉ là danh sách các cuộc khởi nghĩa?",
+      "connections": [
+        "Sau khi chặng tự chủ Vạn Xuân chấm dứt, bộ máy đô hộ được tái lập và tiếp tục biến đổi.",
+        "Các cuộc nổi dậy thời Đường diễn ra cùng những quá trình bảo tồn, tiếp thu và biến đổi văn hóa.",
+        "Khúc Thừa Dụ giành quyền tự chủ năm 905, tạo một bước chuyển chính trị mới chứ không xóa hết những biến động trước đó."
+      ],
+      "distinction": {
+        "title": "Tiếp thu văn hóa và quyền lực chính trị",
+        "text": "Việc dùng chữ Hán hoặc có sản phẩm gốm mới chưa đủ để kết luận về sự độc lập hay lệ thuộc của một chính quyền."
+      },
+      "selfExplain": {
+        "prompt": "Một tấm bia và một cuộc khởi nghĩa giúp trả lời những câu hỏi lịch sử khác nhau như thế nào?",
+        "expectedPoints": [
+          "Bia có thể giúp tìm hiểu chữ viết, sinh hoạt văn hóa và thông tin được ghi lại.",
+          "Khởi nghĩa giúp tìm hiểu tranh chấp quyền lực và đấu tranh tự chủ; cần phối hợp cả hai mặt để hiểu thời kỳ."
+        ]
+      },
+      "sourceIds": [
+        "annam679",
+        "mai713",
+        "phunghung",
+        "culture1_10",
+        "earlyindependence"
+      ]
+    },
+    {
+      "stage": 1,
+      "subperiod": 6,
+      "leadQuestion": "Quyền tự chủ đầu thế kỷ X được xây dựng qua những việc gì ngoài chiến thắng quân sự?",
+      "connections": [
+        "Khúc Thừa Dụ giành quyền tự chủ năm 905; Khúc Hạo củng cố quản lý và quan hệ với dân qua cải cách.",
+        "Nam Hán tiến đánh năm 930, rồi Dương Đình Nghệ khôi phục quyền tự chủ năm 931.",
+        "Chiến thắng Bạch Đằng năm 938 và việc Ngô Quyền xưng vương năm 939 là hai bước liên tiếp, khác chức năng."
+      ],
+      "distinction": {
+        "title": "Giành quyền, củng cố quyền và xưng vương",
+        "text": "905, 938 và 939 không thay thế nhau: chúng lần lượt gắn với giành tự chủ, đánh bại cuộc xâm lược và tổ chức vương quyền."
+      },
+      "selfExplain": {
+        "prompt": "Hãy giải thích bằng hai ví dụ vì sao bước chuyển đầu thế kỷ X không chỉ do một người hoặc một trận đánh tạo nên.",
+        "expectedPoints": [
+          "Dùng cải cách của Khúc Hạo để giải thích việc củng cố quản lý và đời sống.",
+          "Dùng việc khôi phục tự chủ năm 931 hoặc hai mốc 938–939 để chỉ ra những nhiệm vụ chính trị, quân sự khác nhau."
+        ]
+      },
+      "sourceIds": [
+        "earlyindependence",
+        "khuc_reform",
+        "ngo938"
+      ]
+    }
+  ],
+  "limits": [
+    "Rà soát tập trung 14 bài của hai giai đoạn đầu, không phải thẩm định độc lập toàn bộ khảo cổ, thư tịch và hình học bản đồ.",
+    "Những mốc Văn Lang–Âu Lạc, Mai Thúc Loan, Phùng Hưng tiếp tục được ghi theo nguồn/giả thuyết và tính bất định đã nêu; không ép các nguồn thành một niên biểu duy nhất.",
+    "Không bổ sung lời kể có tính giai thoại như cái chết Thi Sách, nỏ thần hoặc số huyện thành như sự kiện chắc chắn khi bài hiện có không cần các chi tiết ấy.",
+    "Nguồn Cổ Loa đang có dòng về khai quật 2024–2027 dù bài đề ngày 2024; không dùng dòng có dấu hiệu lỗi biên tập đó để tạo kiến thức mới.",
+    "Chưa phát hiện lỗi lớn buộc đảo đáp án trắc nghiệm ở phần được đọc; không thay đổi ID hay đáp án câu hỏi.",
+    "Các câu hỏi tự giải thích và mối nối là gợi ý sư phạm do người biên soạn tổng hợp từ các dữ kiện đã có nguồn, không phải trích dẫn phát biểu của tác giả nguồn."
+  ]
+}

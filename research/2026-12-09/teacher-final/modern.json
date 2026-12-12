@@ -1,0 +1,406 @@
+{
+  "findings": [
+    {
+      "severity": "medium",
+      "file": "subperiod-reading.json",
+      "pathOrId": "entries[stage=4,subperiod=2].government",
+      "issue": "Câu tóm tắt chưa nêu tính biến động và đan xen của vùng kiểm soát ở miền Nam; khi đặt cạnh bản đồ dễ bị đọc thành mỗi chính phủ quản lý trọn một miền ổn định. Đây là chỉnh phạm vi diễn đạt, không phải phát hiện sai niên đại.",
+      "proposedText": "Miền Bắc do Việt Nam Dân chủ Cộng hòa quản lý. Ở miền Nam, Quốc gia Việt Nam được thay bằng Việt Nam Cộng hòa năm 1955; Chính phủ Cách mạng lâm thời Cộng hòa miền Nam Việt Nam ra đời năm 1969. Các lực lượng và vùng kiểm soát ở miền Nam thay đổi theo diễn biến chiến tranh, không thể hiện bằng một màu cố định cho cả giai đoạn.",
+      "sourceUrls": [
+        "https://treaties.un.org/doc/Publication/UNTS/Volume%20935/volume-935-I-13295-English.pdf",
+        "https://history.state.gov/historicaldocuments/frus1952-54v16/d1038"
+      ]
+    },
+    {
+      "severity": "medium",
+      "file": "subperiod-reading.json",
+      "pathOrId": "entries[stage=5,subperiod=2].outcome",
+      "issue": "Cụm “Những chuyển đổi kinh tế ... dẫn tới bình thường hóa ... và gia nhập ASEAN” có thể tạo quan hệ nhân quả đơn tuyến, thu hẹp vai trò lựa chọn chính sách đối ngoại, đàm phán và bối cảnh quốc tế.",
+      "proposedText": "Trong quá trình Đổi mới, Việt Nam đồng thời mở rộng quan hệ đối ngoại. Bình thường hóa quan hệ Việt Nam–Hoa Kỳ và gia nhập ASEAN trong tháng 7/1995 là những mốc quan trọng; không nên quy các kết quả đối ngoại này cho một nguyên nhân kinh tế duy nhất.",
+      "sourceUrls": [
+        "https://luutru.gov.vn/cong-bo-gioi-thieu-tai-lieu/tuyen-bo-cua-tong-thong-hoa-ky-bill-clinton-ve-binh-thuong-hoa-quan-he-ngoai-giao-voi-viet-nam-ngay-11-7-1995.htm",
+        "https://asean.org/asean-milestone/"
+      ]
+    },
+    {
+      "severity": "low",
+      "file": "subperiod-reading.json; beginner-content.json",
+      "pathOrId": "stage=3,subperiod=1: life; takeaways[1]",
+      "issue": "“Tầng lớp công nhân” chưa thống nhất với thuật ngữ “giai cấp công nhân” của nguồn và bài học về biến đổi giai cấp, tầng lớp. Có thể dùng cách diễn đạt mô tả để giữ vừa sức mà không lẫn thuật ngữ.",
+      "proposedText": "Đồn điền, mỏ và giao thông thuộc địa làm biến đổi kinh tế, đồng thời làm xuất hiện và phát triển đội ngũ công nhân làm thuê.",
+      "sourceUrls": [
+        "https://baotanglichsu.vn/vi/Articles/2002/68220/djang-cong-san-viet-nam-ra-djoi-buoc-ngoat-lich-su-cua-cach-mang-viet-nam.html"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "stage": 3,
+      "subperiod": 0,
+      "leadQuestion": "Vì sao mất quyền tự chủ là một quá trình, không thể chỉ gói trong mốc năm 1858?",
+      "connections": [
+        "Cuộc tấn công Đà Nẵng năm 1858 mở đầu chiến tranh xâm lược; các vùng bị chiếm thay đổi qua nhiều bước.",
+        "Trong khi triều đình thương lượng và ký các hiệp ước, nhiều lực lượng nhân dân tiếp tục kháng chiến.",
+        "Đến các hiệp ước 1883–1884, chế độ cai trị của Pháp được áp đặt với hình thức khác nhau ở Bắc Kỳ, Trung Kỳ và Nam Kỳ."
+      ],
+      "distinction": {
+        "title": "Triều đình tồn tại và quyền tự chủ",
+        "text": "Một triều đình tiếp tục hoạt động không có nghĩa quốc gia còn đầy đủ quyền quyết định; phải xét quyền lực thực tế và điều khoản hiệp ước."
+      },
+      "selfExplain": {
+        "prompt": "Hãy dùng một sự kiện quân sự và một hiệp ước để giải thích quá trình Pháp mở rộng quyền cai trị.",
+        "expectedPoints": [
+          "Mốc 1858 cho thấy chiến tranh bắt đầu; không phải toàn bộ Việt Nam đã bị chiếm trong ngày ấy.",
+          "Các bước chiếm đóng và hiệp ước làm thay đổi quyền kiểm soát; đối chiếu thêm sự kháng chiến của Trương Định để thấy phản ứng không đồng nhất."
+        ]
+      },
+      "sourceIds": [
+        "invasion1858",
+        "colonial",
+        "modern-truongdinh"
+      ]
+    },
+    {
+      "stage": 3,
+      "subperiod": 1,
+      "leadQuestion": "Vì sao cùng mục tiêu cứu nước nhưng các phong trào lại chọn cách hoạt động khác nhau?",
+      "connections": [
+        "Chế độ thuộc địa làm thay đổi đời sống kinh tế, quan hệ lao động và môi trường tiếp nhận tư tưởng.",
+        "Cần Vương, Đông Du và Duy Tân khác nhau về chỗ dựa, cách tổ chức và trọng tâm vận động.",
+        "Những thử nghiệm chưa giành được độc lập nhưng để lại kinh nghiệm, con người và các vấn đề tiếp tục được đặt ra trước năm 1930."
+      ],
+      "distinction": {
+        "title": "Kết quả trước mắt và đóng góp lâu dài",
+        "text": "Chưa giành độc lập không đồng nghĩa không có tác động; cũng không nên coi mọi phong trào là các bước giống nhau của một kế hoạch đã định sẵn."
+      },
+      "selfExplain": {
+        "prompt": "Hãy so sánh Đông Du với Duy Tân bằng hai tiêu chí thay vì chỉ kể tên người lãnh đạo.",
+        "expectedPoints": [
+          "Đông Du gắn với đưa thanh niên sang Nhật học tập; Duy Tân nhấn mạnh học mới, thực nghiệp và cải cách xã hội.",
+          "Giải thích trọng tâm hoạt động, cách huy động con người và kết quả trong điều kiện thuộc địa; không suy rằng hai phong trào hoàn toàn tách biệt về mục tiêu yêu nước."
+        ]
+      },
+      "sourceIds": [
+        "canvuong",
+        "dongdu",
+        "duytan",
+        "modern-colonialsociety",
+        "depth-duytan-museum"
+      ]
+    },
+    {
+      "stage": 3,
+      "subperiod": 2,
+      "leadQuestion": "Vì sao phong trào 1930–1931 và 1936–1939 có trọng tâm trước mắt, cách đấu tranh khác nhau?",
+      "connections": [
+        "Sự ra đời của Đảng năm 1930 diễn ra trong bối cảnh những biến đổi xã hội và các khuynh hướng cứu nước đã tích lũy từ trước.",
+        "Điều kiện trong nước và quốc tế thay đổi khiến yêu cầu dân sinh, dân chủ và khả năng hoạt động công khai được chú trọng trong những năm 1936–1939.",
+        "Khi chiến tranh thế giới bùng nổ và đàn áp gia tăng, hình thức hoạt động cùng nhiệm vụ trước mắt tiếp tục được điều chỉnh."
+      ],
+      "distinction": {
+        "title": "Mục tiêu lâu dài và yêu cầu trước mắt",
+        "text": "Đòi quyền dân chủ, cải thiện đời sống trong một hoàn cảnh cụ thể không có nghĩa đã đạt độc lập hoặc từ bỏ mục tiêu giải phóng dân tộc."
+      },
+      "selfExplain": {
+        "prompt": "Hãy giải thích vì sao không nên dùng cùng một hàng mô tả phương thức đấu tranh cho cả hai phong trào.",
+        "expectedPoints": [
+          "Đặt từng phong trào vào bối cảnh và nhiệm vụ trước mắt của nó; đối chiếu lực lượng công–nông với phạm vi vận động rộng trong cuộc vận động dân chủ.",
+          "Nêu vai trò báo chí, diễn đàn và khả năng hoạt động công khai trong 1936–1939, đồng thời giữ phân biệt với hoạt động bí mật."
+        ]
+      },
+      "sourceIds": [
+        "party1930",
+        "modern-democraticpress",
+        "ww1-museum-xoviet",
+        "ww1-vnmh-dempress"
+      ]
+    },
+    {
+      "stage": 3,
+      "subperiod": 3,
+      "leadQuestion": "Nhật đầu hàng tạo thời cơ; vì sao vẫn cần quá trình chuẩn bị trong nước để giành chính quyền?",
+      "connections": [
+        "Chiến tranh làm biến đổi quyền lực thuộc địa: Nhật vào Đông Dương năm 1940, rồi loại bộ máy Pháp bằng đảo chính tháng 3/1945.",
+        "Việt Minh, các đoàn thể, lực lượng vũ trang và căn cứ được xây dựng qua nhiều năm; cao trào kháng Nhật tiếp tục mở rộng sự tham gia.",
+        "Biến động quốc tế tháng 8 kết hợp sự tổ chức và quyết định hành động trong nước tạo điều kiện tổng khởi nghĩa, tiếp đó là tuyên bố độc lập ngày 2/9/1945."
+      ],
+      "distinction": {
+        "title": "Thời cơ không tự động trở thành thắng lợi",
+        "text": "Không gộp Nhật vào Đông Dương, Nhật đảo chính Pháp, tổng khởi nghĩa và lễ tuyên bố độc lập thành một sự kiện; chúng khác chủ thể, thời điểm và chức năng."
+      },
+      "selfExplain": {
+        "prompt": "Hãy nối hai yếu tố trong nước với một yếu tố quốc tế để giải thích thắng lợi tháng Tám.",
+        "expectedPoints": [
+          "Nêu việc xây dựng tổ chức quần chúng, lực lượng và căn cứ làm cơ sở huy động hành động.",
+          "Nêu sự suy yếu của bộ máy thống trị và Nhật đầu hàng như thời cơ, rồi giải thích vai trò chủ động chớp thời cơ; tránh quy mọi kết quả cho một nguyên nhân."
+        ]
+      },
+      "sourceIds": [
+        "party1930",
+        "modern-vietminh1941",
+        "modern-famine1945",
+        "depth-august-uprising",
+        "ww2-surrender-announcement"
+      ]
+    },
+    {
+      "stage": 4,
+      "subperiod": 0,
+      "leadQuestion": "Sau khi tuyên bố độc lập, chính quyền mới phải làm gì để tồn tại và bảo vệ thành quả?",
+      "connections": [
+        "Từ cuối năm 1945, nhà nước mới cùng lúc chịu sức ép về lương thực, học chữ, tổ chức quyền lực và nguy cơ xâm lược.",
+        "Chống đói, Bình dân học vụ, Tổng tuyển cử và Hiến pháp gắn việc chăm lo đời sống với củng cố thể chế.",
+        "Kháng chiến ở Nam Bộ đi cùng thương lượng có giới hạn trong năm 1946; tình hình tiếp tục dẫn đến Toàn quốc kháng chiến cuối năm."
+      ],
+      "distinction": {
+        "title": "Thương lượng và công nhận độc lập hoàn toàn",
+        "text": "Hiệp định Sơ bộ 6/3/1946 cần được đọc theo đúng điều khoản và tình thế; không thể thay bằng kết luận Pháp đã công nhận đầy đủ nền độc lập như tuyên bố ngày 2/9."
+      },
+      "selfExplain": {
+        "prompt": "Vì sao chống đói, chống mù chữ và xây dựng Quốc hội cũng là việc bảo vệ chính quyền?",
+        "expectedPoints": [
+          "Các công việc này đáp ứng nhu cầu sống, giúp người dân tham gia và tạo cơ sở xã hội cho nhà nước.",
+          "Thiết chế đại diện, Hiến pháp và tổ chức bộ máy bổ sung năng lực quản lý; bảo vệ độc lập cần cả xã hội, thể chế, quốc phòng và đối ngoại."
+        ]
+      },
+      "sourceIds": [
+        "august1945",
+        "modern-literacy1945",
+        "depth-election1946",
+        "depth-constitution1946",
+        "depth-preliminary1946",
+        "nambo1945"
+      ]
+    },
+    {
+      "stage": 4,
+      "subperiod": 1,
+      "leadQuestion": "Một chiến dịch quyết định được chuẩn bị bằng những nguồn lực và chuyển biến nào của cả cuộc kháng chiến?",
+      "connections": [
+        "Toàn quốc kháng chiến mở rộng cuộc chiến đã diễn ra ở Nam Bộ; bảo toàn lực lượng và xây dựng hậu phương là yêu cầu ban đầu.",
+        "Chiến đấu, sản xuất, giáo dục và liên lạc quốc tế cùng tạo khả năng mở các chiến dịch lớn hơn.",
+        "Điện Biên Phủ tác động mạnh đến đàm phán Genève, nhưng các văn kiện đình chiến chưa hoàn thành thống nhất đất nước."
+      ],
+      "distinction": {
+        "title": "Đình chiến và thống nhất",
+        "text": "Giới tuyến gần vĩ tuyến 17 là giới tuyến quân sự tạm thời để đình chiến và tập kết quân, không phải một đường biên quốc gia được thiết lập vĩnh viễn."
+      },
+      "selfExplain": {
+        "prompt": "Hãy giải thích thắng lợi Điện Biên Phủ bằng ít nhất hai mặt ngoài bản thân trận đánh.",
+        "expectedPoints": [
+          "Nêu hậu phương, hậu cần, sự tham gia của người dân và quá trình xây dựng lực lượng, không chỉ tên người chỉ huy.",
+          "Liên hệ các chuyển biến quân sự trước đó với đàm phán; phân biệt tác động của chiến thắng và nội dung giải pháp đình chiến."
+        ]
+      },
+      "sourceIds": [
+        "military1945",
+        "depth-state-resistance",
+        "depth-border-turningpoint",
+        "depth-dbp-campaign",
+        "genevaagreement",
+        "genevadeclaration"
+      ]
+    },
+    {
+      "stage": 4,
+      "subperiod": 2,
+      "leadQuestion": "Vì sao cần học hoạt động ở hai miền cùng với sự thay đổi cách Hoa Kỳ tham chiến?",
+      "connections": [
+        "Sau Genève, đất nước chưa thống nhất theo dự kiến; cục diện trong nước gắn với đối đầu và can dự quốc tế.",
+        "Miền Bắc vừa xây dựng, vừa chống phá hoại và chi viện; ở miền Nam, đấu tranh chính trị, quân sự và ngoại giao được kết hợp.",
+        "Những thay đổi chiến lược và tương quan lực lượng diễn ra cùng đàm phán, dẫn tới Hiệp định Paris năm 1973 nhưng chưa chấm dứt chiến sự thực tế."
+      ],
+      "distinction": {
+        "title": "Tên chiến lược và quá trình thực hiện",
+        "text": "Khi phân biệt chiến tranh đặc biệt, chiến tranh cục bộ và Việt Nam hóa chiến tranh, cần xét lực lượng chiến đấu và mức độ can dự; một mốc chuyển chiến lược không làm mọi hoạt động cũ biến mất ngay."
+      },
+      "selfExplain": {
+        "prompt": "Hãy so sánh hai chiến lược bằng lực lượng trực tiếp chiến đấu và vai trò của Hoa Kỳ, rồi nêu một giới hạn của cách chia mốc.",
+        "expectedPoints": [
+          "Nêu ai giữ vai trò chiến đấu chính và Hoa Kỳ sử dụng cố vấn, quân chiến đấu, phương tiện hay sức ép như thế nào.",
+          "Giải thích việc chuyển chiến lược và rút quân là quá trình; không đồng nhất năm 1969 với việc toàn bộ quân Mỹ rút hết."
+        ]
+      },
+      "sourceIds": [
+        "genevadeclaration",
+        "depth-us-strategies",
+        "depth-special-war",
+        "depth-local-war",
+        "depth-us-ending",
+        "modern-northernsociety",
+        "paristext"
+      ]
+    },
+    {
+      "stage": 4,
+      "subperiod": 3,
+      "leadQuestion": "Vì sao Hiệp định Paris và thắng lợi năm 1975 là hai bước chuyển khác nhau?",
+      "connections": [
+        "Hiệp định Paris đặt ra ngừng bắn và rút quân Mỹ cùng những lực lượng thuộc diện quy định; việc thi hành phải được phân biệt với điều khoản.",
+        "Chiến sự miền Nam còn tiếp diễn, trong khi miền Bắc phục hồi và tiếp tục chi viện.",
+        "Các chiến dịch mùa Xuân 1975 chấm dứt cuộc chiến và cục diện chia cắt; việc hình thành bộ máy nhà nước chung được thực hiện tiếp trong năm 1976."
+      ],
+      "distinction": {
+        "title": "Ký kết, thực hiện và kết quả sau đó",
+        "text": "Không dùng ngày ký hiệp định để thay cho ngày kết thúc chiến tranh; cũng không dùng mốc 30/4/1975 để thay cho tiến trình thống nhất Nhà nước năm 1976."
+      },
+      "selfExplain": {
+        "prompt": "Hãy đặt 1973, 1975 và 1976 vào ba dòng và giải thích điều thay đổi ở mỗi dòng.",
+        "expectedPoints": [
+          "1973: khuôn khổ hiệp định và rút quân Mỹ; chiến sự miền Nam chưa chấm dứt trong thực tế.",
+          "1975: kết thúc cuộc chiến, chấm dứt cục diện chia cắt; 1976: Tổng tuyển cử và Quốc hội chung hoàn thành thống nhất về mặt Nhà nước."
+        ]
+      },
+      "sourceIds": [
+        "paristext",
+        "depth-us-ending",
+        "depth-spring1975",
+        "modern-recovery1973",
+        "unification1976"
+      ]
+    },
+    {
+      "stage": 5,
+      "subperiod": 0,
+      "leadQuestion": "Vì sao sau thắng lợi năm 1975 vẫn phải hiệp thương và tổ chức Tổng tuyển cử chung?",
+      "connections": [
+        "Chiến tranh kết thúc nhưng hai chính phủ còn tồn tại trong giai đoạn chuyển tiếp.",
+        "Hiệp thương và Tổng tuyển cử ngày 25/4/1976 tạo cơ sở hình thành Quốc hội chung của cả nước.",
+        "Quốc hội khóa VI quyết định các vấn đề của nhà nước thống nhất, trong đó có quốc hiệu ngày 2/7/1976."
+      ],
+      "distinction": {
+        "title": "Thống nhất lãnh thổ và thống nhất thiết chế",
+        "text": "Hai nội dung có liên hệ nhưng không diễn ra trọn vẹn trong cùng một ngày; cần theo dõi cả quá trình tổ chức quyền lực chung."
+      },
+      "selfExplain": {
+        "prompt": "Hãy giải thích vai trò của cuộc bầu cử năm 1976 thay vì chỉ nhớ ngày bỏ phiếu.",
+        "expectedPoints": [
+          "Bầu ra cơ quan đại diện và quyền lực nhà nước chung của nhân dân cả nước.",
+          "Từ Quốc hội chung, tiến hành những quyết định về tổ chức và biểu tượng của nhà nước thống nhất; không coi việc bầu cử chỉ là đổi tên nước."
+        ]
+      },
+      "sourceIds": [
+        "unification1976",
+        "parliament1976",
+        "prg"
+      ]
+    },
+    {
+      "stage": 5,
+      "subperiod": 1,
+      "leadQuestion": "Những khó khăn sau chiến tranh đến từ các yếu tố nào, và vì sao cần tìm cách quản lý mới?",
+      "connections": [
+        "Hậu quả chiến tranh, nguồn lực thiếu, yêu cầu quốc phòng và các trở ngại đối ngoại cùng gây sức ép lên tái thiết.",
+        "Cơ chế kế hoạch hóa, phân phối và những hạn chế quản lý tác động đến sản xuất, sinh hoạt; các thử nghiệm tháo gỡ xuất hiện trước năm 1986.",
+        "Đổi mới được đặt ra từ yêu cầu thực tiễn, không phải một quyết định tách rời toàn bộ những tìm tòi trước đó."
+      ],
+      "distinction": {
+        "title": "Bối cảnh khó khăn và hạn chế chủ quan",
+        "text": "Không quy mọi khó khăn cho riêng chiến tranh hoặc riêng cơ chế quản lý; cần phân biệt điều kiện xuất phát, sức ép bên ngoài và cách hoạch định, thực hiện chính sách."
+      },
+      "selfExplain": {
+        "prompt": "Hãy dùng một biểu hiện đời sống và hai nhóm nguyên nhân để giải thích yêu cầu Đổi mới.",
+        "expectedPoints": [
+          "Tem phiếu hoặc thiếu hàng cho thấy khó khăn phân phối, nhưng tự nó chưa giải thích mọi nguyên nhân.",
+          "Kết hợp hậu quả chiến tranh và sức ép quốc phòng, đối ngoại với bất cập quản lý; nêu những thử nghiệm trước 1986 để tránh câu chuyện thay đổi đột ngột."
+        ]
+      },
+      "sourceIds": [
+        "depth-postwar-moit",
+        "modern-rationing",
+        "southwest",
+        "modern-border1979-vov",
+        "depth-pre1986-vna",
+        "doimoi"
+      ]
+    },
+    {
+      "stage": 5,
+      "subperiod": 2,
+      "leadQuestion": "Đổi mới thay đổi cách huy động và sử dụng nguồn lực như thế nào?",
+      "connections": [
+        "Khó khăn kinh tế và những tìm tòi trước đó đặt ra yêu cầu điều chỉnh tư duy, cơ chế và chính sách.",
+        "Đại hội VI năm 1986 là bước ngoặt đường lối; những chính sách như Khoán 10 tiếp tục cụ thể hóa và khuyến khích chủ động sản xuất.",
+        "Chuyển đổi trong nước đi cùng mở rộng quan hệ đối ngoại; kết quả xuất hiện qua nhiều bước, không đồng đều và không hoàn tất ngay năm 1986."
+      ],
+      "distinction": {
+        "title": "Bước ngoặt đường lối và thay đổi đã hoàn thành",
+        "text": "Đổi mới là một quá trình trên nhiều lĩnh vực, lấy kinh tế làm trọng tâm; không phải thay mọi cơ chế trong một ngày hoặc chỉ là một chính sách nông nghiệp."
+      },
+      "selfExplain": {
+        "prompt": "Hãy giải thích mối liên hệ giữa mốc 1986, Khoán 10 năm 1988 và sự chủ động của người sản xuất.",
+        "expectedPoints": [
+          "1986 xác định đường lối; các chính sách cụ thể được triển khai và điều chỉnh tiếp theo.",
+          "Khoán 10 góp phần phát huy chủ động, lao động và vốn của hộ nông dân; dùng thay đổi cơ chế để giải thích thay vì chỉ liệt kê hai mốc."
+        ]
+      },
+      "sourceIds": [
+        "doimoi",
+        "depth-pre1986-vna",
+        "modern-khoan10",
+        "depth-daihoi7",
+        "depth-daihoi9"
+      ]
+    },
+    {
+      "stage": 5,
+      "subperiod": 3,
+      "leadQuestion": "Gia nhập một tổ chức quốc tế có ý nghĩa gì ngoài việc thêm một mốc vào bảng thời gian?",
+      "connections": [
+        "Gia nhập ASEAN và bình thường hóa quan hệ với Hoa Kỳ năm 1995 mở rộng các khuôn khổ quan hệ trong điều kiện Đổi mới.",
+        "Hợp tác kinh tế đi cùng đàm phán và điều chỉnh chính sách, chứ không chỉ là tuyên bố tham gia.",
+        "Tư cách thành viên WTO có hiệu lực ngày 11/1/2007 sau khi hồ sơ được thông qua năm 2006; cần phân biệt các bước pháp lý."
+      ],
+      "distinction": {
+        "title": "ASEAN, WTO và ngày có hiệu lực",
+        "text": "ASEAN là hiệp hội khu vực, WTO là tổ chức thương mại toàn cầu; ngày nộp đơn, thông qua hồ sơ và trở thành thành viên không thay thế nhau."
+      },
+      "selfExplain": {
+        "prompt": "Hãy chỉ ra một điểm khác giữa ASEAN và WTO, rồi giải thích vì sao mốc 2006 không thay được mốc 2007.",
+        "expectedPoints": [
+          "Phân biệt phạm vi và chức năng của hai tổ chức, tránh chỉ ghép tên với năm.",
+          "Đàm phán và phê duyệt hồ sơ là các bước trước khi tư cách thành viên WTO có hiệu lực; ngày hiệu lực xác định việc chính thức trở thành thành viên."
+        ]
+      },
+      "sourceIds": [
+        "asean",
+        "us1995",
+        "wto",
+        "modern-trade1986"
+      ]
+    },
+    {
+      "stage": 5,
+      "subperiod": 4,
+      "leadQuestion": "Đánh giá hội nhập bằng cách nào để thấy cả cơ hội, kết quả và những vấn đề còn phải giải quyết?",
+      "connections": [
+        "WTO và các hiệp định thương mại mở rộng khuôn khổ hợp tác, đồng thời đặt ra những cam kết thực hiện.",
+        "EVFTA có hiệu lực năm 2020 là một mốc pháp lý; hiệu quả còn phụ thuộc khả năng đáp ứng cam kết và hoạt động của các chủ thể trong nước.",
+        "Khi đánh giá phát triển, cần đối chiếu tăng trưởng với phân phối cơ hội, sinh kế và bảo tồn văn hóa; đây là giai đoạn vẫn đang tiếp diễn."
+      ],
+      "distinction": {
+        "title": "Cam kết, cơ hội và kết quả",
+        "text": "Một hiệp định có hiệu lực không chứng minh mọi mục tiêu phát triển đã hoàn thành; số liệu tăng trưởng cũng không cho biết mọi nhóm dân cư hưởng lợi như nhau."
+      },
+      "selfExplain": {
+        "prompt": "Hãy nêu một bằng chứng cần có trước khi kết luận hội nhập đã cải thiện đời sống của mọi người.",
+        "expectedPoints": [
+          "Ngoài quy mô tăng trưởng, cần dữ liệu về thu nhập, việc làm hoặc mức nghèo và sự khác nhau giữa các nhóm.",
+          "Ghi rõ thời gian, phạm vi và nguồn; phân biệt cơ hội do khuôn khổ hợp tác tạo ra với kết quả đã được quan sát."
+        ]
+      },
+      "sourceIds": [
+        "wto",
+        "evfta",
+        "depth-poverty2022",
+        "modern-thanglongunesco"
+      ]
+    }
+  ],
+  "limits": [
+    "Đã đọc 13 bài tóm tắt hiện đại, phần học sâu/so sánh và các câu trắc nghiệm hiện đại; chưa thẩm định lại từng đường hình học bản đồ hay từng tệp video.",
+    "Chưa thấy lỗi niên đại lớn mới trong các mốc nhạy cảm 1945/1946, Genève 1954, Paris 1973, 1975/1976, WTO 2006/2007; các giới hạn này vốn đã được nêu khá đúng trong bản hiện tại.",
+    "Ghi chú giảng dạy là gợi ý suy luận dựa trên kiến thức và nguồn đã có; không phải trích nguyên văn, dự đoán đề thi hay cam kết người học đạt chuẩn chỉ sau khi làm trắc nghiệm.",
+    "Các nhận xét về diễn đạt dễ gây hiểu sai cần được root cân nhắc trước khi sửa các bản ghi có liên quan; không tự đổi đáp án hoặc ID của câu hỏi đang dùng."
+  ]
+}

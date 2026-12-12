@@ -1,0 +1,932 @@
+{
+  "reviewedOn": "2026-12-08",
+  "scope": "13 thời kỳ hiện đại; nghiên cứu bổ sung, không khẳng định hoàn tất toàn bộ ranh giới lịch sử",
+  "sources": {
+    "modern-map-danang1858": {
+      "title": "Cuộc kháng chiến ở mặt trận Đà Nẵng năm 1858",
+      "publisher": "Cổng thông tin thành phố Đà Nẵng",
+      "url": "https://cttdt.danangportal.gov.vn/vi/web/dng/w/cuoc-khang-chien-chong-xam-luoc-phap-dau-tien-cua-quan-va-dan-ta-o-mat-tran-da-nang-nam-1858-i",
+      "retrievedOn": "2026-12-08",
+      "webReference": "turn952221488search8"
+    },
+    "modern-map-truongdinh": {
+      "title": "Di tích Khởi nghĩa Trương Định",
+      "publisher": "Cục Di sản văn hóa",
+      "url": "https://dsvh.gov.vn/di-tich-khoi-nghia-truong-dinh-tinh-tien-giang-22181",
+      "retrievedOn": "2026-12-08",
+      "webReference": "turn831556972view1"
+    },
+    "modern-map-tanso": {
+      "title": "Đất phát khởi phong trào Cần Vương",
+      "publisher": "Cổng thông tin Cam Lộ; bài của Nguyễn Quang Trung Tiến",
+      "url": "https://camlo.quangtri.gov.vn/chi-tiet/-/view-article/1/1647661262130/1648521321884",
+      "retrievedOn": "2026-12-08",
+      "webReference": "turn866516890view1"
+    },
+    "modern-map-dongkinh": {
+      "title": "Đông Kinh Nghĩa Thục và tư tưởng cải cách giáo dục",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/VI/Articles/3096/12524/djong-kinh-nghia-thuc-va-tu-tuong-cai-cach-giao-duc.html",
+      "retrievedOn": "2026-12-08",
+      "webReference": "turn866516890view2"
+    },
+    "modern-map-xoviet": {
+      "title": "Danh mục di tích được lập hồ sơ xếp hạng năm 2025",
+      "publisher": "UBND tỉnh Nghệ An",
+      "url": "https://datafiles.nghean.gov.vn/nan-ubnd/1/steeringdocument/1127%20V%E1%BB%81%20vi%E1%BB%87c%20ph%C3%AA%20duy%E1%BB%87t%20danh%20m%E1%BB%A5c%20c%C3%A1c%20di%20t%C3%ADch%20%C4%91%C6%B0%E1%BB%A3c%20l%E1%BA%ADp%20h%E1%BB%93%20s%C6%A1%20x%E1%BA%BFp%20h%E1%BA%A1ng%20n%C4%83m%202025.pdf",
+      "retrievedOn": "2026-12-08",
+      "webReference": "turn866516890view3"
+    },
+    "modern-map-pacbo": {
+      "title": "Di tích lịch sử Pác Bó",
+      "publisher": "Cục Di sản văn hóa",
+      "url": "https://dsvh.gov.vn/di-tich-lich-su-pac-bo-2950",
+      "retrievedOn": "2026-12-08",
+      "webReference": "turn195800811view3"
+    },
+    "modern-map-tantrao": {
+      "title": "Di tích lịch sử Tân Trào",
+      "publisher": "Cục Di sản văn hóa",
+      "url": "https://dsvh.gov.vn/di-tich-lich-su-tan-trao-2949",
+      "retrievedOn": "2026-12-08",
+      "webReference": "turn195800811view2"
+    },
+    "modern-map-badinh1945": {
+      "title": "Từ Quốc dân Đại hội Tân Trào đến cuộc Tổng tuyển cử đầu tiên",
+      "publisher": "Cổng thông tin Quốc hội",
+      "url": "https://quochoi.vn/vanphongquochoi/cocautochuc/Pages/trang-chu.aspx?ItemID=51096",
+      "retrievedOn": "2026-12-08",
+      "webReference": "turn108126700search12"
+    },
+    "modern-map-opera": {
+      "title": "Nhà hát Lớn Hà Nội",
+      "publisher": "Cổng du lịch thành phố Hà Nội",
+      "url": "https://hanoigo.hanoi.gov.vn/destination/nha-hat-lon-ha-noi",
+      "retrievedOn": "2026-12-08",
+      "webReference": "turn322403567view0"
+    },
+    "modern-map-atk": {
+      "title": "Di tích lịch sử An toàn khu (ATK) Định Hóa",
+      "publisher": "Cục Di sản văn hóa",
+      "url": "https://dsvh.gov.vn/di-tich-lich-su-an-toan-khu-atk-dinh-hoa-2948",
+      "retrievedOn": "2026-12-08",
+      "webReference": "turn989802967view2"
+    },
+    "modern-map-dienbien": {
+      "title": "Tổng quan về Di tích lịch sử Điện Biên Phủ",
+      "publisher": "Sở Văn hóa, Thể thao và Du lịch tỉnh Điện Biên",
+      "url": "https://svhttdl.dienbien.gov.vn/ditich/pages/2011/Tong-quan-ve-di-tich-lich-su-Dien-Bien-Phu-4402.aspx",
+      "retrievedOn": "2026-12-08",
+      "webReference": "turn901920321search19"
+    },
+    "modern-map-hienluong": {
+      "title": "Di tích lịch sử Đôi bờ Hiền Lương–Bến Hải",
+      "publisher": "Cục Di sản văn hóa",
+      "url": "https://dsvh.gov.vn/di-tich-lich-su-doi-bo-hien-luong-ben-hai-2974",
+      "retrievedOn": "2026-12-08",
+      "webReference": "turn195800811view0"
+    },
+    "modern-map-cuchi": {
+      "title": "Di tích lịch sử Địa đạo Củ Chi",
+      "publisher": "Cục Di sản văn hóa",
+      "url": "https://dsvh.gov.vn/di-tich-lich-su-dia-dao-cu-chi-1490",
+      "retrievedOn": "2026-12-08",
+      "webReference": "turn195800811view1"
+    },
+    "modern-map-apbac": {
+      "title": "Lễ hội chiến thắng Ấp Bắc",
+      "publisher": "Cổng thông tin du lịch Đồng Tháp",
+      "url": "https://dulich.dongthap.gov.vn/vi/lhapbac",
+      "retrievedOn": "2026-12-08",
+      "webReference": "turn304738832search2"
+    },
+    "modern-map-doclap": {
+      "title": "Di tích lịch sử Dinh Độc Lập",
+      "publisher": "Cục Di sản văn hóa",
+      "url": "https://dsvh.gov.vn/di-tich-lich-su-dinh-doc-lap-2937",
+      "retrievedOn": "2026-12-08",
+      "webReference": "turn866516890view0"
+    },
+    "modern-map-buonmathuot": {
+      "title": "Chiến công trong chiến dịch Tây Nguyên năm 1975",
+      "publisher": "Bảo tàng Đắk Lắk",
+      "url": "https://daklakmuseum.vn/tin-tuc-su-kien/bai-viet/chien-cong-cua-su-doan-10-trong-chien-dich-tay-nguyen-giai-phong-hoan-toan-tinh-dak-lak-nam-1975?lng=vi",
+      "retrievedOn": "2026-12-08",
+      "webReference": "turn322403567view1"
+    },
+    "modern-map-hiepthuong": {
+      "title": "Quá trình hiệp thương đến thống nhất Nhà nước qua tài liệu lưu trữ 1975–1976",
+      "publisher": "Cục Văn thư và Lưu trữ nhà nước / Trung tâm Lưu trữ quốc giaIII",
+      "url": "https://luutru.gov.vn/nhin-lai-qua-trinh-hiep-thuong-chinh-tri-toi-tong-tuyen-cu-lan-thu-hai-va-ky-hop-dau-tien-cua-quoc-hoi-voi-cong-cuoc-thong-nhat-hai-mien-nam-bac-qua-tai-lieu-luu-tru-nam-1975-1976-432-vtlt.htm",
+      "retrievedOn": "2026-12-08",
+      "webReference": "turn831556972view3"
+    },
+    "modern-map-nationalassembly1976": {
+      "title": "Tổng tuyển cử và kỳ họp Quốc hội thống nhất năm 1976",
+      "publisher": "Thông tấn xã Việt Nam",
+      "url": "https://vnanet.vn/vi/tin-anh/thong-tin-tu-lieu-1011/50-nam-ngay-tong-tuyen-cu-bau-quoc-hoi-cua-nuoc-viet-nam-thong-nhat-2541976-2542026-moc-son-trong-lich-su-nuoc-nha-8724619.html?img=8716362",
+      "retrievedOn": "2026-12-08",
+      "webReference": "turn140925641search5"
+    },
+    "modern-map-dongdang1979": {
+      "title": "Tư liệu ảnh chiến đấu bảo vệ biên giới phía Bắc",
+      "publisher": "Đại học An ninh nhân dân; ảnh TTXVN",
+      "url": "https://dhannd.bocongan.gov.vn/bao-ve-bien-gioi-phia-bac-cuoc-chien-dau-chinh-nghia-cua-dan-toc-a-2071",
+      "retrievedOn": "2026-12-08",
+      "webReference": "turn322403567view3"
+    },
+    "modern-map-hoabinh": {
+      "title": "Lịch sử và phát triển Công ty Thủy điện Hòa Bình",
+      "publisher": "Công ty Thủy điện Hòa Bình / EVN",
+      "url": "https://www.thuydienhoabinh.vn/lich-su-va-phat-trien/",
+      "retrievedOn": "2026-12-08",
+      "webReference": "turn989802967view3"
+    },
+    "modern-map-congressvi": {
+      "title": "Đại hội đại biểu toàn quốc lần thứ VI",
+      "publisher": "Kho tư liệu, văn kiện Đảng",
+      "url": "https://tulieuvankien.dangcongsan.vn/ban-chap-hanh-trung-uong-dang/dai-hoi-dang/lan-thu-vi/dai-hoi-dai-bieu-toan-quoc-lan-thu-vi-cua-dang-19",
+      "retrievedOn": "2026-12-08",
+      "webReference": "turn322403567view2"
+    },
+    "modern-map-unesco-hue": {
+      "title": "Quần thể di tích Cố đô Huế",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/678/",
+      "retrievedOn": "2026-12-08",
+      "webReference": "turn219307058view0"
+    },
+    "modern-map-unesco-hoian": {
+      "title": "Đô thị cổ Hội An",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/948/",
+      "retrievedOn": "2026-12-08",
+      "webReference": "turn789291076view2",
+      "coordinateEvidence": "N15 52 60 E108 19 60"
+    },
+    "modern-map-unesco-myson": {
+      "title": "Thánh địa Mỹ Sơn",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/949/",
+      "retrievedOn": "2026-12-08",
+      "webReference": "turn789291076view3",
+      "coordinateEvidence": "N15 46 25.835 E108 6 33.008"
+    },
+    "modern-map-unesco-thanglong": {
+      "title": "Khu trung tâm Hoàng thành Thăng Long",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1328/",
+      "retrievedOn": "2026-12-08",
+      "webReference": "turn789291076view0",
+      "coordinateEvidence": "N21 2 15.072 E105 50 19.043"
+    },
+    "modern-map-unesco-trangan": {
+      "title": "Quần thể danh thắng Tràng An",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1438/",
+      "retrievedOn": "2026-12-08",
+      "webReference": "turn789291076view1",
+      "coordinateEvidence": "N20 15 24 E105 53 47"
+    },
+    "modern-map-genevaagreement": {
+      "title": "Agreement on the Cessation of Hostilities in Viet-Nam,20 July 1954",
+      "publisher": "Yale Law Library / bản văn điều ước",
+      "url": "https://avalon.law.yale.edu/20th_century/inch001.asp",
+      "retrievedOn": "2026-12-08",
+      "webReference": "turn989802967view1"
+    },
+    "modern-map-genevadeclaration": {
+      "title": "Final Declaration,21 July 1954",
+      "publisher": "Yale Law Library / bản văn Hội nghị Genève",
+      "url": "https://avalon.law.yale.edu/20th_century/inch005.asp",
+      "retrievedOn": "2026-12-08",
+      "webReference": "turn219307058view1"
+    },
+    "modern-map-admin2025": {
+      "title": "Nghị quyết 202/2025/QH 15",
+      "publisher": "Quốc hội / Cổng thông tin Chính phủ",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-202-2025-qh15-ve-sap-xep-don-vi-hanh-chinh-cap-tinh-119250612174148722.htm",
+      "retrievedOn": "2026-12-08",
+      "webReference": "turn501441428search2"
+    }
+  },
+  "points": [
+    {
+      "id": "modern-danang1858",
+      "name": "Đà Nẵng · mặt trận 1858–1860",
+      "kind": "battle",
+      "stage": 3,
+      "subperiod": 0,
+      "from": 1858,
+      "to": 1860,
+      "lon": 108.21,
+      "lat": 16.07,
+      "note": "Mặt trận kháng chiến chống cuộc tiến công của liên quân Pháp–Tây Ban Nha. Điểm đánh dấu thành phố, không phải phạm vi toàn bộ chiến trường.",
+      "sourceIds": [
+        "modern-map-danang1858"
+      ],
+      "locationPrecision": "approximate-locality",
+      "uncertaintyKm": 15,
+      "coordinateStatus": "cartographic-locality-reference",
+      "coordinateNote": "Điểm định vị khái quát của địa danh hiện nay; nguồn xác nhận địa điểm, không cung cấp tọa độ khảo sát. Không dùng để đo đạc hoặc xác định phạm vi chiến sự."
+    },
+    {
+      "id": "modern-gocong1861",
+      "name": "Gò Công · nghĩa quân Trương Định",
+      "kind": "resistance",
+      "stage": 3,
+      "subperiod": 0,
+      "from": 1861,
+      "to": 1864,
+      "lon": 106.67,
+      "lat": 10.36,
+      "note": "Vùng căn cứ và hoạt động của nghĩa quân Trương Định ở Nam Kỳ.",
+      "sourceIds": [
+        "modern-map-truongdinh"
+      ],
+      "locationPrecision": "approximate-locality",
+      "uncertaintyKm": 15,
+      "coordinateStatus": "cartographic-locality-reference",
+      "coordinateNote": "Điểm định vị khái quát của địa danh hiện nay; nguồn xác nhận địa điểm, không cung cấp tọa độ khảo sát. Không dùng để đo đạc hoặc xác định phạm vi chiến sự."
+    },
+    {
+      "id": "modern-tanso1885",
+      "name": "Cam Lộ · thành Tân Sở",
+      "kind": "resistance",
+      "stage": 3,
+      "subperiod": 1,
+      "from": 1885,
+      "to": 1885,
+      "lon": 106.96,
+      "lat": 16.77,
+      "note": "Địa danh gắn với việc ban Dụ Cần Vương tháng 7/1885; chỉ định vị khái quát vùng Tân Sở–Cam Lộ.",
+      "sourceIds": [
+        "modern-map-tanso"
+      ],
+      "locationPrecision": "approximate-locality",
+      "uncertaintyKm": 10,
+      "coordinateStatus": "cartographic-locality-reference",
+      "coordinateNote": "Điểm định vị khái quát của địa danh hiện nay; nguồn xác nhận địa điểm, không cung cấp tọa độ khảo sát. Không dùng để đo đạc hoặc xác định phạm vi chiến sự."
+    },
+    {
+      "id": "modern-dongkinh1907",
+      "name": "Hà Nội · Đông Kinh Nghĩa Thục",
+      "kind": "education",
+      "stage": 3,
+      "subperiod": 1,
+      "from": 1907,
+      "to": 1907,
+      "lon": 105.85,
+      "lat": 21.03,
+      "note": "Trường học yêu nước ra đời năm 1907, có cơ sở tại số 4 Hàng Đào; ký hiệu định vị khu phố cổ.",
+      "sourceIds": [
+        "modern-map-dongkinh"
+      ],
+      "locationPrecision": "approximate-locality",
+      "uncertaintyKm": 2,
+      "coordinateStatus": "cartographic-locality-reference",
+      "coordinateNote": "Điểm định vị khái quát của địa danh hiện nay; nguồn xác nhận địa điểm, không cung cấp tọa độ khảo sát. Không dùng để đo đạc hoặc xác định phạm vi chiến sự."
+    },
+    {
+      "id": "modern-benthuy1930",
+      "name": "Vinh · Bến Thủy 1930",
+      "kind": "event",
+      "stage": 3,
+      "subperiod": 2,
+      "from": 1930,
+      "to": 1930,
+      "lon": 105.7,
+      "lat": 18.65,
+      "note": "Ngã ba Bến Thủy gắn với cuộc đấu tranh của công nhân và nông dân ngày 1/5/1930.",
+      "sourceIds": [
+        "modern-map-xoviet"
+      ],
+      "locationPrecision": "approximate-locality",
+      "uncertaintyKm": 5,
+      "coordinateStatus": "cartographic-locality-reference",
+      "coordinateNote": "Điểm định vị khái quát của địa danh hiện nay; nguồn xác nhận địa điểm, không cung cấp tọa độ khảo sát. Không dùng để đo đạc hoặc xác định phạm vi chiến sự."
+    },
+    {
+      "id": "modern-thailao1930",
+      "name": "Hưng Nguyên · Thái Lão 1930",
+      "kind": "event",
+      "stage": 3,
+      "subperiod": 2,
+      "from": 1930,
+      "to": 1930,
+      "lon": 105.63,
+      "lat": 18.67,
+      "note": "Địa danh ghi dấu cuộc đấu tranh bị đàn áp ngày 12/9/1930 trong phong trào Xô viết Nghệ Tĩnh.",
+      "sourceIds": [
+        "modern-map-xoviet"
+      ],
+      "locationPrecision": "approximate-locality",
+      "uncertaintyKm": 5,
+      "coordinateStatus": "cartographic-locality-reference",
+      "coordinateNote": "Điểm định vị khái quát của địa danh hiện nay; nguồn xác nhận địa điểm, không cung cấp tọa độ khảo sát. Không dùng để đo đạc hoặc xác định phạm vi chiến sự."
+    },
+    {
+      "id": "modern-pacbo1941",
+      "name": "Pác Bó · căn cứ cách mạng",
+      "kind": "resistance",
+      "stage": 3,
+      "subperiod": 3,
+      "from": 1941,
+      "to": 1945,
+      "lon": 106.05,
+      "lat": 22.98,
+      "note": "Nơi Nguyễn Ái Quốc hoạt động sau khi về nước; Hội nghị Trung ương 8 diễn ra tại khu Pác Bó tháng 5/1941.",
+      "sourceIds": [
+        "modern-map-pacbo"
+      ],
+      "locationPrecision": "approximate-locality",
+      "uncertaintyKm": 3,
+      "coordinateStatus": "cartographic-locality-reference",
+      "coordinateNote": "Điểm định vị khái quát của địa danh hiện nay; nguồn xác nhận địa điểm, không cung cấp tọa độ khảo sát. Không dùng để đo đạc hoặc xác định phạm vi chiến sự."
+    },
+    {
+      "id": "modern-tantrao1945",
+      "name": "Tân Trào · tiền khởi nghĩa 1945",
+      "kind": "resistance",
+      "stage": 3,
+      "subperiod": 3,
+      "from": 1945,
+      "to": 1945,
+      "lon": 105.46,
+      "lat": 21.78,
+      "note": "Căn cứ tiền khởi nghĩa; Quốc dân Đại hội họp tại đình Tân Trào tháng 8/1945.",
+      "sourceIds": [
+        "modern-map-tantrao"
+      ],
+      "locationPrecision": "approximate-locality",
+      "uncertaintyKm": 5,
+      "coordinateStatus": "cartographic-locality-reference",
+      "coordinateNote": "Điểm định vị khái quát của địa danh hiện nay; nguồn xác nhận địa điểm, không cung cấp tọa độ khảo sát. Không dùng để đo đạc hoặc xác định phạm vi chiến sự."
+    },
+    {
+      "id": "modern-badinh1945",
+      "name": "Quảng trường Ba Đình · độc lập 1945",
+      "kind": "event",
+      "stage": 4,
+      "subperiod": 0,
+      "from": 1945,
+      "to": 1945,
+      "lon": 105.83,
+      "lat": 21.04,
+      "note": "Địa điểm Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập ngày 2/9/1945.",
+      "sourceIds": [
+        "modern-map-badinh1945"
+      ],
+      "locationPrecision": "approximate-locality",
+      "uncertaintyKm": 2,
+      "coordinateStatus": "cartographic-locality-reference",
+      "coordinateNote": "Điểm định vị khái quát của địa danh hiện nay; nguồn xác nhận địa điểm, không cung cấp tọa độ khảo sát. Không dùng để đo đạc hoặc xác định phạm vi chiến sự."
+    },
+    {
+      "id": "modern-opera1946",
+      "name": "Nhà hát Lớn Hà Nội · Quốc hội 1946",
+      "kind": "government",
+      "stage": 4,
+      "subperiod": 0,
+      "from": 1946,
+      "to": 1946,
+      "lon": 105.86,
+      "lat": 21.02,
+      "note": "Kỳ họp thứ nhất Quốc hội khóa I diễn ra tại Nhà hát Lớn ngày 2/3/1946.",
+      "sourceIds": [
+        "modern-map-opera"
+      ],
+      "locationPrecision": "approximate-locality",
+      "uncertaintyKm": 2,
+      "coordinateStatus": "cartographic-locality-reference",
+      "coordinateNote": "Điểm định vị khái quát của địa danh hiện nay; nguồn xác nhận địa điểm, không cung cấp tọa độ khảo sát. Không dùng để đo đạc hoặc xác định phạm vi chiến sự."
+    },
+    {
+      "id": "modern-atk1947",
+      "name": "ATK Định Hóa · căn cứ kháng chiến",
+      "kind": "resistance",
+      "stage": 4,
+      "subperiod": 1,
+      "from": 1947,
+      "to": 1954,
+      "lon": 105.59,
+      "lat": 21.8,
+      "note": "Cụm căn cứ làm việc của lãnh đạo kháng chiến; ký hiệu đại diện khu vực Định Hóa, không mô phỏng ranh giới ATK.",
+      "sourceIds": [
+        "modern-map-atk"
+      ],
+      "locationPrecision": "approximate-locality",
+      "uncertaintyKm": 15,
+      "coordinateStatus": "cartographic-locality-reference",
+      "coordinateNote": "Điểm định vị khái quát của địa danh hiện nay; nguồn xác nhận địa điểm, không cung cấp tọa độ khảo sát. Không dùng để đo đạc hoặc xác định phạm vi chiến sự."
+    },
+    {
+      "id": "modern-dienbien1954",
+      "name": "Điện Biên Phủ · chiến dịch 1954",
+      "kind": "battle",
+      "stage": 4,
+      "subperiod": 1,
+      "from": 1954,
+      "to": 1954,
+      "lon": 103.02,
+      "lat": 21.39,
+      "note": "Chiến trường chiến dịch Điện Biên Phủ; ký hiệu tại lòng chảo Mường Thanh, không thể hiện mọi trận địa.",
+      "sourceIds": [
+        "modern-map-dienbien"
+      ],
+      "locationPrecision": "approximate-locality",
+      "uncertaintyKm": 10,
+      "coordinateStatus": "cartographic-locality-reference",
+      "coordinateNote": "Điểm định vị khái quát của địa danh hiện nay; nguồn xác nhận địa điểm, không cung cấp tọa độ khảo sát. Không dùng để đo đạc hoặc xác định phạm vi chiến sự."
+    },
+    {
+      "id": "modern-hienluong1954",
+      "name": "Hiền Lương–Bến Hải · giới tuyến tạm thời",
+      "kind": "demarcation",
+      "stage": 4,
+      "subperiod": 2,
+      "from": 1954,
+      "to": 1972,
+      "lon": 107.07,
+      "lat": 17.0,
+      "note": "Điểm tham chiếu giới tuyến quân sự tạm thời sau Genève. Không phải biên giới quốc gia và không đại diện một đường thẳng trên toàn vĩ tuyến 17.",
+      "sourceIds": [
+        "modern-map-hienluong",
+        "modern-map-genevadeclaration",
+        "modern-map-genevaagreement"
+      ],
+      "locationPrecision": "approximate-locality",
+      "uncertaintyKm": 3,
+      "coordinateStatus": "cartographic-locality-reference",
+      "coordinateNote": "Điểm định vị khái quát của địa danh hiện nay; nguồn xác nhận địa điểm, không cung cấp tọa độ khảo sát. Không dùng để đo đạc hoặc xác định phạm vi chiến sự."
+    },
+    {
+      "id": "modern-cuchi1961",
+      "name": "Củ Chi · hệ thống địa đạo",
+      "kind": "resistance",
+      "stage": 4,
+      "subperiod": 2,
+      "from": 1961,
+      "to": 1972,
+      "lon": 106.46,
+      "lat": 11.14,
+      "note": "Hệ thống địa đạo phát triển thành mạng liên hoàn trong thời kỳ chiến tranh. Ký hiệu định vị vùng Bến Dược, không phải đường đi thực của địa đạo.",
+      "sourceIds": [
+        "modern-map-cuchi"
+      ],
+      "locationPrecision": "approximate-locality",
+      "uncertaintyKm": 10,
+      "coordinateStatus": "cartographic-locality-reference",
+      "coordinateNote": "Điểm định vị khái quát của địa danh hiện nay; nguồn xác nhận địa điểm, không cung cấp tọa độ khảo sát. Không dùng để đo đạc hoặc xác định phạm vi chiến sự."
+    },
+    {
+      "id": "modern-apbac1963",
+      "name": "Ấp Bắc · trận đánh 1963",
+      "kind": "battle",
+      "stage": 4,
+      "subperiod": 2,
+      "from": 1963,
+      "to": 1963,
+      "lon": 106.06,
+      "lat": 10.51,
+      "note": "Địa danh gắn với trận Ấp Bắc ngày 2/1/1963. Chỉ là điểm định vị khái quát khu vực Tân Phú.",
+      "sourceIds": [
+        "modern-map-apbac"
+      ],
+      "locationPrecision": "approximate-locality",
+      "uncertaintyKm": 5,
+      "coordinateStatus": "cartographic-locality-reference",
+      "coordinateNote": "Điểm định vị khái quát của địa danh hiện nay; nguồn xác nhận địa điểm, không cung cấp tọa độ khảo sát. Không dùng để đo đạc hoặc xác định phạm vi chiến sự."
+    },
+    {
+      "id": "modern-buonmathuot1975",
+      "name": "Buôn Ma Thuột · tháng 3/1975",
+      "kind": "battle",
+      "stage": 4,
+      "subperiod": 3,
+      "from": 1975,
+      "to": 1975,
+      "lon": 108.05,
+      "lat": 12.67,
+      "note": "Trận then chốt ở Buôn Ma Thuột mở màn tháng 3/1975 trong chiến dịch Tây Nguyên. Ký hiệu đại diện đô thị.",
+      "sourceIds": [
+        "modern-map-buonmathuot"
+      ],
+      "locationPrecision": "approximate-locality",
+      "uncertaintyKm": 10,
+      "coordinateStatus": "cartographic-locality-reference",
+      "coordinateNote": "Điểm định vị khái quát của địa danh hiện nay; nguồn xác nhận địa điểm, không cung cấp tọa độ khảo sát. Không dùng để đo đạc hoặc xác định phạm vi chiến sự."
+    },
+    {
+      "id": "modern-doclap1975",
+      "name": "Dinh Độc Lập · ngày 30/4/1975",
+      "kind": "event",
+      "stage": 4,
+      "subperiod": 3,
+      "from": 1975,
+      "to": 1975,
+      "lon": 106.7,
+      "lat": 10.78,
+      "note": "Di tích trung tâm Sài Gòn gắn với sự kiện ngày 30/4/1975.",
+      "sourceIds": [
+        "modern-map-doclap"
+      ],
+      "locationPrecision": "approximate-locality",
+      "uncertaintyKm": 2,
+      "coordinateStatus": "cartographic-locality-reference",
+      "coordinateNote": "Điểm định vị khái quát của địa danh hiện nay; nguồn xác nhận địa điểm, không cung cấp tọa độ khảo sát. Không dùng để đo đạc hoặc xác định phạm vi chiến sự."
+    },
+    {
+      "id": "modern-hiepthuong1975",
+      "name": "Sài Gòn · hiệp thương thống nhất",
+      "kind": "government",
+      "stage": 5,
+      "subperiod": 0,
+      "from": 1975,
+      "to": 1975,
+      "lon": 106.7,
+      "lat": 10.78,
+      "note": "Hội nghị hiệp thương chính trị tháng 11/1975 là bước chuẩn bị thống nhất Nhà nước; Dinh Độc Lập là địa điểm hội nghị.",
+      "sourceIds": [
+        "modern-map-hiepthuong",
+        "modern-map-doclap"
+      ],
+      "locationPrecision": "approximate-locality",
+      "uncertaintyKm": 2,
+      "coordinateStatus": "cartographic-locality-reference",
+      "coordinateNote": "Điểm định vị khái quát của địa danh hiện nay; nguồn xác nhận địa điểm, không cung cấp tọa độ khảo sát. Không dùng để đo đạc hoặc xác định phạm vi chiến sự."
+    },
+    {
+      "id": "modern-nationalassembly1976",
+      "name": "Hà Nội · Quốc hội thống nhất 1976",
+      "kind": "government",
+      "stage": 5,
+      "subperiod": 0,
+      "from": 1976,
+      "to": 1976,
+      "lon": 105.84,
+      "lat": 21.04,
+      "note": "Hội trường Ba Đình là nơi diễn ra kỳ họp Quốc hội chung năm 1976; bản đồ không đồng nhất thống nhất Nhà nước 1976 với thắng lợi quân sự 1975.",
+      "sourceIds": [
+        "modern-map-nationalassembly1976"
+      ],
+      "locationPrecision": "approximate-locality",
+      "uncertaintyKm": 2,
+      "coordinateStatus": "cartographic-locality-reference",
+      "coordinateNote": "Điểm định vị khái quát của địa danh hiện nay; nguồn xác nhận địa điểm, không cung cấp tọa độ khảo sát. Không dùng để đo đạc hoặc xác định phạm vi chiến sự."
+    },
+    {
+      "id": "modern-dongdang1979",
+      "name": "Đồng Đăng · chiến đấu biên giới 1979",
+      "kind": "battle",
+      "stage": 5,
+      "subperiod": 1,
+      "from": 1979,
+      "to": 1979,
+      "lon": 106.7,
+      "lat": 21.95,
+      "note": "Khu vực Đồng Đăng ghi dấu chiến đấu bảo vệ biên giới phía Bắc năm 1979. Ký hiệu địa danh, không thể hiện đường tiến quân hay vùng kiểm soát.",
+      "sourceIds": [
+        "modern-map-dongdang1979"
+      ],
+      "locationPrecision": "approximate-locality",
+      "uncertaintyKm": 5,
+      "coordinateStatus": "cartographic-locality-reference",
+      "coordinateNote": "Điểm định vị khái quát của địa danh hiện nay; nguồn xác nhận địa điểm, không cung cấp tọa độ khảo sát. Không dùng để đo đạc hoặc xác định phạm vi chiến sự."
+    },
+    {
+      "id": "modern-hoabinh1979",
+      "name": "Hòa Bình · xây dựng thủy điện",
+      "kind": "economy",
+      "stage": 5,
+      "subperiod": 1,
+      "from": 1979,
+      "to": 1985,
+      "lon": 105.32,
+      "lat": 20.82,
+      "note": "Công trình thủy điện trên sông Đà khởi công năm 1979, tiêu biểu cho hoạt động xây dựng sau chiến tranh.",
+      "sourceIds": [
+        "modern-map-hoabinh"
+      ],
+      "locationPrecision": "approximate-locality",
+      "uncertaintyKm": 5,
+      "coordinateStatus": "cartographic-locality-reference",
+      "coordinateNote": "Điểm định vị khái quát của địa danh hiện nay; nguồn xác nhận địa điểm, không cung cấp tọa độ khảo sát. Không dùng để đo đạc hoặc xác định phạm vi chiến sự."
+    },
+    {
+      "id": "modern-congressvi1986",
+      "name": "Hà Nội · Đại hội VI và Đổi mới",
+      "kind": "government",
+      "stage": 5,
+      "subperiod": 2,
+      "from": 1986,
+      "to": 1986,
+      "lon": 105.84,
+      "lat": 21.03,
+      "note": "Đại hội VI họp tại Hà Nội tháng 12/1986, khởi xướng đường lối Đổi mới. Điểm định vị thành phố, không khẳng định một tòa nhà cụ thể.",
+      "sourceIds": [
+        "modern-map-congressvi"
+      ],
+      "locationPrecision": "approximate-locality",
+      "uncertaintyKm": 10,
+      "coordinateStatus": "cartographic-locality-reference",
+      "coordinateNote": "Điểm định vị khái quát của địa danh hiện nay; nguồn xác nhận địa điểm, không cung cấp tọa độ khảo sát. Không dùng để đo đạc hoặc xác định phạm vi chiến sự."
+    },
+    {
+      "id": "modern-hue1993",
+      "name": "Huế · ghi danh di sản 1993",
+      "kind": "heritage",
+      "stage": 5,
+      "subperiod": 2,
+      "from": 1993,
+      "to": 1993,
+      "lon": 107.58,
+      "lat": 16.47,
+      "note": "Quần thể di tích Cố đô Huế được UNESCO ghi danh năm 1993, gắn với hoạt động bảo tồn và hợp tác văn hóa.",
+      "sourceIds": [
+        "modern-map-unesco-hue"
+      ],
+      "locationPrecision": "approximate-locality",
+      "uncertaintyKm": 5,
+      "coordinateStatus": "cartographic-locality-reference",
+      "coordinateNote": "Điểm định vị khái quát của địa danh hiện nay; nguồn xác nhận địa điểm, không cung cấp tọa độ khảo sát. Không dùng để đo đạc hoặc xác định phạm vi chiến sự."
+    },
+    {
+      "id": "modern-hoian1999",
+      "name": "Hội An · ghi danh di sản 1999",
+      "kind": "heritage",
+      "stage": 5,
+      "subperiod": 3,
+      "from": 1999,
+      "to": 1999,
+      "lon": 108.33333333333333,
+      "lat": 15.883333333333335,
+      "note": "Đô thị cổ được UNESCO ghi danh năm 1999; điểm tham chiếu không biểu diễn ranh giới toàn bộ di sản.",
+      "sourceIds": [
+        "modern-map-unesco-hoian"
+      ],
+      "locationPrecision": "published-reference-point",
+      "uncertaintyKm": 1,
+      "coordinateStatus": "published-reference-coordinate",
+      "coordinateNote": "Điểm tham chiếu do UNESCO công bố; không đại diện ranh giới di sản."
+    },
+    {
+      "id": "modern-myson1999",
+      "name": "Mỹ Sơn · ghi danh di sản 1999",
+      "kind": "heritage",
+      "stage": 5,
+      "subperiod": 3,
+      "from": 1999,
+      "to": 1999,
+      "lon": 108.10916888888889,
+      "lat": 15.773843055555556,
+      "note": "Khu đền tháp được UNESCO ghi danh năm 1999, góp phần vào bảo tồn và giao lưu văn hóa.",
+      "sourceIds": [
+        "modern-map-unesco-myson"
+      ],
+      "locationPrecision": "published-reference-point",
+      "uncertaintyKm": 1,
+      "coordinateStatus": "published-reference-coordinate",
+      "coordinateNote": "Điểm tham chiếu do UNESCO công bố; không đại diện ranh giới di sản."
+    },
+    {
+      "id": "modern-thanglong2010",
+      "name": "Hoàng thành Thăng Long · di sản 2010",
+      "kind": "heritage",
+      "stage": 5,
+      "subperiod": 4,
+      "from": 2010,
+      "to": 2010,
+      "lon": 105.83862305555554,
+      "lat": 21.03752,
+      "note": "Khu trung tâm Hoàng thành Thăng Long được UNESCO ghi danh năm 2010.",
+      "sourceIds": [
+        "modern-map-unesco-thanglong"
+      ],
+      "locationPrecision": "published-reference-point",
+      "uncertaintyKm": 1,
+      "coordinateStatus": "published-reference-coordinate",
+      "coordinateNote": "Điểm tham chiếu do UNESCO công bố; không đại diện ranh giới di sản."
+    },
+    {
+      "id": "modern-trangan2014",
+      "name": "Tràng An · di sản 2014",
+      "kind": "heritage",
+      "stage": 5,
+      "subperiod": 4,
+      "from": 2014,
+      "to": 2014,
+      "lon": 105.8963888888889,
+      "lat": 20.256666666666668,
+      "note": "Quần thể danh thắng Tràng An được UNESCO ghi danh năm 2014, kết hợp giá trị tự nhiên và văn hóa.",
+      "sourceIds": [
+        "modern-map-unesco-trangan"
+      ],
+      "locationPrecision": "published-reference-point",
+      "uncertaintyKm": 1,
+      "coordinateStatus": "published-reference-coordinate",
+      "coordinateNote": "Điểm tham chiếu do UNESCO công bố; không đại diện ranh giới di sản."
+    }
+  ],
+  "periods": [
+    {
+      "stage": 3,
+      "subperiod": 0,
+      "label": "1858–1884",
+      "dataStatus": "partial-estimate",
+      "note": "Có phục dựng nhà Nguyễn ở mốc1858; không kéo hình đó xuyên toàn bộ quá trình Pháp chiếm đất. Bổ sung các điểm chiến sự có tư liệu.",
+      "pointIds": [
+        "modern-danang1858",
+        "modern-gocong1861"
+      ]
+    },
+    {
+      "stage": 3,
+      "subperiod": 1,
+      "label": "1885–1930",
+      "dataStatus": "no-verified-polygon",
+      "note": "Chưa có lớp ranh giới thuộc địa và các khu vực bảo hộ đủ cơ sở số hóa trong nguồn đang dùng; có thể hiển thị điểm sự kiện, nền địa lý tham chiếu và tư liệu gốc.",
+      "pointIds": [
+        "modern-tanso1885",
+        "modern-dongkinh1907"
+      ]
+    },
+    {
+      "stage": 3,
+      "subperiod": 2,
+      "label": "1930–1939",
+      "dataStatus": "no-verified-polygon",
+      "note": "Không dùng tỉnh hiện nay thay ranh giới thời thuộc địa. Dùng địa điểm phong trào có nguồn, không tô vùng phong trào thành lãnh thổ chủ quyền.",
+      "pointIds": [
+        "modern-benthuy1930",
+        "modern-thailao1930"
+      ]
+    },
+    {
+      "stage": 3,
+      "subperiod": 3,
+      "label": "1939–1945",
+      "dataStatus": "no-verified-polygon",
+      "note": "Quân Nhật hiện diện và bộ máy Pháp thay đổi theo mốc; điểm căn cứ không có nghĩa toàn bộ tỉnh do một bên kiểm soát.",
+      "pointIds": [
+        "modern-pacbo1941",
+        "modern-tantrao1945"
+      ]
+    },
+    {
+      "stage": 4,
+      "subperiod": 0,
+      "label": "1945–1946",
+      "dataStatus": "no-verified-control-polygon",
+      "note": "Không có lớp vùng kiểm soát đầy đủ. Bản đồ nhà nước, lực lượng hiện diện và địa giới hành chính là ba khái niệm khác nhau.",
+      "pointIds": [
+        "modern-badinh1945",
+        "modern-opera1946"
+      ]
+    },
+    {
+      "stage": 4,
+      "subperiod": 1,
+      "label": "1946–1954",
+      "dataStatus": "no-verified-control-polygon",
+      "note": "Không tô liên tục một hình chung cho chín năm kháng chiến; vùng kiểm soát đan xen và biến đổi. Các điểm chiến dịch được gắn năm.",
+      "pointIds": [
+        "modern-atk1947",
+        "modern-dienbien1954"
+      ]
+    },
+    {
+      "stage": 4,
+      "subperiod": 2,
+      "label": "1954–1973",
+      "dataStatus": "partial-estimate",
+      "note": "Nguồn Cliopatria có hai lớp1956–1966 nhưng là phục dựng khái quát. Giới tuyến quân sự tạm thời không phải biên giới quốc gia; năm1972 không dùng đường kiểm soát1954 như thực trạng.",
+      "pointIds": [
+        "modern-hienluong1954",
+        "modern-cuchi1961",
+        "modern-apbac1963"
+      ]
+    },
+    {
+      "stage": 4,
+      "subperiod": 3,
+      "label": "1973–1975",
+      "dataStatus": "excluded-incomplete-control",
+      "note": "Giữ loại bỏ lớp hai mảng hiện có: chưa phản ánh Chính phủ Cách mạng lâm thời và các vùng kiểm soát đan xen. Chỉ bổ sung điểm chiến dịch và địa điểm sự kiện đã đối chiếu.",
+      "pointIds": [
+        "modern-buonmathuot1975",
+        "modern-doclap1975"
+      ]
+    },
+    {
+      "stage": 5,
+      "subperiod": 0,
+      "label": "1975–1976",
+      "dataStatus": "partial-estimate",
+      "note": "Phân biệt sau30/4/1975 với thống nhất Nhà nước2/7/1976. Phục dựng gắn nhãn1976 không đại diện mọi ngày của năm1976.",
+      "pointIds": [
+        "modern-hiepthuong1975",
+        "modern-nationalassembly1976"
+      ]
+    },
+    {
+      "stage": 5,
+      "subperiod": 1,
+      "label": "1976–1986",
+      "dataStatus": "scholarly-estimate",
+      "note": "Có phục dựng quốc gia1976–2024 trong nguồn cũ, phải giữ nhãnước tính; không coi đó là lớp khảo sát biên giới ở từng năm hoặc bản đồ tác chiến1979.",
+      "pointIds": [
+        "modern-dongdang1979",
+        "modern-hoabinh1979"
+      ]
+    },
+    {
+      "stage": 5,
+      "subperiod": 2,
+      "label": "1986–1995",
+      "dataStatus": "scholarly-estimate",
+      "note": "Giữ phục dựng có nguồn và nhãnước tính; không lấy số liệu diện tích hiện nay làm diện tích đã được xác định cho mọi năm.",
+      "pointIds": [
+        "modern-congressvi1986",
+        "modern-hue1993"
+      ]
+    },
+    {
+      "stage": 5,
+      "subperiod": 3,
+      "label": "1995–2007",
+      "dataStatus": "scholarly-estimate",
+      "note": "Phục dựng có thể minh họa phạm vi quốc gia; chưa có bộ địa giới tỉnh trùng mọi mốc trong giai đoạn. Điểm hội nhập văn hóa gắn năm ghi danh.",
+      "pointIds": [
+        "modern-hoian1999",
+        "modern-myson1999"
+      ]
+    },
+    {
+      "stage": 5,
+      "subperiod": 4,
+      "label": "2007–nay",
+      "dataStatus": "dated-snapshots",
+      "note": "Có mốc địa giới2009(63 tỉnh/thành) và sau01/07/2025(34). Không tự gắn bản đồ2025 cho2007 hoặc cho2026 như snapshotđãđốichiếu; có thể chọn riêng mốc2025 để xem dữ liệu gần nhất.",
+      "pointIds": [
+        "modern-thanglong2010",
+        "modern-trangan2014"
+      ]
+    }
+  ],
+  "boundaryFindings": [
+    {
+      "topic": "Địa giới hiện đại",
+      "status": "existing-data-adequate-for-snapshot",
+      "note": "Đã có 34 tỉnh, thành theo bộ GSO/OCHA mốc 2025; nghị quyết xác nhận sắp xếp năm 2025. Trang HDX không mở trực tiếp qua công cụ web trong lượt này; metadata được đối chiếu gián tiếp qua hai catalog, không tuyên bố đã tải bộ GIS mới. Chưa tìm được bộ GIS lịch sử đầy đủ cho 1858–2007 trong lượt rà soát.",
+      "sourceIds": [
+        "modern-map-admin2025"
+      ],
+      "metadataReferences": [
+        "turn501441428search0",
+        "turn501441428search8"
+      ]
+    },
+    {
+      "topic": "Giới tuyến1954",
+      "status": "text-verified-no-authoritative-vector",
+      "note": "Điều 1 Hiệp định đình chiến xác định giới tuyến theo bản đồ phụ lục; đoạn 6 Tuyên bố cuối cùng nói rõ không phải biên giới chính trị hay lãnh thổ. Chưa tìm được vector từ bản đồ phụ lục đủ cơ sở để tích hợp, vì vậy không thêm một đường thẳng ở vĩ tuyến 17.",
+      "sourceIds": [
+        "modern-map-genevaagreement",
+        "modern-map-genevadeclaration"
+      ]
+    },
+    {
+      "topic": "Vùng kiểm soát1973–1975",
+      "status": "retain-exclusion",
+      "note": "Đề nghị giữ loại bỏ lớp tô hai vùng hiện có, vì các chính quyền và khu vực kiểm soát đan xen không được phản ánh đầy đủ. Điểm trận đánh không cho phép suy ra polygon kiểm soát.",
+      "sourceIds": []
+    }
+  ],
+  "corrections": [
+    {
+      "file": "subperiod-reading.json",
+      "path": "entries(stage5,subperiod2).people(NguyễnVănLinh).role",
+      "current": "Được bầu làm Tổng Bí thư tại Đại hộiVI.",
+      "suggested": "Được Ban Chấp hành Trung ương khóa VI bầu làm Tổng Bí thư tại Hội nghị lần thứ nhất tháng 12/1986.",
+      "sourceIds": [
+        "modern-map-congressvi"
+      ],
+      "reason": "Nêu đúng chủ thể bầu cử; Đại hội bầu Ban Chấp hành Trung ương, Trung ương bầu Tổng Bí thư."
+    },
+    {
+      "topic": "Hiệp thương1975",
+      "suggested": "Ở thẻ điểm, dùng tháng 11/1975. Nguồn lưu trữ ghi Hội nghị hiệp thương diễn ra 15–21/11, còn trang DSVH về Dinh Độc Lập ghi 16–21/11; cần ưu tiên hồ sơ lưu trữ nếu nêu đủ ngày.",
+      "sourceIds": [
+        "modern-map-hiepthuong",
+        "modern-map-doclap"
+      ]
+    }
+  ],
+  "coordinatePolicy": "23 điểm định vị khái quát địa danh hiện nay và 4 điểm tham chiếu do UNESCO công bố. Không gọi toàn bộ 27 điểm là tọa độ khảo sát. UI cần có nhãn “Định vị khái quát”, thể hiện thông tin về độ chính xác và không nối các điểm thành biên giới.",
+  "limitations": [
+    "Chưa có bộ GIS mới đủ cơ sở để hoàn chỉnh ranh giới tỉnh, phủ ở mọi thời kỳ.",
+    "Các điểm gần đúng được làm tròn hai chữ số thập phân, dùng cho bản đồ học tập toàn quốc. Nguồn thường xác nhận địa danh hoặc địa chỉ, không cung cấp tọa độ GPS.",
+    "Các mốc di sản 1993, 1999, 2010 và 2014 là sự kiện ghi danh hiện đại, không phải niên đại xây dựng di tích."
+  ]
+}

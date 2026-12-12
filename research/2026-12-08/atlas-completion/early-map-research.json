@@ -1,0 +1,1200 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-08",
+  "scope": "Nghiên cứu có giới hạn cho28 thời kỳ thuộc ba giai đoạn đầu; bổ sung điểm di tích và trung tâm, chưa tìm được hình học mới đủ đối chiếu để lấp mọi khoảng thiếu.",
+  "sources": {
+    "early-geo-gialai": {
+      "title": "Danh mục địa danh Gia Lai – Thông tư 04/2021/TT-BTNMT",
+      "publisher": "Bộ Tài nguyên và Môi trường; bản PDF cổng tỉnh Bình Định",
+      "url": "https://binhdinh.gov.vn/upload/2005340/20220109/04-2021-tt-btnmt_Signed.pdf",
+      "retrievedOn": "2026-12-08",
+      "evidenceRef": "turn461493145view0",
+      "note": "Trang24: tọa độ trung tâm Rộc Tưng; trang21: Tây Sơn Thượng Đạo. Đây là điểm địa danh hiện nay, không phải ranh giới di tích cổ."
+    },
+    "early-geo-vinhphuc": {
+      "title": "Danh mục địa danh Vĩnh Phúc",
+      "publisher": "Bộ Tài nguyên và Môi trường / Cơ sở dữ liệu quốc gia về văn bản pháp luật",
+      "url": "https://vbpl.vn/FileData/TW/Lists/vbpq/Attachments/135222/VanBanGoc_phu%20luc%20dia%20danh%20vinh%20phuc.pdf",
+      "retrievedOn": "2026-12-08",
+      "evidenceRef": "turn461493145view1",
+      "note": "Trang81: điểm địa danh Di tích khảo cổ học Đồng Đậu."
+    },
+    "early-geo-bacninh": {
+      "title": "Danh mục địa danh Bắc Ninh – Thông tư05/2018/TT-BTNMT",
+      "publisher": "Bộ Tài nguyên và Môi trường",
+      "url": "https://vupc.mae.gov.vn/Data/files/05-2018-tt-btnmt.pdf",
+      "retrievedOn": "2026-12-08",
+      "evidenceRef": "turn461493145view2",
+      "note": "Trang66: Thành cổ Luy Lâu và Chùa Dâu; không đồng nhất Luy Lâu với vị trí Long Biên đang tranh luận."
+    },
+    "early-geo-ninhbinh": {
+      "title": "Danh mục địa danh Ninh Bình – Thông tư06/2019/TT-BTNMT",
+      "publisher": "Bộ Tài nguyên và Môi trường / Công báo Chính phủ",
+      "url": "https://congbao.cdnchinhphu.vn/CongBaoCP/CongBao/2019/8/29485/27726-1-679-680.pdf",
+      "retrievedOn": "2026-12-08",
+      "evidenceRef": "turn521811948view0",
+      "note": "Trang có xã Trường Yên: điểm địa danh đền Vua Đinh Tiên Hoàng và đền Vua Lê Đại Hành. Vị trí đền hiện nay chỉ làm mốc định vị khu kinh đô."
+    },
+    "early-geo-hanoi": {
+      "title": "Danh mục địa danh Hà Nội – Thông tư10/2022/TT-BTNMT",
+      "publisher": "Bộ Tài nguyên và Môi trường; bản PDF cơ sở dữ liệu văn bản Điện Biên",
+      "url": "https://qppl.dienbien.gov.vn/qlvb/vbpq.nsf/3d0f058120469ad34725726600365420/E8F13B543E3B1D30472588D4000D7CF9/%24file/10-2022-tt-btnmt_Signed.pdf",
+      "retrievedOn": "2026-12-08",
+      "evidenceRef": "turn390740474view0",
+      "note": "Trang214: thành cổ Hai Bà Trưng21°09′25″N105°44′00″E; đền ở21°09′24″N105°43′59″E. Không dùng đền Đồng Nhân thay cho trung tâm Mê Linh."
+    },
+    "early-geo-archaeo2022": {
+      "title": "Phân tích bào tử phấn hoa tại các di chỉ khảo cổ đồng bằng Bắc Bộ – bảng tọa độ",
+      "publisher": "Thông báo khoa học Bảo tàng Lịch sử Quốc gia, số1/2022",
+      "url": "https://baotanglichsu.vn/DataFiles/2023/01/News/Tieng%20Viet/4.1.2023/Thong%20bao%20KH%20so%201%20nam%202022/003.pdf",
+      "retrievedOn": "2026-12-08",
+      "evidenceRef": "turn461493145view3",
+      "note": "Bảng1: Bãi Mèn/Đồng Vông và Đình Tràng. Một tọa độ Thành Dền trong bảng khác bài khai quật; không dùng điểm Thành Dền để tránh lỗi chép."
+    },
+    "early-coloa-heritage": {
+      "title": "Quần thể thành Cổ Loa – hồ sơ Danh sách dự kiến",
+      "publisher": "Ủy ban Quốc gia UNESCO Việt Nam / UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/tentativelists/7056/",
+      "retrievedOn": "2026-12-08",
+      "evidenceRef": "turn553960989view0",
+      "note": "Đệ trình16/10/2026; chưa phải danh hiệu Di sản thế giới được ghi danh. Tọa độ danh nghĩa của quần thể, không xác định từng hố khai quật."
+    },
+    "early-coloa-dsvh": {
+      "title": "Di tích lịch sử, kiến trúc nghệ thuật và khảo cổ Cổ Loa",
+      "publisher": "Cục Di sản văn hóa",
+      "url": "https://dsvh.gov.vn/di-tich-lich-su-kien-truc-nghe-thuat-va-khao-co-co-loa-2958",
+      "retrievedOn": "2026-12-08",
+      "evidenceRef": "turn442127489view0",
+      "note": ""
+    },
+    "early-coloa-ngo": {
+      "title": "Ngô Quyền xưng vương và định đô tại Cổ Loa năm939",
+      "publisher": "Ban Quản lý khu di tích Cổ Loa",
+      "url": "https://thanhcoloa.vn/ky-niem-1084-nam-ngo-quyen-xung-vuong-va-dinh-do-tai-co-loa-939-2023",
+      "retrievedOn": "2026-12-08",
+      "evidenceRef": "turn442127489view5",
+      "note": ""
+    },
+    "early-thanglong-geo": {
+      "title": "Tọa độ Khu trung tâm Hoàng thành Thăng Long",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1328/maps/",
+      "retrievedOn": "2026-12-08",
+      "evidenceRef": "turn751670401view3",
+      "note": "Điểm UNESCO21°02′15.072″N105°50′19.043″E thuộc khu di sản hiện nay, không là toàn bộ thành Đại La/Đông Quan/Đông Kinh."
+    },
+    "early-thanglong-history": {
+      "title": "Khu trung tâm Hoàng thành Thăng Long – lịch sử và địa tầng",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1328",
+      "retrievedOn": "2026-12-08",
+      "evidenceRef": "turn532501284search4",
+      "note": ""
+    },
+    "early-daila": {
+      "title": "Tống Bình trước thời Thăng Long",
+      "publisher": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+      "url": "https://hoangthanhthanglong.vn/tong-binh-thang-tram-truoc-thoi-thang-long/",
+      "retrievedOn": "2026-12-08",
+      "evidenceRef": "turn802258692view1",
+      "note": "Chỉ dùng vai trò trung tâm tại Đại La; không lấy các chi tiết truyền thuyết hoặc niên đại An Nam đô hộ phủ trên bài này làm chuẩn."
+    },
+    "early-trangan-geo": {
+      "title": "Tràng An – tọa độ quần thể",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1438/maps/",
+      "retrievedOn": "2026-12-08",
+      "evidenceRef": "turn553960989view1",
+      "note": "Tọa độ quần thể Tràng An, không phải Hoa Lư. Hai điểm được tách riêng."
+    },
+    "early-trangan-history": {
+      "title": "Tràng An – tư liệu cư trú tiền sử",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1438",
+      "retrievedOn": "2026-12-08",
+      "evidenceRef": "turn751670401view6",
+      "note": ""
+    },
+    "early-ho-geo": {
+      "title": "Thành nhà Hồ – tọa độ Thành nội",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1358/maps/",
+      "retrievedOn": "2026-12-08",
+      "evidenceRef": "turn751670401view2",
+      "note": ""
+    },
+    "early-ho-history": {
+      "title": "Thành nhà Hồ – quá trình xây dựng và vai trò kinh đô",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1358/",
+      "retrievedOn": "2026-12-08",
+      "evidenceRef": "turn532501284search3",
+      "note": ""
+    },
+    "early-hoian-geo": {
+      "title": "Hội An – tọa độ đô thị cổ",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/948/maps/",
+      "retrievedOn": "2026-12-08",
+      "evidenceRef": "turn442127489view2",
+      "note": ""
+    },
+    "early-hoian-history": {
+      "title": "Hội An – thương cảng thế kỷXV–XIX",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/948",
+      "retrievedOn": "2026-12-08",
+      "evidenceRef": "turn442127489view3",
+      "note": ""
+    },
+    "early-hue-geo": {
+      "title": "Quần thể di tích Huế – tọa độ Kinh thành",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/678/maps/",
+      "retrievedOn": "2026-12-08",
+      "evidenceRef": "turn442127489view1",
+      "note": "Điểm công trình hiện nay giúp định vị Phú Xuân; không coi toàn bộ hình thái Kinh thành Nguyễn đã tồn tại dưới Tây Sơn."
+    },
+    "early-vanlai": {
+      "title": "Không gian văn hóa Vạn Lại – Yên Trường",
+      "publisher": "Đỗ Thanh Mai, Lê Thị Thảo – Tạp chí khoa học Trường Đại học Văn hóa, Thể thao và Du lịch Thanh Hóa,2023",
+      "url": "https://tckh.dvtdt.edu.vn/index.php/tckh/article/download/157/164/191",
+      "retrievedOn": "2026-12-08",
+      "evidenceRef": "turn802258692view0",
+      "note": "DOI10.55988/2588-1264/114. Tọa độ là điểm di tích theo bản đồ được tác giả dẫn; không số hóa thành ranh giới kinh đô."
+    },
+    "early-ankhe-history": {
+      "title": "Bảo tồn các di tích sơ kỳ đá cũ An Khê",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/3127/69687/bao-ton-van-minh-nhan-loai-tai-an-khe.html",
+      "retrievedOn": "2026-12-08",
+      "evidenceRef": "turn751670401view1",
+      "note": ""
+    },
+    "early-me-linh-history": {
+      "title": "Đền Hai Bà Trưng và thành cổ Mê Linh",
+      "publisher": "Bộ Văn hóa, Thể thao và Du lịch",
+      "url": "https://bvhttdl.gov.vn/Pages/chi-tiet.aspx?url=%2Fden-hai-ba-trung-diem-du-lich-van-hoa-tam-linh-dac-biet-cho-ban-kham-pha-khi-den-me-linh-ha-noi-20220214090514908.htm",
+      "retrievedOn": "2026-12-08",
+      "evidenceRef": "turn233935431search12",
+      "note": ""
+    },
+    "early-luylau": {
+      "title": "Luy Lâu – vị trí và vấn đề Long Biên",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/VI/Articles/3096/6615/tu-luy-lau-long-bien-djen-thang-long-ha-noi-i.html",
+      "retrievedOn": "2026-12-08",
+      "evidenceRef": "turn751670401view5",
+      "note": "Bài có mốc149TCN không nhất quán với niên đại179TCN của web; không dùng mốc149TCN. Đoạn cuối ghi Long Biên còn nhiều giả thuyết vị trí."
+    },
+    "predongson": {
+      "title": "Phùng Nguyên, Đồng Đậu và Gò Mun",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/4016/cac-van-hoa-tien-djong-son-phung-nguyen-djong-djau-go-mun-khoang-4-000-2-500-nam-cach-ngay-nay"
+    },
+    "aulac": {
+      "title": "Giả thuyết về sự thành lập nước Âu Lạc",
+      "publisher": "Ban Quản lý khu di tích Cổ Loa",
+      "url": "https://thanhcoloa.vn/thanh-lap-nha-nuoc-au-lac"
+    },
+    "trung40": {
+      "title": "Cuộc khởi nghĩa Hai Bà Trưng (năm 40–43 sau Công nguyên)",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/VI/Articles/3098/13485/cuoc-khoi-nghia-hai-ba-trung-nam-40-43-sau-cong-nguyen.html"
+    },
+    "culture1_10": {
+      "title": "Cuộc đấu tranh bảo tồn và tiếp thu, phát triển nền văn hóa dân tộc, thế kỷ 1–10",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/4044/cuoc-djau-tranh-bao-ton-va-tiep-thu-phat-trien-nen-van-hoa-dan-toc-the-ky-1-10"
+    },
+    "vanxuan": {
+      "title": "Vạn Xuân và các chính quyền tự chủ, 544–602",
+      "publisher": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài, Bộ Ngoại giao",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/vii.-nha-tien-ly-va-nha-trieu-58-nam-544-602-quoc-hieu-van-xuan-kinh-do-long-bien.html"
+    },
+    "dinhunification": {
+      "title": "Nhà Đinh với sự nghiệp thống nhất đất nước",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/VI/Articles/3096/10060/nha-djinh-voi-su-nghiep-thong-nhat-djat-nuoc.html"
+    },
+    "lehoan": {
+      "title": "Lê Hoàn lên ngôi năm 980 và kháng chiến chống Tống năm 981",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/VI/Articles/3097/15910/mua-xuan-nam-981-khang-chien-chong-quan-tong-lan-thu-nhat-thang-loi.html"
+    },
+    "ly": {
+      "title": "Thời Lý, 1009–1225",
+      "publisher": "Bảo tàng Lịch sử TP. Hồ Chí Minh",
+      "url": "https://www.baotanglichsutphcm.com.vn/trung-bay/trung-bay-thuong-xuyen/lich-su-viet-nam-tu-thoi-nguyen-thuy-den-thoi-nguyen/phong-4-thoi-ly-1009-1225"
+    },
+    "tran": {
+      "title": "Thời Trần–Hồ và cách ghi 1225/1226",
+      "publisher": "Bảo tàng Lịch sử TP. Hồ Chí Minh",
+      "url": "https://www.baotanglichsutphcm.com.vn/phong-5-thoi-tran-ho-1226--1407"
+    },
+    "ho": {
+      "title": "Nhà Hồ, Đại Ngu và cuộc xâm lược của nhà Minh",
+      "publisher": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài, Bộ Ngoại giao",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xv.-nha-ho-1400-1407-quoc-hieu-dai-ngu-kinh-do-tay-do-thanh-hoa-.html"
+    },
+    "leandmac": {
+      "title": "Lê sơ, Mạc, Lê Trung hưng và các cuộc phân tranh",
+      "publisher": "Bảo tàng Lịch sử TP. Hồ Chí Minh",
+      "url": "https://www.baotanglichsutphcm.com.vn/trung-bay/trung-bay-thuong-xuyen/lich-su-viet-nam-tu-thoi-nguyen-thuy-den-thoi-nguyen/phong-9-thoi-le-so-mac-le-trung-hung-1428--1788"
+    },
+    "mac": {
+      "title": "Nhà Mạc tại Thăng Long và ở Cao Bằng",
+      "publisher": "Bảo tàng Lịch sử Quốc gia — nghiên cứu Trần Thị Vinh",
+      "url": "https://baotanglichsuquocgia.vn/vi/Articles/3129/17861/nha-mac-va-thoi-djai-nha-mac-hon-hai-muoi-nam-nghien-cuu-va-nhan-thuc.html"
+    },
+    "letrunghung": {
+      "title": "Nhà Lê Trung hưng, 1533–1788",
+      "publisher": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài, Bộ Ngoại giao",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xx.-nha-le-trung-hung-255-nam-1533-1788-.html"
+    },
+    "hoianlife": {
+      "title": "Di tích kiến trúc nghệ thuật Đô thị cổ Hội An",
+      "publisher": "Cục Di sản văn hóa",
+      "url": "https://dsvh.gov.vn/di-tich-kien-truc-nghe-thuat-do-thi-co-hoi-an-2942"
+    },
+    "tayson": {
+      "title": "Phong trào và triều Tây Sơn, 1771–1802",
+      "publisher": "Bảo tàng Lịch sử TP. Hồ Chí Minh",
+      "url": "https://www.baotanglichsutphcm.com.vn/trung-bay/trung-bay-thuong-xuyen/lich-su-viet-nam-tu-thoi-nguyen-thuy-den-thoi-nguyen/phong-10-thoi-tay-son-1771-1802"
+    },
+    "nguyen": {
+      "title": "Triều Nguyễn, 1802–1945",
+      "publisher": "Bảo tàng Lịch sử TP. Hồ Chí Minh",
+      "url": "https://www.baotanglichsutphcm.com.vn/trung-bay/trung-bay-thuong-xuyen/lich-su-viet-nam-tu-thoi-nguyen-thuy-den-thoi-nguyen/phong-12-thoi-nguyen-1802--1945"
+    }
+  },
+  "points": [
+    {
+      "id": "early-roc-tung",
+      "name": "Rộc Tưng · kỹ nghệ đá cũ An Khê",
+      "kind": "archaeology",
+      "stage": 0,
+      "subperiod": 0,
+      "to": -8000,
+      "lon": 108.6752778,
+      "lat": 14.0422222,
+      "note": "Cụm di tích sơ kỳ đá cũ; niên đại khảo cổ được trình bày dưới dạng ước lượng.",
+      "sourceIds": [
+        "early-geo-gialai",
+        "early-ankhe-history"
+      ],
+      "locationPrecision": "Điểm định vị di tích hiện nay theo nguồn; không phải ranh giới lịch sử.",
+      "from": -800000
+    },
+    {
+      "id": "early-trangan-prehistory",
+      "name": "Tràng An · dấu tích cư trú tiền sử",
+      "kind": "archaeology",
+      "stage": 0,
+      "subperiod": 1,
+      "to": -2000,
+      "lon": 105.8963889,
+      "lat": 20.2566667,
+      "note": "Điểm quần thể có chuỗi di tích cư trú tiền sử; không là một nhà nước.",
+      "sourceIds": [
+        "early-trangan-geo",
+        "early-trangan-history"
+      ],
+      "locationPrecision": "Tọa độ danh nghĩa toàn quần thể UNESCO; không phải tọa độ một hang hay hố khai quật.",
+      "from": -8000
+    },
+    {
+      "id": "early-bai-men",
+      "name": "Bãi Mèn – Đồng Vông · Phùng Nguyên",
+      "kind": "archaeology",
+      "stage": 0,
+      "subperiod": 2,
+      "to": -1500,
+      "lon": 105.8775,
+      "lat": 21.1091667,
+      "note": "Địa điểm khảo cổ có lớp Phùng Nguyên trong khu vực Cổ Loa.",
+      "sourceIds": [
+        "early-geo-archaeo2022",
+        "early-coloa-dsvh"
+      ],
+      "locationPrecision": "Tọa độ chung hai địa điểm trong bảng nghiên cứu; dùng định vị khái quát.",
+      "from": -2000
+    },
+    {
+      "id": "early-dong-dau",
+      "name": "Đồng Đậu · di chỉ khảo cổ",
+      "kind": "archaeology",
+      "stage": 0,
+      "subperiod": 3,
+      "to": -1000,
+      "lon": 105.5863889,
+      "lat": 21.2344444,
+      "note": "Di chỉ đặt tên cho văn hóa Đồng Đậu; không phải một tỉnh hay kinh đô.",
+      "sourceIds": [
+        "early-geo-vinhphuc",
+        "predongson"
+      ],
+      "locationPrecision": "Điểm địa danh theo danh mục Bộ TNMT; tọa độ hố khai quật trong các nghiên cứu có thể khác.",
+      "from": -1500
+    },
+    {
+      "id": "early-dinh-trang",
+      "name": "Đình Tràng · lớp văn hóa Gò Mun",
+      "kind": "archaeology",
+      "stage": 0,
+      "subperiod": 4,
+      "to": -700,
+      "lon": 105.9088889,
+      "lat": 21.1258333,
+      "note": "Di chỉ có lớp Gò Mun; không đồng nhất với di chỉ Gò Mun ở Phú Thọ.",
+      "sourceIds": [
+        "early-geo-archaeo2022",
+        "early-coloa-dsvh"
+      ],
+      "locationPrecision": "Điểm định vị di tích hiện nay theo nguồn; không phải ranh giới lịch sử.",
+      "from": -1000
+    },
+    {
+      "id": "early-coloa-dongson",
+      "name": "Cổ Loa · không gian khảo cổ Đông Sơn",
+      "kind": "archaeology",
+      "stage": 0,
+      "subperiod": 5,
+      "to": -208,
+      "lon": 105.8733333,
+      "lat": 21.1130556,
+      "note": "Dấu tích Đông Sơn; ký hiệu không xác định biên giới hoặc kinh đô Văn Lang.",
+      "sourceIds": [
+        "early-coloa-heritage",
+        "early-coloa-dsvh"
+      ],
+      "locationPrecision": "Điểm định vị di tích hiện nay theo nguồn; không phải ranh giới lịch sử.",
+      "from": -700
+    },
+    {
+      "id": "early-coloa-aulac",
+      "name": "Cổ Loa · trung tâm Âu Lạc",
+      "kind": "capital",
+      "stage": 0,
+      "subperiod": 6,
+      "to": -179,
+      "lon": 105.8733333,
+      "lat": 21.1130556,
+      "note": "Trung tâm Âu Lạc; dùng niên đại giả thuyết đã ghi trong bài.",
+      "sourceIds": [
+        "early-coloa-heritage",
+        "aulac"
+      ],
+      "locationPrecision": "Điểm định vị di tích hiện nay theo nguồn; không phải ranh giới lịch sử.",
+      "from": -208
+    },
+    {
+      "id": "early-coloa-transition",
+      "name": "Cổ Loa · di tích qua thời kỳ chuyển tiếp",
+      "kind": "archaeology",
+      "stage": 1,
+      "subperiod": 0,
+      "to": -111,
+      "lon": 105.8733333,
+      "lat": 21.1130556,
+      "note": "Di tích nhiều thời kỳ; không suy ra phạm vi Nam Việt từ vị trí này.",
+      "sourceIds": [
+        "early-coloa-heritage",
+        "early-coloa-dsvh"
+      ],
+      "locationPrecision": "Điểm định vị di tích hiện nay theo nguồn; không phải ranh giới lịch sử.",
+      "from": -179
+    },
+    {
+      "id": "early-luylau-han",
+      "name": "Luy Lâu · trung tâm thời Bắc thuộc",
+      "kind": "power-center",
+      "stage": 1,
+      "subperiod": 1,
+      "to": 40,
+      "lon": 106.0388889,
+      "lat": 21.0394444,
+      "note": "Điểm thành cổ theo nguồn; không coi đây là vị trí chắc chắn của Long Biên.",
+      "sourceIds": [
+        "early-geo-bacninh",
+        "early-luylau"
+      ],
+      "locationPrecision": "Điểm định vị di tích hiện nay theo nguồn; không phải ranh giới lịch sử.",
+      "from": -111
+    },
+    {
+      "id": "early-melinh",
+      "name": "Mê Linh · thành cổ Hai Bà Trưng",
+      "kind": "power-center",
+      "stage": 1,
+      "subperiod": 2,
+      "to": 43,
+      "lon": 105.7333333,
+      "lat": 21.1569444,
+      "note": "Điểm di tích gắn với trung tâm chính quyền Hai Bà Trưng.",
+      "sourceIds": [
+        "early-geo-hanoi",
+        "early-me-linh-history",
+        "trung40"
+      ],
+      "locationPrecision": "Điểm định vị di tích hiện nay theo nguồn; không phải ranh giới lịch sử.",
+      "from": 40
+    },
+    {
+      "id": "early-luylau-culture",
+      "name": "Luy Lâu · trung tâm giao lưu văn hóa",
+      "kind": "settlement",
+      "stage": 1,
+      "subperiod": 3,
+      "to": 544,
+      "lon": 106.0388889,
+      "lat": 21.0394444,
+      "note": "Trung tâm giao lưu và dấu tích cư trú; không vẽ địa giới quận cổ.",
+      "sourceIds": [
+        "early-geo-bacninh",
+        "early-luylau",
+        "culture1_10"
+      ],
+      "locationPrecision": "Điểm định vị di tích hiện nay theo nguồn; không phải ranh giới lịch sử.",
+      "from": 43
+    },
+    {
+      "id": "early-coloa-vanxuan",
+      "name": "Cổ Loa · dấu tích liên quan thời Vạn Xuân",
+      "kind": "power-center",
+      "stage": 1,
+      "subperiod": 4,
+      "to": 602,
+      "lon": 105.8733333,
+      "lat": 21.1130556,
+      "note": "Hồ sơ di sản ghi vai trò thời Tiền Lý; không thay thế toàn bộ mạng lưới trung tâm.",
+      "sourceIds": [
+        "early-coloa-heritage",
+        "vanxuan"
+      ],
+      "locationPrecision": "Điểm quần thể có liên hệ với cả thời kỳ; không khẳng định là kinh đô liên tục544–602.",
+      "from": 544
+    },
+    {
+      "id": "early-tongbinh",
+      "name": "Tống Bình – Đại La · khu vực trung tâm",
+      "kind": "power-center",
+      "stage": 1,
+      "subperiod": 5,
+      "to": 905,
+      "lon": 105.8386231,
+      "lat": 21.03752,
+      "note": "Định vị bằng khu di sản hiện nay; hình thái thành từng thời chưa được phục dựng.",
+      "sourceIds": [
+        "early-thanglong-geo",
+        "early-thanglong-history"
+      ],
+      "locationPrecision": "Khu vực di sản khảo cổ; không phải chính xác tọa độ trung tâm Tống Bình cho mọi năm.",
+      "from": 602
+    },
+    {
+      "id": "early-daila-khuc",
+      "name": "Đại La · họ Khúc và Dương Đình Nghệ",
+      "kind": "power-center",
+      "stage": 1,
+      "subperiod": 6,
+      "to": 938,
+      "lon": 105.8386231,
+      "lat": 21.03752,
+      "note": "Trung tâm quyền lực trong quá trình tự chủ đầu thế kỷX.",
+      "sourceIds": [
+        "early-thanglong-geo",
+        "early-daila"
+      ],
+      "locationPrecision": "Điểm định vị di tích hiện nay theo nguồn; không phải ranh giới lịch sử.",
+      "from": 905
+    },
+    {
+      "id": "early-coloa-ngo",
+      "name": "Cổ Loa · kinh đô nhà Ngô",
+      "kind": "capital",
+      "stage": 2,
+      "subperiod": 0,
+      "to": 965,
+      "lon": 105.8733333,
+      "lat": 21.1130556,
+      "note": "Ngô Quyền định đô năm939; không đặt vai trò kinh đô này trước939.",
+      "sourceIds": [
+        "early-coloa-heritage",
+        "early-coloa-ngo"
+      ],
+      "locationPrecision": "Điểm định vị di tích hiện nay theo nguồn; không phải ranh giới lịch sử.",
+      "from": 939
+    },
+    {
+      "id": "early-hoalu-base",
+      "name": "Hoa Lư · căn cứ Đinh Bộ Lĩnh",
+      "kind": "power-center",
+      "stage": 2,
+      "subperiod": 1,
+      "to": 968,
+      "lon": 105.9033333,
+      "lat": 20.2869444,
+      "note": "Mốc định vị vùng Hoa Lư trong giai đoạn thống nhất các thế lực cát cứ.",
+      "sourceIds": [
+        "early-geo-ninhbinh",
+        "dinhunification"
+      ],
+      "locationPrecision": "Điểm đền Vua Đinh hiện nay giúp định vị khu Hoa Lư, không khẳng định đền đã tồn tại thế kỷX.",
+      "from": 965
+    },
+    {
+      "id": "early-hoalu-dinh",
+      "name": "Hoa Lư · kinh đô nhà Đinh",
+      "kind": "capital",
+      "stage": 2,
+      "subperiod": 2,
+      "to": 980,
+      "lon": 105.9033333,
+      "lat": 20.2869444,
+      "note": "Điểm định vị khu kinh đô; công trình đền hiện nay thuộc các thời kỳ sau.",
+      "sourceIds": [
+        "early-geo-ninhbinh",
+        "dinhunification"
+      ],
+      "locationPrecision": "Điểm đền Vua Đinh hiện nay, không phải một cung điện được đo vẽ từ thế kỷX.",
+      "from": 968
+    },
+    {
+      "id": "early-hoalu-le",
+      "name": "Hoa Lư · kinh đô Tiền Lê",
+      "kind": "capital",
+      "stage": 2,
+      "subperiod": 3,
+      "to": 1009,
+      "lon": 105.9033333,
+      "lat": 20.2869444,
+      "note": "Kinh đô Tiền Lê; dùng khu di tích Hoa Lư làm mốc tham chiếu.",
+      "sourceIds": [
+        "early-geo-ninhbinh",
+        "lehoan"
+      ],
+      "locationPrecision": "Điểm khu đền Vua Đinh chỉ làm mốc trong không gian cố đô, không phải chính xác triều đình Tiền Lê.",
+      "from": 980
+    },
+    {
+      "id": "early-thanglong-ly",
+      "name": "Thăng Long · triều Lý",
+      "kind": "capital",
+      "stage": 2,
+      "subperiod": 4,
+      "to": 1225,
+      "lon": 105.8386231,
+      "lat": 21.03752,
+      "note": "Lý Thái Tổ dời đô năm1010; điểm đánh dấu khu di sản hiện nay.",
+      "sourceIds": [
+        "early-thanglong-geo",
+        "early-thanglong-history",
+        "ly"
+      ],
+      "locationPrecision": "Điểm định vị di tích hiện nay theo nguồn; không phải ranh giới lịch sử.",
+      "from": 1010
+    },
+    {
+      "id": "early-thanglong-tran",
+      "name": "Thăng Long · triều Trần",
+      "kind": "capital",
+      "stage": 2,
+      "subperiod": 5,
+      "to": 1400,
+      "lon": 105.8386231,
+      "lat": 21.03752,
+      "note": "Trung tâm hoàng thành thời Trần, được nhận biết qua các lớp di tích.",
+      "sourceIds": [
+        "early-thanglong-geo",
+        "early-thanglong-history",
+        "tran"
+      ],
+      "locationPrecision": "Điểm định vị di tích hiện nay theo nguồn; không phải ranh giới lịch sử.",
+      "from": 1226
+    },
+    {
+      "id": "early-taydo-ho",
+      "name": "Tây Đô · Thành nhà Hồ",
+      "kind": "capital",
+      "stage": 2,
+      "subperiod": 6,
+      "to": 1407,
+      "lon": 105.6047222,
+      "lat": 20.0780556,
+      "note": "Thành xây năm1397; điểm Thành nội dùng định vị kinh đô nhà Hồ.",
+      "sourceIds": [
+        "early-ho-geo",
+        "early-ho-history",
+        "ho"
+      ],
+      "locationPrecision": "Điểm định vị di tích hiện nay theo nguồn; không phải ranh giới lịch sử.",
+      "from": 1400
+    },
+    {
+      "id": "early-dongquan",
+      "name": "Đông Quan · thời Minh thuộc",
+      "kind": "power-center",
+      "stage": 2,
+      "subperiod": 7,
+      "to": 1427,
+      "lon": 105.8386231,
+      "lat": 21.03752,
+      "note": "Điểm tham chiếu tại không gian Thăng Long; không phải đường thành Đông Quan.",
+      "sourceIds": [
+        "early-thanglong-geo",
+        "early-thanglong-history",
+        "leandmac"
+      ],
+      "locationPrecision": "Điểm định vị di tích hiện nay theo nguồn; không phải ranh giới lịch sử.",
+      "from": 1407
+    },
+    {
+      "id": "early-dongkinh-le",
+      "name": "Đông Kinh · Lê sơ",
+      "kind": "capital",
+      "stage": 2,
+      "subperiod": 8,
+      "to": 1527,
+      "lon": 105.8386231,
+      "lat": 21.03752,
+      "note": "Trung tâm quyền lực thời Lê sơ trong không gian kinh thành Thăng Long.",
+      "sourceIds": [
+        "early-thanglong-geo",
+        "early-thanglong-history",
+        "leandmac"
+      ],
+      "locationPrecision": "Điểm định vị di tích hiện nay theo nguồn; không phải ranh giới lịch sử.",
+      "from": 1428
+    },
+    {
+      "id": "early-thanglong-mac",
+      "name": "Thăng Long · nhà Mạc",
+      "kind": "capital",
+      "stage": 2,
+      "subperiod": 9,
+      "to": 1592,
+      "lon": 105.8386231,
+      "lat": 21.03752,
+      "note": "Trung tâm nhà Mạc tại Thăng Long; các thế lực khác vẫn tồn tại đồng thời.",
+      "sourceIds": [
+        "early-thanglong-geo",
+        "mac"
+      ],
+      "locationPrecision": "Điểm định vị di tích hiện nay theo nguồn; không phải ranh giới lịch sử.",
+      "from": 1527
+    },
+    {
+      "id": "early-vanlai",
+      "name": "Vạn Lại · hành điện Lê Trung hưng",
+      "kind": "capital",
+      "stage": 2,
+      "subperiod": 10,
+      "to": 1593,
+      "lon": 105.4457222,
+      "lat": 19.9810278,
+      "note": "Di tích trung tâm kháng chiến thời Nam–Bắc triều; không là toàn bộ lãnh thổ nhà Lê.",
+      "sourceIds": [
+        "early-vanlai",
+        "letrunghung"
+      ],
+      "locationPrecision": "Điểm di tích theo khảo sát/bản đồ được bài báo học thuật dẫn, không phải mặt bằng cung điện phục dựng.",
+      "from": 1546
+    },
+    {
+      "id": "early-yentruong",
+      "name": "Yên Trường · trung tâm Lê Trung hưng",
+      "kind": "power-center",
+      "stage": 2,
+      "subperiod": 10,
+      "to": 1593,
+      "lon": 105.4851111,
+      "lat": 19.9685,
+      "note": "Cùng Vạn Lại tạo mạng lưới trung tâm thời Nam–Bắc triều.",
+      "sourceIds": [
+        "early-vanlai"
+      ],
+      "locationPrecision": "Điểm di tích được bài nghiên cứu dẫn; niên đại chuyển qua lại không thể hiện bằng ranh giới.",
+      "from": 1554
+    },
+    {
+      "id": "early-thanglong-letrunghung",
+      "name": "Thăng Long · Lê Trung hưng",
+      "kind": "capital",
+      "stage": 2,
+      "subperiod": 10,
+      "to": 1788,
+      "lon": 105.8386231,
+      "lat": 21.03752,
+      "note": "Trung tâm sau khi nhà Lê trở lại Thăng Long; có vua Lê và phủ chúa Trịnh.",
+      "sourceIds": [
+        "early-thanglong-geo",
+        "letrunghung"
+      ],
+      "locationPrecision": "Điểm định vị di tích hiện nay theo nguồn; không phải ranh giới lịch sử.",
+      "from": 1593
+    },
+    {
+      "id": "early-hoian-trinhnguyen",
+      "name": "Hội An · thương cảng Đàng Trong",
+      "kind": "port",
+      "stage": 2,
+      "subperiod": 11,
+      "to": 1775,
+      "lon": 108.3333333,
+      "lat": 15.8833333,
+      "note": "Thương cảng quốc tế, không phải đơn vị hành chính hay kinh đô Đàng Trong.",
+      "sourceIds": [
+        "early-hoian-geo",
+        "early-hoian-history",
+        "hoianlife"
+      ],
+      "locationPrecision": "Điểm định vị di tích hiện nay theo nguồn; không phải ranh giới lịch sử.",
+      "from": 1627
+    },
+    {
+      "id": "early-phuxuan-tayson",
+      "name": "Phú Xuân · trung tâm Tây Sơn",
+      "kind": "capital",
+      "stage": 2,
+      "subperiod": 12,
+      "to": 1801,
+      "lon": 107.5777778,
+      "lat": 16.4694444,
+      "note": "Điểm khái quát khu Phú Xuân; không gán hình thái Kinh thành Nguyễn cho Tây Sơn.",
+      "sourceIds": [
+        "early-hue-geo",
+        "tayson"
+      ],
+      "locationPrecision": "Điểm quần thể Huế hiện nay làm mốc khu vực; không phải tọa độ cung điện Tây Sơn.",
+      "from": 1788
+    },
+    {
+      "id": "early-tayson-thuongdao",
+      "name": "Tây Sơn Thượng Đạo · căn cứ phong trào",
+      "kind": "settlement",
+      "stage": 2,
+      "subperiod": 12,
+      "to": 1802,
+      "lon": 108.66,
+      "lat": 13.9447222,
+      "note": "Di tích liên quan vùng phát tích phong trào Tây Sơn.",
+      "sourceIds": [
+        "early-geo-gialai",
+        "tayson"
+      ],
+      "locationPrecision": "Điểm khu di tích hiện nay; lớp liên hệ cả thời kỳ, không khẳng định kiểm soát liên tục từng năm.",
+      "from": 1771
+    },
+    {
+      "id": "early-hue-nguyen",
+      "name": "Huế · kinh đô triều Nguyễn",
+      "kind": "capital",
+      "stage": 2,
+      "subperiod": 13,
+      "to": 1858,
+      "lon": 107.5777778,
+      "lat": 16.4694444,
+      "note": "Kinh đô triều Nguyễn; điểm Kinh thành hiện nay giúp định vị.",
+      "sourceIds": [
+        "early-hue-geo",
+        "nguyen"
+      ],
+      "locationPrecision": "Điểm định vị di tích hiện nay theo nguồn; không phải ranh giới lịch sử.",
+      "from": 1802
+    },
+    {
+      "id": "early-hoalu-earlyly",
+      "name": "Hoa Lư · đầu triều Lý",
+      "kind": "capital",
+      "stage": 2,
+      "subperiod": 4,
+      "to": 1009,
+      "lon": 105.9033333,
+      "lat": 20.2869444,
+      "note": "Kinh đô trước cuộc dời đô1010; không giữ vai trò này cho cả triều Lý.",
+      "sourceIds": [
+        "early-geo-ninhbinh",
+        "ly"
+      ],
+      "locationPrecision": "Điểm định vị di tích hiện nay theo nguồn; không phải ranh giới lịch sử.",
+      "from": 1009
+    },
+    {
+      "id": "early-chua-dau",
+      "name": "Chùa Dâu · giao lưu văn hóa",
+      "kind": "settlement",
+      "stage": 1,
+      "subperiod": 3,
+      "to": 544,
+      "lon": 106.0408333,
+      "lat": 21.0363889,
+      "note": "Mốc địa danh Phật giáo hiện nay trong không gian Luy Lâu.",
+      "sourceIds": [
+        "early-geo-bacninh",
+        "culture1_10"
+      ],
+      "locationPrecision": "Điểm chùa hiện nay; kiến trúc hiện tồn không được coi là công trình nguyên trạng thời Bắc thuộc.",
+      "from": 200
+    }
+  ],
+  "periodEvidence": [
+    {
+      "stage": 0,
+      "subperiod": 0,
+      "name": "Thời đại đồ đá cũ",
+      "to": -8000,
+      "pointIds": [
+        "early-roc-tung"
+      ],
+      "geometryStatus": "Chỉ dùng lớp hình học đã được dự án đối chiếu; không bổ sung đa giác mới từ điểm hoặc ảnh bản đồ.",
+      "limitations": "Điểm gắn với thời kỳ giúp đọc bối cảnh; không xác nhận mọi điểm đều là trung tâm quyền lực trong từng năm.",
+      "from": -800000
+    },
+    {
+      "stage": 0,
+      "subperiod": 1,
+      "name": "Đồ đá mới và nông nghiệp sơ khai",
+      "to": -2000,
+      "pointIds": [
+        "early-trangan-prehistory"
+      ],
+      "geometryStatus": "Chỉ dùng lớp hình học đã được dự án đối chiếu; không bổ sung đa giác mới từ điểm hoặc ảnh bản đồ.",
+      "limitations": "Điểm gắn với thời kỳ giúp đọc bối cảnh; không xác nhận mọi điểm đều là trung tâm quyền lực trong từng năm.",
+      "from": -8000
+    },
+    {
+      "stage": 0,
+      "subperiod": 2,
+      "name": "Văn hóa Phùng Nguyên",
+      "to": -1500,
+      "pointIds": [
+        "early-bai-men"
+      ],
+      "geometryStatus": "Chỉ dùng lớp hình học đã được dự án đối chiếu; không bổ sung đa giác mới từ điểm hoặc ảnh bản đồ.",
+      "limitations": "Điểm gắn với thời kỳ giúp đọc bối cảnh; không xác nhận mọi điểm đều là trung tâm quyền lực trong từng năm.",
+      "from": -2000
+    },
+    {
+      "stage": 0,
+      "subperiod": 3,
+      "name": "Văn hóa Đồng Đậu",
+      "to": -1000,
+      "pointIds": [
+        "early-dong-dau"
+      ],
+      "geometryStatus": "Chỉ dùng lớp hình học đã được dự án đối chiếu; không bổ sung đa giác mới từ điểm hoặc ảnh bản đồ.",
+      "limitations": "Điểm gắn với thời kỳ giúp đọc bối cảnh; không xác nhận mọi điểm đều là trung tâm quyền lực trong từng năm.",
+      "from": -1500
+    },
+    {
+      "stage": 0,
+      "subperiod": 4,
+      "name": "Văn hóa Gò Mun",
+      "to": -700,
+      "pointIds": [
+        "early-dinh-trang"
+      ],
+      "geometryStatus": "Chỉ dùng lớp hình học đã được dự án đối chiếu; không bổ sung đa giác mới từ điểm hoặc ảnh bản đồ.",
+      "limitations": "Điểm gắn với thời kỳ giúp đọc bối cảnh; không xác nhận mọi điểm đều là trung tâm quyền lực trong từng năm.",
+      "from": -1000
+    },
+    {
+      "stage": 0,
+      "subperiod": 5,
+      "name": "Nhà nước Văn Lang",
+      "to": -208,
+      "pointIds": [
+        "early-coloa-dongson"
+      ],
+      "geometryStatus": "Chỉ dùng lớp hình học đã được dự án đối chiếu; không bổ sung đa giác mới từ điểm hoặc ảnh bản đồ.",
+      "limitations": "Điểm gắn với thời kỳ giúp đọc bối cảnh; không xác nhận mọi điểm đều là trung tâm quyền lực trong từng năm.",
+      "from": -700
+    },
+    {
+      "stage": 0,
+      "subperiod": 6,
+      "name": "Nhà nước Âu Lạc",
+      "to": -179,
+      "pointIds": [
+        "early-coloa-aulac"
+      ],
+      "geometryStatus": "Chỉ dùng lớp hình học đã được dự án đối chiếu; không bổ sung đa giác mới từ điểm hoặc ảnh bản đồ.",
+      "limitations": "Điểm gắn với thời kỳ giúp đọc bối cảnh; không xác nhận mọi điểm đều là trung tâm quyền lực trong từng năm.",
+      "from": -208
+    },
+    {
+      "stage": 1,
+      "subperiod": 0,
+      "name": "Vùng đất Âu Lạc trong phạm vi Nam Việt",
+      "to": -111,
+      "pointIds": [
+        "early-coloa-transition"
+      ],
+      "geometryStatus": "Chỉ dùng lớp hình học đã được dự án đối chiếu; không bổ sung đa giác mới từ điểm hoặc ảnh bản đồ.",
+      "limitations": "Điểm gắn với thời kỳ giúp đọc bối cảnh; không xác nhận mọi điểm đều là trung tâm quyền lực trong từng năm.",
+      "from": -179
+    },
+    {
+      "stage": 1,
+      "subperiod": 1,
+      "name": "Thời Hán và các cuộc đấu tranh đầu tiên",
+      "to": 40,
+      "pointIds": [
+        "early-luylau-han"
+      ],
+      "geometryStatus": "Chỉ dùng lớp hình học đã được dự án đối chiếu; không bổ sung đa giác mới từ điểm hoặc ảnh bản đồ.",
+      "limitations": "Điểm gắn với thời kỳ giúp đọc bối cảnh; không xác nhận mọi điểm đều là trung tâm quyền lực trong từng năm.",
+      "from": -111
+    },
+    {
+      "stage": 1,
+      "subperiod": 2,
+      "name": "Chính quyền Hai Bà Trưng",
+      "to": 43,
+      "pointIds": [
+        "early-melinh"
+      ],
+      "geometryStatus": "Chỉ dùng lớp hình học đã được dự án đối chiếu; không bổ sung đa giác mới từ điểm hoặc ảnh bản đồ.",
+      "limitations": "Điểm gắn với thời kỳ giúp đọc bối cảnh; không xác nhận mọi điểm đều là trung tâm quyền lực trong từng năm.",
+      "from": 40
+    },
+    {
+      "stage": 1,
+      "subperiod": 3,
+      "name": "Các triều đại phương Bắc và phong trào chống đô hộ",
+      "to": 544,
+      "pointIds": [
+        "early-luylau-culture",
+        "early-chua-dau"
+      ],
+      "geometryStatus": "Chỉ dùng lớp hình học đã được dự án đối chiếu; không bổ sung đa giác mới từ điểm hoặc ảnh bản đồ.",
+      "limitations": "Điểm gắn với thời kỳ giúp đọc bối cảnh; không xác nhận mọi điểm đều là trung tâm quyền lực trong từng năm.",
+      "from": 43
+    },
+    {
+      "stage": 1,
+      "subperiod": 4,
+      "name": "Vạn Xuân và các chính quyền tự chủ",
+      "to": 602,
+      "pointIds": [
+        "early-coloa-vanxuan"
+      ],
+      "geometryStatus": "Chỉ dùng lớp hình học đã được dự án đối chiếu; không bổ sung đa giác mới từ điểm hoặc ảnh bản đồ.",
+      "limitations": "Điểm gắn với thời kỳ giúp đọc bối cảnh; không xác nhận mọi điểm đều là trung tâm quyền lực trong từng năm.",
+      "from": 544
+    },
+    {
+      "stage": 1,
+      "subperiod": 5,
+      "name": "Thời Tùy – Đường và đấu tranh tự chủ",
+      "to": 905,
+      "pointIds": [
+        "early-tongbinh"
+      ],
+      "geometryStatus": "Chỉ dùng lớp hình học đã được dự án đối chiếu; không bổ sung đa giác mới từ điểm hoặc ảnh bản đồ.",
+      "limitations": "Điểm gắn với thời kỳ giúp đọc bối cảnh; không xác nhận mọi điểm đều là trung tâm quyền lực trong từng năm.",
+      "from": 602
+    },
+    {
+      "stage": 1,
+      "subperiod": 6,
+      "name": "Họ Khúc và Dương Đình Nghệ",
+      "to": 938,
+      "pointIds": [
+        "early-daila-khuc"
+      ],
+      "geometryStatus": "Chỉ dùng lớp hình học đã được dự án đối chiếu; không bổ sung đa giác mới từ điểm hoặc ảnh bản đồ.",
+      "limitations": "Điểm gắn với thời kỳ giúp đọc bối cảnh; không xác nhận mọi điểm đều là trung tâm quyền lực trong từng năm.",
+      "from": 905
+    },
+    {
+      "stage": 2,
+      "subperiod": 0,
+      "name": "Bước ngoặt Bạch Đằng và triều Ngô",
+      "to": 965,
+      "pointIds": [
+        "early-coloa-ngo"
+      ],
+      "geometryStatus": "Chỉ dùng lớp hình học đã được dự án đối chiếu; không bổ sung đa giác mới từ điểm hoặc ảnh bản đồ.",
+      "limitations": "Điểm gắn với thời kỳ giúp đọc bối cảnh; không xác nhận mọi điểm đều là trung tâm quyền lực trong từng năm.",
+      "from": 938
+    },
+    {
+      "stage": 2,
+      "subperiod": 1,
+      "name": "Cát cứ và mười hai sứ quân",
+      "to": 968,
+      "pointIds": [
+        "early-hoalu-base"
+      ],
+      "geometryStatus": "Chỉ dùng lớp hình học đã được dự án đối chiếu; không bổ sung đa giác mới từ điểm hoặc ảnh bản đồ.",
+      "limitations": "Điểm gắn với thời kỳ giúp đọc bối cảnh; không xác nhận mọi điểm đều là trung tâm quyền lực trong từng năm.",
+      "from": 965
+    },
+    {
+      "stage": 2,
+      "subperiod": 2,
+      "name": "Nhà Đinh",
+      "to": 980,
+      "pointIds": [
+        "early-hoalu-dinh"
+      ],
+      "geometryStatus": "Chỉ dùng lớp hình học đã được dự án đối chiếu; không bổ sung đa giác mới từ điểm hoặc ảnh bản đồ.",
+      "limitations": "Điểm gắn với thời kỳ giúp đọc bối cảnh; không xác nhận mọi điểm đều là trung tâm quyền lực trong từng năm.",
+      "from": 968
+    },
+    {
+      "stage": 2,
+      "subperiod": 3,
+      "name": "Nhà Tiền Lê",
+      "to": 1009,
+      "pointIds": [
+        "early-hoalu-le"
+      ],
+      "geometryStatus": "Chỉ dùng lớp hình học đã được dự án đối chiếu; không bổ sung đa giác mới từ điểm hoặc ảnh bản đồ.",
+      "limitations": "Điểm gắn với thời kỳ giúp đọc bối cảnh; không xác nhận mọi điểm đều là trung tâm quyền lực trong từng năm.",
+      "from": 980
+    },
+    {
+      "stage": 2,
+      "subperiod": 4,
+      "name": "Nhà Lý",
+      "to": 1225,
+      "pointIds": [
+        "early-thanglong-ly",
+        "early-hoalu-earlyly"
+      ],
+      "geometryStatus": "Chỉ dùng lớp hình học đã được dự án đối chiếu; không bổ sung đa giác mới từ điểm hoặc ảnh bản đồ.",
+      "limitations": "Điểm gắn với thời kỳ giúp đọc bối cảnh; không xác nhận mọi điểm đều là trung tâm quyền lực trong từng năm.",
+      "from": 1009
+    },
+    {
+      "stage": 2,
+      "subperiod": 5,
+      "name": "Nhà Trần",
+      "to": 1400,
+      "pointIds": [
+        "early-thanglong-tran"
+      ],
+      "geometryStatus": "Chỉ dùng lớp hình học đã được dự án đối chiếu; không bổ sung đa giác mới từ điểm hoặc ảnh bản đồ.",
+      "limitations": "Điểm gắn với thời kỳ giúp đọc bối cảnh; không xác nhận mọi điểm đều là trung tâm quyền lực trong từng năm.",
+      "from": 1226
+    },
+    {
+      "stage": 2,
+      "subperiod": 6,
+      "name": "Nhà Hồ",
+      "to": 1407,
+      "pointIds": [
+        "early-taydo-ho"
+      ],
+      "geometryStatus": "Chỉ dùng lớp hình học đã được dự án đối chiếu; không bổ sung đa giác mới từ điểm hoặc ảnh bản đồ.",
+      "limitations": "Điểm gắn với thời kỳ giúp đọc bối cảnh; không xác nhận mọi điểm đều là trung tâm quyền lực trong từng năm.",
+      "from": 1400
+    },
+    {
+      "stage": 2,
+      "subperiod": 7,
+      "name": "Minh thuộc và khởi nghĩa Lam Sơn",
+      "to": 1427,
+      "pointIds": [
+        "early-dongquan"
+      ],
+      "geometryStatus": "Chỉ dùng lớp hình học đã được dự án đối chiếu; không bổ sung đa giác mới từ điểm hoặc ảnh bản đồ.",
+      "limitations": "Điểm gắn với thời kỳ giúp đọc bối cảnh; không xác nhận mọi điểm đều là trung tâm quyền lực trong từng năm.",
+      "from": 1407
+    },
+    {
+      "stage": 2,
+      "subperiod": 8,
+      "name": "Nhà Lê sơ",
+      "to": 1527,
+      "pointIds": [
+        "early-dongkinh-le"
+      ],
+      "geometryStatus": "Chỉ dùng lớp hình học đã được dự án đối chiếu; không bổ sung đa giác mới từ điểm hoặc ảnh bản đồ.",
+      "limitations": "Điểm gắn với thời kỳ giúp đọc bối cảnh; không xác nhận mọi điểm đều là trung tâm quyền lực trong từng năm.",
+      "from": 1428
+    },
+    {
+      "stage": 2,
+      "subperiod": 9,
+      "name": "Nhà Mạc tại Thăng Long và Nam – Bắc triều",
+      "to": 1592,
+      "pointIds": [
+        "early-thanglong-mac"
+      ],
+      "geometryStatus": "Chỉ dùng lớp hình học đã được dự án đối chiếu; không bổ sung đa giác mới từ điểm hoặc ảnh bản đồ.",
+      "limitations": "Điểm gắn với thời kỳ giúp đọc bối cảnh; không xác nhận mọi điểm đều là trung tâm quyền lực trong từng năm.",
+      "from": 1527
+    },
+    {
+      "stage": 2,
+      "subperiod": 10,
+      "name": "Nhà Lê Trung hưng",
+      "to": 1789,
+      "pointIds": [
+        "early-vanlai",
+        "early-yentruong",
+        "early-thanglong-letrunghung"
+      ],
+      "geometryStatus": "Chỉ dùng lớp hình học đã được dự án đối chiếu; không bổ sung đa giác mới từ điểm hoặc ảnh bản đồ.",
+      "limitations": "Điểm gắn với thời kỳ giúp đọc bối cảnh; không xác nhận mọi điểm đều là trung tâm quyền lực trong từng năm.",
+      "from": 1533
+    },
+    {
+      "stage": 2,
+      "subperiod": 11,
+      "name": "Đàng Ngoài – Đàng Trong và phân tranh Trịnh – Nguyễn",
+      "to": 1775,
+      "pointIds": [
+        "early-hoian-trinhnguyen"
+      ],
+      "geometryStatus": "Chỉ dùng lớp hình học đã được dự án đối chiếu; không bổ sung đa giác mới từ điểm hoặc ảnh bản đồ.",
+      "limitations": "Điểm gắn với thời kỳ giúp đọc bối cảnh; không xác nhận mọi điểm đều là trung tâm quyền lực trong từng năm.",
+      "from": 1627
+    },
+    {
+      "stage": 2,
+      "subperiod": 12,
+      "name": "Phong trào và triều Tây Sơn",
+      "to": 1802,
+      "pointIds": [
+        "early-phuxuan-tayson",
+        "early-tayson-thuongdao"
+      ],
+      "geometryStatus": "Chỉ dùng lớp hình học đã được dự án đối chiếu; không bổ sung đa giác mới từ điểm hoặc ảnh bản đồ.",
+      "limitations": "Điểm gắn với thời kỳ giúp đọc bối cảnh; không xác nhận mọi điểm đều là trung tâm quyền lực trong từng năm.",
+      "from": 1771
+    },
+    {
+      "stage": 2,
+      "subperiod": 13,
+      "name": "Triều Nguyễn trước cuộc xâm lược của Pháp",
+      "to": 1858,
+      "pointIds": [
+        "early-hue-nguyen"
+      ],
+      "geometryStatus": "Chỉ dùng lớp hình học đã được dự án đối chiếu; không bổ sung đa giác mới từ điểm hoặc ảnh bản đồ.",
+      "limitations": "Điểm gắn với thời kỳ giúp đọc bối cảnh; không xác nhận mọi điểm đều là trung tâm quyền lực trong từng năm.",
+      "from": 1802
+    }
+  ],
+  "newGeometry": [],
+  "criticalNotes": [
+    "Không khôi phục các lớp Cliopatria đã bị loại cho1534–1553,1708–1802 hoặc các mốc chuyển tiếp chỉ để lấp màu bản đồ.",
+    "Cổ Loa mới nằm trong Danh sách dự kiến UNESCO theo hồ sơ16/10/2026; không gọi là Di sản thế giới đã ghi danh.",
+    "Luy Lâu có địa điểm di tích được đối chiếu. Long Biên thời Bắc thuộc còn nhiều giả thuyết; không đặt một điểm chính xác mang tên kinh đô Long Biên.",
+    "Các tọa độ trong gazetteer là vị trí tương đối/điểm địa danh hiện nay. Chúng không cung cấp ranh giới kinh đô cổ hay đường bờ cổ.",
+    "Không dùng tọa độ giữa quần thể Tràng An làm vị trí Hoa Lư; hai vị trí được tách riêng bằng nguồn tọa độ riêng.",
+    "Bài PDF khảo cổ2022 ghi Thành Dền21°32′09″N, trong khi bài khai quật ghi21°12′08″N; không dùng điểm mâu thuẫn này. Bãi Mèn/Đồng Vông và Đình Tràng đủ cho lớp Phùng Nguyên/Gò Mun.",
+    "Vạn Lại/Yên Trường có tọa độ học thuật nhưng bài có cách ghi tên vua/niên đại1554 chưa nhất quán; chỉ dùng vai trò trung tâm theo thế kỷXVI, không sao chép tên vua sai.",
+    "Mỗi điểm phải hiển thị nhãn độ chính xác. Các điểm di tích/khu vực không dùng biểu tượng để suy ra phạm vi kiểm soát hay diện tích quốc gia."
+  ],
+  "counts": {
+    "points": 33,
+    "coveredPeriods": 28,
+    "periods": 28
+  }
+}

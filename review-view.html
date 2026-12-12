@@ -1,0 +1,82 @@
+      <section id="view-review" class="app-view review-view" hidden aria-labelledby="review-title">
+       <header class="rv-header">
+        <p class="rv-eyebrow">HỌC HIỂU · GHI NHỚ · VẬN DỤNG</p>
+        <h2 id="review-title">Ôn tập lịch sử</h2>
+        <p>Chọn giai đoạn, chọn những thời kỳ muốn học, rồi luyện trắc nghiệm từ ghi nhớ đến phân tích và vận dụng.</p>
+        <p id="review-storage-note" class="rv-meta">Kết quả được lưu trên trình duyệt này.</p>
+       </header>
+       <p id="review-announcement" class="rv-sr" role="status" aria-live="polite"></p>
+       <div id="review-setup">
+        <div id="review-resume" class="rv-resume" hidden></div>
+        <section class="rv-panel rv-config" aria-labelledby="review-config-title">
+         <div class="rv-section-header"><div><p class="rv-eyebrow">HỌC THEO MỤC TIÊU CỦA BẠN</p><h3 id="review-config-title" tabindex="-1">Chọn nội dung ôn tập</h3></div><span id="review-bank-count" class="rv-badge"></span></div>
+         <form id="review-config-form">
+          <div class="rv-fields rv-main-fields">
+           <label class="rv-stage-field">1. Chọn giai đoạn lớn<select id="review-stage"><option value="all">Chọn một giai đoạn để bắt đầu</option></select></label><details class="rv-stage-options"><summary>Xem và chọn từ sáu giai đoạn</summary><div id="review-stage-cards" class="rv-stage-cards" role="group" aria-label="Sáu giai đoạn lịch sử"></div></details>
+           <label hidden>Thời kỳ<select id="review-period" disabled><option value="all">Tất cả thời kỳ</option></select></label><fieldset id="review-period-picker" class="rv-period-picker"><legend>2. Chọn một hoặc nhiều thời kỳ nhỏ</legend><p id="review-period-hint">Chọn giai đoạn lớn trước để xem các thời kỳ.</p><div class="rv-actions"><button type="button" id="review-period-all" class="rv-secondary" disabled>Chọn tất cả</button><button type="button" id="review-period-none" class="rv-secondary" disabled>Bỏ chọn</button></div><div id="review-period-checks" class="rv-period-checks"></div></fieldset>
+           <fieldset id="review-study-panel" class="rv-study-panel" hidden><legend>Học sâu · Việt Nam và hai cuộc thế chiến</legend><label>Chọn mạch học<select id="review-focus"><option value="all">Kết hợp câu hỏi trong các thời kỳ đã chọn</option><option value="ww1">Việt Nam trong Thế chiến I (1914–1918)</option><option value="interwar">Việt Nam giữa hai cuộc thế chiến (1919–1939)</option><option value="ww2">Việt Nam trong Thế chiến II (1939–1945)</option></select></label><label class="rv-guided-toggle"><input id="review-guided" type="checkbox" checked><span>Học theo mạch từ bối cảnh đến tổng hợp<small>Trong chế độ ôn: ưu tiên câu chưa làm đúng ở các lượt còn lưu; câu hỏi đi từ nền tảng đến phân tích. Bỏ chọn để luyện xen kẽ.</small></span></label><details id="review-study-details"><summary>Mục tiêu và tiến độ của mạch học</summary><div id="review-study-overview" aria-live="polite"></div></details></fieldset>
+           <label>3. Số câu trắc nghiệm<select id="review-count"><option value="3">3 câu</option><option value="5">5 câu</option><option value="7">7 câu</option><option value="10" selected>10 câu</option><option value="15">15 câu</option><option value="20">20 câu</option><option value="30">30 câu</option></select></label>
+           <label id="review-duration-field" hidden>Thời gian<select id="review-duration"><option value="0">Không giới hạn</option><option value="5">5 phút</option><option value="10">10 phút</option><option value="20">20 phút</option><option value="30">30 phút</option></select></label>
+          </div>
+         <div class="rv-mode-grid" role="group" aria-label="Chọn chế độ ôn tập">
+          <button type="button" class="rv-mode-card" data-review-mode="practice" aria-pressed="true"><span class="rv-mode-title">Ôn và hiểu bài</span><span class="rv-mode-description">Không tính giờ · Có gợi ý · Chữa ngay từng câu</span></button>
+          <button type="button" class="rv-mode-card" data-review-mode="exam" aria-pressed="false"><span class="rv-mode-title">Tự kiểm tra</span><span class="rv-mode-description">Tùy chọn thời gian · Chữa bài sau khi nộp</span></button>
+         </div>
+          <details id="review-advanced" class="rv-advanced"><summary>Chủ đề và mức độ</summary><div class="rv-fields">
+           <label>Chủ đề<select id="review-topic"><option value="all">Tất cả chủ đề</option></select></label>
+           <label hidden>Dạng câu hỏi<select id="review-type"><option value="choice" selected>Trắc nghiệm bốn phương án</option><option value="choice">Chọn một đáp án</option><option value="truefalse">Đúng / sai theo đoạn đọc</option><option value="order">Sắp xếp sự kiện</option><option value="match">Ghép cặp</option></select></label>
+           <label>Mức độ<select id="review-level"><option value="all">Kết hợp các mức</option><option value="remember">Ghi nhớ</option><option value="understand">Hiểu và phân biệt</option><option value="apply">Vận dụng kiến thức</option></select></label>
+           <label hidden>Cách chơi<select id="review-style"><option value="all">Kết hợp các cách</option><option value="quest">Hành trình hỗn hợp</option><option value="identity">Ai là ai? · Giải mã nhân vật</option><option value="timeline">Xếp dòng thời gian</option><option value="detective">Săn lỗi hiểu nhầm</option></select></label>
+          </div></details>
+          <p id="review-availability" class="rv-availability" role="status" aria-live="polite"></p>
+          <p class="rv-selection-note">Các thời kỳ được chọn được phối hợp trong cùng lượt. Ưu tiên câu ít gặp; có câu phân tích nhận định, liên hệ vai trò và trình tự sự kiện.</p>
+          <div class="rv-actions"><button id="review-start" class="rv-primary" type="submit">Bắt đầu ôn tập</button><button id="review-wrong-start" class="rv-secondary" type="button" disabled>Ôn lại câu cần củng cố</button></div>
+          <details class="rv-scoring-note"><summary>Cách tính kết quả</summary><p>Mỗi câu tối đa 1 điểm. Câu có nhiều ý được tính theo tỉ lệ ý đúng, sau đó quy đổi lượt học về thang 10. Đây là bài tự luyện, không mô phỏng cách chấm của kỳ thi chính thức.</p></details>
+         </form>
+        </section>
+        <details class="rv-secondary-tools"><summary>Kết quả và công cụ ôn thêm</summary>        <div class="rv-dashboard" aria-label="Tổng quan ôn tập">
+         <div><span>Ngân hàng câu hỏi</span><strong id="review-total-metric">0</strong><small>Có giải thích và nguồn đối chiếu</small></div>
+         <div><span>Lượt đã hoàn thành</span><strong id="review-attempt-metric">0</strong><small>Kết quả lưu trên trình duyệt này</small></div>
+         <div><span>Câu cần củng cố</span><strong id="review-weak-metric">0</strong><small>Chưa đúng hoàn toàn hoặc chưa trả lời đủ</small></div>
+        </div>
+
+        <div hidden class="rv-entry-grid" role="group" aria-label="Chọn cách bắt đầu lượt học">
+         <button id="review-quick" type="button" class="rv-entry-card"><span class="rv-entry-kicker">BẮT ĐẦU NHẸ NHÀNG</span><strong>Ôn nhanh</strong><span>5 câu tổng hợp, giải thích sau mỗi câu.</span><small>Ưu tiên câu ít xuất hiện gần đây</small></button>
+         <button id="review-lesson" type="button" class="rv-entry-card"><span class="rv-entry-kicker">ĐỌC ĐẾN ĐÂU, ÔN ĐẾN ĐÓ</span><strong>Ôn theo bài</strong><span id="review-lesson-name">Thời kỳ bạn đang tìm hiểu</span><small>Tối đa 5 câu trong đúng bài đọc</small></button>
+         <button id="review-consolidate" type="button" class="rv-entry-card"><span class="rv-entry-kicker">TẬP TRUNG ĐIỂM CÒN VƯỚNG</span><strong>Củng cố kiến thức</strong><span id="review-consolidate-note">Làm lại những câu cần xem thêm.</span><small>Câu đã làm đúng sẽ được gỡ khỏi danh sách</small></button>
+         <button id="review-challenge" type="button" class="rv-entry-card rv-entry-challenge"><span class="rv-entry-kicker">ĐỔI NHỊP HỌC MỘT CHÚT</span><strong>Hành trình 7 câu</strong><span>Xen kẽ các dạng câu, chinh phục chuỗi trả lời đúng.</span><small>Không đếm ngược · Có thể xem gợi ý</small></button>
+        </div>
+        <div hidden class="rv-play-packs" role="group" aria-label="Các cách chơi với kiến thức"><span>Thử một cách khác</span><button type="button" data-review-pack="identity">Ai là ai?</button><button type="button" data-review-pack="timeline">Xếp dòng thời gian</button><button type="button" data-review-pack="detective">Săn lỗi hiểu nhầm</button></div>
+</details>
+        <details id="review-weak-list" class="rv-panel rv-weak-list"><summary>Các thời kỳ cần củng cố <span id="review-weak-count"></span></summary><p class="rv-meta">Danh sách dựa trên các câu chưa đúng hoàn toàn hoặc chưa trả lời đủ. Đây là gợi ý ôn tiếp, không phải đánh giá toàn bộ kiến thức của bạn.</p><div id="review-weak-periods"></div></details>
+        <section class="rv-panel rv-history" aria-labelledby="review-history-title">
+         <div class="rv-section-header"><div><p class="rv-eyebrow">NHÌN LẠI TIẾN BỘ</p><h3 id="review-history-title">Các lượt học gần đây</h3></div><span id="review-completed-count" class="rv-meta"></span></div>
+         <div id="review-history-list"></div>
+        </section>
+        <section id="review-discovery" aria-label="Khám phá thêm lịch sử Việt Nam và thế giới"></section>
+       </div>
+       <div id="review-session" hidden>
+        <div class="rv-session-header"><div><p id="review-session-mode" class="rv-eyebrow"></p><h3 id="review-session-title"></h3></div><div class="rv-session-tools"><span id="review-timer" class="rv-timer" role="timer" aria-live="off" hidden></span><button id="review-return" class="rv-secondary" type="button">Về màn hình ôn tập</button></div></div>
+        <div id="review-game-strip" class="rv-game-strip" hidden aria-live="polite"></div>
+        <div class="rv-question-layout">
+         <article class="rv-panel rv-question-card">
+          <div class="rv-question-meta"><span id="review-position" class="rv-badge"></span><span id="review-question-type" class="rv-meta"></span><span id="review-question-level" class="rv-level"></span></div>
+          <p id="review-question-scope" class="rv-meta"></p>
+          <h3 id="review-question" tabindex="-1"></h3>
+          <form id="review-answer-form" aria-labelledby="review-question"><div id="review-answer-body"></div></form>
+          <p id="review-answer-status" class="rv-meta" role="status"></p>
+          <div class="rv-question-actions"><button id="review-prev" class="rv-secondary" type="button">Câu trước</button><button id="review-check" class="rv-primary" type="button">Kiểm tra đáp án</button><button id="review-next" class="rv-secondary" type="button">Câu tiếp theo</button></div>
+          <div id="review-feedback" class="rv-feedback" hidden></div>
+         </article>
+         <aside class="rv-panel rv-tracker" aria-labelledby="review-tracker-title">
+          <h4 id="review-tracker-title">Tiến độ lượt học</h4><p id="review-progress-text"></p><progress id="review-progress" max="10" value="0" aria-label="Số câu đã trả lời"></progress>
+          <button id="review-flag" class="rv-secondary" type="button" aria-pressed="false">Đánh dấu xem lại</button>
+          <div id="review-question-grid" class="rv-question-grid" role="group" aria-label="Chuyển đến câu hỏi"></div>
+          <p class="rv-meta">Viền đậm: câu đang xem. Nền đậm: đã trả lời. Dấu chấm tròn: đã đánh dấu xem lại.</p>
+          <button id="review-submit" class="rv-primary" type="button">Kết thúc lượt học</button>
+          <div id="review-submit-confirm" class="rv-confirm" hidden role="group" aria-labelledby="review-confirm-title"><h4 id="review-confirm-title">Xác nhận kết thúc</h4><p id="review-submit-message"></p><div class="rv-actions"><button id="review-confirm-submit" type="button" class="rv-primary">Xem kết quả</button><button id="review-cancel-submit" type="button" class="rv-secondary">Tiếp tục làm bài</button></div></div>
+         </aside>
+        </div>
+       </div>
+       <section id="review-results" class="rv-results" hidden aria-labelledby="review-results-title"></section>
+      </section>

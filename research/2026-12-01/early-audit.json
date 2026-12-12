@@ -1,0 +1,206 @@
+{
+  "reviewedScopes": [
+    "periods[0].records[0..8]: all fields and source scope",
+    "periods[1].records[0..11]: all fields and source scope",
+    "subperiodDefinitions[0][0..6]",
+    "subperiodDefinitions[1][0..6]",
+    "subperiod-reading-data.entries[0..13]: context, government, people, life, outcome and fieldSourceIds",
+    "subperiod-reading-data.eventNotes[0] (stage 1, year 938)",
+    "historicalReview.periodReviews[0..1]",
+    "staticText[4..5], [20..47], relevant general chronology/approximation labels"
+  ],
+  "findings": [
+    {
+      "severity": "misleading",
+      "target": "periods[0].records[2].people",
+      "old": "Các cộng đồng nông nghiệp sơ khai.",
+      "replacement": "Các cộng đồng cư dân thời đá mới; sinh kế khác nhau theo vùng và thời điểm.",
+      "reason": "Mục này được đặt tại neo 8000 TCN nhưng gọi cư dân chung là các cộng đồng nông nghiệp sơ khai. Công trình tổng kết Nguyễn Khắc Sử 2021 (trang PDF 2) cho biết cư dân Hòa Bình 20.000–7.000 BP chủ yếu săn bắt, thu lượm và chưa có bằng chứng chắc chắn về trồng trọt. Vì thế không nên gán sinh kế nông nghiệp cho mọi cộng đồng ở đầu khoảng đồ đá mới. Không cần đổi khoảng phân kỳ ước lượng; câu mới chỉ giới hạn cách mô tả cư dân.",
+      "sourceIds": [
+        "neolithic_museum",
+        "hoabinh2021"
+      ],
+      "sourceUrls": [
+        "https://baotanglichsu.vn/vi/Articles/4039/thoi-djai-djo-dja-moi",
+        "https://baotanglichsuquocgia.vn/DataFiles/2021/10/News/Ti%E1%BA%BFng%20Vi%E1%BB%87t/12.10.2021/Thong%20bao%20khoa%20hoc/Van%20hoa%20Hoa%20Binh%20sau...%20Nguyen%20Khac%20Su.pdf"
+      ]
+    },
+    {
+      "severity": "citation-gap",
+      "target": "periods[0].records[1].event",
+      "old": "Cộng đồng người nguyên thủy săn bắt, hái lượm và dùng công cụ đá ghè đẽo.",
+      "replacement": "Cộng đồng người nguyên thủy săn bắt, hái lượm và dùng công cụ đá ghè đẽo.",
+      "reason": "Giữ nội dung khái quát, sửa bộ nguồn: ankhe chỉ nghiên cứu kỹ nghệ khoảng 0,8 triệu năm, predongson chỉ nghiên cứu Phùng Nguyên–Đồng Đậu–Gò Mun; chúng không chứng minh mốc hàng chục nghìn năm và sinh kế ghi ở đây. palaeolithic_museum trực tiếp giới thiệu kỹ nghệ đá cũ; hoabinh2021/hoabinh_economy2023 cung cấp nghiên cứu về săn bắt, thu lượm trong một phần thời đại. Nếu giữ riêng neo 40000, tiếp tục coi là neo khái quát, không diễn giải là niên đại chính xác của các di tích Hòa Bình.",
+      "sourceIds": [
+        "palaeolithic_museum",
+        "hoabinh2021",
+        "hoabinh_economy2023"
+      ],
+      "sourceUrls": [
+        "https://baotanglichsu.vn/vi/Articles/4038/thoi-djai-djo-dja-cu",
+        "https://baotanglichsuquocgia.vn/DataFiles/2021/10/News/Ti%E1%BA%BFng%20Vi%E1%BB%87t/12.10.2021/Thong%20bao%20khoa%20hoc/Van%20hoa%20Hoa%20Binh%20sau...%20Nguyen%20Khac%20Su.pdf",
+        "https://baotanglichsu.vn/DataFiles/2023/09/News/Tieng%20Viet/20.9.2023/Thong%20bao%20khoa%20h%E1%BB%8Dc%20s%C3%B3%201%20nam%202023/008.pdf"
+      ]
+    },
+    {
+      "severity": "citation-gap",
+      "target": "periods[0].records[2].event",
+      "old": "Công cụ đá mài, trồng trọt, chăn nuôi và làm gốm phát triển.",
+      "replacement": "Công cụ đá mài, trồng trọt, chăn nuôi và làm gốm phát triển.",
+      "reason": "Giữ câu khái quát cho toàn khoảng 10.000–4.000 năm, thay nguồn theo đúng phạm vi. predongson và aulac không khảo sát thời đại đá mới; neolithic_museum trực tiếp hỗ trợ đá mài, gốm và biến đổi sinh kế. hoabinh_economy2023 thảo luận thận trọng bằng chứng trồng trọt và nêu dấu tích chăn nuôi khoảng 7.000 BP (trang PDF 10), không khẳng định tất cả đã phát triển ở 8000 TCN. Cũng sửa bộ nguồn subperiodDefinitions[0][1] theo cùng cách.",
+      "sourceIds": [
+        "neolithic_museum",
+        "hoabinh_economy2023"
+      ],
+      "sourceUrls": [
+        "https://baotanglichsu.vn/vi/Articles/4039/thoi-djai-djo-dja-moi",
+        "https://baotanglichsu.vn/DataFiles/2023/09/News/Tieng%20Viet/20.9.2023/Thong%20bao%20khoa%20h%E1%BB%8Dc%20s%C3%B3%201%20nam%202023/008.pdf"
+      ]
+    },
+    {
+      "severity": "citation-gap",
+      "target": "periods[0].records[5].label",
+      "old": "Văn Lang · khoảng thế kỷ VII TCN",
+      "replacement": "Văn Lang · khoảng thế kỷ VII TCN",
+      "reason": "Không cần sửa mốc xấp xỉ thế kỷ VII TCN. Nhưng predongson không nói niên đại Văn Lang, còn aulac trình bày sự chuyển tiếp sang Âu Lạc chứ không là nguồn trực tiếp cho mốc này. nationalnames dẫn Đại Việt sử lược về thế kỷ VII TCN; vanlang_aulac_museum hỗ trợ bối cảnh nhà nước sơ khai. Gắn đúng nguồn như mục tiểu kỳ đã làm.",
+      "sourceIds": [
+        "nationalnames",
+        "vanlang_aulac_museum"
+      ],
+      "sourceUrls": [
+        "https://baotanglichsu.vn/VI/Articles/3101/71478/bau-vat-ke-chuyen-kinh-djo-nuoc-viet.html",
+        "https://baotanglichsu.vn/vi/Articles/4043/nha-nuoc-van-lang-au-lac"
+      ]
+    },
+    {
+      "severity": "citation-gap",
+      "target": "periods[1].records[0].event",
+      "old": "Triệu Đà thôn tính Âu Lạc.",
+      "replacement": "Triệu Đà thôn tính Âu Lạc.",
+      "reason": "Giữ câu theo giả thuyết phân kỳ đã giải thích; sửa nguồn của mốc. earlyindependence bắt đầu từ thế kỷ I SCN và ngo938 tập trung thế kỷ X, không chứng minh năm 179 TCN. aulac và nationalnames trực tiếp nêu khoảng 208–179 TCN đang được sử dụng.",
+      "sourceIds": [
+        "aulac",
+        "nationalnames"
+      ],
+      "sourceUrls": [
+        "https://thanhcoloa.vn/thanh-lap-nha-nuoc-au-lac",
+        "https://baotanglichsu.vn/VI/Articles/3101/71478/bau-vat-ke-chuyen-kinh-djo-nuoc-viet.html"
+      ]
+    },
+    {
+      "severity": "citation-gap",
+      "target": "periods[1].records[1].event",
+      "old": "Nhà Hán chiếm Nam Việt và tổ chức cai trị Giao Chỉ.",
+      "replacement": "Nhà Hán chiếm Nam Việt và tổ chức cai trị Giao Chỉ.",
+      "reason": "Giữ câu; earlyindependence và ngo938 không trình bày cuộc chinh phục Nam Việt năm 111 TCN. han_administration, đã có trong dữ liệu đọc tiểu kỳ, trực tiếp ghi nhà Hán đánh Nam Việt năm 111 TCN và tổ chức các quận. Bản đăng lại Việt Nam sử lược là nguồn sử học cũ, chỉ nên dùng đúng phạm vi mốc và cơ cấu khái quát như ghi chú hiện có.",
+      "sourceIds": [
+        "han_administration"
+      ],
+      "sourceUrls": [
+        "https://scov.gov.vn/dat-nuoc-con-nguoi/viet-nam-su-luoc/quyen-ii-bac-thuoc-thoi-dai-chuong-i-ii.html"
+      ]
+    },
+    {
+      "severity": "citation-gap",
+      "target": "periods[1].records[6].event",
+      "old": "Nhà Đường lập An Nam đô hộ phủ.",
+      "replacement": "Nhà Đường lập An Nam đô hộ phủ.",
+      "reason": "Giữ câu; cả earlyindependence lẫn ngo938 không nêu năm 679. annam679 đã có trong dữ liệu đọc tiểu kỳ, trực tiếp đối chiếu Cựu Đường thư, Tân Đường thư và Cương mục, nêu nhà Đường đặt An Nam đô hộ phủ tháng 8 năm 679. Thêm annam679 vào nguồn mốc và nguồn toàn giai đoạn nếu dùng để đỡ câu tĩnh staticText[41].",
+      "sourceIds": [
+        "annam679"
+      ],
+      "sourceUrls": [
+        "https://www.khoavanhoc-ngonngu.edu.vn/nghien-cuu/h%C3%A1n-n%C3%B4m/7369-gi%E1%BB%9Bi-thi%E1%BB%87u-m%E1%BB%99t-s%E1%BB%91-c%C3%B4ng-tr%C3%ACnh-nghi%C3%AAn-c%E1%BB%A9u-c%E1%BB%A7a-gs-b%E1%BB%ADu-c%E1%BA%A7m-v%E1%BB%81-l%E1%BB%8Bch-s%E1%BB%AD,-v%C4%83n-ho%C3%A1-vi%E1%BB%87t-nam.html"
+      ]
+    }
+  ],
+  "sources": {
+    "annam679": {
+      "title": "Giới thiệu một số công trình nghiên cứu của GS. Bửu Cầm về lịch sử, văn hóa Việt Nam",
+      "publisher": "Khoa Văn học, Trường Đại học KHXH&NV, ĐHQG TP. Hồ Chí Minh — Nguyễn Tuấn Cường",
+      "url": "https://www.khoavanhoc-ngonngu.edu.vn/nghien-cuu/h%C3%A1n-n%C3%B4m/7369-gi%E1%BB%9Bi-thi%E1%BB%87u-m%E1%BB%99t-s%E1%BB%91-c%C3%B4ng-tr%C3%ACnh-nghi%C3%AAn-c%E1%BB%A9u-c%E1%BB%A7a-gs-b%E1%BB%ADu-c%E1%BA%A7m-v%E1%BB%81-l%E1%BB%8Bch-s%E1%BB%AD,-v%C4%83n-ho%C3%A1-vi%E1%BB%87t-nam.html"
+    },
+    "aulac": {
+      "title": "Giả thuyết về sự thành lập nước Âu Lạc",
+      "publisher": "Ban Quản lý khu di tích Cổ Loa",
+      "url": "https://thanhcoloa.vn/thanh-lap-nha-nuoc-au-lac"
+    },
+    "bronze_chronology2022": {
+      "title": "Copper-base metal supply during the northern Vietnamese Bronze and Iron Ages — Pryce et al.",
+      "publisher": "Archaeological and Anthropological Sciences; institutional record at The Chinese University of Hong Kong",
+      "url": "https://research.cuhk.edu.hk/en/publications/copper-base-metal-supply-during-the-northern-vietnamese-bronze-an-2/"
+    },
+    "han_administration": {
+      "title": "Việt Nam sử lược, Quyển II: Bắc thuộc thời đại – Chương I + II",
+      "publisher": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài — bản đăng lại tác phẩm Trần Trọng Kim",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/viet-nam-su-luoc/quyen-ii-bac-thuoc-thoi-dai-chuong-i-ii.html"
+    },
+    "hoabinh2021": {
+      "title": "Văn hóa Hòa Bình ở Việt Nam sau gần một thế kỷ phát hiện và nghiên cứu — Nguyễn Khắc Sử",
+      "publisher": "Bảo tàng Lịch sử Quốc gia, Thông báo khoa học 2021",
+      "url": "https://baotanglichsuquocgia.vn/DataFiles/2021/10/News/Ti%E1%BA%BFng%20Vi%E1%BB%87t/12.10.2021/Thong%20bao%20khoa%20hoc/Van%20hoa%20Hoa%20Binh%20sau...%20Nguyen%20Khac%20Su.pdf"
+    },
+    "hoabinh_economy2023": {
+      "title": "Các hoạt động kinh tế của cư dân văn hóa Hòa Bình từ 20.000 đến 7.000 năm BP — Nguyễn Khắc Sử",
+      "publisher": "Bảo tàng Lịch sử Quốc gia, Thông báo khoa học số 1, 2023",
+      "url": "https://baotanglichsu.vn/DataFiles/2023/09/News/Tieng%20Viet/20.9.2023/Thong%20bao%20khoa%20h%E1%BB%8Dc%20s%C3%B3%201%20nam%202023/008.pdf"
+    },
+    "nationalnames": {
+      "title": "Quốc hiệu và kinh đô qua các thời kỳ",
+      "publisher": "Bảo tàng Lịch sử Quốc gia — Trịnh Sinh",
+      "url": "https://baotanglichsu.vn/VI/Articles/3101/71478/bau-vat-ke-chuyen-kinh-djo-nuoc-viet.html"
+    },
+    "neolithic_museum": {
+      "title": "Thời đại đồ đá mới",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/4039/thoi-djai-djo-dja-moi"
+    },
+    "palaeolithic_museum": {
+      "title": "Thời đại đồ đá cũ",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/4038/thoi-djai-djo-dja-cu"
+    },
+    "vanlang_aulac_museum": {
+      "title": "Nhà nước Văn Lang – Âu Lạc",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/4043/nha-nuoc-van-lang-au-lac"
+    }
+  },
+  "retainedQualifications": [
+    "Âu Lạc khoảng 208–179 TCN là một giả thuyết, không đổi sang 257 TCN như một niên đại duy nhất.",
+    "Không phục dựng biên giới quốc gia cố định cho tiền sử; không đồng nhất văn hóa khảo cổ và triều đại.",
+    "Đông Sơn kéo dài sang đầu Công nguyên và có nơi tới thế kỷ II–III SCN; nguồn dongson trực tiếp xác nhận.",
+    "Mai Thúc Loan khoảng 713–722 được quy thuộc khảo cứu Phan Huy Lê; nguồn trực tiếp kết luận như vậy, có trình bày dị bản 722.",
+    "Phùng Hưng cuối thế kỷ VIII, niên đại tranh luận; không đổi neo 791 thành năm khởi nghĩa chắc chắn.",
+    "542 khởi nghĩa Lý Bí khác với xưng đế/lập Vạn Xuân 544.",
+    "Bạch Đằng 938 khác với Ngô Quyền xưng vương 939.",
+    "Các chi tiết miễn thuế Trưng Vương và dựng chùa Khai Quốc đã được quy thuộc giới thiệu sử liệu; không đổi thành chứng cứ khảo cổ."
+  ],
+  "checkedClaims": [
+    "An Khê: bài gốc nhóm khai quật mô tả Gò Đá/Rộc Tưng, công cụ ghè hai mặt và tuổi tektite khoảng 806/782 ka; cách ghi mốc neo 800000 không giả vờ là năm TCN chính xác.",
+    "Phùng Nguyên: sơ kỳ đồng, đồ đá/gốm/xỉ đồng; loại bình gốm và dọi sợi có nguồn chuyên khảo/hiện vật trực tiếp. Không phát hiện sai nhân vật vì để people rỗng đúng giới hạn.",
+    "Đồng Đậu: kế tiếp Phùng Nguyên, lưỡi câu/mũi tên/lao đồng, họa tiết sóng nước/khuông nhạc/vòng tròn được predongson trực tiếp nêu.",
+    "Gò Mun: tiếp nối Đồng Đậu, vai trò đồ đồng và đánh bắt, lưỡi câu/chì lưới được nguồn hiện vật hỗ trợ. Mốc khoảng 1000–700 TCN có đối chiếu độc lập trong Pryce et al. 2022; không gọi mốc này sai chỉ vì một nhãn bảo tàng dùng 3000–2500 BP.",
+    "Văn Lang: thế kỷ VII TCN có trong truyền thống sử liệu được nationalnames dẫn; danh xưng Hùng Vương được ghi thận trọng, không bịa niên đại từng vua.",
+    "Âu Lạc: thành lập, liên kết Âu/Lạc, Lạc hầu/Lạc tướng, Cổ Loa và mũi tên/khuôn đúc được aulac/nationalnames hỗ trợ; không dùng dòng lỗi 2024–2027 của aulac.",
+    "Nam Việt 179–111 TCN: mốc đầu là thôn tính Âu Lạc theo giả thuyết, không nói Nam Việt được lập năm 179.",
+    "111 TCN và buổi đầu Hán: cơ cấu quận và vai trò Lạc tướng có trong bản đăng Việt Nam sử lược; không nhập các phán xét văn hóa lỗi thời của nguồn vào website.",
+    "Hai Bà Trưng 40–43, Tô Định, Trưng Trắc xưng vương/Mê Linh, phản công Mã Viện và thất bại năm 43 đều phù hợp nguồn đã dẫn. Miễn thuế hai năm có trong nguồn bảo tàng và đã được quy thuộc.",
+    "Bà Triệu 248 chống Đông Ngô, trung tâm Thanh Hóa: Cục Di sản văn hóa hỗ trợ trực tiếp; site không nhập thêm giai thoại hay ngày sinh từ nguồn này.",
+    "Lý Bí 542/544; ban văn võ; Triệu Quang Phục, Lý Phật Tử; Tùy 602: khớp nguồn vanxuan. Không tìm thấy sai vai trò nhân vật trong nội dung hiện hành.",
+    "Gốm/chậu trống/trống thế kỷ II–III, bia Trường Xuân 618 và gốm men thế kỷ VII–VIII đều khớp các nhãn hiện vật của culture1_10. Đây là kiểm tra khớp nguồn, không phải tái thẩm định niên đại vật qua báo cáo khai quật.",
+    "An Nam đô hộ phủ 679: nguồn annam679 trực tiếp hỗ trợ, nhưng cần nối nguồn này với mốc 679 và bối cảnh toàn giai đoạn.",
+    "Mai Thúc Loan: bản nghiên cứu Phan Huy Lê trực tiếp nêu 713–722/Hoan Châu/Mai Hắc Đế, khớp cách quy thuộc hiện tại.",
+    "Phùng Hưng: nguồn kể sự khác biệt niên đại và Tống Bình, cách giới hạn hiện tại phù hợp; không nhập các chi tiết dã sử nội tại mâu thuẫn về tuổi/thân thế.",
+    "Khúc Thừa Dụ 905; Khúc Hạo cải cách hành chính, thuế, hộ tịch/lực dịch; Nam Hán 930; Dương Đình Nghệ 931; Ngô Quyền 938/939: các nguồn earlyindependence, khuc_reform, ngo938 hỗ trợ từng phần, không tìm thấy sai mốc trong nội dung.",
+    "Static stage 0/1 summaries: không phát hiện mâu thuẫn nội dung ngoài cách khái quát cư dân đá mới nêu trong finding. Những cụm trung tâm Bắc Bộ/Bắc Trung Bộ có nhãn khái quát, không được coi là ranh giới cổ đã xác lập."
+  ],
+  "limitations": [
+    "Không chứng minh được một lỗi niên đại hay vai trò nhân vật lớn mới ngoài các vấn đề nêu; không đổi các cách phân kỳ chỉ vì nguồn khác dùng niên đại khác.",
+    "Câu sửa về cư dân đồ đá mới là giới hạn mức khái quát, không khẳng định nông nghiệp không có trong toàn khoảng 10000–4000 BP.",
+    "Các finding citation-gap có replacement trùng old: chủ ý giữ câu lịch sử, thay/đính kèm sourceIds được đề xuất; không phải yêu cầu viết lại văn phong.",
+    "Nguồn vanxuan mở được phần đầu nhưng một số yêu cầu open/find phần sau bị timeout; nội dung về Khai Quốc và kết thúc 602 đã được công cụ search truy hồi trực tiếp cùng URL.",
+    "Một số nguồn bảo tàng là giới thiệu phổ thông và trộn sử liệu/truyền thuyết; kiểm tra việc câu hiện tại giữ đúng giới hạn, không xác nhận mọi câu trên trang nguồn.",
+    "Đây là kiểm tra các giai đoạn 0/1, không kiểm toán hình học hoặc địa giới của dữ liệu bản đồ."
+  ]
+}

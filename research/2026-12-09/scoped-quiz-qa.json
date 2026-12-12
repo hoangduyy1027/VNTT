@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "date": "2026-12-09",
+  "multipleChoiceQuestions": 369,
+  "periods": 41,
+  "minPerPeriod": 6,
+  "verified": [
+    "Empty selection cannot start",
+    "Every small period selects only its own MCQ questions",
+    "Correct grading and explanations across41periods",
+    "Multiple selected periods represented in a mixed round",
+    "Stage change clears previous small-period selections",
+    "Select all and clear selection",
+    "Multiple selections survive URL/reload; draft is preserved",
+    "All previous question IDs, answers and content preserved",
+    "Four unique options and explanation/source schema"
+  ]
+}

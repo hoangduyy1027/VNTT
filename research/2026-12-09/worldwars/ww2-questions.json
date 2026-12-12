@@ -1,0 +1,1543 @@
+{
+  "sources": {
+    "ww2-strategy": {
+      "title": "Sự hình thành phát triển, hoàn thiện đường lối chiến lược cách mạng giải phóng dân tộc của Đảng thời kỳ 1930–1945",
+      "publisher": "Báo Điện tử Chính phủ",
+      "url": "https://baochinhphu.vn/su-hinh-thanh-phat-trien-hoan-thien-duong-loi-chien-luoc-cach-mang-giai-phong-dan-toc-cua-dang-thoi-ky-1930-1945-102299495.htm"
+    },
+    "ww2-vietminh": {
+      "title": "19/5/1941: Thành lập Mặt trận Việt Minh",
+      "publisher": "Bảo tàng Lịch sử quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/3097/16382/19-5-1941-thanh-lap-mat-tran-viet-minh.html"
+    },
+    "ww2-famine": {
+      "title": "Nạn đói 1944–1945: Ký ức 70 năm không thể phai mờ",
+      "publisher": "Bảo tàng Lịch sử quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/2002/68183/nan-djoi-1944-1945-ky-uc-70-nam-khong-the-phai-mo.html"
+    },
+    "ww2-august": {
+      "title": "Tổng khởi nghĩa Cách mạng tháng Tám năm 1945",
+      "publisher": "Bảo tàng Lịch sử quốc gia",
+      "url": "https://baotanglichsu.vn/VI/Articles/3097/18473/tong-khoi-nghia-cach-mang-thang-tam-nam-1945.html"
+    },
+    "ww2-doluong": {
+      "title": "Kỷ niệm 72 năm nổ ra cuộc binh biến Đô Lương",
+      "publisher": "Bảo tàng Lịch sử quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/2002/67954/ky-niem-72-nam-no-ra-cuoc-binh-bien-djo-luong-13-1-1941-13-1-2013.html"
+    },
+    "ww2-namky": {
+      "title": "Kỷ niệm 73 năm khởi nghĩa Nam Kỳ",
+      "publisher": "Bảo tàng Lịch sử quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/2002/68093/ky-niem-73-nam-khoi-nghia-nam-ky-23-11-1940-23-11-2013.html"
+    },
+    "ww2-japan-entry": {
+      "title": "74 năm Nhật vào Đông Dương, chấm dứt ách thống trị của Pháp tại Việt Nam",
+      "publisher": "Bảo tàng Lịch sử quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/3097/17061/74-nam-nhat-vaodjong-duong-cham-dut-ach-thong-tri-cua-phap-tai-viet-nam.html"
+    },
+    "ww2-tantrao": {
+      "title": "Tân Trào – Thủ đô Khu Giải phóng",
+      "publisher": "Bảo tàng Lịch sử quốc gia",
+      "url": "https://baotanglichsu.vn/VI/Articles/3096/19334/tan-trao-thu-djo-khu-giai-phong.html"
+    },
+    "ww2-armed": {
+      "title": "Lực lượng vũ trang trong Cách mạng tháng Tám",
+      "publisher": "Bảo tàng Lịch sử quốc gia",
+      "url": "https://baotanglichsu.vn/VI/Articles/3097/19460/luc-luong-vu-trang-trong-cach-mang-thang-tam.html"
+    },
+    "ww2-tactics": {
+      "title": "Bước phát triển về hình thức tác chiến trong quá trình Tổng khởi nghĩa",
+      "publisher": "Bảo tàng Lịch sử quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/3097/72432/buoc-phat-trien-ve-hinh-thuc-tac-chien-trong-qua-trinh-tong-khoi-nghia.html"
+    },
+    "ww2-bacson": {
+      "title": "Kỷ niệm Khởi nghĩa Bắc Sơn (27/9/1940–27/9/2012)",
+      "publisher": "Bảo tàng Lịch sử quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/2002/67935/ky-niem-khoi-nghia-bac-son-27-9-1940-27-9-2012.html"
+    },
+    "ww2-hcm-return": {
+      "title": "Biên niên tiểu sử Hồ Chí Minh: ngày 28-1-1941",
+      "publisher": "Bảo tàng Hồ Chí Minh",
+      "url": "https://baotanghochiminh.vn/bien-nien-tieu-su/p-853.htm"
+    },
+    "ww2-surrender-instrument": {
+      "title": "Surrender of Japan (1945): Instrument of Surrender",
+      "publisher": "U.S. National Archives",
+      "url": "https://www.archives.gov/milestone-documents/surrender-of-japan"
+    },
+    "ww2-surrender-announcement": {
+      "title": "Ceremonial Surrender",
+      "publisher": "Truman Library Institute, tư liệu Harry S. Truman Library and Museum",
+      "url": "https://www.trumanlibraryinstitute.org/ceremonial-surrender/"
+    },
+    "ww2-march-directive": {
+      "title": "Ban Thường vụ Trung ương Đảng ra Chỉ thị Nhật – Pháp bắn nhau và hành động của chúng ta",
+      "publisher": "Báo điện tử Đảng Cộng sản Việt Nam / Nhân Dân; dẫn Văn kiện Đảng toàn tập, tập 7",
+      "url": "https://dcs.nhandan.vn/tu-lieu-tham-khao-cuoc-thi-trac-nghiem-tim-hieu-90-nam-lich-su-ve-vang-cua-dang-cong-san-viet-nam/tu-lieu-cuoc-thi/ban-thuong-vu-trung-uong-dang-ra-chi-thi-nhat--phap-ban-nhau-va-hanh-dong-cua-chung-ta-536064.html"
+    },
+    "ww2-april-resolution": {
+      "title": "Nghị quyết của Hội nghị quân sự cách mạng Bắc Kỳ ngày 15–20/4/1945",
+      "publisher": "Cổng Tư liệu – Văn kiện Đảng; văn kiện lịch sử",
+      "url": "https://tulieuvankien.dangcongsan.vn/van-kien-tu-lieu-ve-dang/hoi-nghi-bch-trung-uong/khoa-i/nghi-quyet-cua-hoi-nghi-quan-su-cach-mang-bac-ky-ngay-15-20-4-1945-670"
+    },
+    "ww2-declaration": {
+      "title": "Nghe Tuyên ngôn Độc lập do Chủ tịch Hồ Chí Minh đọc ngày 2/9/1945",
+      "publisher": "Cổng Thông tin điện tử Chính phủ; toàn văn văn kiện",
+      "url": "https://media.chinhphu.vn/chu-tich-ho-chi-minh-doc-tuyen-ngon-doc-lap-nam-1945-102260831123435279.htm"
+    },
+    "ww2-government": {
+      "title": "Từ Ủy ban Dân tộc Giải phóng đến Chính phủ lâm thời nước Việt Nam Dân chủ Cộng hòa",
+      "publisher": "Cổng Thông tin điện tử Chính phủ",
+      "url": "https://chinhphu.vn/giai-doan-1945-1954-khang-chien-va-kien-quoc/i-tu-uy-ban-dan-toc-giai-phong-den-chinh-phu-lam-thoi-nuoc-viet-nam-dan-chu-cong-hoa-10001588"
+    },
+    "ww2-culture": {
+      "title": "Từ Đề cương văn hóa Việt Nam năm 1943 và 80 năm Văn hóa soi đường cho quốc dân đi",
+      "publisher": "Bảo tàng Lịch sử quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/3096/73752/tu-dje-cuong-van-hoa-viet-nam-nam-1943-va-80-nam-van-hoa-soi-djuong-cho-quoc-dan-dji.html"
+    },
+    "ww2-national-committee": {
+      "title": "Tuyên ngôn của Ủy ban Dân tộc Giải phóng Việt Nam",
+      "publisher": "Bảo tàng Lịch sử quốc gia; giới thiệu hiện vật gốc",
+      "url": "https://baotanglichsu.vn/vi/Articles/1002/72196/tuyen-ngon-cua-uy-ban-dan-toc-giai-phong-viet-nam.html"
+    },
+    "ww2-bato": {
+      "title": "Địa bàn Đội du kích Ba Tơ, tỉnh Quảng Ngãi thu được của phát xít Nhật năm 1945",
+      "publisher": "Bảo tàng Lịch sử quốc gia; giới thiệu hiện vật",
+      "url": "https://baotanglichsuquocgia.vn/vi/Articles/1002/13832/djia-ban-djoi-du-kich-ba-to-tinh-quang-ngai-thu-djuoc-cua-phat-xit-nhat-nam-1945.html"
+    },
+    "ww2-army-study": {
+      "title": "Quân đội nhân dân Việt Nam",
+      "publisher": "Bảo tàng Lịch sử quốc gia, Thông báo khoa học số 2/2024",
+      "url": "https://baotanglichsu.vn/DataFiles/2025/04/News/Tieng%20Viet/1.4.2025/Thong%20bao%20KH%20so%202%202024/009.pdf"
+    }
+  },
+  "questions": [
+    {
+      "id": "rev-ww2-deep-01",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 3,
+      "studyTheme": "ww2",
+      "learningStep": "context",
+      "concept": "chien-tranh-the-gioi-va-nhat-vao-dong-duong",
+      "topic": "wars",
+      "level": "understand",
+      "prompt": "Cách phân biệt nào đúng về năm 1939 và năm 1940 trong bối cảnh Việt Nam?",
+      "options": [
+        "Chiến tranh thế giới nổ ra năm 1939; Nhật cũng tiến quân vào Đông Dương ngay năm ấy.",
+        "Nhật vào Đông Dương năm 1940; cũng trong năm đó Nhật lật đổ bộ máy Pháp.",
+        "Chiến tranh thế giới nổ ra năm 1939; quân Nhật vào Đông Dương năm 1940.",
+        "Chiến tranh thế giới nổ ra năm 1939; quân Nhật chỉ vào Đông Dương khi đảo chính năm 1945."
+      ],
+      "answer": 2,
+      "optionExplanations": [
+        "Gộp nhầm hai mốc cách nhau một năm.",
+        "Việc lật đổ bộ máy Pháp thuộc tháng 3/1945.",
+        "Đúng: hai mốc chỉ hai diễn biến khác nhau.",
+        "Bỏ qua giai đoạn Nhật hiện diện từ năm 1940."
+      ],
+      "explanation": "Hai quá trình liên quan nhưng không đồng thời: chiến tranh làm thay đổi tình thế thuộc địa; sự hiện diện quân sự của Nhật là bước chuyển tiếp sau đó.",
+      "hint": "Tách mốc quốc tế khỏi mốc Đông Dương.",
+      "pitfall": "Đừng gộp toàn bộ thời chiến thành một sự kiện.",
+      "sourceIds": [
+        "ww2-strategy",
+        "ww2-japan-entry"
+      ]
+    },
+    {
+      "id": "rev-ww2-deep-02",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 3,
+      "studyTheme": "ww2",
+      "learningStep": "context",
+      "concept": "that-bai-cua-phap-va-suc-ep-nhat",
+      "topic": "diplomacy",
+      "level": "understand",
+      "prompt": "Pháp thất bại trước Đức tháng 6/1940 tạo điều kiện nào cho Nhật ở Đông Dương?",
+      "options": [
+        "Nhật có thể trực tiếp tiếp quản toàn bộ bộ máy thuộc địa mà không cần thỏa thuận với Pháp.",
+        "Nhật có thêm điều kiện ép chính quyền thuộc địa Pháp nhượng bộ.",
+        "Pháp phải chuyển ngay chính quyền Đông Dương sang một chính phủ người Việt độc lập.",
+        "Nhật phải từ bỏ kế hoạch dùng Đông Dương làm bàn đạp vì Pháp đã đầu hàng Đức."
+      ],
+      "answer": 1,
+      "optionExplanations": [
+        "Nhật vẫn ép Pháp nhượng bộ và duy trì bộ máy Pháp.",
+        "Đúng: vị thế Pháp suy yếu giúp Nhật tăng sức ép.",
+        "Pháp thua Đức không tạo ra sự chuyển giao độc lập ấy.",
+        "Thực tế sự suy yếu của Pháp tạo thêm thuận lợi cho Nhật."
+      ],
+      "explanation": "Biến động tại châu Âu tác động đến tương quan quyền lực ở thuộc địa. Nhật tận dụng sự suy yếu của Pháp để mở rộng quyền quân sự và kinh tế.",
+      "hint": "Theo dõi quan hệ chính quốc – thuộc địa.",
+      "pitfall": "Pháp thua tại châu Âu không đồng nghĩa bộ máy thuộc địa lập tức biến mất.",
+      "sourceIds": [
+        "ww2-japan-entry"
+      ]
+    },
+    {
+      "id": "rev-ww2-deep-03",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 3,
+      "studyTheme": "ww2",
+      "learningStep": "context",
+      "concept": "quan-he-phap-nhat-1940-1945",
+      "topic": "government",
+      "level": "understand",
+      "prompt": "Từ cuối năm 1940 đến trước 9/3/1945, quan hệ Pháp – Nhật ở Đông Dương nên được hiểu thế nào?",
+      "options": [
+        "Nhật chi phối ngày càng mạnh, đồng thời duy trì bộ máy thuộc địa Pháp.",
+        "Nhật chủ yếu hiện diện về quân sự, còn Pháp giữ toàn quyền quyết định độc lập về kinh tế.",
+        "Pháp chỉ còn giữ nghi lễ, toàn bộ bộ máy hành chính đã do Nhật trực tiếp điều hành từ năm 1940.",
+        "Pháp và Nhật liên tục giao chiến với nhau trên toàn Đông Dương trong suốt giai đoạn."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Đúng: cùng tồn tại nhưng tương quan bất bình đẳng.",
+        "Nhật cũng chi phối mạnh việc khai thác kinh tế.",
+        "Bộ máy thuộc địa Pháp vẫn hoạt động trước đảo chính.",
+        "Có xung đột nhưng phần lớn giai đoạn là thỏa hiệp và cùng khai thác."
+      ],
+      "explanation": "Đây là sự thỏa hiệp có mâu thuẫn: Pháp giữ bộ máy cai trị, Nhật giành ưu thế và khai thác Đông Dương cho chiến tranh.",
+      "hint": "Phân biệt quân đội chiếm đóng và bộ máy cai trị.",
+      "pitfall": "Không suy ra Nhật vào đồng nghĩa Pháp rút ngay.",
+      "sourceIds": [
+        "ww2-japan-entry",
+        "ww2-declaration"
+      ]
+    },
+    {
+      "id": "rev-ww2-deep-04",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 3,
+      "studyTheme": "ww2",
+      "learningStep": "context",
+      "concept": "chuyen-huong-thang-11-1939",
+      "topic": "events",
+      "level": "understand",
+      "prompt": "Vì sao Hội nghị Trung ương tháng 11/1939 ưu tiên nhiệm vụ giải phóng dân tộc?",
+      "options": [
+        "Vì cần tiếp tục đặt yêu sách dân sinh, dân chủ như giai đoạn 1936–1939 lên trước vấn đề độc lập.",
+        "Vì cần giải quyết triệt để vấn đề ruộng đất trước khi huy động các tầng lớp chống ngoại xâm.",
+        "Vì cần chờ chiến tranh chấm dứt rồi mới tổ chức phong trào giành độc lập.",
+        "Vì chiến tranh khiến vấn đề độc lập và sinh tồn dân tộc thêm cấp bách."
+      ],
+      "answer": 3,
+      "optionExplanations": [
+        "Nhầm trọng tâm của hai hoàn cảnh lịch sử.",
+        "Chủ trương ưu tiên độc lập nhằm tập hợp lực lượng rộng hơn.",
+        "Hội nghị chuyển hướng hành động, không chọn chờ đợi.",
+        "Đúng: ưu tiên được điều chỉnh theo tình thế."
+      ],
+      "explanation": "Chuyển hướng không chỉ đổi khẩu hiệu: phải xác định lại nhiệm vụ trước mắt và tổ chức lực lượng phù hợp với tình hình chiến tranh.",
+      "hint": "Xác định mâu thuẫn trở nên cấp bách.",
+      "pitfall": "Tránh coi đường lối là bất biến trước mọi hoàn cảnh.",
+      "sourceIds": [
+        "ww2-strategy"
+      ]
+    },
+    {
+      "id": "rev-ww2-deep-05",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 3,
+      "studyTheme": "ww2",
+      "learningStep": "comparison",
+      "concept": "quan-he-hoi-nghi-1939-1941",
+      "topic": "events",
+      "level": "understand",
+      "prompt": "Quan hệ giữa Hội nghị Trung ương tháng 11/1939 và Hội nghị tháng 5/1941 là gì?",
+      "options": [
+        "Năm 1939 giữ nguyên trọng tâm dân chủ; năm 1941 mới bắt đầu xem xét vấn đề giải phóng dân tộc.",
+        "Năm 1939 mở đầu chuyển hướng; năm 1941 hoàn chỉnh việc đặt giải phóng dân tộc lên hàng đầu.",
+        "Năm 1939 hoàn chỉnh chuyển hướng; năm 1941 chỉ đổi tên mặt trận mà không phát triển đường lối.",
+        "Hai hội nghị đều xác định thời cơ tổng khởi nghĩa toàn quốc đã chín muồi và phải thực hiện ngay."
+      ],
+      "answer": 1,
+      "optionExplanations": [
+        "Bỏ qua chuyển hướng đã khởi đầu tháng 11/1939.",
+        "Đúng: đây là một quá trình phát triển.",
+        "Thu hẹp vai trò hoàn chỉnh của Hội nghị tháng 5/1941.",
+        "Ưu tiên chiến lược khác với xác định thời điểm tổng khởi nghĩa."
+      ],
+      "explanation": "Có sự kế thừa và hoàn thiện qua nhiều hội nghị, không phải một quyết định duy nhất đột ngột xuất hiện năm 1941.",
+      "hint": "Nhận diện quá trình, không chỉ một mốc.",
+      "pitfall": "Đừng đồng nhất mở đầu với hoàn chỉnh.",
+      "sourceIds": [
+        "ww2-strategy"
+      ]
+    },
+    {
+      "id": "rev-ww2-deep-06",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 3,
+      "studyTheme": "ww2",
+      "learningStep": "developments",
+      "concept": "nguyen-ai-quoc-ve-nuoc",
+      "topic": "figures",
+      "level": "remember",
+      "prompt": "Sự kiện gắn đúng với ngày 28/1/1941 là gì?",
+      "options": [
+        "Nguyễn Ái Quốc chủ trì Hội nghị Trung ương 8 tại Pác Bó.",
+        "Mặt trận Việt Minh ra đời theo quyết định của Hội nghị Trung ương 8.",
+        "Nguyễn Ái Quốc đến ở hang Cốc Bó với bí danh Già Thu.",
+        "Nguyễn Ái Quốc về nước qua biên giới Việt – Trung, đến vùng Pác Bó."
+      ],
+      "answer": 3,
+      "optionExplanations": [
+        "Hội nghị diễn ra tháng 5/1941.",
+        "Sự kiện thuộc tháng 5/1941.",
+        "Biên niên ghi việc đến ở hang ngày 8/2/1941, khác mốc về nước.",
+        "Đúng: mốc trở về trực tiếp lãnh đạo trong nước."
+      ],
+      "explanation": "Mốc về nước khác với mốc Hội nghị Trung ương tháng 5/1941. Cần phân biệt hành trình của nhân vật với quyết định tổ chức sau đó.",
+      "hint": "Đặt sự kiện trước Hội nghị Trung ương 8.",
+      "pitfall": "Pác Bó và Tân Trào không phải cùng một căn cứ.",
+      "sourceIds": [
+        "ww2-hcm-return"
+      ]
+    },
+    {
+      "id": "rev-ww2-deep-07",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 3,
+      "studyTheme": "ww2",
+      "learningStep": "context",
+      "concept": "viet-minh-la-mat-tran",
+      "topic": "government",
+      "level": "understand",
+      "prompt": "Nhận định nào phân biệt đúng Việt Minh với Đảng Cộng sản Đông Dương?",
+      "options": [
+        "Việt Minh là tên gọi công khai mới của Đảng, với cùng thành viên và cùng hệ thống tổ chức.",
+        "Việt Minh là cơ quan chính quyền lâm thời, trực tiếp quản lý toàn quốc từ tháng 5/1941.",
+        "Việt Minh là liên minh chỉ gồm các đội vũ trang, không bao gồm đoàn thể quần chúng.",
+        "Việt Minh là mặt trận tập hợp rộng rãi lực lượng yêu nước dưới sự lãnh đạo của Đảng."
+      ],
+      "answer": 3,
+      "optionExplanations": [
+        "Mặt trận có cơ chế và thành phần rộng hơn Đảng.",
+        "Nhầm mặt trận vận động với cơ quan nhà nước.",
+        "Các hội cứu quốc là bộ phận quan trọng của mặt trận.",
+        "Đúng: mặt trận và Đảng có vai trò khác nhau."
+      ],
+      "explanation": "Mặt trận tạo khuôn khổ đoàn kết nhiều giới, tôn giáo và tầng lớp; tổ chức lãnh đạo chính trị và mặt trận không đồng nhất.",
+      "hint": "Hỏi tổ chức ấy tập hợp ai.",
+      "pitfall": "Không coi Đảng, mặt trận và chính phủ là ba tên của một cơ quan.",
+      "sourceIds": [
+        "ww2-vietminh"
+      ]
+    },
+    {
+      "id": "rev-ww2-deep-08",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 3,
+      "studyTheme": "ww2",
+      "learningStep": "analysis",
+      "concept": "hoi-cuu-quoc-va-luc-luong-chinh-tri",
+      "topic": "society",
+      "level": "understand",
+      "prompt": "Các hội cứu quốc đóng góp trực tiếp nhất vào việc chuẩn bị khởi nghĩa như thế nào?",
+      "options": [
+        "Tuyển quân cho các đội chủ lực là chức năng chính, còn vận động quần chúng thuộc riêng tổ chức Đảng.",
+        "Tập trung cứu trợ dân sinh, giữ hoạt động ấy tách khỏi mục tiêu đấu tranh giành độc lập.",
+        "Tổ chức, vận động quần chúng và xây dựng lực lượng chính trị.",
+        "Thay các cơ quan nhà nước quản lý hành chính trên toàn quốc từ khi Việt Minh thành lập."
+      ],
+      "answer": 2,
+      "optionExplanations": [
+        "Thu hẹp đoàn thể vào quân sự và tách sai vai trò vận động.",
+        "Cứu quốc kết nối nhu cầu đời sống với mục tiêu chung.",
+        "Đúng: tạo mạng lưới tham gia và huy động.",
+        "Tổ chức quần chúng chưa đồng nghĩa có chính quyền toàn quốc."
+      ],
+      "explanation": "Quần chúng đông cần có tổ chức để trở thành sức mạnh hành động. Mạng lưới cứu quốc nối mục tiêu độc lập với những nhóm xã hội cụ thể.",
+      "hint": "Phân biệt lực lượng chính trị với lực lượng vũ trang.",
+      "pitfall": "Không chỉ đếm số súng khi đánh giá sự chuẩn bị.",
+      "sourceIds": [
+        "ww2-vietminh"
+      ]
+    },
+    {
+      "id": "rev-ww2-deep-09",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 3,
+      "studyTheme": "ww2",
+      "learningStep": "developments",
+      "concept": "bac-son-co-hoi-va-di-san",
+      "topic": "events",
+      "level": "understand",
+      "prompt": "Điều nào giải thích đúng cả hoàn cảnh lẫn di sản của khởi nghĩa Bắc Sơn năm 1940?",
+      "options": [
+        "Tận dụng biến động Nhật – Pháp; sau đàn áp vẫn để lại cơ sở cho du kích và căn cứ.",
+        "Nổ ra sau đảo chính tháng 3/1945; tạo lực lượng du kích cho cao trào kháng Nhật.",
+        "Giành được chính quyền địa phương năm 1940 và giữ ổn định đến tổng khởi nghĩa.",
+        "Thất bại nên toàn bộ cơ sở tổ chức bị xóa bỏ, lực lượng sau này phải lập lại từ đầu."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Đúng: thất bại trước mắt không xóa di sản tổ chức.",
+        "Nhầm mốc Bắc Sơn năm 1940 với bối cảnh Ba Tơ năm 1945.",
+        "Khởi nghĩa bị đàn áp, không giữ được chính quyền liên tục như vậy.",
+        "Bỏ qua di sản du kích và căn cứ sau khởi nghĩa."
+      ],
+      "explanation": "Đánh giá một cuộc khởi nghĩa cần tách kết quả tức thời khỏi ảnh hưởng lâu dài đối với lực lượng và căn cứ cách mạng.",
+      "hint": "Nhìn cả kết quả ngắn hạn và di sản.",
+      "pitfall": "Thất bại không đồng nghĩa không có đóng góp lịch sử.",
+      "sourceIds": [
+        "ww2-bacson"
+      ]
+    },
+    {
+      "id": "rev-ww2-deep-10",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 3,
+      "studyTheme": "ww2",
+      "learningStep": "analysis",
+      "concept": "nam-ky-thoi-co-va-lien-lac",
+      "topic": "events",
+      "level": "apply",
+      "prompt": "Lệnh hoãn khởi nghĩa Nam Kỳ năm 1940 không đến kịp trước khi cuộc nổi dậy nổ ra. Bài học phù hợp nhất là gì?",
+      "options": [
+        "Ý chí cần đi cùng đánh giá thời cơ, chuẩn bị và liên lạc thống nhất.",
+        "Kinh nghiệm chủ yếu là phát động rộng trước, rồi mới tổ chức thông tin chỉ đạo sau.",
+        "Cần tách quyết định ở địa phương khỏi đánh giá tình hình chung để tránh bị ràng buộc.",
+        "Cần lấy mức độ sôi nổi của quần chúng làm tiêu chí đủ để quyết định ngày khởi nghĩa."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Đúng: đây là các điều kiện tổ chức thực tế.",
+        "Sự chậm trễ truyền đạt cho thấy cần chuẩn bị liên lạc trước.",
+        "Chủ động địa phương vẫn cần phối hợp và đánh giá chung.",
+        "Khí thế là một yếu tố, không thay tương quan và chuẩn bị."
+      ],
+      "explanation": "Khởi nghĩa Nam Kỳ diễn ra đêm 22 rạng 23/11/1940 khi điều kiện còn khó khăn. Truyền đạt quyết định chậm có thể làm thay đổi kết quả hành động.",
+      "hint": "Chú ý khoảng cách giữa quyết định và thực thi.",
+      "pitfall": "Không lý giải thất bại đơn giản bằng thiếu lòng yêu nước.",
+      "sourceIds": [
+        "ww2-namky"
+      ]
+    },
+    {
+      "id": "rev-ww2-deep-11",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 3,
+      "studyTheme": "ww2",
+      "learningStep": "comparison",
+      "concept": "do-luong-binh-bien",
+      "topic": "wars",
+      "level": "understand",
+      "prompt": "Điểm nào giúp phân biệt binh biến Đô Lương tháng 1/1941 với tổ chức mặt trận Việt Minh?",
+      "options": [
+        "Đô Lương là cuộc nổi dậy nông dân do mạng lưới hội cứu quốc phát động sau khi Việt Minh ra đời.",
+        "Đô Lương là đội du kích chủ lực được thành lập tại căn cứ Cao – Bắc – Lạng.",
+        "Đô Lương là cuộc tổng khởi nghĩa do Trung ương trực tiếp phát lệnh trên cả nước.",
+        "Đô Lương là hành động nổi dậy của binh lính người Việt trong quân đội Pháp."
+      ],
+      "answer": 3,
+      "optionExplanations": [
+        "Nhầm thành phần trực tiếp và mốc hình thành Việt Minh.",
+        "Nhầm binh biến với quá trình xây dựng lực lượng ở căn cứ.",
+        "Đây là hành động của một bộ phận binh lính, không phải tổng khởi nghĩa.",
+        "Đúng: thành phần và hình thức nổi dậy đặc thù."
+      ],
+      "explanation": "Đội Cung gắn với phản kháng của binh lính trong hệ thống quân đội thuộc địa. Không phải mọi phong trào yêu nước đều cùng một hình thức tổ chức.",
+      "hint": "Xem lực lượng trực tiếp tham gia.",
+      "pitfall": "Đừng gom binh biến, mặt trận và hội nghị thành một loại.",
+      "sourceIds": [
+        "ww2-doluong"
+      ]
+    },
+    {
+      "id": "rev-ww2-deep-12",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 3,
+      "studyTheme": "ww2",
+      "learningStep": "analysis",
+      "concept": "van-hoa-trong-chuan-bi-cach-mang",
+      "topic": "society",
+      "level": "understand",
+      "prompt": "Đề cương về văn hóa năm 1943 bổ sung góc nhìn nào khi học quá trình chuẩn bị Cách mạng tháng Tám?",
+      "options": [
+        "Vận động tư tưởng và văn hóa cũng là một mặt của chuẩn bị cách mạng.",
+        "Văn hóa chỉ được đặt thành vấn đề sau khi giành chính quyền, nên văn kiện 1943 chỉ có ý nghĩa hồi cố.",
+        "Vận động văn hóa chủ yếu thay thế tổ chức quần chúng chính trị trong quá trình giành độc lập.",
+        "Đề cương xác định ưu tiên bảo tồn nguyên trạng mọi tập quán cũ để đoàn kết dân tộc."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Đúng: mở rộng cách nhìn ngoài mặt quân sự.",
+        "Đề cương được ban hành trong thời kỳ chuẩn bị cách mạng.",
+        "Các mặt chuẩn bị bổ sung nhau, không thay thế nhau.",
+        "Dân tộc hóa còn đi cùng đại chúng hóa và khoa học hóa."
+      ],
+      "explanation": "Ba nguyên tắc dân tộc hóa, đại chúng hóa, khoa học hóa cho thấy quá trình chuẩn bị còn hướng tới tư tưởng và đời sống văn hóa.",
+      "hint": "Tìm mặt chuẩn bị ngoài quân sự.",
+      "pitfall": "Không kể lịch sử cách mạng chỉ bằng trận đánh.",
+      "sourceIds": [
+        "ww2-culture"
+      ]
+    },
+    {
+      "id": "rev-ww2-deep-13",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 3,
+      "studyTheme": "ww2",
+      "learningStep": "developments",
+      "concept": "chu-luc-khong-phai-toan-bo-luc-luong",
+      "topic": "wars",
+      "level": "understand",
+      "prompt": "Đội Việt Nam Tuyên truyền Giải phóng quân thành lập tháng 12/1944 có vị trí nào?",
+      "options": [
+        "Là tên gọi mới của Cứu quốc quân sau khi lực lượng này chuyển từ Bắc Sơn lên Cao Bằng.",
+        "Là tổ chức quân sự đầu tiên của cách mạng, trước đó chưa có du kích và tự vệ.",
+        "Là lực lượng chủ lực nòng cốt, bên cạnh lực lượng địa phương và tự vệ.",
+        "Là bộ chỉ huy chung đã hợp nhất mọi đội vũ trang thành Việt Nam Giải phóng quân."
+      ],
+      "answer": 2,
+      "optionExplanations": [
+        "Hai lực lượng có quá trình hình thành riêng, sau đó mới hợp nhất.",
+        "Du kích, tự vệ và Cứu quốc quân đã có trước cuối năm 1944.",
+        "Đúng: có nhiều bộ phận lực lượng phối hợp.",
+        "Nhầm sự kiện thành lập đội với hợp nhất tháng 5/1945."
+      ],
+      "explanation": "Sự ra đời của đội chủ lực là một bước phát triển, không phải điểm bắt đầu duy nhất của mọi hoạt động vũ trang cách mạng.",
+      "hint": "Phân biệt chủ lực với toàn bộ hệ thống.",
+      "pitfall": "Không xóa vai trò các đội du kích ra đời trước.",
+      "sourceIds": [
+        "ww2-armed"
+      ]
+    },
+    {
+      "id": "rev-ww2-deep-14",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 3,
+      "studyTheme": "ww2",
+      "learningStep": "analysis",
+      "concept": "tuyen-truyen-va-quan-su",
+      "topic": "wars",
+      "level": "understand",
+      "prompt": "Vì sao tên Đội Việt Nam Tuyên truyền Giải phóng quân nhấn mạnh nhiệm vụ tuyên truyền?",
+      "options": [
+        "Vì nhiệm vụ chính của đội là cổ động bằng báo chí, chiến đấu được giao riêng cho Cứu quốc quân.",
+        "Hoạt động quân sự cần gắn với vận động, giác ngộ và tổ chức nhân dân.",
+        "Vì cần giữ quân đội tách khỏi đoàn thể cứu quốc để không ảnh hưởng công tác chính trị.",
+        "Vì thắng lợi quân sự được coi là đủ để quần chúng tự tổ chức, không cần vận động trực tiếp."
+      ],
+      "answer": 1,
+      "optionExplanations": [
+        "Đội vừa tuyên truyền vừa có hoạt động chiến đấu.",
+        "Đúng: chiến đấu và vận động có quan hệ với nhau.",
+        "Phương châm nhấn mạnh sự gắn bó giữa quân sự và vận động dân.",
+        "Tuyên truyền và tổ chức quần chúng là nhiệm vụ chủ động của đội."
+      ],
+      "explanation": "Phương châm coi trọng chính trị giải thích vì sao tác dụng của đội không chỉ đo bằng số trận đánh mà còn bằng ảnh hưởng trong dân.",
+      "hint": "Nối hành động quân sự với sự ủng hộ xã hội.",
+      "pitfall": "Tuyên truyền ở đây không có nghĩa bỏ chiến đấu.",
+      "sourceIds": [
+        "ww2-army-study"
+      ]
+    },
+    {
+      "id": "rev-ww2-deep-15",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 3,
+      "studyTheme": "ww2",
+      "learningStep": "developments",
+      "concept": "hop-nhat-luc-luong-thang-5-1945",
+      "topic": "wars",
+      "level": "remember",
+      "prompt": "Bước phát triển tổ chức quân sự nào diễn ra tháng 5/1945?",
+      "options": [
+        "Hợp nhất Đội Việt Nam Tuyên truyền Giải phóng quân và Cứu quốc quân thành Việt Nam Giải phóng quân.",
+        "Thành lập Đội Việt Nam Tuyên truyền Giải phóng quân làm đội chủ lực đầu tiên.",
+        "Thành lập Cứu quốc quân trên cơ sở lực lượng du kích Bắc Sơn.",
+        "Thành lập Đội du kích Ba Tơ sau cuộc nổi dậy ở Quảng Ngãi."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Đúng: hai lực lượng này hợp nhất ngày 15/5/1945, sau quyết định thống nhất lực lượng tại Hội nghị quân sự cách mạng Bắc Kỳ.",
+        "Sự kiện thành lập đội thuộc tháng 12/1944.",
+        "Quá trình hình thành Cứu quốc quân có trước tháng 5/1945.",
+        "Du kích Ba Tơ hình thành trong khởi nghĩa tháng 3/1945."
+      ],
+      "explanation": "Cần phân biệt Đội Việt Nam Tuyên truyền Giải phóng quân thành lập cuối năm 1944 với sự hợp nhất đội này và Cứu quốc quân thành Việt Nam Giải phóng quân ngày 15/5/1945.",
+      "hint": "So sánh mốc thành lập và hợp nhất.",
+      "pitfall": "Không gọi mọi tổ chức vũ trang bằng một tên suốt giai đoạn.",
+      "sourceIds": [
+        "ww2-armed",
+        "ww2-april-resolution"
+      ]
+    },
+    {
+      "id": "rev-ww2-deep-16",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 3,
+      "studyTheme": "ww2",
+      "learningStep": "analysis",
+      "concept": "khu-giai-phong-co-so-chinh-tri",
+      "topic": "government",
+      "level": "understand",
+      "prompt": "Vai trò của Khu Giải phóng Việt Bắc tháng 6/1945 được mô tả phù hợp nhất ở phương án nào?",
+      "options": [
+        "Là địa bàn huấn luyện quân sự, còn việc tổ chức đời sống và chính quyền phải chờ sau tổng khởi nghĩa.",
+        "Là đơn vị hành chính cấp quốc gia có ranh giới trùng khít toàn bộ sáu tỉnh được nêu tên.",
+        "Là chính quyền trung ương đã thay bộ máy cũ trên toàn bộ miền Bắc.",
+        "Căn cứ để xây dựng lực lượng và thực hành chính quyền cách mạng ở những nơi kiểm soát."
+      ],
+      "answer": 3,
+      "optionExplanations": [
+        "Căn cứ đã thực hành tổ chức và chính sách cách mạng.",
+        "Không nên đồng nhất vùng kiểm soát thực tế với địa giới toàn tỉnh.",
+        "Phạm vi căn cứ chưa đồng nghĩa kiểm soát toàn miền Bắc.",
+        "Đúng: căn cứ gắn với tổ chức và quản trị."
+      ],
+      "explanation": "Tân Trào là trung tâm chỉ đạo. Khi đọc lược đồ, cần phân biệt vùng hoạt động, nơi kiểm soát và toàn bộ địa giới hành chính.",
+      "hint": "Căn cứ có chức năng ngoài trú quân.",
+      "pitfall": "Không tô kín tỉnh chỉ vì tỉnh ấy có vùng căn cứ.",
+      "sourceIds": [
+        "ww2-tantrao"
+      ]
+    },
+    {
+      "id": "rev-ww2-deep-17",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 3,
+      "studyTheme": "ww2",
+      "learningStep": "developments",
+      "concept": "ba-to-khoi-nghia-tung-phan",
+      "topic": "events",
+      "level": "understand",
+      "prompt": "Khởi nghĩa Ba Tơ ngày 11/3/1945 minh họa điều gì?",
+      "options": [
+        "Sự giành chính quyền ở Ba Tơ là kết quả trực tiếp của lệnh tổng khởi nghĩa ban hành từ Trung ương.",
+        "Quần chúng chỉ nổi dậy sau khi quân Nhật ở Đông Dương đã nhận lệnh đầu hàng Đồng minh.",
+        "Biến động đảo chính tạo cơ hội cho địa phương chủ động nổi dậy và xây dựng lực lượng.",
+        "Sau đảo chính, lực lượng cách mạng chờ bộ máy Pháp khôi phục rồi mới tổ chức đấu tranh."
+      ],
+      "answer": 2,
+      "optionExplanations": [
+        "Khởi nghĩa tháng 3 diễn ra trước lệnh tổng khởi nghĩa tháng 8.",
+        "Nhật đầu hàng giữa tháng 8, sau khởi nghĩa Ba Tơ.",
+        "Đúng: chủ động địa phương trong tình thế mới.",
+        "Ba Tơ cho thấy hành động chủ động ngay trong biến động."
+      ],
+      "explanation": "Ba Tơ giúp hình thành lực lượng du kích, đóng góp cho cao trào sau đảo chính. Một thắng lợi địa phương chưa phải tổng khởi nghĩa toàn quốc.",
+      "hint": "Phân biệt quy mô địa phương và toàn quốc.",
+      "pitfall": "Không đặt mọi cuộc nổi dậy vào cùng ngày.",
+      "sourceIds": [
+        "ww2-bato"
+      ]
+    },
+    {
+      "id": "rev-ww2-deep-18",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 3,
+      "studyTheme": "ww2",
+      "learningStep": "context",
+      "concept": "dao-chinh-khong-phai-doc-lap",
+      "topic": "government",
+      "level": "understand",
+      "prompt": "Vì sao không thể coi cuộc Nhật đảo chính Pháp ngày 9/3/1945 là việc Việt Nam đã giành độc lập thực sự?",
+      "options": [
+        "Quyền chi phối vẫn nằm trong tay Nhật, chưa thuộc về nhân dân Việt Nam.",
+        "Vì Nhật mới thay quyền chỉ huy quân sự, còn toàn bộ quyền cai trị dân sự vẫn do bộ máy Pháp nguyên vẹn nắm giữ.",
+        "Vì chưa có tổng tuyển cử nên mọi tuyên bố độc lập trong thời điểm ấy đều không thể có giá trị.",
+        "Vì chỉ khi các nước Đồng minh đồng loạt công nhận thì một dân tộc mới có thể giành độc lập."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Đúng: đổi lực lượng thống trị không đồng nghĩa tự chủ.",
+        "Sau đảo chính, bộ máy cai trị Pháp cũng bị loại bỏ; vấn đề cốt lõi là Nhật tiếp tục chi phối.",
+        "Thiếu tổng tuyển cử không phải lý do xác định Nhật vẫn chi phối.",
+        "Công nhận ngoại giao khác với quyền tự chủ và giành chính quyền."
+      ],
+      "explanation": "Phải xét ai nắm quyền lực thực tế. Việc lật đổ bộ máy Pháp phục vụ mục tiêu độc chiếm Đông Dương của Nhật.",
+      "hint": "Hỏi ai kiểm soát quân sự và chính trị.",
+      "pitfall": "Không đồng nhất tuyên bố của bên chiếm đóng với độc lập thực chất.",
+      "sourceIds": [
+        "ww2-april-resolution"
+      ]
+    },
+    {
+      "id": "rev-ww2-deep-19",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 3,
+      "studyTheme": "ww2",
+      "learningStep": "analysis",
+      "concept": "dong-co-dao-chinh-thang-3",
+      "topic": "diplomacy",
+      "level": "understand",
+      "prompt": "Động cơ nào phù hợp nhất để giải thích Nhật đảo chính Pháp tháng 3/1945?",
+      "options": [
+        "Nhật muốn bảo toàn cơ chế thỏa hiệp cũ bằng cách chỉ thay một số quan chức Pháp thân Đức.",
+        "Nhật muốn loại nguy cơ Pháp phối hợp với Đồng minh và trực tiếp kiểm soát Đông Dương.",
+        "Nhật muốn chủ động kết thúc chiến tranh Đông Dương bằng một hiệp ước hòa bình với Pháp.",
+        "Nhật muốn thúc đẩy tổng khởi nghĩa của Việt Minh để loại Pháp mà không phải sử dụng quân đội."
+      ],
+      "answer": 1,
+      "optionExplanations": [
+        "Đảo chính nhằm loại quyền lực Pháp, không chỉ thay nhân sự.",
+        "Đúng: gắn an ninh chiến tranh với quyền kiểm soát.",
+        "Đây là hành động củng cố thế chiến tranh và độc chiếm Đông Dương.",
+        "Nhật tự dùng quân đội lật Pháp, không hỗ trợ mục tiêu của Việt Minh."
+      ],
+      "explanation": "Đảo chính cần đặt trong thế chiến tranh bất lợi của Nhật và mâu thuẫn với Pháp, không nên giải thích như hành động giải phóng thuộc địa.",
+      "hint": "Đặt Đông Dương trong chiến lược chiến tranh của Nhật.",
+      "pitfall": "Đừng lấy kết quả tháng 8 để giải thích ngược tháng 3.",
+      "sourceIds": [
+        "ww2-japan-entry",
+        "ww2-april-resolution"
+      ]
+    },
+    {
+      "id": "rev-ww2-deep-20",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 3,
+      "studyTheme": "ww2",
+      "learningStep": "comparison",
+      "concept": "phan-biet-9-va-12-thang-3",
+      "topic": "events",
+      "level": "remember",
+      "prompt": "Ghép mốc nào đúng?",
+      "options": [
+        "9/3: Nhật đảo chính Pháp; 12/3: phát lệnh tổng khởi nghĩa toàn quốc.",
+        "9/3: ban hành chỉ thị kháng Nhật; 12/3: Nhật đảo chính Pháp.",
+        "9/3: Nhật đảo chính Pháp; 12/3: ban hành chỉ thị định hướng hành động cách mạng.",
+        "9/3: Nhật vào Đông Dương; 12/3: bộ máy Pháp bắt đầu tồn tại dưới quyền Nhật."
+      ],
+      "answer": 2,
+      "optionExplanations": [
+        "Chỉ thị tháng 3 chủ trương cao trào, chưa phát lệnh tổng khởi nghĩa toàn quốc.",
+        "Đảo ngược biến cố và văn kiện phản ứng.",
+        "Đúng: biến cố và phản ứng chỉ đạo khác nhau.",
+        "Nhầm sự hiện diện từ năm 1940 với đảo chính năm 1945."
+      ],
+      "explanation": "Mốc 9/3 chỉ hành động của Nhật; mốc 12/3 chỉ phản ứng của Ban Thường vụ Trung ương Đảng trước tình hình mới.",
+      "hint": "Tách biến cố khỏi văn kiện ứng phó.",
+      "pitfall": "Không gọi ngày đảo chính là ngày ban hành chỉ thị.",
+      "sourceIds": [
+        "ww2-march-directive"
+      ]
+    },
+    {
+      "id": "rev-ww2-deep-21",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 3,
+      "studyTheme": "ww2",
+      "learningStep": "developments",
+      "concept": "doi-tuong-truoc-mat-sau-dao-chinh",
+      "topic": "events",
+      "level": "understand",
+      "prompt": "Sau đảo chính, vì sao chỉ thị ngày 12/3/1945 chuyển trọng tâm khẩu hiệu sang chống phát xít Nhật?",
+      "options": [
+        "Vì sau đảo chính Pháp đã công nhận Việt Minh và chuyển thành lực lượng lãnh đạo chống Nhật.",
+        "Vì kháng Nhật chỉ là nhiệm vụ quốc tế, không còn gắn với giành độc lập trong nước.",
+        "Vì sự thỏa hiệp Nhật – Pháp vẫn giữ nguyên, nhưng Nhật được chọn do có ít quân hơn.",
+        "Vì Nhật loại bộ máy Pháp và trở thành đối tượng thống trị trực tiếp trước mắt."
+      ],
+      "answer": 3,
+      "optionExplanations": [
+        "Chuyển trọng tâm không dựa trên sự công nhận hay giao quyền ấy.",
+        "Kháng Nhật trực tiếp gắn với mục tiêu giải phóng dân tộc.",
+        "Đảo chính đã thay đổi bộ máy thống trị, không phải chỉ so quân số.",
+        "Đúng: khẩu hiệu phản ánh thay đổi quyền lực."
+      ],
+      "explanation": "Điều chỉnh đối tượng trước mắt là phản ứng với tình thế cụ thể; không có nghĩa xóa bỏ mục tiêu độc lập hay coi chủ nghĩa thực dân đã hết nguy cơ.",
+      "hint": "Theo dõi thay đổi sau cuộc đảo chính.",
+      "pitfall": "Kẻ thù trước mắt không phải mọi vấn đề lâu dài đã biến mất.",
+      "sourceIds": [
+        "ww2-march-directive"
+      ]
+    },
+    {
+      "id": "rev-ww2-deep-22",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 3,
+      "studyTheme": "ww2",
+      "learningStep": "analysis",
+      "concept": "tien-khoi-nghia-khong-tong-khoi-nghia-ngay",
+      "topic": "events",
+      "level": "understand",
+      "prompt": "Sau 9/3/1945, chủ trương kháng Nhật cứu nước khác với lệnh tổng khởi nghĩa ngay lập tức ở điểm nào?",
+      "options": [
+        "Chỉ xây dựng căn cứ và lực lượng vũ trang, tạm ngừng đấu tranh dân sinh để tránh phân tán.",
+        "Phát động giành chính quyền đồng loạt ngay sau đảo chính, không phân biệt điều kiện địa phương.",
+        "Đẩy mạnh vận động, khởi nghĩa từng phần và chuẩn bị chuyển sang tổng khởi nghĩa khi đủ điều kiện.",
+        "Tập trung vận động Đồng minh và lấy việc họ đổ bộ làm điều kiện bắt buộc để hành động."
+      ],
+      "answer": 2,
+      "optionExplanations": [
+        "Cao trào kết hợp nhiều hình thức và cả yêu cầu cứu đói.",
+        "Chưa coi thời cơ tổng khởi nghĩa toàn quốc đã chín muồi.",
+        "Đúng: chủ động chuẩn bị theo mức độ chín muồi.",
+        "Chỉ thị giữ tinh thần chủ động, không đặt điều kiện phụ thuộc ấy."
+      ],
+      "explanation": "Tiền khởi nghĩa là giai đoạn tạo thêm điều kiện và mở rộng hành động, không phải chờ đợi hoặc coi mọi điều kiện đã sẵn ngay.",
+      "hint": "Chú ý từ chuẩn bị và chuyển tiếp.",
+      "pitfall": "Đừng đồng nhất cao trào kháng Nhật với tổng khởi nghĩa.",
+      "sourceIds": [
+        "ww2-tactics"
+      ]
+    },
+    {
+      "id": "rev-ww2-deep-23",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 3,
+      "studyTheme": "ww2",
+      "learningStep": "comparison",
+      "concept": "khoi-nghia-tung-phan-va-tong-khoi-nghia",
+      "topic": "events",
+      "level": "understand",
+      "prompt": "Tiêu chí nào phân biệt rõ nhất khởi nghĩa từng phần với tổng khởi nghĩa năm 1945?",
+      "options": [
+        "Khởi nghĩa từng phần chỉ sử dụng đấu tranh chính trị; tổng khởi nghĩa chỉ sử dụng quân sự.",
+        "Khởi nghĩa từng phần giành quyền ở từng địa phương; tổng khởi nghĩa hướng tới chính quyền trên toàn quốc.",
+        "Khởi nghĩa từng phần chỉ có chỉ đạo địa phương; tổng khởi nghĩa mới có đường lối chung.",
+        "Khởi nghĩa từng phần diễn ra sau tổng khởi nghĩa để hoàn thành việc giành chính quyền còn lại."
+      ],
+      "answer": 1,
+      "optionExplanations": [
+        "Cả hai đều có thể kết hợp các hình thức.",
+        "Đúng: khác về phạm vi và mục tiêu hành động.",
+        "Các cuộc khởi nghĩa từng phần cũng nằm trong định hướng chung.",
+        "Nhầm tiến trình phát triển từ từng phần tới tổng khởi nghĩa."
+      ],
+      "explanation": "Sự phát triển từ cục bộ tới toàn quốc đòi hỏi phối hợp rộng hơn, đồng thời vẫn có tính chủ động và nhịp độ khác nhau ở địa phương.",
+      "hint": "Xem phạm vi quyền lực cần giành.",
+      "pitfall": "Không dùng quy mô một trận đánh thay cho quy mô cuộc khởi nghĩa.",
+      "sourceIds": [
+        "ww2-tactics"
+      ]
+    },
+    {
+      "id": "rev-ww2-deep-24",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 3,
+      "studyTheme": "ww2",
+      "learningStep": "analysis",
+      "concept": "nan-doi-nhieu-nguyen-nhan",
+      "topic": "society",
+      "level": "understand",
+      "prompt": "Cách giải thích nào thận trọng nhất về nạn đói 1944–1945?",
+      "options": [
+        "Do chính sách vơ vét thời chiến, suy giảm sản xuất và đứt gãy lưu thông lương thực cùng tác động.",
+        "Chủ yếu do thiên tai làm mất mùa; chính sách thu mua và chiến tranh không ảnh hưởng đáng kể.",
+        "Chủ yếu do thiếu lương thực đồng đều cả nước, không liên quan trở ngại vận chuyển Bắc – Nam.",
+        "Chỉ do chính sách sau cuộc đảo chính 9/3/1945, không cần xét diễn biến trước đó."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Đúng: nhiều nguyên nhân tương tác.",
+        "Thiên tai không đủ giải thích mức độ và cơ chế thảm họa.",
+        "Lưu thông bị gián đoạn là một yếu tố quan trọng.",
+        "Thảm họa đã hình thành từ trước đảo chính."
+      ],
+      "explanation": "Thiếu lương thực và không tiếp cận được lương thực là hai mặt liên quan. Chiến tranh cùng chính sách khai thác làm tình trạng mất mùa trở nên nghiêm trọng.",
+      "hint": "Xét cả sản xuất, phân phối và cưỡng bức.",
+      "pitfall": "Không rút thảm họa xã hội về một nguyên nhân duy nhất.",
+      "sourceIds": [
+        "ww2-famine"
+      ]
+    },
+    {
+      "id": "rev-ww2-deep-25",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 3,
+      "studyTheme": "ww2",
+      "learningStep": "analysis",
+      "concept": "pham-vi-nan-doi-va-nguon-so-lieu",
+      "topic": "society",
+      "level": "apply",
+      "prompt": "Một thẻ học ghi: “Nạn đói năm 1945 diễn ra đồng đều cả nước; số tử vong là con số thống kê tuyệt đối”. Nên sửa thế nào?",
+      "options": [
+        "Nêu trọng tâm ở Bắc Bộ và Bắc Trung Bộ nhưng vẫn coi số tử vong là kết quả kiểm đếm đầy đủ.",
+        "Nêu trọng tâm ở Bắc Bộ và Bắc Trung Bộ; trình bày số tử vong là ước tính có nguồn.",
+        "Giữ phạm vi đồng đều cả nước nhưng thay số tử vong bằng một khoảng ước tính có nguồn.",
+        "Chỉ ghi nạn đói xảy ra sau đảo chính tháng 3/1945 vì đó là lúc Nhật trực tiếp cai trị."
+      ],
+      "answer": 1,
+      "optionExplanations": [
+        "Sửa phạm vi nhưng chưa phản ánh tính ước tính của số liệu.",
+        "Đúng: tách phạm vi khỏi độ chắc chắn thống kê.",
+        "Sửa độ chắc chắn số liệu nhưng vẫn sai về phân bố thảm họa.",
+        "Nhầm thời điểm chính trị với quá trình nạn đói từ trước đó."
+      ],
+      "explanation": "Tư liệu thường nêu khoảng hai triệu người chết, nhưng không nên biến ước tính lịch sử thành số đếm chính xác. Cần giữ tên nguồn và phạm vi.",
+      "hint": "Phân biệt ước tính với kiểm đếm đầy đủ.",
+      "pitfall": "Không dùng độ chắc chắn giả để làm câu hỏi khó.",
+      "sourceIds": [
+        "ww2-famine",
+        "ww2-declaration"
+      ]
+    },
+    {
+      "id": "rev-ww2-deep-26",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 3,
+      "studyTheme": "ww2",
+      "learningStep": "analysis",
+      "concept": "pha-kho-thoc-kinh-te-va-chinh-tri",
+      "topic": "society",
+      "level": "understand",
+      "prompt": "Vì sao phong trào phá kho thóc cứu đói có cả ý nghĩa kinh tế và chính trị?",
+      "options": [
+        "Chủ yếu bổ sung nguồn lương thực cho các đơn vị vũ trang, qua đó giúp mở rộng căn cứ quân sự.",
+        "Cứu đói là kết quả trực tiếp; ý nghĩa chính trị chỉ xuất hiện sau khi chính phủ mới thành lập.",
+        "Phân phối lại thóc giúp ổn định đời sống, nên không còn cần vận động và tổ chức quần chúng.",
+        "Vừa đáp ứng nhu cầu sống còn, vừa huy động quần chúng chống cơ chế áp bức thời chiến."
+      ],
+      "answer": 3,
+      "optionExplanations": [
+        "Thu hẹp đối tượng cứu đói và bỏ vai trò huy động quần chúng rộng rãi.",
+        "Việc vận động và đấu tranh đã có ý nghĩa chính trị ngay trong cao trào.",
+        "Cứu đói và tổ chức hành động có quan hệ hỗ trợ, không loại trừ.",
+        "Đúng: cứu đói gắn với sự tham gia xã hội."
+      ],
+      "explanation": "Một yêu cầu thiết thân có thể giúp quần chúng tham gia hành động tập thể. Tác dụng ấy khác với nhận định toàn bộ khó khăn đã được giải quyết.",
+      "hint": "Liên hệ nhu cầu đời sống với tổ chức quần chúng.",
+      "pitfall": "Không đánh đồng một biện pháp cứu trợ với kết thúc thảm họa.",
+      "sourceIds": [
+        "ww2-famine",
+        "ww2-march-directive"
+      ]
+    },
+    {
+      "id": "rev-ww2-deep-27",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 3,
+      "studyTheme": "ww2",
+      "learningStep": "analysis",
+      "concept": "khong-nhay-coc-tu-doi-den-thang-loi",
+      "topic": "society",
+      "level": "apply",
+      "prompt": "Từ nạn đói và phong trào cứu đói, kết luận nào hợp lý nhất về quan hệ giữa bất mãn xã hội và cách mạng?",
+      "options": [
+        "Bất mãn tự chuyển thành hành động thống nhất, còn tổ chức chỉ xuất hiện để quản lý sau thắng lợi.",
+        "Bất mãn có thể thúc đẩy huy động, nhưng còn cần tổ chức, lực lượng và thời cơ.",
+        "Chỉ cần giải quyết nhu cầu lương thực thì mọi nhóm xã hội sẽ có cùng mục tiêu chính trị.",
+        "Khủng hoảng kinh tế quyết định thời điểm thắng lợi, còn biến động quyền lực chỉ có tác dụng thứ yếu."
+      ],
+      "answer": 1,
+      "optionExplanations": [
+        "Thiếu mắt xích huy động và phối hợp trước hành động.",
+        "Đúng: phân biệt điều kiện thúc đẩy và kết quả.",
+        "Nhu cầu chung không đồng nghĩa mọi động cơ và mục tiêu đồng nhất.",
+        "Không thể xếp sẵn một yếu tố quyết định cho mọi hoàn cảnh."
+      ],
+      "explanation": "Quan hệ nhân quả lịch sử thường gồm nhiều yếu tố. Khó khăn đời sống không tự động tạo ra một lực lượng có khả năng giành và giữ chính quyền.",
+      "hint": "Tìm các mắt xích trung gian.",
+      "pitfall": "Không biến đau khổ của dân chúng thành công thức chiến thắng.",
+      "sourceIds": [
+        "ww2-famine",
+        "ww2-august"
+      ]
+    },
+    {
+      "id": "rev-ww2-deep-28",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 3,
+      "studyTheme": "ww2",
+      "learningStep": "synthesis",
+      "concept": "cuu-doi-tiep-tuc-sau-doc-lap",
+      "topic": "society",
+      "level": "understand",
+      "prompt": "Việc Chính phủ mới tiếp tục đề nghị cứu đói ngay tháng 9/1945 giúp sửa ngộ nhận nào?",
+      "options": [
+        "Giành được chính quyền đã khôi phục ngay toàn bộ sản xuất, nên cứu đói chỉ là hoạt động biểu tượng.",
+        "Cứu đói sau độc lập chứng tỏ mọi biện pháp vận động cứu đói trước tháng 8 đều không có tác dụng.",
+        "Nạn đói sau tháng 8 là một thảm họa hoàn toàn mới, không liên quan các hậu quả thời chiến.",
+        "Giành chính quyền không có nghĩa mọi khó khăn lương thực lập tức biến mất."
+      ],
+      "answer": 3,
+      "optionExplanations": [
+        "Cứu đói vẫn là nhiệm vụ thực tế và cấp bách.",
+        "Một biện pháp có tác dụng nhưng chưa đủ giải quyết toàn bộ thảm họa.",
+        "Sự tiếp diễn khó khăn có quan hệ với di sản chiến tranh.",
+        "Đúng: thay đổi chính trị và phục hồi đời sống khác nhịp."
+      ],
+      "explanation": "Giành độc lập mở ra khả năng tổ chức cứu đói, nhưng khôi phục sản xuất và phân phối còn cần thời gian. Không nên mô tả kết thúc thảm họa bằng một ngày duy nhất.",
+      "hint": "Tách mốc chính trị khỏi quá trình phục hồi.",
+      "pitfall": "Không viết nạn đói chấm dứt tuyệt đối ngay ngày giành chính quyền.",
+      "sourceIds": [
+        "ww2-government"
+      ]
+    },
+    {
+      "id": "rev-ww2-deep-29",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 3,
+      "studyTheme": "ww2",
+      "learningStep": "analysis",
+      "concept": "doc-van-kien-theo-boi-canh",
+      "topic": "events",
+      "level": "apply",
+      "prompt": "Khi một văn kiện đầu năm 1945 dự báo khả năng Đồng minh đổ bộ, người học nên đọc thông tin ấy thế nào?",
+      "options": [
+        "Dùng diễn biến sau này để kết luận người viết lúc ấy đã biết chắc mọi tình huống sẽ xảy ra.",
+        "Lấy kế hoạch dự phòng trong văn kiện làm bằng chứng hành động ấy đã được thực hiện.",
+        "Phân biệt nhận định để ra quyết sách lúc đó với diễn biến thực tế sau này.",
+        "Chỉ giữ những đoạn dự báo khớp kết quả, bỏ các khả năng khác khỏi phân tích tư duy đương thời."
+      ],
+      "answer": 2,
+      "optionExplanations": [
+        "Kết quả đã biết không chứng minh mức chắc chắn của dự báo trước đó.",
+        "Dự kiến và thực thi cần những bằng chứng khác nhau.",
+        "Đúng: đọc nguồn theo thời điểm hình thành.",
+        "Các khả năng không xảy ra vẫn giúp hiểu môi trường quyết sách."
+      ],
+      "explanation": "Văn kiện cho biết lãnh đạo hình dung những tình huống nào, không bảo đảm mọi dự kiến đã diễn ra. Đây là kỹ năng phân biệt bằng chứng và suy diễn.",
+      "hint": "Hỏi văn bản được viết trước hay sau sự việc.",
+      "pitfall": "Đừng dùng thì tương lai trong nguồn như một sự kiện quá khứ.",
+      "sourceIds": [
+        "ww2-april-resolution"
+      ]
+    },
+    {
+      "id": "rev-ww2-deep-30",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 3,
+      "studyTheme": "ww2",
+      "learningStep": "analysis",
+      "concept": "thoi-co-thang-tam-khong-tu-dong",
+      "topic": "events",
+      "level": "understand",
+      "prompt": "Vì sao Nhật chấp nhận đầu hàng tạo thời cơ nhưng không tự động đem lại chính quyền cho Việt Minh?",
+      "options": [
+        "Vì đầu hàng chỉ có hiệu lực sau lễ ký 2/9 nên biến động giữa tháng 8 chưa thể tạo thời cơ.",
+        "Cần lực lượng có tổ chức chủ động huy động quần chúng và giành các cơ quan quyền lực.",
+        "Vì chính quyền mới chỉ hình thành nếu được bộ chỉ huy Nhật trực tiếp chỉ định người đứng đầu.",
+        "Vì cần chờ toàn bộ quân Nhật rời Đông Dương mới có thể tiếp quản các cơ quan hành chính."
+      ],
+      "answer": 1,
+      "optionExplanations": [
+        "Thông báo đầu hàng đã tác động trước lễ ký chính thức.",
+        "Đúng: cơ hội khách quan cần năng lực hành động.",
+        "Việc giành quyền không phải sự chỉ định của phía Nhật.",
+        "Khởi nghĩa diễn ra khi quân Nhật vẫn còn hiện diện."
+      ],
+      "explanation": "Khủng hoảng của phía thống trị mở cửa cơ hội. Mạng lưới tổ chức, sự ủng hộ quần chúng và quyết định hành động giúp chuyển cơ hội thành kết quả.",
+      "hint": "Kết nối thời cơ với chuẩn bị.",
+      "pitfall": "Không giải thích tháng Tám chỉ bằng sự đầu hàng của Nhật.",
+      "sourceIds": [
+        "ww2-august",
+        "ww2-national-committee"
+      ]
+    },
+    {
+      "id": "rev-ww2-deep-31",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 3,
+      "studyTheme": "ww2",
+      "learningStep": "comparison",
+      "concept": "tuyen-bo-dau-hang-va-van-kien",
+      "topic": "diplomacy",
+      "level": "understand",
+      "prompt": "Cách ghi nào phân biệt đúng hai mốc đầu hàng của Nhật?",
+      "options": [
+        "15/8/1945 Nhật ký văn kiện đầu hàng; 2/9 các bên mới công bố văn kiện đó.",
+        "15/8/1945 thông báo đầu hàng tới công chúng Nhật; 2/9 ký văn kiện đầu hàng chính thức.",
+        "15/8/1945 Nhật chỉ tuyên bố đình chiến có thời hạn; 2/9 mới chấp nhận điều kiện đầu hàng.",
+        "15/8 và 2/9 là hai cách ghi cùng một sự kiện do khác lịch sử dụng."
+      ],
+      "answer": 1,
+      "optionExplanations": [
+        "Nhầm thông báo tháng 8 với ký chính thức ngày 2/9.",
+        "Đúng: thông báo và ký văn kiện khác nhau.",
+        "Thông báo tháng 8 không chỉ là một đình chiến có thời hạn.",
+        "Đó là hai hành động khác nhau, không phải quy đổi lịch."
+      ],
+      "explanation": "Tuyên bố đầu hàng giữa tháng 8 đã tác động đến thời cơ cách mạng trước lễ ký chính thức trên chiến hạm Missouri ngày 2/9.",
+      "hint": "Tách thông báo chính trị khỏi nghi thức ký.",
+      "pitfall": "Không chờ mốc ký chính thức để giải thích thời cơ giữa tháng 8.",
+      "sourceIds": [
+        "ww2-surrender-announcement",
+        "ww2-surrender-instrument"
+      ]
+    },
+    {
+      "id": "rev-ww2-deep-32",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 3,
+      "studyTheme": "ww2",
+      "learningStep": "analysis",
+      "concept": "giai-phap-khong-cho-doi-dong-minh",
+      "topic": "diplomacy",
+      "level": "understand",
+      "prompt": "Vì sao lãnh đạo cách mạng chủ trương giành chính quyền trước khi quân Đồng minh vào giải giáp Nhật?",
+      "options": [
+        "Vì việc quân Đồng minh vào giải giáp bảo đảm mọi chính quyền địa phương đã thành lập đều được công nhận.",
+        "Vì muốn chủ động xác lập chính quyền trong thời cơ ngắn, trước những biến động và can thiệp mới.",
+        "Vì lệnh đầu hàng khiến bộ máy cũ phải tồn tại nguyên trạng cho đến khi Đồng minh quyết định người kế nhiệm.",
+        "Vì mục tiêu chủ yếu là tránh phải tổ chức quần chúng trong thời gian quân Đồng minh còn hiện diện."
+      ],
+      "answer": 1,
+      "optionExplanations": [
+        "Nhiệm vụ giải giáp không bảo đảm công nhận chính quyền cách mạng.",
+        "Đúng: thời cơ có giới hạn và rủi ro.",
+        "Không nên biến một dự kiến xử lý hậu chiến thành quy luật cấm hành động.",
+        "Trọng tâm là chủ động giành quyền, không né nhiệm vụ tổ chức dân chúng."
+      ],
+      "explanation": "Khoảng trống và sự suy yếu quyền lực có thể khép lại. Chủ động không đồng nghĩa xem mọi lực lượng Đồng minh có cùng chính sách đối với Việt Nam.",
+      "hint": "Thời cơ không kéo dài vô hạn.",
+      "pitfall": "Không đồng nhất chống phát xít với công nhận độc lập thuộc địa.",
+      "sourceIds": [
+        "ww2-tantrao",
+        "ww2-march-directive"
+      ]
+    },
+    {
+      "id": "rev-ww2-deep-33",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 3,
+      "studyTheme": "ww2",
+      "learningStep": "developments",
+      "concept": "quan-lenh-so-mot",
+      "topic": "government",
+      "level": "remember",
+      "prompt": "Quân lệnh số 1 ngày 13/8/1945 gắn với cơ quan và nhiệm vụ nào?",
+      "options": [
+        "Ủy ban Khởi nghĩa toàn quốc hiệu triệu hành động tổng khởi nghĩa.",
+        "Ủy ban Dân tộc Giải phóng ban bố Tuyên ngôn Độc lập thay cho lễ ngày 2/9.",
+        "Hội nghị quân sự cách mạng Bắc Kỳ quyết định hợp nhất các lực lượng vũ trang.",
+        "Quốc dân Đại hội thông qua mười chính sách lớn và bầu cơ quan chính quyền lâm thời."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Đúng: văn kiện gắn với phát động tổng khởi nghĩa.",
+        "Nhầm cơ quan và loại văn kiện.",
+        "Quyết định quân sự này gắn với hội nghị tháng 4/1945.",
+        "Đó là nội dung Đại hội ngày 16–17/8, không phải Quân lệnh số 1."
+      ],
+      "explanation": "Cần phân biệt cơ quan chỉ đạo khởi nghĩa với cơ quan đại diện chính quyền lâm thời được bầu tại Quốc dân Đại hội sau đó.",
+      "hint": "Đọc đúng tên cơ quan ban hành.",
+      "pitfall": "Ủy ban Khởi nghĩa không phải Ủy ban Dân tộc Giải phóng.",
+      "sourceIds": [
+        "ww2-august",
+        "ww2-national-committee"
+      ]
+    },
+    {
+      "id": "rev-ww2-deep-34",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 3,
+      "studyTheme": "ww2",
+      "learningStep": "comparison",
+      "concept": "hoi-nghi-dang-va-quoc-dan-dai-hoi",
+      "topic": "government",
+      "level": "understand",
+      "prompt": "Hội nghị toàn quốc của Đảng và Quốc dân Đại hội Tân Trào tháng 8/1945 khác nhau căn bản ở đâu?",
+      "options": [
+        "Hội nghị của Đảng quyết định giành quyền ở địa phương; Đại hội quốc dân mới quyết định có tổng khởi nghĩa hay không.",
+        "Hội nghị của Đảng bầu Quốc hội; Quốc dân Đại hội bầu chính phủ chính thức sau tổng tuyển cử.",
+        "Hai cuộc họp có cùng thành phần đại biểu; tên gọi khác nhau vì diễn ra ở hai ngày khác nhau.",
+        "Một là hội nghị của tổ chức lãnh đạo; một là đại hội đại biểu quốc dân ủng hộ chủ trương và lập Ủy ban Dân tộc Giải phóng."
+      ],
+      "answer": 3,
+      "optionExplanations": [
+        "Hội nghị của Đảng đã quyết định chủ trương tổng khởi nghĩa toàn quốc.",
+        "Nhầm các cơ quan tháng 8/1945 với thể chế sau tổng tuyển cử năm 1946.",
+        "Khác biệt nằm ở tính chất, thành phần và chức năng, không chỉ lịch họp.",
+        "Đúng: chức năng và thành phần không đồng nhất."
+      ],
+      "explanation": "Phân biệt tổ chức giúp hiểu cách quyết sách lãnh đạo được chuyển thành sự đồng thuận và cơ quan đại diện cách mạng.",
+      "hint": "So sánh thành phần và chức năng.",
+      "pitfall": "Không gọi Quốc dân Đại hội là Quốc hội được bầu năm 1946.",
+      "sourceIds": [
+        "ww2-national-committee",
+        "ww2-tantrao"
+      ]
+    },
+    {
+      "id": "rev-ww2-deep-35",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 3,
+      "studyTheme": "ww2",
+      "learningStep": "developments",
+      "concept": "uy-ban-dan-toc-giai-phong",
+      "topic": "government",
+      "level": "understand",
+      "prompt": "Ủy ban Dân tộc Giải phóng Việt Nam được Quốc dân Đại hội Tân Trào bầu có ý nghĩa gì?",
+      "options": [
+        "Là bộ phận chỉ huy tác chiến thuộc Ủy ban Khởi nghĩa toàn quốc, chuyên điều động các đội quân.",
+        "Là Tổng bộ Việt Minh được đổi tên, giữ nguyên chức năng mặt trận tập hợp các đoàn thể.",
+        "Là cơ quan lãnh đạo có chức năng như chính phủ lâm thời, do Hồ Chí Minh làm Chủ tịch.",
+        "Là chính phủ chính thức do Quốc hội khóa I bầu sau một cuộc tổng tuyển cử toàn quốc."
+      ],
+      "answer": 2,
+      "optionExplanations": [
+        "Nhầm chức năng chính phủ lâm thời với bộ chỉ huy khởi nghĩa.",
+        "Cơ quan chính quyền lâm thời không đồng nhất cơ quan mặt trận.",
+        "Đúng: bước chuẩn bị về chính quyền toàn quốc.",
+        "Đó không phải cách cơ quan này được thành lập ở Tân Trào."
+      ],
+      "explanation": "Chuẩn bị khởi nghĩa bao gồm chuẩn bị người và cơ quan nắm quyền. Sự chuyển từ ủy ban giải phóng sang chính phủ lâm thời là quá trình cần phân biệt.",
+      "hint": "Xem nhiệm vụ được giao trong tuyên ngôn của Ủy ban.",
+      "pitfall": "Mặt trận Việt Minh không tự động đồng nghĩa chính phủ.",
+      "sourceIds": [
+        "ww2-national-committee",
+        "ww2-government"
+      ]
+    },
+    {
+      "id": "rev-ww2-deep-36",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 3,
+      "studyTheme": "ww2",
+      "learningStep": "analysis",
+      "concept": "dong-thuan-va-chuong-trinh-hanh-dong",
+      "topic": "government",
+      "level": "understand",
+      "prompt": "Việc Quốc dân Đại hội thông qua các chính sách của Việt Minh bổ sung điều gì ngoài quyết định khởi nghĩa?",
+      "options": [
+        "Quy định chi tiết kế hoạch tác chiến cho các đơn vị tiến vào từng đô thị.",
+        "Thay thế việc xây dựng lực lượng bằng thỏa thuận chuyển giao quyền lực với bộ máy cũ.",
+        "Định hướng chính trị và xã hội cho chính quyền mới.",
+        "Hoàn thành khuôn khổ hiến pháp chính thức của nước Việt Nam mới ngay trước tổng khởi nghĩa."
+      ],
+      "answer": 2,
+      "optionExplanations": [
+        "Chương trình chính sách khác với kế hoạch tác chiến cụ thể.",
+        "Thông qua chính sách không thay nhiệm vụ khởi nghĩa.",
+        "Đúng: giành quyền gắn với chương trình xây dựng.",
+        "Chính sách không đồng nghĩa một bản hiến pháp đã được ban hành."
+      ],
+      "explanation": "Câu hỏi sau giành chính quyền là dùng quyền lực vào mục tiêu nào. Chương trình và cơ quan đại diện giúp nối hành động khởi nghĩa với việc xây dựng nhà nước.",
+      "hint": "Hỏi sau thắng lợi sẽ tổ chức đời sống ra sao.",
+      "pitfall": "Không thu hẹp Tân Trào thành nơi chỉ phát lệnh quân sự.",
+      "sourceIds": [
+        "ww2-vietminh",
+        "ww2-national-committee"
+      ]
+    },
+    {
+      "id": "rev-ww2-deep-37",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 3,
+      "studyTheme": "ww2",
+      "learningStep": "developments",
+      "concept": "ha-noi-hue-sai-gon-trinh-tu",
+      "topic": "events",
+      "level": "remember",
+      "prompt": "Thứ tự giành chính quyền đúng của ba đô thị tiêu biểu trong tháng 8/1945 là gì?",
+      "options": [
+        "Huế 19/8 → Hà Nội 23/8 → Sài Gòn 25/8.",
+        "Sài Gòn 19/8 → Huế 23/8 → Hà Nội 25/8.",
+        "Hà Nội 19/8 → Huế 23/8 → Sài Gòn 25/8.",
+        "Hà Nội 19/8 → Sài Gòn 23/8 → Huế 25/8."
+      ],
+      "answer": 2,
+      "optionExplanations": [
+        "Đổi nhầm ngày Hà Nội và Huế.",
+        "Đổi nhầm ngày Hà Nội và Sài Gòn.",
+        "Đúng: ba mốc thuộc cùng quá trình toàn quốc.",
+        "Đổi nhầm ngày Huế và Sài Gòn."
+      ],
+      "explanation": "Ba đô thị là các mốc tiêu biểu, không phải toàn bộ địa phương đều nổi dậy đúng một trong ba ngày đó.",
+      "hint": "Gắn từng địa danh với một mốc riêng.",
+      "pitfall": "Không viết cả nước giành chính quyền đồng loạt ngày 19/8.",
+      "sourceIds": [
+        "ww2-august"
+      ]
+    },
+    {
+      "id": "rev-ww2-deep-38",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 3,
+      "studyTheme": "ww2",
+      "learningStep": "analysis",
+      "concept": "ha-noi-hinh-thuc-gianh-chinh-quyen",
+      "topic": "events",
+      "level": "understand",
+      "prompt": "Diễn biến Hà Nội ngày 19/8/1945 cho thấy sự kết hợp nào?",
+      "options": [
+        "Quân chủ lực từ căn cứ đánh bại quân Nhật rồi bàn giao các cơ quan hành chính cho quần chúng.",
+        "Biểu tình chính trị gây sức ép nhưng các cơ quan trọng yếu chỉ được tiếp quản sau khi quân Nhật rút hết.",
+        "Chính quyền cũ chủ động triệu tập mít tinh trao quyền, lực lượng tự vệ chỉ bảo vệ nghi lễ chuyển giao.",
+        "Huy động quần chúng chính trị với tự vệ vũ trang, chiếm các cơ quan trọng yếu."
+      ],
+      "answer": 3,
+      "optionExplanations": [
+        "Không phản ánh cơ chế chủ yếu của giành quyền ở Hà Nội.",
+        "Việc giành quyền không chờ Nhật rút toàn bộ quân.",
+        "Mô tả sai vai trò chủ động và hành động giành cơ quan của lực lượng cách mạng.",
+        "Đúng: có phối hợp các hình thức và lực lượng."
+      ],
+      "explanation": "Không thể mô tả khởi nghĩa chỉ như một trận đánh hay một cuộc mít tinh. Sức ép quần chúng và lực lượng tự vệ hỗ trợ việc giành cơ quan quyền lực.",
+      "hint": "Xem ai tham gia và mục tiêu được chiếm.",
+      "pitfall": "Tránh lựa chọn giữa chính trị hoặc vũ trang như hai yếu tố loại trừ.",
+      "sourceIds": [
+        "ww2-august"
+      ]
+    },
+    {
+      "id": "rev-ww2-deep-39",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 3,
+      "studyTheme": "ww2",
+      "learningStep": "analysis",
+      "concept": "khac-biet-dia-phuong-trong-tong-khoi-nghia",
+      "topic": "wars",
+      "level": "apply",
+      "prompt": "Vì có nơi thương lượng, có nơi phải chiến đấu với quân Nhật trong tháng 8/1945, kết luận nào hợp lý?",
+      "options": [
+        "Tổng khởi nghĩa có mục tiêu chung nhưng hình thức và mức độ xung đột khác nhau theo địa phương.",
+        "Mức độ xung đột khác nhau chỉ do địa hình, không liên quan tương quan lực lượng và ứng xử của đối phương.",
+        "Nơi không có giao tranh chưa thể coi là giành chính quyền vì chưa đánh bại đối phương bằng quân sự.",
+        "Nơi còn giao tranh sau thông báo đầu hàng chứng tỏ thông báo ấy chưa có ảnh hưởng chính trị."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Đúng: thống nhất mục tiêu, linh hoạt hành động.",
+        "Thu hẹp một quá trình chính trị – quân sự vào riêng địa hình.",
+        "Giành quyền có thể kết hợp áp lực chính trị và nhiều hình thức khác.",
+        "Ảnh hưởng chung không có nghĩa ứng xử mọi đơn vị lập tức giống nhau."
+      ],
+      "explanation": "Các diễn biến tại Thái Nguyên, Tuyên Quang cho thấy không nên gọi toàn bộ quá trình là chuyển giao hòa bình hoàn toàn.",
+      "hint": "Phân biệt quy luật chung và trường hợp địa phương.",
+      "pitfall": "Không lấy một đô thị để đại diện mọi địa phương.",
+      "sourceIds": [
+        "ww2-tactics"
+      ]
+    },
+    {
+      "id": "rev-ww2-deep-40",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 3,
+      "studyTheme": "ww2",
+      "learningStep": "comparison",
+      "concept": "tuyen-ngon-khac-gianh-chinh-quyen",
+      "topic": "government",
+      "level": "understand",
+      "prompt": "Quan hệ nào đúng giữa Tổng khởi nghĩa tháng Tám và Tuyên ngôn Độc lập ngày 2/9/1945?",
+      "options": [
+        "Tổng khởi nghĩa chỉ thay bộ máy địa phương; quyền lực trung ương được giành lần đầu trong lễ ngày 2/9.",
+        "Tuyên ngôn vừa phát lệnh tổng khởi nghĩa vừa xác định ngày các địa phương đồng loạt giành chính quyền.",
+        "Ngày 2/9 hoàn tất cuộc tổng tuyển cử thành lập chính phủ, sau khi tháng Tám mới chỉ lập mặt trận.",
+        "Tổng khởi nghĩa giành chính quyền; Tuyên ngôn công bố nền độc lập và sự ra đời nhà nước mới."
+      ],
+      "answer": 3,
+      "optionExplanations": [
+        "Lễ công bố không phải thời điểm bắt đầu giành quyền lực trung ương.",
+        "Khởi nghĩa đã diễn ra với những ngày khác nhau trong tháng 8.",
+        "Nhầm nhà nước ra đời với tổng tuyển cử tháng 1/1946.",
+        "Đúng: liên tiếp nhưng khác chức năng."
+      ],
+      "explanation": "Một mốc phản ánh quá trình giành quyền lực, mốc kia công bố chính thể và chủ quyền với quốc dân và thế giới.",
+      "hint": "Hỏi từng sự kiện thực hiện chức năng gì.",
+      "pitfall": "Không dùng ngày Quốc khánh thay mọi mốc khởi nghĩa địa phương.",
+      "sourceIds": [
+        "ww2-declaration",
+        "ww2-august"
+      ]
+    },
+    {
+      "id": "rev-ww2-deep-41",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 3,
+      "studyTheme": "ww2",
+      "learningStep": "analysis",
+      "concept": "tuyen-ngon-quyen-con-nguoi-dan-toc",
+      "topic": "diplomacy",
+      "level": "understand",
+      "prompt": "Trong lập luận mở đầu Tuyên ngôn Độc lập, việc dẫn nguyên lý quyền con người nhằm làm gì?",
+      "options": [
+        "Mở rộng lập luận sang quyền bình đẳng, tự do của các dân tộc.",
+        "Chứng minh Hoa Kỳ và Pháp đã cam kết bằng văn bản công nhận chính phủ Việt Nam mới.",
+        "Chỉ bảo vệ quyền cá nhân, còn quyền độc lập dân tộc được tách thành vấn đề không liên quan.",
+        "Đặt nguyên lý tự do lên trên mọi chứng cứ về quá trình nhân dân Việt Nam giành chính quyền."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Đúng: kết nối quyền con người và quyền dân tộc.",
+        "Viện dẫn nguyên lý không phải bằng chứng công nhận ngoại giao.",
+        "Văn kiện chủ động nối quyền con người với quyền dân tộc.",
+        "Lập luận kết hợp nguyên lý và căn cứ lịch sử, không thay thế căn cứ."
+      ],
+      "explanation": "Tuyên ngôn sử dụng những nguyên lý được biết đến quốc tế để lập luận cho quyền độc lập; việc viện dẫn không đồng nghĩa đã nhận được công nhận ngoại giao.",
+      "hint": "Chú ý bước suy rộng từ con người sang dân tộc.",
+      "pitfall": "Không đồng nhất dẫn văn kiện nước ngoài với được nước ấy công nhận.",
+      "sourceIds": [
+        "ww2-declaration"
+      ]
+    },
+    {
+      "id": "rev-ww2-deep-42",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 3,
+      "studyTheme": "ww2",
+      "learningStep": "synthesis",
+      "concept": "thang-loi-va-kho-khan-sau-cach-mang",
+      "topic": "government",
+      "level": "understand",
+      "prompt": "Nhận định nào đánh giá đầy đủ hơn kết quả Cách mạng tháng Tám?",
+      "options": [
+        "Hoàn thành giải phóng dân tộc nên nhiệm vụ bảo vệ chủ quyền từ đó chủ yếu chuyển sang ngoại giao.",
+        "Lập chính quyền mới và đồng thời hoàn tất mọi cải biến kinh tế – xã hội dự kiến trong chương trình cách mạng.",
+        "Giành chính quyền, lập nhà nước mới nhưng vẫn phải giải quyết đói nghèo, củng cố quyền lực và bảo vệ độc lập.",
+        "Giành chính quyền trên cả nước nên sự công nhận của các cường quốc chỉ còn là thủ tục tự động."
+      ],
+      "answer": 2,
+      "optionExplanations": [
+        "Nhà nước mới vẫn phải đối phó cả nguy cơ xung đột vũ trang.",
+        "Giành quyền không đồng nghĩa chương trình xã hội được hoàn thành ngay.",
+        "Đúng: phân biệt thành tựu với nhiệm vụ tiếp theo.",
+        "Công nhận ngoại giao phụ thuộc quan hệ và lợi ích quốc tế, không tự động."
+      ],
+      "explanation": "Thành công giành độc lập là bước ngoặt lớn. Khả năng duy trì nhà nước, phục hồi đời sống và bảo vệ chủ quyền là những vấn đề tiếp nối.",
+      "hint": "Đánh giá cả thay đổi và thách thức còn lại.",
+      "pitfall": "Không xem tuyên bố độc lập là điểm kết thúc mọi khó khăn.",
+      "sourceIds": [
+        "ww2-government"
+      ]
+    },
+    {
+      "id": "rev-ww2-deep-43",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 3,
+      "studyTheme": "ww2",
+      "learningStep": "synthesis",
+      "concept": "mo-hinh-nhan-qua-toan-giai-doan",
+      "topic": "events",
+      "level": "apply",
+      "prompt": "Mô hình nào giải thích thuyết phục nhất quá trình từ 1939 đến thắng lợi tháng 8/1945?",
+      "options": [
+        "Khủng hoảng thế giới → chính quyền tự tan rã → tổ chức cách mạng chỉ làm nhiệm vụ tiếp nhận.",
+        "Điều chỉnh chiến lược và xây dựng lực lượng → khủng hoảng quyền lực → chủ động chớp thời cơ.",
+        "Chuẩn bị lực lượng → đủ mạnh từ năm 1941 → các biến động năm 1945 chỉ làm thay đổi ngày hành động.",
+        "Nạn đói → quần chúng nổi dậy tự phát → sau thắng lợi mới hình thành sự lãnh đạo chung."
+      ],
+      "answer": 1,
+      "optionExplanations": [
+        "Bỏ vai trò chuẩn bị và chủ động giành quyền.",
+        "Đúng: kết nối điều kiện trong nước và quốc tế.",
+        "Đánh giá thấp sự biến đổi quan trọng của tương quan và thời cơ.",
+        "Bỏ qua mạng lưới tổ chức và quá trình chuẩn bị có trước."
+      ],
+      "explanation": "Đây là mô hình giải thích nhiều yếu tố, không phải công thức bảo đảm mọi cách mạng đều thắng. Cần kiểm chứng từng mắt xích bằng sự kiện và nguồn.",
+      "hint": "Nối nguyên nhân dài hạn với thời cơ ngắn hạn.",
+      "pitfall": "Tránh giải thích lịch sử chỉ bằng kết quả đã biết.",
+      "sourceIds": [
+        "ww2-strategy",
+        "ww2-tactics",
+        "ww2-national-committee"
+      ]
+    },
+    {
+      "id": "rev-ww2-deep-44",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 3,
+      "studyTheme": "ww2",
+      "learningStep": "synthesis",
+      "concept": "ban-do-1945-can-gan-nam-va-tinh-chat",
+      "topic": "government",
+      "level": "apply",
+      "prompt": "Một bản đồ ghi “Việt Nam năm 1945” bằng một màu kiểm soát duy nhất có hạn chế gì?",
+      "options": [
+        "Nó có thể che mất khác biệt trước và sau 9/3, các vùng căn cứ và quá trình giành chính quyền tháng 8.",
+        "Chỉ cần ghi cả năm 1945 vì mọi thay đổi trong năm đều có thể biểu diễn bằng ranh giới cuối năm.",
+        "Chỉ cần thêm tên các cơ quan cai trị, vì vùng hoạt động và vùng kiểm soát có thể dùng chung một ký hiệu.",
+        "Chỉ cần tô theo địa giới các tỉnh có căn cứ, vì có căn cứ đồng nghĩa kiểm soát trọn tỉnh."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Đúng: phải gắn thời điểm và loại thông tin.",
+        "Lược đồ cuối năm không thay được trạng thái của các thời điểm trước.",
+        "Hai loại phạm vi cần được phân biệt trong chú giải.",
+        "Suy từ một vùng căn cứ sang toàn tỉnh là không có căn cứ."
+      ],
+      "explanation": "Nên ghi ngày hoặc khoảng thời gian, phân biệt lãnh thổ tuyên bố, vùng kiểm soát và vùng hoạt động. Câu này đánh giá phương pháp đọc bản đồ, không đặt ra một ranh giới mới.",
+      "hint": "Màu bản đồ đang thể hiện loại quyền lực nào?",
+      "pitfall": "Không dùng ranh giới hành chính hiện đại để suy thẳng vùng kiểm soát năm 1945.",
+      "sourceIds": [
+        "ww2-japan-entry",
+        "ww2-tantrao",
+        "ww2-august"
+      ]
+    }
+  ],
+  "coverage": {
+    "period": "Việt Nam trong Chiến tranh thế giới thứ hai, 1939–1945",
+    "questionCount": 44,
+    "learningSteps": {
+      "context": 6,
+      "comparison": 7,
+      "developments": 9,
+      "analysis": 18,
+      "synthesis": 4
+    },
+    "levels": {
+      "understand": 32,
+      "remember": 5,
+      "apply": 7
+    },
+    "topics": {
+      "wars": 6,
+      "diplomacy": 5,
+      "government": 11,
+      "events": 14,
+      "figures": 1,
+      "society": 7
+    },
+    "sourceCount": 22,
+    "editorialApproach": "Câu hỏi nguyên bản, bốn phương án cùng chủ đề; giải thích từng phương án, liên kết nhân quả và phân biệt các mốc dễ nhầm. Có bài tập đọc nguồn, đánh giá mô hình và đọc bản đồ.",
+    "answerPositions": {
+      "0": 11,
+      "1": 11,
+      "2": 11,
+      "3": 11
+    },
+    "distractorReview": "Rà soát lại toàn bộ 44 câu; thay phương án nhiễu ở 43 câu bằng nhầm lẫn cùng thời kỳ về niên đại, cơ quan, chức năng và quan hệ nhân quả. Câu 37 giữ bộ hoán đổi các mốc đô thị. Vị trí đáp án đúng giữ nguyên."
+  },
+  "limits": [
+    "Không khẳng định ngân hàng bao quát toàn bộ chương trình hoặc bảo đảm đạt điểm thi; đây là phần bổ sung chuyên sâu 1939–1945.",
+    "Số người chết trong nạn đói được trình bày là ước tính; không dùng số tuyệt đối làm đáp án duy nhất.",
+    "Không coi nạn đói chấm dứt tức thời trong tháng 8/1945: đối chiếu hoạt động cứu đói của Chính phủ mới tháng 9.",
+    "Giữ riêng thông báo đầu hàng ngày 15/8/1945 và văn kiện đầu hàng ký ngày 2/9/1945. Không dùng cách ghi Nhật ký đầu hàng giữa tháng 8.",
+    "Không đưa số đông quần chúng, số tỉnh giành quyền, quân số hoặc ranh giới kiểm soát chi tiết khi các nguồn có khác biệt.",
+    "Một số bài bảo tàng có diễn đạt khái quát hoặc lỗi biên tập: không kế thừa mốc 17/9 trong đoạn sau của bài hiện vật Ba Tơ; chỉ dùng phần sự kiện tháng 3 được đối chiếu.",
+    "Khu Giải phóng được hiểu là vùng căn cứ và kiểm soát có phạm vi thực tế biến đổi, không đồng nhất với toàn bộ ranh giới hành chính các tỉnh.",
+    "Phần giải thích phương pháp và suy luận là tổng hợp biên soạn, không phải trích nguyên văn nhận định của một tác giả.",
+    "Các trang nguồn đã được mở đọc trong lượt biên soạn ngày 9/12/2026; URL công khai có thể thay đổi."
+  ]
+}

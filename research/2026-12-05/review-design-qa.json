@@ -1,0 +1,43 @@
+{
+  "reviewedOn": "2026-12-05",
+  "scope": "Interactive review redesign with practice and self-test modes",
+  "questions": 60,
+  "stages": 6,
+  "questionTypes": {
+    "choice": 36,
+    "truefalse": 12,
+    "order": 6,
+    "match": 6
+  },
+  "sourceReferencesUsed": 92,
+  "contentBasis": "Original questions based on the previously source-reviewed VNTT chapters and modern-study content; source IDs accompany every explanation.",
+  "scoring": "Mỗi câu tối đa 1 điểm; câu nhiều ý tính tỉ lệ ý đúng; quy đổi tổng điểm về thang 10.",
+  "storage": "Browser-local draft, questions to revisit and up to 20 completed sessions; no account or cross-device synchronization.",
+  "automatedChecks": [
+    "60-question schema and source references",
+    "all four practice interactions",
+    "full and partial scoring",
+    "exam feedback withheld until submission",
+    "flagging and question navigation",
+    "submission with unanswered items",
+    "retry of non-perfect answers",
+    "draft restoration and malformed-state recovery",
+    "absolute timer and single automatic submission",
+    "history isolation while another attempt is active",
+    "unavailable local storage",
+    "read-back navigation and profile summary",
+    "all 79 historical milestones and 41 chapters",
+    "map exclusions and dated administrative layers",
+    "8 modern-study topics and 6 comparison tables"
+  ],
+  "browserChecks": [
+    "Desktop setup, practice, answer explanation and results",
+    "Timed ordering question, flagging and submission",
+    "390px iframe: true/false, matching, feedback, results, keyboard operation",
+    "Mobile client width and document width both 375px; no horizontal page overflow"
+  ],
+  "limitations": [
+    "Initial question bank, not a complete examination syllabus.",
+    "Self-practice scoring; does not claim official exam format or weighting."
+  ]
+}

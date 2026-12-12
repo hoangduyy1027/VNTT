@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-08",
+  "checks": {
+    "beginnerLearning41Lessons": "passed",
+    "readingAndTimelineRegression": "passed",
+    "reviewGradingFourTypes": "passed",
+    "navigationAndDraftDeadlineRestoration": "passed",
+    "factCadence96UniqueAndContextSelection": "passed",
+    "atlasTemporalDataAndExclusions": "passed",
+    "repeatableEmbedding": "passed",
+    "gitDiffCheck": "passed"
+  },
+  "unchangedData": [
+    "atlas-reference.json",
+    "historical-facts.json",
+    "historical-content-review.json",
+    "subperiod-reading.json",
+    "modern-study.json"
+  ],
+  "visualVerification": "Live browser layout could not be verified: internal preview URL is denied by browser policy; production site is behind owner sign-in. No attempt was made to bypass either restriction."
+}

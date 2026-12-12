@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "referenceFeatures": 44,
+  "neighborUnitsInRegionalCrop": 125,
+  "neighborReconstructions": 182,
+  "verified": [
+    "source IDs and valid SVG geometry",
+    "no historical or neighbor-admin date extrapolation",
+    "all known VN exclusions retain zero political shapes",
+    "physical reference remains visible in missing periods",
+    "dated 2009 and 2025 Vietnam administration unchanged",
+    "exact-year neighbor administration only in 2017/2019",
+    "Vietnam and surrounding polity labels",
+    "search by Vietnamese names with or without accents",
+    "source and area qualifiers on selection",
+    "map zoom and layer controls",
+    "Back/Forward restores layer preferences and viewport",
+    "original VN data payload unchanged"
+  ],
+  "visualVerification": "Four SVG maps inspected with CairoSVG; whole browser layout not yet verified"
+}

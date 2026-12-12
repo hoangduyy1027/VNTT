@@ -1,0 +1,2144 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-09",
+  "readingOrder": [
+    "overview",
+    "context",
+    "milestones",
+    "government-and-people",
+    "life",
+    "territory-map",
+    "outcome-and-sources"
+  ],
+  "entries": [
+    {
+      "stage": 0,
+      "subperiod": 0,
+      "context": "Dấu tích An Khê, Núi Đọ, Ngườm và Sơn Vi phản ánh nhiều kỹ nghệ đá và những cộng đồng cư dân khác nhau trong thời đại đồ đá cũ trên đất Việt Nam ngày nay.",
+      "government": "Đây là các cộng đồng tiền nhà nước; tư liệu khảo cổ hiện dùng chưa cho phép xác định tên người cầm quyền hay biên giới chính trị.",
+      "people": [],
+      "life": "Cư dân chế tác công cụ từ đá cuội và mảnh tước; bộ công cụ An Khê có rìu tay, công cụ mũi nhọn và nhiều dạng công cụ chặt, nạo.",
+      "outcome": "Những di tích này cung cấp bằng chứng về hoạt động của con người từ rất sớm, còn mốc khoảng 80 vạn năm trước và ranh giới phân kỳ đều cần đọc như niên đại khảo cổ ước lượng.",
+      "sourceIds": [
+        "ankhe",
+        "palaeolithic_museum"
+      ],
+      "fieldSourceIds": {
+        "context": [
+          "ankhe",
+          "palaeolithic_museum"
+        ],
+        "government": [
+          "ankhe",
+          "palaeolithic_museum"
+        ],
+        "people": [],
+        "life": [
+          "ankhe"
+        ],
+        "outcome": [
+          "ankhe"
+        ]
+      }
+    },
+    {
+      "stage": 0,
+      "subperiod": 1,
+      "context": "Trong thời đại đồ đá mới, các cộng đồng ở hang động, thềm sông và vùng ven biển từng bước thay đổi kỹ thuật sản xuất cùng cách khai thác môi trường sống.",
+      "government": "Tư liệu được trình bày dưới dạng các cộng đồng và văn hóa khảo cổ, chưa đủ để mô tả một bộ máy nhà nước thống nhất.",
+      "people": [],
+      "life": "Nông nghiệp sơ khai kết hợp với săn bắt, đánh cá, hái lượm; công cụ đá mài, đồ gốm và những tập tục mai táng đa dạng cho thấy nhiều mặt của đời sống cư dân.",
+      "outcome": "Những biến đổi ấy tạo nên nền tảng sản xuất và thủ công mới, nhưng diễn ra khác nhau giữa các vùng nên mốc chuyển sang thời kim khí chỉ có tính khái quát.",
+      "sourceIds": [
+        "neolithic_museum",
+        "predongson",
+        "hoabinh_economy2023"
+      ],
+      "fieldSourceIds": {
+        "context": [
+          "neolithic_museum"
+        ],
+        "government": [
+          "neolithic_museum"
+        ],
+        "people": [],
+        "life": [
+          "neolithic_museum",
+          "hoabinh_economy2023"
+        ],
+        "outcome": [
+          "neolithic_museum",
+          "predongson"
+        ]
+      }
+    },
+    {
+      "stage": 0,
+      "subperiod": 2,
+      "context": "Phùng Nguyên là văn hóa khảo cổ sơ kỳ thời đại đồng ở Bắc Bộ, được nhận diện qua di chỉ và hiện vật.",
+      "government": "Các cộng đồng tiền nhà nước chưa để lại căn cứ xác lập tên thủ lĩnh hoặc cơ cấu cai trị cụ thể.",
+      "people": [],
+      "life": "Đồ gốm phong phú về kiểu bình và hoa văn; công cụ đá, trang sức, dọi se sợi cùng xỉ đồng phản ánh nhiều hoạt động thủ công.",
+      "outcome": "Khảo cổ học đặt Phùng Nguyên trước Đồng Đậu; mốc phân kỳ được dùng gần đúng, không phải niên đại một triều vua.",
+      "sourceIds": [
+        "predongson",
+        "phung_pottery",
+        "phung_spindle"
+      ],
+      "fieldSourceIds": {
+        "context": [
+          "predongson"
+        ],
+        "government": [
+          "predongson"
+        ],
+        "people": [],
+        "life": [
+          "predongson",
+          "phung_pottery",
+          "phung_spindle"
+        ],
+        "outcome": [
+          "predongson"
+        ]
+      }
+    },
+    {
+      "stage": 0,
+      "subperiod": 3,
+      "context": "Đồng Đậu tiếp nối Phùng Nguyên, với công cụ đồng phát triển bên cạnh hiện vật đá, xương và gốm.",
+      "government": "Đây là các cộng đồng tiền nhà nước; tên văn hóa khảo cổ chưa đủ căn cứ xác lập một triều vua.",
+      "people": [],
+      "life": "Lưỡi câu, mũi tên và lao đồng được sử dụng; đồ gốm có hoa văn sóng nước, khuông nhạc và vòng tròn đồng tâm.",
+      "outcome": "Biến đổi công cụ và gốm giúp nhận diện Đồng Đậu trước Gò Mun; các mốc trên dòng lịch sử chỉ là phân kỳ khảo cổ gần đúng.",
+      "sourceIds": [
+        "predongson"
+      ],
+      "fieldSourceIds": {
+        "context": [
+          "predongson"
+        ],
+        "government": [
+          "predongson"
+        ],
+        "people": [],
+        "life": [
+          "predongson"
+        ],
+        "outcome": [
+          "predongson"
+        ]
+      }
+    },
+    {
+      "stage": 0,
+      "subperiod": 4,
+      "context": "Gò Mun tiếp sau Đồng Đậu, khi công cụ đồng ngày càng quan trọng trong đời sống cư dân vùng châu thổ sông Hồng.",
+      "government": "Các di tích phản ánh cộng đồng tiền nhà nước; chưa có căn cứ xác lập tên người cầm quyền hay bộ máy cai trị.",
+      "people": [],
+      "life": "Lưỡi câu đồng và chì lưới cho thấy đánh bắt là hoạt động quan trọng, bên cạnh trồng trọt và săn bắn của cư dân.",
+      "outcome": "Gò Mun được khảo cổ học đặt trước Đông Sơn; sự tiếp nối được nhận diện qua biến đổi hiện vật với những mốc niên đại gần đúng.",
+      "sourceIds": [
+        "predongson",
+        "gomun_fishing"
+      ],
+      "fieldSourceIds": {
+        "context": [
+          "predongson"
+        ],
+        "government": [
+          "predongson"
+        ],
+        "people": [],
+        "life": [
+          "gomun_fishing"
+        ],
+        "outcome": [
+          "predongson"
+        ]
+      }
+    },
+    {
+      "stage": 0,
+      "subperiod": 5,
+      "context": "Văn Lang gắn với quá trình hình thành nhà nước sơ khai trên nền tảng văn hóa Đông Sơn ở miền Bắc.",
+      "government": "Nhà nước Văn Lang gắn với các vua Hùng; thời điểm khoảng thế kỷ VII TCN và mô tả tổ chức chính trị đều cần được đọc thận trọng.",
+      "people": [
+        {
+          "name": "Hùng Vương",
+          "role": "Danh xưng các vua trong truyền thống Văn Lang, chưa đủ căn cứ xác định niên đại từng đời."
+        }
+      ],
+      "life": "Nông nghiệp lúa nước và nghề đúc đồng là những nét nổi bật; trống, công cụ, vũ khí cùng đồ dùng Đông Sơn phản ánh đời sống vật chất và nghệ thuật.",
+      "outcome": "Văn Lang chuyển sang Âu Lạc trong cách dựng lại lịch sử được sử dụng ở đây, còn văn hóa Đông Sơn tiếp tục tồn tại vượt qua các mốc thay đổi chính quyền.",
+      "sourceIds": [
+        "nationalnames",
+        "vanlang_aulac_museum",
+        "dongson",
+        "aulac"
+      ],
+      "fieldSourceIds": {
+        "context": [
+          "vanlang_aulac_museum",
+          "nationalnames"
+        ],
+        "government": [
+          "nationalnames",
+          "vanlang_aulac_museum"
+        ],
+        "people": [
+          "nationalnames"
+        ],
+        "life": [
+          "dongson"
+        ],
+        "outcome": [
+          "aulac",
+          "dongson"
+        ]
+      }
+    },
+    {
+      "stage": 0,
+      "subperiod": 6,
+      "context": "Âu Lạc gắn với sự liên kết cư dân Âu Việt và Lạc Việt cùng trung tâm Cổ Loa; khoảng 208–179 TCN được dùng theo một giả thuyết sử học.",
+      "government": "Thục Phán xưng An Dương Vương; theo cách dựng lại từ sử liệu, triều đình vẫn có Lạc hầu và các địa phương có Lạc tướng.",
+      "people": [
+        {
+          "name": "Thục Phán – An Dương Vương",
+          "role": "Người đứng đầu Âu Lạc, gắn với trung tâm chính trị Cổ Loa."
+        }
+      ],
+      "life": "Đời sống tiếp nối nền tảng Đông Sơn; thành Cổ Loa, mũi tên và khuôn đúc đồng cho thấy quy mô xây dựng cùng kỹ thuật thủ công phục vụ phòng thủ.",
+      "outcome": "Theo giả thuyết niên đại đã chọn, Âu Lạc bị Triệu Đà thôn tính khoảng 179 TCN; khảo cổ và truyền thuyết cần được phân biệt khi giải thích sự chuyển tiếp này.",
+      "sourceIds": [
+        "aulac",
+        "nationalnames"
+      ],
+      "fieldSourceIds": {
+        "context": [
+          "aulac"
+        ],
+        "government": [
+          "aulac"
+        ],
+        "people": [
+          "aulac"
+        ],
+        "life": [
+          "aulac",
+          "nationalnames"
+        ],
+        "outcome": [
+          "aulac"
+        ]
+      }
+    },
+    {
+      "stage": 1,
+      "subperiod": 0,
+      "context": "Theo cách phân kỳ đã chọn, sau khi Âu Lạc thất thủ khoảng 179 TCN, vùng đất cũ của Âu Lạc nằm trong phạm vi Nam Việt cho đến cuộc chinh phục của nhà Hán.",
+      "government": "Nam Việt do các vua họ Triệu cai trị; mốc 179 TCN chỉ sự chuyển quyền đối với Âu Lạc, còn Nam Việt đã tồn tại từ trước.",
+      "people": [
+        {
+          "name": "Triệu Đà",
+          "role": "Vua Nam Việt gắn với việc thôn tính Âu Lạc trong cách xác định sử học đang dùng."
+        }
+      ],
+      "life": "Truyền thống vật chất Đông Sơn với đồ đồng và nông nghiệp tiếp tục qua giai đoạn này; niên đại văn hóa khảo cổ không trùng với thời gian tồn tại của chính quyền.",
+      "outcome": "Năm 111 TCN, nhà Hán đánh bại Nam Việt và thiết lập bộ máy cai trị trên các vùng đất vừa chiếm.",
+      "sourceIds": [
+        "aulac",
+        "dongson",
+        "han_administration",
+        "nationalnames"
+      ],
+      "fieldSourceIds": {
+        "context": [
+          "aulac",
+          "han_administration"
+        ],
+        "government": [
+          "aulac",
+          "han_administration"
+        ],
+        "people": [
+          "aulac",
+          "nationalnames"
+        ],
+        "life": [
+          "dongson"
+        ],
+        "outcome": [
+          "han_administration"
+        ]
+      }
+    },
+    {
+      "stage": 1,
+      "subperiod": 1,
+      "context": "Từ năm 111 TCN, vùng đất Âu Lạc cũ chịu sự cai trị của nhà Hán, trong khi các cộng đồng địa phương tiếp tục tồn tại và phản kháng.",
+      "government": "Nhà Hán tổ chức các quận, cử quan cai trị; thư tịch vẫn ghi nhận vai trò của Lạc tướng ở địa phương trong buổi đầu.",
+      "people": [
+        {
+          "name": "Tô Định",
+          "role": "Thái thú Giao Chỉ thời Đông Hán, đại diện chính quyền bị cuộc khởi nghĩa năm 40 chống lại."
+        }
+      ],
+      "life": "Truyền thống Đông Sơn tiếp tục ở một số vùng vào đầu Công nguyên, thể hiện qua công cụ sản xuất, đồ dùng, vũ khí và nghệ thuật đúc đồng.",
+      "outcome": "Cuộc khởi nghĩa Hai Bà Trưng năm 40 lật đổ chính quyền Đông Hán tại nhiều địa phương và mở ra một thời gian tự chủ ngắn.",
+      "sourceIds": [
+        "han_administration",
+        "trung40",
+        "dongson",
+        "earlyindependence"
+      ],
+      "fieldSourceIds": {
+        "context": [
+          "han_administration",
+          "trung40"
+        ],
+        "government": [
+          "han_administration"
+        ],
+        "people": [
+          "trung40"
+        ],
+        "life": [
+          "dongson"
+        ],
+        "outcome": [
+          "trung40",
+          "earlyindependence"
+        ]
+      }
+    },
+    {
+      "stage": 1,
+      "subperiod": 2,
+      "context": "Thắng lợi khởi nghĩa năm 40 đưa lực lượng Hai Bà Trưng từ phong trào chống Đông Hán sang xây dựng chính quyền tự chủ, quy tụ sự hưởng ứng của nhiều địa phương.",
+      "government": "Trưng Trắc được suy tôn làm vua, đặt trung tâm chính quyền ở Mê Linh và giữ quyền tự chủ trong gần ba năm.",
+      "people": [
+        {
+          "name": "Trưng Trắc",
+          "role": "Lãnh đạo khởi nghĩa, trở thành Trưng Vương."
+        },
+        {
+          "name": "Trưng Nhị",
+          "role": "Cùng Trưng Trắc lãnh đạo cuộc khởi nghĩa chống Đông Hán."
+        }
+      ],
+      "life": "Theo giới thiệu của Bảo tàng Lịch sử Quốc gia, chính quyền Trưng Vương thực hiện miễn thuế cho cư dân trong hai năm.",
+      "outcome": "Nhà Đông Hán đưa quân phản công dưới quyền Mã Viện; đến năm 43, chính quyền Hai Bà Trưng thất bại và chế độ đô hộ được tái lập.",
+      "sourceIds": [
+        "trung40",
+        "earlyindependence"
+      ],
+      "fieldSourceIds": {
+        "context": [
+          "trung40"
+        ],
+        "government": [
+          "trung40"
+        ],
+        "people": [
+          "trung40"
+        ],
+        "life": [
+          "trung40"
+        ],
+        "outcome": [
+          "trung40",
+          "earlyindependence"
+        ]
+      }
+    },
+    {
+      "stage": 1,
+      "subperiod": 3,
+      "context": "Sau năm 43, các triều đại phương Bắc tiếp tục cai trị qua nhiều biến động, cùng phong trào nổi dậy và giao lưu văn hóa.",
+      "government": "Bộ máy đô hộ thay đổi qua nhiều triều đại; lực lượng Bà Triệu chống Đông Ngô, còn Lý Bí chống nhà Lương.",
+      "people": [
+        {
+          "name": "Bà Triệu – Triệu Thị Trinh",
+          "role": "Lãnh đạo cuộc khởi nghĩa chống Đông Ngô năm 248."
+        },
+        {
+          "name": "Lý Bí",
+          "role": "Lãnh đạo khởi nghĩa chống nhà Lương từ năm 542."
+        }
+      ],
+      "life": "Gốm, chậu đồng mang hình dáng trống và trống thế kỷ II–III phản ánh sự tiếp nối truyền thống bản địa cùng biến đổi trong thủ công.",
+      "outcome": "Thắng lợi của lực lượng Lý Bí dẫn tới việc xưng đế và đặt quốc hiệu Vạn Xuân năm 544, mở một chặng tự chủ mới.",
+      "sourceIds": [
+        "earlyindependence",
+        "trieu248",
+        "vanxuan",
+        "culture1_10"
+      ],
+      "fieldSourceIds": {
+        "context": [
+          "earlyindependence",
+          "culture1_10"
+        ],
+        "government": [
+          "earlyindependence",
+          "vanxuan"
+        ],
+        "people": [
+          "trieu248",
+          "vanxuan"
+        ],
+        "life": [
+          "culture1_10"
+        ],
+        "outcome": [
+          "vanxuan"
+        ]
+      }
+    },
+    {
+      "stage": 1,
+      "subperiod": 4,
+      "context": "Sau khởi nghĩa Lý Bí, Vạn Xuân xây dựng quyền tự chủ giữa chiến tranh với nhà Lương và những thay đổi quyền lực.",
+      "government": "Lý Bí xưng đế năm 544, tổ chức chính quyền Vạn Xuân. Về sau, việc duy trì quyền tự chủ gắn với chiến tranh chống nhà Lương và những biến động, tranh chấp quyền lực giữa các lực lượng của Triệu Quang Phục, Lý Phật Tử.",
+      "people": [
+        {
+          "name": "Lý Bí – Lý Nam Đế",
+          "role": "Đặt quốc hiệu Vạn Xuân năm 544."
+        },
+        {
+          "name": "Triệu Quang Phục",
+          "role": "Tiếp tục kháng chiến chống Lương, về sau xưng Triệu Việt Vương."
+        },
+        {
+          "name": "Lý Phật Tử",
+          "role": "Nắm quyền trong chặng cuối của thời kỳ tự chủ."
+        }
+      ],
+      "life": "Việc Lý Nam Đế dựng chùa Khai Quốc, theo sử liệu được giới thiệu, phản ánh vị trí của Phật giáo thời kỳ này.",
+      "outcome": "Năm 602, quân Tùy tiến đánh, Lý Phật Tử đầu hàng và quyền tự chủ của giai đoạn Vạn Xuân chấm dứt.",
+      "sourceIds": [
+        "vanxuan"
+      ],
+      "fieldSourceIds": {
+        "context": [
+          "vanxuan"
+        ],
+        "government": [
+          "vanxuan"
+        ],
+        "people": [
+          "vanxuan"
+        ],
+        "life": [
+          "vanxuan"
+        ],
+        "outcome": [
+          "vanxuan"
+        ]
+      }
+    },
+    {
+      "stage": 1,
+      "subperiod": 5,
+      "context": "Sau năm 602, chế độ đô hộ được tái lập; thời Đường có nhiều cuộc nổi dậy và những chặng giành quyền tự chủ.",
+      "government": "Nhà Đường đặt An Nam đô hộ phủ năm 679; các lực lượng nổi dậy nhiều lần thách thức quyền kiểm soát địa phương.",
+      "people": [
+        {
+          "name": "Mai Thúc Loan",
+          "role": "Lãnh đạo khởi nghĩa khoảng 713–722 theo khảo cứu Phan Huy Lê, xưng Mai Hắc Đế."
+        },
+        {
+          "name": "Phùng Hưng",
+          "role": "Thủ lĩnh nổi dậy cuối thế kỷ VIII, gắn với Tống Bình; niên đại còn khác nhau."
+        }
+      ],
+      "life": "Bia Trường Xuân năm 618 và gốm men thế kỷ VII–VIII phản ánh việc dùng chữ Hán và kỹ thuật gốm trong đời sống văn hóa.",
+      "outcome": "Năm 905, Khúc Thừa Dụ giành quyền tự chủ, mở chặng chuyển tiếp trước nền độc lập được củng cố ở thế kỷ X.",
+      "sourceIds": [
+        "vanxuan",
+        "annam679",
+        "mai713",
+        "phunghung",
+        "culture1_10",
+        "earlyindependence"
+      ],
+      "fieldSourceIds": {
+        "context": [
+          "vanxuan",
+          "earlyindependence"
+        ],
+        "government": [
+          "annam679",
+          "earlyindependence"
+        ],
+        "people": [
+          "mai713",
+          "phunghung"
+        ],
+        "life": [
+          "culture1_10"
+        ],
+        "outcome": [
+          "earlyindependence"
+        ]
+      }
+    },
+    {
+      "stage": 1,
+      "subperiod": 6,
+      "context": "Từ năm 905, họ Khúc giành quyền tự chủ, từng bước củng cố quản lý giữa biến động của các thế lực phương Bắc.",
+      "government": "Họ Khúc cải cách hành chính, thuế và hộ tịch; Nam Hán tiến đánh năm 930, Dương Đình Nghệ khôi phục quyền tự chủ năm 931.",
+      "people": [
+        {
+          "name": "Khúc Thừa Dụ",
+          "role": "Giành quyền tự chủ năm 905."
+        },
+        {
+          "name": "Khúc Hạo",
+          "role": "Tiến hành cải cách để củng cố quyền tự chủ."
+        },
+        {
+          "name": "Dương Đình Nghệ",
+          "role": "Đánh đuổi quân Nam Hán năm 931."
+        },
+        {
+          "name": "Ngô Quyền",
+          "role": "Lãnh đạo chiến thắng Bạch Đằng năm 938."
+        }
+      ],
+      "life": "Thuế ruộng, giảm lực dịch và lập hộ tịch dưới thời Khúc Hạo phản ánh nỗ lực tổ chức đời sống và quan hệ với làng xã.",
+      "outcome": "Chiến thắng Bạch Đằng năm 938 đẩy lùi Nam Hán; Ngô Quyền xưng vương năm 939, mở thời kỳ độc lập.",
+      "sourceIds": [
+        "earlyindependence",
+        "khuc_reform",
+        "ngo938"
+      ],
+      "fieldSourceIds": {
+        "context": [
+          "earlyindependence",
+          "khuc_reform"
+        ],
+        "government": [
+          "khuc_reform",
+          "ngo938"
+        ],
+        "people": [
+          "earlyindependence",
+          "khuc_reform",
+          "ngo938"
+        ],
+        "life": [
+          "khuc_reform"
+        ],
+        "outcome": [
+          "ngo938"
+        ]
+      }
+    },
+    {
+      "stage": 2,
+      "subperiod": 0,
+      "context": "Chiến thắng Bạch Đằng năm 938 đánh bại cuộc xâm lược của Nam Hán, mở ra một thời kỳ độc lập lâu dài.",
+      "government": "Ngô Quyền xưng vương năm 939, đóng đô ở Cổ Loa, đặt quan văn võ và quy định nghi lễ triều đình.",
+      "people": [
+        {
+          "name": "Ngô Quyền",
+          "role": "Chỉ huy chiến thắng Bạch Đằng và sáng lập triều Ngô."
+        }
+      ],
+      "life": null,
+      "outcome": "Sau khi Ngô Quyền mất năm 944, tranh chấp trong triều và các thế lực địa phương làm chính quyền suy yếu, dẫn tới cục diện cát cứ giữa thế kỷ X.",
+      "sourceIds": [
+        "ngo938",
+        "ngodinhmuseum",
+        "militaryearly"
+      ],
+      "fieldSourceIds": {
+        "context": [
+          "ngo938"
+        ],
+        "government": [
+          "ngodinhmuseum"
+        ],
+        "people": [
+          "ngo938",
+          "ngodinhmuseum"
+        ],
+        "life": [],
+        "outcome": [
+          "ngodinhmuseum",
+          "militaryearly"
+        ]
+      }
+    },
+    {
+      "stage": 2,
+      "subperiod": 1,
+      "context": "Sau khi Ngô Xương Văn mất năm 965, quyền lực trung ương suy sụp, các thủ lĩnh địa phương kiểm soát những vùng riêng.",
+      "government": "Cục diện mười hai sứ quân là tình trạng phân tán quyền lực, chưa có một triều đình đủ sức quản lý thống nhất đất nước.",
+      "people": [
+        {
+          "name": "Đinh Bộ Lĩnh",
+          "role": "Thủ lĩnh Hoa Lư, tập hợp lực lượng và đánh dẹp các sứ quân."
+        },
+        {
+          "name": "Trần Lãm",
+          "role": "Thủ lĩnh Bố Hải Khẩu, liên kết với Đinh Bộ Lĩnh."
+        }
+      ],
+      "life": null,
+      "outcome": "Đinh Bộ Lĩnh chấm dứt cát cứ, lên ngôi hoàng đế năm 968 và lập nhà Đinh với quốc hiệu Đại Cồ Việt.",
+      "sourceIds": [
+        "militaryearly",
+        "dinhunification",
+        "nationalnames"
+      ],
+      "fieldSourceIds": {
+        "context": [
+          "militaryearly"
+        ],
+        "government": [
+          "militaryearly"
+        ],
+        "people": [
+          "militaryearly"
+        ],
+        "life": [],
+        "outcome": [
+          "dinhunification",
+          "nationalnames"
+        ]
+      }
+    },
+    {
+      "stage": 2,
+      "subperiod": 2,
+      "context": "Năm 968, sau khi thống nhất các thế lực cát cứ, Đinh Bộ Lĩnh xây dựng nhà nước độc lập mang quốc hiệu Đại Cồ Việt.",
+      "government": "Triều Đinh đặt kinh đô ở Hoa Lư, tổ chức quan văn võ và quân đội để củng cố quyền lực trung ương.",
+      "people": [
+        {
+          "name": "Đinh Bộ Lĩnh",
+          "role": "Đinh Tiên Hoàng, người sáng lập triều Đinh."
+        },
+        {
+          "name": "Đinh Liễn",
+          "role": "Nam Việt vương, tham gia các sứ bộ giao hảo với nhà Tống."
+        }
+      ],
+      "life": "Tiền đồng thường được gọi là Thái Bình hưng bảo là di vật tiêu biểu của hoạt động đúc tiền thời Đinh.",
+      "outcome": "Biến cố sát hại Đinh Tiên Hoàng và Đinh Liễn năm 979 làm triều đình khủng hoảng; Lê Hoàn lên ngôi năm 980.",
+      "sourceIds": [
+        "dinhunification",
+        "nationalnames",
+        "ngodinhmuseum",
+        "dinhcoin",
+        "lehoan"
+      ],
+      "fieldSourceIds": {
+        "context": [
+          "dinhunification",
+          "nationalnames"
+        ],
+        "government": [
+          "dinhunification",
+          "ngodinhmuseum"
+        ],
+        "people": [
+          "dinhunification"
+        ],
+        "life": [
+          "dinhcoin"
+        ],
+        "outcome": [
+          "lehoan"
+        ]
+      }
+    },
+    {
+      "stage": 2,
+      "subperiod": 3,
+      "context": "Lê Hoàn lên ngôi năm 980 khi triều Đinh gặp biến động và nhà Tống đang chuẩn bị tiến công Đại Cồ Việt.",
+      "government": "Nhà Tiền Lê tiếp tục đặt kinh đô tại Hoa Lư và kiện toàn bộ máy quân chủ với hoàng đế đứng đầu.",
+      "people": [
+        {
+          "name": "Lê Hoàn",
+          "role": "Lê Đại Hành, lãnh đạo cuộc kháng chiến chống Tống thắng lợi năm 981."
+        },
+        {
+          "name": "Dương Thái hậu",
+          "role": "Ủng hộ việc tôn Lê Hoàn lên ngôi trong tình thế chống ngoại xâm."
+        }
+      ],
+      "life": "Lễ cày tịch điền do Lê Hoàn thực hiện ở Đọi Sơn năm 987 thể hiện sự quan tâm của triều đình đến nông nghiệp.",
+      "outcome": "Năm 1009, triều Lý thay nhà Tiền Lê và tiếp tục công cuộc xây dựng quốc gia độc lập.",
+      "sourceIds": [
+        "lehoan",
+        "nationalnames",
+        "letichdien",
+        "ly",
+        "landhistory"
+      ],
+      "fieldSourceIds": {
+        "context": [
+          "lehoan"
+        ],
+        "government": [
+          "lehoan",
+          "nationalnames"
+        ],
+        "people": [
+          "lehoan"
+        ],
+        "life": [
+          "letichdien"
+        ],
+        "outcome": [
+          "ly",
+          "landhistory"
+        ]
+      }
+    },
+    {
+      "stage": 2,
+      "subperiod": 4,
+      "context": "Triều Lý thành lập năm 1009; năm 1010, Lý Thái Tổ dời đô từ Hoa Lư ra Thăng Long.",
+      "government": "Nhà Lý củng cố bộ máy quan lại và luật pháp; quốc hiệu Đại Cồ Việt được đổi thành Đại Việt năm 1054.",
+      "people": [
+        {
+          "name": "Lý Thái Tổ",
+          "role": "Người lập triều Lý và quyết định dời đô."
+        },
+        {
+          "name": "Lý Thánh Tông",
+          "role": "Đổi quốc hiệu thành Đại Việt."
+        },
+        {
+          "name": "Lý Thường Kiệt",
+          "role": "Tướng lĩnh tiêu biểu trong cuộc chiến chống Tống 1075–1077."
+        }
+      ],
+      "life": "Triều đình khuyến khích nông nghiệp, xây đê điều và phát triển giáo dục với Văn Miếu, Quốc Tử Giám.",
+      "outcome": "Cuối năm Ất Dậu 1225 âm lịch, tương ứng đầu năm 1226 dương lịch, ngôi vua chuyển sang họ Trần.",
+      "sourceIds": [
+        "ly",
+        "nationalnames",
+        "tran",
+        "militaryearly"
+      ],
+      "fieldSourceIds": {
+        "context": [
+          "ly",
+          "nationalnames"
+        ],
+        "government": [
+          "ly",
+          "nationalnames"
+        ],
+        "people": [
+          "ly",
+          "nationalnames",
+          "militaryearly"
+        ],
+        "life": [
+          "ly"
+        ],
+        "outcome": [
+          "tran"
+        ]
+      }
+    },
+    {
+      "stage": 2,
+      "subperiod": 5,
+      "context": "Nhà Trần kế tiếp nhà Lý qua cuộc chuyển ngôi cuối năm 1225 âm lịch, thường được ghi là 1226 theo dương lịch.",
+      "government": "Chính quyền Đại Việt thời Trần củng cố bộ máy cai trị, xây dựng quân đội và tổ chức phòng thủ đất nước.",
+      "people": [
+        {
+          "name": "Trần Thái Tông",
+          "role": "Vị vua đầu triều Trần, tham gia chỉ huy kháng chiến năm 1258."
+        },
+        {
+          "name": "Trần Quốc Tuấn",
+          "role": "Trần Hưng Đạo, giữ vai trò chỉ huy trong kháng chiến chống Nguyên."
+        }
+      ],
+      "life": "Nông nghiệp và công thương nghiệp phát triển; Quốc học viện được lập, chữ Nôm từng bước được sử dụng trong văn học.",
+      "outcome": "Ba cuộc kháng chiến chống Mông Cổ năm 1258 và quân Nguyên năm 1285, 1287–1288 giữ vững nền độc lập; năm 1400, nhà Hồ thay triều Trần.",
+      "sourceIds": [
+        "tran",
+        "mongol1258",
+        "ho",
+        "bach1288object"
+      ],
+      "fieldSourceIds": {
+        "context": [
+          "tran"
+        ],
+        "government": [
+          "tran"
+        ],
+        "people": [
+          "mongol1258",
+          "tran",
+          "bach1288object"
+        ],
+        "life": [
+          "tran"
+        ],
+        "outcome": [
+          "tran",
+          "ho"
+        ]
+      }
+    },
+    {
+      "stage": 2,
+      "subperiod": 6,
+      "context": "Năm 1400, Hồ Quý Ly thay triều Trần, lập nhà Hồ trong bối cảnh quốc gia trải qua nhiều biến động.",
+      "government": "Nhà Hồ đặt quốc hiệu Đại Ngu, đóng đô tại Tây Đô; Hồ Hán Thương nối ngôi năm 1401, Hồ Quý Ly làm thượng hoàng.",
+      "people": [
+        {
+          "name": "Hồ Quý Ly",
+          "role": "Người sáng lập triều Hồ và thúc đẩy nhiều cải cách."
+        },
+        {
+          "name": "Hồ Hán Thương",
+          "role": "Vua nhà Hồ trong các năm 1401–1407."
+        }
+      ],
+      "life": "Các chính sách của Hồ Quý Ly khởi đầu từ cuối thời Trần; dưới triều Hồ tiếp tục đổi mới thi cử và có Quảng tế thự chữa bệnh cho dân.",
+      "outcome": "Quân Minh tiến công từ năm 1406; nhà Hồ thất bại năm 1407, đất Đại Ngu bị đặt dưới quyền đô hộ của nhà Minh.",
+      "sourceIds": [
+        "ho",
+        "horeforms",
+        "hoexams"
+      ],
+      "fieldSourceIds": {
+        "context": [
+          "ho"
+        ],
+        "government": [
+          "ho"
+        ],
+        "people": [
+          "ho"
+        ],
+        "life": [
+          "horeforms",
+          "hoexams",
+          "ho"
+        ],
+        "outcome": [
+          "ho"
+        ]
+      }
+    },
+    {
+      "stage": 2,
+      "subperiod": 7,
+      "context": "Sau thất bại của nhà Hồ năm 1407, chế độ đô hộ của nhà Minh được thiết lập, gặp nhiều phong trào kháng cự.",
+      "government": "Nhà Minh tổ chức bộ máy cai trị Giao Chỉ; từ năm 1418, lực lượng Lam Sơn xây dựng căn cứ và mở rộng vùng kiểm soát.",
+      "people": [
+        {
+          "name": "Lê Lợi",
+          "role": "Lãnh đạo cuộc khởi nghĩa Lam Sơn từ năm 1418."
+        },
+        {
+          "name": "Nguyễn Trãi",
+          "role": "Tham mưu cho Lê Lợi, soạn thư từ và văn kiện trong đấu tranh với quân Minh."
+        }
+      ],
+      "life": "Đời sống cư dân chịu sức ép của thuế khóa, việc khai thác tài nguyên và bắt thợ thủ công phục dịch chính quyền Minh.",
+      "outcome": "Thắng lợi năm 1427 đưa cuộc khởi nghĩa Lam Sơn đến kết thúc; năm 1428, Lê Lợi lên ngôi và mở đầu triều Lê sơ.",
+      "sourceIds": [
+        "leandmac",
+        "militaryearly"
+      ],
+      "fieldSourceIds": {
+        "context": [
+          "leandmac"
+        ],
+        "government": [
+          "militaryearly",
+          "leandmac"
+        ],
+        "people": [
+          "leandmac",
+          "militaryearly"
+        ],
+        "life": [
+          "militaryearly"
+        ],
+        "outcome": [
+          "leandmac"
+        ]
+      }
+    },
+    {
+      "stage": 2,
+      "subperiod": 8,
+      "context": "Năm 1428, Lê Lợi lên ngôi sau thắng lợi Lam Sơn, khôi phục quốc gia và mở đầu thời Lê sơ.",
+      "government": "Triều đình Đại Việt củng cố chính quyền quân chủ, phát triển hệ thống quản lý và luật pháp, tiêu biểu là Quốc triều hình luật.",
+      "people": [
+        {
+          "name": "Lê Lợi",
+          "role": "Lê Thái Tổ, người sáng lập triều Lê sơ."
+        },
+        {
+          "name": "Lê Thánh Tông",
+          "role": "Vị vua gắn với cải cách quản lý và phát triển giáo dục thế kỷ XV."
+        }
+      ],
+      "life": "Khẩn hoang được đẩy mạnh; giáo dục khoa cử phát triển, với những bia tiến sĩ đầu tiên tại Văn Miếu được dựng năm 1484.",
+      "outcome": "Năm 1527, Mạc Đăng Dung lên ngôi, chấm dứt thời Lê sơ và mở đầu triều Mạc.",
+      "sourceIds": [
+        "leandmac",
+        "lelaw",
+        "lethanhtong",
+        "mac"
+      ],
+      "fieldSourceIds": {
+        "context": [
+          "leandmac"
+        ],
+        "government": [
+          "lelaw"
+        ],
+        "people": [
+          "leandmac",
+          "lethanhtong"
+        ],
+        "life": [
+          "leandmac",
+          "lethanhtong"
+        ],
+        "outcome": [
+          "leandmac",
+          "mac"
+        ]
+      }
+    },
+    {
+      "stage": 2,
+      "subperiod": 9,
+      "context": "Mạc Đăng Dung lập triều Mạc năm 1527; việc phục hồi nhà Lê từ năm 1533 tạo nên cục diện Nam–Bắc triều.",
+      "government": "Nhà Mạc đóng đô tại Thăng Long và đối đầu với chính quyền Lê ở phía nam trong cuộc tranh chấp quyền lực.",
+      "people": [
+        {
+          "name": "Mạc Đăng Dung",
+          "role": "Người sáng lập vương triều Mạc."
+        },
+        {
+          "name": "Đặng Huyền Thông",
+          "role": "Nghệ nhân có tên trên minh văn đồ gốm thời Mạc."
+        }
+      ],
+      "life": "Đồ thờ gốm thời Mạc có minh văn ghi năm sản xuất, người làm và người cung tiến, phản ánh nghề thủ công và sinh hoạt tín ngưỡng.",
+      "outcome": "Nhà Mạc mất Thăng Long năm 1592; các chính quyền Mạc tiếp tục tồn tại ở Cao Bằng đến năm 1677.",
+      "sourceIds": [
+        "mac",
+        "leandmac",
+        "macceramics"
+      ],
+      "fieldSourceIds": {
+        "context": [
+          "mac",
+          "leandmac"
+        ],
+        "government": [
+          "mac",
+          "leandmac"
+        ],
+        "people": [
+          "mac",
+          "macceramics"
+        ],
+        "life": [
+          "macceramics"
+        ],
+        "outcome": [
+          "mac"
+        ]
+      }
+    },
+    {
+      "stage": 2,
+      "subperiod": 10,
+      "context": "Nhà Lê được phục hồi từ năm 1533, tồn tại đồng thời với nhà Mạc rồi trải qua cục diện phân chia Đàng Ngoài–Đàng Trong.",
+      "government": "Vua Lê giữ ngôi hoàng đế; thực quyền ở Đàng Ngoài dần thuộc phủ chúa Trịnh, trong khi các chúa Nguyễn xây dựng chính quyền riêng ở Đàng Trong.",
+      "people": [
+        {
+          "name": "Nguyễn Kim",
+          "role": "Tổ chức lực lượng phục hồi triều Lê."
+        },
+        {
+          "name": "Trịnh Tùng",
+          "role": "Giành lại Thăng Long năm 1592; đón vua Lê Thế Tông về kinh năm 1593."
+        }
+      ],
+      "life": "Thế kỷ XVII–XVIII chứng kiến sự hưng khởi của các đô thị, trong đó Phố Hiến là một trung tâm giao thương và tiếp xúc văn hóa.",
+      "outcome": "Triều Lê chấm dứt trong những biến động Tây Sơn cuối thập niên 1780; chặng cuối được phân kỳ đến năm 1789.",
+      "sourceIds": [
+        "letrunghung",
+        "leandmac",
+        "landhistory",
+        "phohienlife",
+        "tayson"
+      ],
+      "fieldSourceIds": {
+        "context": [
+          "letrunghung",
+          "leandmac"
+        ],
+        "government": [
+          "letrunghung",
+          "landhistory"
+        ],
+        "people": [
+          "letrunghung"
+        ],
+        "life": [
+          "phohienlife"
+        ],
+        "outcome": [
+          "tayson"
+        ]
+      }
+    },
+    {
+      "stage": 2,
+      "subperiod": 11,
+      "context": "Các cuộc chiến Trịnh–Nguyễn chủ yếu diễn ra trong giai đoạn 1627–1672, sau đó tình trạng chia cắt vẫn tiếp tục.",
+      "government": "Đàng Ngoài do vua Lê và phủ chúa Trịnh quản lý, còn Đàng Trong thuộc quyền các chúa Nguyễn với bộ máy riêng.",
+      "people": [
+        {
+          "name": "Trịnh Tráng",
+          "role": "Chúa Trịnh cai quản Đàng Ngoài đầu thế kỷ XVII."
+        },
+        {
+          "name": "Nguyễn Phúc Nguyên",
+          "role": "Chúa Nguyễn củng cố chính quyền Đàng Trong đầu thế kỷ XVII."
+        }
+      ],
+      "life": "Hội An thịnh đạt trong thế kỷ XVII–XVIII, với thương nhân Việt, Hoa, Nhật và các đoàn tàu nước ngoài tham gia buôn bán.",
+      "outcome": "Quân Trịnh tiến vào Thuận Hóa năm 1774–1775, làm thay đổi cục diện phân chia trong lúc phong trào Tây Sơn đang phát triển.",
+      "sourceIds": [
+        "leandmac",
+        "division1775",
+        "landhistory",
+        "trinhletter",
+        "hoianlife"
+      ],
+      "fieldSourceIds": {
+        "context": [
+          "leandmac",
+          "division1775"
+        ],
+        "government": [
+          "leandmac",
+          "landhistory"
+        ],
+        "people": [
+          "trinhletter",
+          "landhistory"
+        ],
+        "life": [
+          "hoianlife"
+        ],
+        "outcome": [
+          "landhistory",
+          "division1775"
+        ]
+      }
+    },
+    {
+      "stage": 2,
+      "subperiod": 12,
+      "context": "Phong trào Tây Sơn bùng nổ năm 1771 trong bối cảnh khủng hoảng quyền lực và các cuộc nổi dậy thế kỷ XVIII.",
+      "government": "Nguyễn Nhạc xưng đế năm 1778, Nguyễn Huệ lên ngôi Quang Trung năm 1788; các chính quyền Tây Sơn cùng tồn tại và tranh chấp với Nguyễn Ánh.",
+      "people": [
+        {
+          "name": "Nguyễn Nhạc",
+          "role": "Người lập triều Tây Sơn, niên hiệu Thái Đức."
+        },
+        {
+          "name": "Nguyễn Huệ",
+          "role": "Quang Trung, chỉ huy thắng lợi chống Xiêm năm 1785 và Thanh năm 1789."
+        }
+      ],
+      "life": "Các chiếu lệnh thời Quang Trung cho thấy chủ trương khuyến nông và tổ chức dịch sách phục vụ việc học.",
+      "outcome": "Năm 1802, Nguyễn Ánh đánh bại triều Tây Sơn, lên ngôi Gia Long và lập triều Nguyễn.",
+      "sourceIds": [
+        "tayson",
+        "quangtrungdocs",
+        "landhistory",
+        "rachgam",
+        "nguyen"
+      ],
+      "fieldSourceIds": {
+        "context": [
+          "tayson"
+        ],
+        "government": [
+          "tayson",
+          "quangtrungdocs",
+          "landhistory"
+        ],
+        "people": [
+          "tayson",
+          "rachgam"
+        ],
+        "life": [
+          "quangtrungdocs"
+        ],
+        "outcome": [
+          "nguyen",
+          "landhistory"
+        ]
+      }
+    },
+    {
+      "stage": 2,
+      "subperiod": 13,
+      "context": "Năm 1802, Gia Long lập triều Nguyễn, đặt kinh đô tại Huế và thống nhất chính quyền từ Bắc vào Nam.",
+      "government": "Nhà Nguyễn xây dựng bộ máy quân chủ; dưới Minh Mệnh, cải cách năm 1831–1832 sắp xếp lại các đơn vị hành chính cấp tỉnh.",
+      "people": [
+        {
+          "name": "Gia Long",
+          "role": "Nguyễn Ánh, người sáng lập triều Nguyễn."
+        },
+        {
+          "name": "Minh Mệnh",
+          "role": "Vị vua tiến hành cải cách hành chính đầu thập niên 1830."
+        },
+        {
+          "name": "Nguyễn Công Trứ",
+          "role": "Quan Dinh điền sứ tổ chức khẩn hoang Tiền Hải và Kim Sơn."
+        }
+      ],
+      "life": "Các chương trình khai khẩn lập làng cấp ruộng, hỗ trợ nông cụ và lương thực cho dân nghèo ở những vùng đất mới.",
+      "outcome": "Liên quân Pháp–Tây Ban Nha tấn công Đà Nẵng ngày 1/9/1858, mở đầu cuộc xâm lược; triều Nguyễn vẫn tiếp tục tồn tại sau mốc này.",
+      "sourceIds": [
+        "nguyen",
+        "nationalnames",
+        "minhadmin",
+        "nguyencongtru",
+        "invasion1858"
+      ],
+      "fieldSourceIds": {
+        "context": [
+          "nguyen",
+          "nationalnames"
+        ],
+        "government": [
+          "minhadmin"
+        ],
+        "people": [
+          "nguyen",
+          "minhadmin",
+          "nguyencongtru"
+        ],
+        "life": [
+          "nguyencongtru"
+        ],
+        "outcome": [
+          "invasion1858",
+          "nguyen"
+        ]
+      }
+    },
+    {
+      "stage": 3,
+      "subperiod": 0,
+      "context": "Liên quân Pháp – Tây Ban Nha tấn công Đà Nẵng ngày 1/9/1858, mở đầu quá trình xâm lược rồi mở rộng chiến tranh vào Nam Kỳ và ra Bắc Kỳ.",
+      "government": "Triều Nguyễn tiếp tục tồn tại nhưng mất dần quyền kiểm soát, trong khi Pháp thiết lập sự cai trị ở các vùng chiếm đóng.",
+      "people": [
+        {
+          "name": "Trương Định",
+          "role": "Lãnh đạo nghĩa quân ở Gò Công, tiếp tục chống Pháp sau Hòa ước Nhâm Tuất năm 1862."
+        }
+      ],
+      "life": null,
+      "outcome": "Các hiệp ước năm 1883–1884 áp đặt chế độ bảo hộ ở Bắc Kỳ và Trung Kỳ, còn Nam Kỳ đã trở thành thuộc địa Pháp.",
+      "sourceIds": [
+        "invasion1858",
+        "colonial",
+        "modern-truongdinh",
+        "party1930"
+      ],
+      "fieldSourceIds": {
+        "context": [
+          "invasion1858",
+          "colonial"
+        ],
+        "government": [
+          "colonial"
+        ],
+        "people": [
+          "modern-truongdinh"
+        ],
+        "life": [],
+        "outcome": [
+          "colonial",
+          "party1930"
+        ]
+      }
+    },
+    {
+      "stage": 3,
+      "subperiod": 1,
+      "context": "Sau khi Pháp áp đặt chế độ cai trị, các cuộc khởi nghĩa và những khuynh hướng cứu nước mới nối tiếp nhau từ Cần Vương đến đầu thế kỷ XX.",
+      "government": "Bắc Kỳ và Trung Kỳ chịu chế độ bảo hộ, Nam Kỳ là thuộc địa, còn quyền lực triều Nguyễn bị hạn chế.",
+      "people": [
+        {
+          "name": "Hàm Nghi",
+          "role": "Gắn với phong trào Cần Vương."
+        },
+        {
+          "name": "Phan Bội Châu",
+          "role": "Tổ chức Đông Du, đưa thanh niên sang Nhật học tập."
+        },
+        {
+          "name": "Phan Châu Trinh",
+          "role": "Cổ vũ Duy Tân, mở mang dân trí và dân sinh."
+        }
+      ],
+      "life": "Khai thác đồn điền, mỏ và giao thông thuộc địa làm biến đổi kinh tế, đồng thời hình thành tầng lớp công nhân.",
+      "outcome": "Các phong trào chưa giành được độc lập; những tổ chức và tư tưởng mới tiếp tục xuất hiện trước bước ngoặt năm 1930.",
+      "sourceIds": [
+        "canvuong",
+        "dongdu",
+        "duytan",
+        "colonial",
+        "modern-colonialsociety",
+        "party1930"
+      ],
+      "fieldSourceIds": {
+        "context": [
+          "canvuong",
+          "dongdu",
+          "duytan"
+        ],
+        "government": [
+          "colonial"
+        ],
+        "people": [
+          "canvuong",
+          "dongdu",
+          "duytan"
+        ],
+        "life": [
+          "modern-colonialsociety"
+        ],
+        "outcome": [
+          "modern-colonialsociety",
+          "party1930"
+        ]
+      }
+    },
+    {
+      "stage": 3,
+      "subperiod": 2,
+      "context": "Đảng Cộng sản Việt Nam ra đời năm 1930, tiếp đó là cao trào 1930–1931 và cuộc vận động dân chủ 1936–1939 với các yêu cầu tự do, dân sinh, dân chủ.",
+      "government": "Chính quyền thuộc địa Pháp tiếp tục cai trị, trong khi các tổ chức cách mạng kết hợp hoạt động bí mật với đấu tranh công khai.",
+      "people": [
+        {
+          "name": "Nguyễn Ái Quốc",
+          "role": "Chủ trì việc hợp nhất các tổ chức cộng sản, thành lập Đảng năm 1930."
+        },
+        {
+          "name": "Nguyễn Văn Cừ",
+          "role": "Sáng lập báo Dân Chúng trong phong trào dân chủ."
+        }
+      ],
+      "life": "Báo chí cách mạng công khai bằng tiếng Việt và tiếng Pháp trở thành diễn đàn truyền bá tư tưởng và vận động quần chúng.",
+      "outcome": "Chiến tranh thế giới thứ hai bùng nổ đặt phong trào trước bối cảnh mới và chuyển hướng sang nhiệm vụ giải phóng dân tộc.",
+      "sourceIds": [
+        "party1930",
+        "modern-colonialsociety",
+        "modern-democraticpress"
+      ],
+      "fieldSourceIds": {
+        "context": [
+          "party1930"
+        ],
+        "government": [
+          "party1930"
+        ],
+        "people": [
+          "modern-colonialsociety",
+          "modern-democraticpress"
+        ],
+        "life": [
+          "modern-democraticpress"
+        ],
+        "outcome": [
+          "party1930"
+        ]
+      }
+    },
+    {
+      "stage": 3,
+      "subperiod": 3,
+      "context": "Chiến tranh thế giới thứ hai, quân Nhật vào Đông Dương năm 1940 và cuộc đảo chính Pháp tháng 3/1945 làm thay đổi cục diện cai trị.",
+      "government": "Bộ máy thuộc địa Pháp tồn tại dưới sức ép quân sự Nhật đến tháng 3/1945; các tổ chức Việt Minh phát triển lực lượng giành chính quyền.",
+      "people": [
+        {
+          "name": "Nguyễn Ái Quốc – Hồ Chí Minh",
+          "role": "Chủ trì Hội nghị Trung ương tháng 5/1941, gắn với sự thành lập Mặt trận Việt Minh."
+        }
+      ],
+      "life": "Nạn đói 1944–1945 gây thảm họa, đồng thời các cuộc phá kho thóc cứu đói trở thành một hình thức vận động quần chúng.",
+      "outcome": "Cách mạng tháng Tám giành chính quyền ở nhiều địa phương, mở đường cho sự ra đời của nước Việt Nam Dân chủ Cộng hòa ngày 2/9/1945.",
+      "sourceIds": [
+        "party1930",
+        "august1945",
+        "modern-vietminh1941",
+        "modern-famine1945"
+      ],
+      "fieldSourceIds": {
+        "context": [
+          "party1930",
+          "august1945"
+        ],
+        "government": [
+          "party1930",
+          "modern-vietminh1941"
+        ],
+        "people": [
+          "modern-vietminh1941"
+        ],
+        "life": [
+          "modern-famine1945"
+        ],
+        "outcome": [
+          "august1945"
+        ]
+      }
+    },
+    {
+      "stage": 4,
+      "subperiod": 0,
+      "context": "Sau Cách mạng tháng Tám, nền độc lập vừa tuyên bố đối mặt với nạn đói, nạn mù chữ và việc quân Pháp trở lại xâm lược.",
+      "government": "Chính phủ Việt Nam Dân chủ Cộng hòa xây dựng bộ máy nhà nước mới đồng thời tổ chức bảo vệ chính quyền cách mạng.",
+      "people": [
+        {
+          "name": "Hồ Chí Minh",
+          "role": "Chủ tịch Chính phủ, đọc Tuyên ngôn Độc lập và phát động chống nạn mù chữ."
+        }
+      ],
+      "life": "Phong trào Bình dân học vụ khởi động từ tháng 9/1945, thu hút người dân nhiều lứa tuổi học chữ quốc ngữ.",
+      "outcome": "Nam Bộ kháng chiến từ ngày 23/9/1945; tình thế tiếp tục căng thẳng và chuyển sang Toàn quốc kháng chiến ngày 19/12/1946.",
+      "sourceIds": [
+        "august1945",
+        "modern-literacy1945",
+        "nambo1945",
+        "military1945"
+      ],
+      "fieldSourceIds": {
+        "context": [
+          "august1945",
+          "modern-literacy1945",
+          "nambo1945"
+        ],
+        "government": [
+          "august1945"
+        ],
+        "people": [
+          "august1945",
+          "modern-literacy1945"
+        ],
+        "life": [
+          "modern-literacy1945"
+        ],
+        "outcome": [
+          "nambo1945",
+          "military1945"
+        ]
+      }
+    },
+    {
+      "stage": 4,
+      "subperiod": 1,
+      "context": "Toàn quốc kháng chiến từ ngày 19/12/1946 mở rộng cuộc chiến vốn đã bắt đầu ở Nam Bộ năm 1945, kéo dài đến Điện Biên Phủ và Genève năm 1954.",
+      "government": "Việt Nam Dân chủ Cộng hòa tổ chức kháng chiến, còn Pháp và các chính quyền liên quan duy trì bộ máy tại vùng kiểm soát.",
+      "people": [
+        {
+          "name": "Hồ Chí Minh",
+          "role": "Lãnh đạo nhà nước kháng chiến."
+        },
+        {
+          "name": "Võ Nguyên Giáp",
+          "role": "Tổng Tư lệnh, chỉ huy trưởng Chiến dịch Điện Biên Phủ."
+        }
+      ],
+      "life": "Bình dân học vụ và trường học tiếp tục hoạt động trong chiến tranh, gắn việc học với sản xuất và phục vụ kháng chiến.",
+      "outcome": "Các văn kiện Genève quy định đình chỉ chiến sự và tập kết quân; giới tuyến gần vĩ tuyến 17 chỉ là giới tuyến quân sự tạm thời.",
+      "sourceIds": [
+        "nambo1945",
+        "military1945",
+        "vietnamstate",
+        "modern-giap",
+        "modern-wartimeeducation",
+        "genevaagreement",
+        "genevadeclaration"
+      ],
+      "fieldSourceIds": {
+        "context": [
+          "nambo1945",
+          "military1945"
+        ],
+        "government": [
+          "military1945",
+          "vietnamstate"
+        ],
+        "people": [
+          "military1945",
+          "modern-giap"
+        ],
+        "life": [
+          "modern-wartimeeducation"
+        ],
+        "outcome": [
+          "genevaagreement",
+          "genevadeclaration"
+        ]
+      }
+    },
+    {
+      "stage": 4,
+      "subperiod": 2,
+      "context": "Sau Genève năm 1954, giới tuyến quân sự tạm thời gần vĩ tuyến 17 chia khu vực tập kết quân, không phải biên giới quốc gia.",
+      "government": "Sau quá trình tập kết, miền Bắc do Việt Nam Dân chủ Cộng hòa quản lý. Ở miền Nam, Quốc gia Việt Nam được thay bằng Việt Nam Cộng hòa năm 1955; Chính phủ Cách mạng lâm thời Cộng hòa miền Nam Việt Nam ra đời năm 1969. Phạm vi kiểm soát của các lực lượng ở miền Nam biến động theo chiến tranh, không phải những vùng cố định cho cả giai đoạn.",
+      "people": [
+        {
+          "name": "Huỳnh Tấn Phát",
+          "role": "Chủ tịch Chính phủ Cách mạng lâm thời."
+        },
+        {
+          "name": "Nguyễn Thị Bình",
+          "role": "Bộ trưởng Ngoại giao Chính phủ Cách mạng lâm thời."
+        }
+      ],
+      "life": "Ở miền Bắc, người dân vừa sản xuất vừa chiến đấu, tham gia các phong trào lao động và chi viện chiến trường miền Nam.",
+      "outcome": "Các chuyển biến quân sự và đàm phán dẫn đến Hiệp định Paris năm 1973, song chiến tranh chưa kết thúc.",
+      "sourceIds": [
+        "genevaagreement",
+        "genevadeclaration",
+        "vietnamstate",
+        "rvn1955",
+        "prgestablished",
+        "prg",
+        "modern-northernsociety",
+        "paris1973",
+        "paristext"
+      ],
+      "fieldSourceIds": {
+        "context": [
+          "genevaagreement",
+          "genevadeclaration"
+        ],
+        "government": [
+          "vietnamstate",
+          "rvn1955",
+          "prgestablished",
+          "genevaagreement",
+          "paristext"
+        ],
+        "people": [
+          "prg"
+        ],
+        "life": [
+          "modern-northernsociety"
+        ],
+        "outcome": [
+          "paris1973",
+          "paristext"
+        ]
+      }
+    },
+    {
+      "stage": 4,
+      "subperiod": 3,
+      "context": "Hiệp định Paris ngày 27/1/1973 quy định Hoa Kỳ và các lực lượng nước ngoài liên quan rút quân, nhưng chiến sự ở miền Nam vẫn tiếp diễn.",
+      "government": "Việt Nam Dân chủ Cộng hòa, Việt Nam Cộng hòa và Chính phủ Cách mạng lâm thời tiếp tục tồn tại trong cục diện kiểm soát đan xen.",
+      "people": [
+        {
+          "name": "Nguyễn Thị Bình",
+          "role": "Đại diện Chính phủ Cách mạng lâm thời ký Hiệp định Paris."
+        },
+        {
+          "name": "Huỳnh Tấn Phát",
+          "role": "Chủ tịch Chính phủ Cách mạng lâm thời trong giai đoạn chuyển tiếp."
+        }
+      ],
+      "life": "Miền Bắc khôi phục cơ sở sản xuất và giao thông sau chiến tranh phá hoại, đồng thời tiếp tục chi viện miền Nam.",
+      "outcome": "Thắng lợi mùa Xuân và ngày 30/4/1975 chấm dứt cục diện chia cắt Bắc–Nam; thống nhất về mặt Nhà nước được hoàn thành năm 1976.",
+      "sourceIds": [
+        "paris1973",
+        "paristext",
+        "prg",
+        "modern-recovery1973",
+        "military1945",
+        "unification1976"
+      ],
+      "fieldSourceIds": {
+        "context": [
+          "paris1973",
+          "paristext"
+        ],
+        "government": [
+          "paristext",
+          "prg"
+        ],
+        "people": [
+          "paris1973",
+          "prg"
+        ],
+        "life": [
+          "modern-recovery1973"
+        ],
+        "outcome": [
+          "military1945",
+          "unification1976"
+        ]
+      }
+    },
+    {
+      "stage": 5,
+      "subperiod": 0,
+      "context": "Sau khi chiến tranh kết thúc năm 1975, việc thống nhất các cơ quan quyền lực của hai miền trở thành nhiệm vụ trung tâm.",
+      "government": "Việt Nam Dân chủ Cộng hòa và Chính phủ Cách mạng lâm thời Cộng hòa miền Nam Việt Nam còn tồn tại trong giai đoạn hiệp thương và chuẩn bị nhà nước chung.",
+      "people": [
+        {
+          "name": "Trường Chinh",
+          "role": "Chủ tịch Hội đồng bầu cử toàn quốc năm 1976."
+        },
+        {
+          "name": "Phạm Hùng",
+          "role": "Phó Chủ tịch Hội đồng bầu cử toàn quốc."
+        }
+      ],
+      "life": "Cử tri hai miền tham gia cuộc Tổng tuyển cử chung ngày 25/4/1976, bầu Quốc hội của cả nước.",
+      "outcome": "Quốc hội khóa VI quyết định quốc hiệu Cộng hòa xã hội chủ nghĩa Việt Nam ngày 2/7/1976, hoàn thành thống nhất về mặt Nhà nước.",
+      "sourceIds": [
+        "unification1976",
+        "prg",
+        "parliament1976"
+      ],
+      "fieldSourceIds": {
+        "context": [
+          "unification1976"
+        ],
+        "government": [
+          "unification1976",
+          "prg"
+        ],
+        "people": [
+          "unification1976"
+        ],
+        "life": [
+          "unification1976",
+          "parliament1976"
+        ],
+        "outcome": [
+          "unification1976",
+          "parliament1976"
+        ]
+      }
+    },
+    {
+      "stage": 5,
+      "subperiod": 1,
+      "context": "Đất nước khôi phục sau chiến tranh trong điều kiện kinh tế khó khăn, đồng thời phải chiến đấu bảo vệ biên giới Tây Nam và phía Bắc.",
+      "government": "Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam quản lý nền kinh tế chủ yếu theo cơ chế kế hoạch hóa tập trung và bao cấp.",
+      "people": [
+        {
+          "name": "Phạm Văn Đồng",
+          "role": "Thủ tướng rồi Chủ tịch Hội đồng Bộ trưởng trong các nhiệm kỳ 1976–1987."
+        }
+      ],
+      "life": "Nhiều nhu yếu phẩm được phân phối bằng tem phiếu, gắn sinh hoạt gia đình với chế độ cung cấp hàng hóa.",
+      "outcome": "Việt Nam gia nhập Liên Hợp Quốc năm 1977; khó khăn kinh tế dẫn đến yêu cầu Đổi mới năm 1986, trong khi giao tranh biên giới phía Bắc còn kéo dài sau tháng 3/1979.",
+      "sourceIds": [
+        "modern-rationing",
+        "southwest",
+        "north1979",
+        "modern-premiers",
+        "un1977",
+        "doimoi",
+        "modern-border1979-vov"
+      ],
+      "fieldSourceIds": {
+        "context": [
+          "modern-rationing",
+          "southwest",
+          "north1979",
+          "modern-border1979-vov"
+        ],
+        "government": [
+          "modern-rationing"
+        ],
+        "people": [
+          "modern-premiers"
+        ],
+        "life": [
+          "modern-rationing"
+        ],
+        "outcome": [
+          "un1977",
+          "doimoi",
+          "north1979",
+          "modern-border1979-vov"
+        ]
+      }
+    },
+    {
+      "stage": 5,
+      "subperiod": 2,
+      "context": "Đại hội VI năm 1986 khởi xướng Đổi mới trong bối cảnh đất nước cần khắc phục khó khăn kinh tế và cải thiện đời sống.",
+      "government": "Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam từng bước đổi mới cơ chế quản lý, mở rộng hoạt động sản xuất và quan hệ kinh tế đối ngoại.",
+      "people": [
+        {
+          "name": "Nguyễn Văn Linh",
+          "role": "Được Ban Chấp hành Trung ương khóa VI bầu làm Tổng Bí thư tại Hội nghị lần thứ nhất, tháng 12/1986."
+        },
+        {
+          "name": "Trường Chinh",
+          "role": "Trình bày Báo cáo chính trị tại Đại hội VI."
+        }
+      ],
+      "life": "Nghị quyết 10 năm 1988 đổi mới quản lý nông nghiệp, khuyến khích hộ nông dân đầu tư lao động và vốn cho sản xuất.",
+      "outcome": "Trong quá trình Đổi mới, Việt Nam đồng thời mở rộng quan hệ đối ngoại. Bình thường hóa quan hệ Việt Nam–Hoa Kỳ và gia nhập ASEAN trong tháng 7/1995 là những mốc quan trọng; các kết quả này gắn với lựa chọn chính sách, hoạt động đối ngoại và bối cảnh quốc tế, không chỉ một nguyên nhân kinh tế.",
+      "sourceIds": [
+        "doimoi",
+        "modern-khoan10",
+        "modern-trade1986",
+        "asean",
+        "us1995"
+      ],
+      "fieldSourceIds": {
+        "context": [
+          "doimoi"
+        ],
+        "government": [
+          "modern-khoan10",
+          "modern-trade1986"
+        ],
+        "people": [
+          "doimoi"
+        ],
+        "life": [
+          "modern-khoan10"
+        ],
+        "outcome": [
+          "asean",
+          "us1995"
+        ]
+      }
+    },
+    {
+      "stage": 5,
+      "subperiod": 3,
+      "context": "Gia nhập ASEAN và bình thường hóa quan hệ với Hoa Kỳ năm 1995 mở đầu một giai đoạn mở rộng hợp tác khu vực và quốc tế.",
+      "government": "Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam tiếp tục Đổi mới, xây dựng chính sách thương mại và đàm phán tham gia các thể chế kinh tế quốc tế.",
+      "people": [
+        {
+          "name": "Võ Văn Kiệt",
+          "role": "Thủ tướng trong nhiệm kỳ Quốc hội khóa IX, 1992–1997."
+        },
+        {
+          "name": "Phan Văn Khải",
+          "role": "Thủ tướng từ năm 1997 đến tháng 6/2006."
+        }
+      ],
+      "life": "Thương mại với ASEAN mở rộng, với các mặt hàng xuất khẩu như gạo, dệt may, thủy sản và linh kiện điện tử.",
+      "outcome": "Việt Nam chính thức trở thành thành viên WTO ngày 11/1/2007, sau quá trình đàm phán và thông qua hồ sơ gia nhập.",
+      "sourceIds": [
+        "asean",
+        "us1995",
+        "modern-trade1986",
+        "wto",
+        "modern-premiers",
+        "modern-aseantrade"
+      ],
+      "fieldSourceIds": {
+        "context": [
+          "asean",
+          "us1995"
+        ],
+        "government": [
+          "modern-trade1986",
+          "wto"
+        ],
+        "people": [
+          "modern-premiers"
+        ],
+        "life": [
+          "modern-aseantrade"
+        ],
+        "outcome": [
+          "wto"
+        ]
+      }
+    },
+    {
+      "stage": 5,
+      "subperiod": 4,
+      "context": "Từ khi gia nhập WTO năm 2007, Việt Nam tiếp tục mở rộng các khuôn khổ hợp tác và thương mại quốc tế, trong đó có EVFTA.",
+      "government": "Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam thực hiện các cam kết hội nhập và phát triển hợp tác quốc tế.",
+      "people": [
+        {
+          "name": "Các nhà đàm phán và doanh nghiệp",
+          "role": "Tham gia tiến trình hội nhập thương mại và hoạt động kinh tế quốc tế."
+        },
+        {
+          "name": "Cộng đồng bảo tồn di sản",
+          "role": "Góp phần gìn giữ các giá trị văn hóa của Hoàng thành Thăng Long."
+        }
+      ],
+      "life": "Trong đời sống văn hóa, Khu trung tâm Hoàng thành Thăng Long được UNESCO ghi danh Di sản thế giới năm 2010.",
+      "outcome": "Giai đoạn vẫn tiếp diễn; EVFTA có hiệu lực ngày 1/8/2020 là một mốc hội nhập đã được xác nhận.",
+      "sourceIds": [
+        "wto",
+        "evfta",
+        "us2023",
+        "modern-thanglongunesco"
+      ],
+      "fieldSourceIds": {
+        "context": [
+          "wto",
+          "evfta"
+        ],
+        "government": [
+          "wto",
+          "evfta",
+          "us2023"
+        ],
+        "people": [
+          "wto",
+          "modern-thanglongunesco"
+        ],
+        "life": [
+          "modern-thanglongunesco"
+        ],
+        "outcome": [
+          "evfta"
+        ]
+      }
+    }
+  ],
+  "sources": {
+    "palaeolithic_museum": {
+      "title": "Thời đại đồ đá cũ",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/4038/thoi-djai-djo-dja-cu"
+    },
+    "neolithic_museum": {
+      "title": "Thời đại đồ đá mới",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/4039/thoi-djai-djo-dja-moi"
+    },
+    "vanlang_aulac_museum": {
+      "title": "Nhà nước Văn Lang – Âu Lạc",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/4043/nha-nuoc-van-lang-au-lac"
+    },
+    "culture1_10": {
+      "title": "Cuộc đấu tranh bảo tồn và tiếp thu, phát triển nền văn hóa dân tộc, thế kỷ 1–10",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/4044/cuoc-djau-tranh-bao-ton-va-tiep-thu-phat-trien-nen-van-hoa-dan-toc-the-ky-1-10"
+    },
+    "han_administration": {
+      "title": "Việt Nam sử lược, Quyển II: Bắc thuộc thời đại – Chương I + II",
+      "publisher": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài — bản đăng lại tác phẩm Trần Trọng Kim",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/viet-nam-su-luoc/quyen-ii-bac-thuoc-thoi-dai-chuong-i-ii.html"
+    },
+    "trung40": {
+      "title": "Cuộc khởi nghĩa Hai Bà Trưng (năm 40–43 sau Công nguyên)",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/VI/Articles/3098/13485/cuoc-khoi-nghia-hai-ba-trung-nam-40-43-sau-cong-nguyen.html"
+    },
+    "annam679": {
+      "title": "Giới thiệu một số công trình nghiên cứu của GS. Bửu Cầm về lịch sử, văn hóa Việt Nam",
+      "publisher": "Khoa Văn học, Trường Đại học KHXH&NV, ĐHQG TP. Hồ Chí Minh — Nguyễn Tuấn Cường",
+      "url": "https://www.khoavanhoc-ngonngu.edu.vn/nghien-cuu/h%C3%A1n-n%C3%B4m/7369-gi%E1%BB%9Bi-thi%E1%BB%87u-m%E1%BB%99t-s%E1%BB%91-c%C3%B4ng-tr%C3%ACnh-nghi%C3%AAn-c%E1%BB%A9u-c%E1%BB%A7a-gs-b%E1%BB%ADu-c%E1%BA%A7m-v%E1%BB%81-l%E1%BB%8Bch-s%E1%BB%AD,-v%C4%83n-ho%C3%A1-vi%E1%BB%87t-nam.html"
+    },
+    "khuc_reform": {
+      "title": "Vài nét về cuộc cải cách đầu tiên trong lịch sử Việt Nam",
+      "publisher": "Bảo tàng Lịch sử Quốc gia — Hoài An",
+      "url": "https://baotanglichsu.vn/VI/Articles/3096/19556/vai-net-ve-cuoc-cai-cach-djau-tien-trong-lich-su-viet-nam.html"
+    },
+    "phung_pottery": {
+      "title": "Những nét cơ bản về loại hình gốm trong văn hóa Phùng Nguyên",
+      "publisher": "Bảo tàng Lịch sử Quốc gia — Bùi Thị Thu Phương",
+      "url": "https://baotanglichsu.vn/VI/Articles/3101/69617/nhung-net-co-ban-ve-loai-hinh-gom-trong-van-hoa-phung-nguyen.html"
+    },
+    "phung_spindle": {
+      "title": "Dọi se sợi",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/1002/28040/doi-se-soi.html"
+    },
+    "gomun_fishing": {
+      "title": "Lưỡi câu — văn hóa Gò Mun",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/1002/28049/luoi-cau.html"
+    },
+    "ngodinhmuseum": {
+      "title": "Thời Ngô – Đinh – Tiền Lê: thiết chế nhà nước và di vật",
+      "publisher": "Bảo tàng Lịch sử TP. Hồ Chí Minh",
+      "url": "https://www.baotanglichsutphcm.com.vn/trung-bay/trung-bay-thuong-xuyen/lich-su-viet-nam-tu-thoi-nguyen-thuy-den-thoi-nguyen/phong-3-thoi-ngo-dinh-tien-le-939-1009"
+    },
+    "militaryearly": {
+      "title": "Lịch sử tư tưởng quân sự Việt Nam, tập 1: từ thế kỷ III TCN đến thế kỷ XV",
+      "publisher": "Kho tư liệu, văn kiện Đảng — công trình Viện Lịch sử quân sự Việt Nam",
+      "url": "https://tulieuvankien.dangcongsan.vn/van-kien-tu-lieu-ve-dang/book/sach-chinh-tri/lich-su-tu-tuong-quan-su-viet-nam-tap-1-tu-the-ky-iii-tr-cn-den-the-ky-xv-324"
+    },
+    "dinhunification": {
+      "title": "Nhà Đinh với sự nghiệp thống nhất đất nước",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/VI/Articles/3096/10060/nha-djinh-voi-su-nghiep-thong-nhat-djat-nuoc.html"
+    },
+    "dinhcoin": {
+      "title": "Ghi chú về tiền Thái Bình hưng bảo — Phạm Quốc Quân",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://vnmh.com.vn/vi/Articles/3096/4804/ghi-chu-ve-tien-thai-binh-hung-bao.html"
+    },
+    "letichdien": {
+      "title": "Lê Hoàn, nhà vua đầu tiên cày tịch điền — Tam Mai",
+      "publisher": "Tạp chí Di sản văn hóa số 20; tác giả Bảo tàng Hà Nam",
+      "url": "https://dsvh.gov.vn/Upload/files/Tap%20chi%20DSVH/So%2020/2013_Le%20Hoan%20nha%20vua%20dau%20tien%20cay%20tich%20dien.pdf"
+    },
+    "lelaw": {
+      "title": "Đặc quyền pháp luật của quý tộc thời Lê sơ qua Quốc triều hình luật",
+      "publisher": "Bảo tàng Lịch sử Quốc gia — Phạm Hoàng Mạnh Hà",
+      "url": "https://baotanglichsu.vn/VI/Articles/3096/69672/djac-quyen-phap-luat-cua-quy-toc-thoi-le-so-qua-quoc-trieu-hinh-luat.html"
+    },
+    "lethanhtong": {
+      "title": "Vua Lê Thánh Tông: giáo dục và bia tiến sĩ",
+      "publisher": "Trung tâm Hoạt động Văn hóa Khoa học Văn Miếu – Quốc Tử Giám",
+      "url": "https://vanmieu.gov.vn/vi/visit/notable-figures/le-thanh-tong"
+    },
+    "macceramics": {
+      "title": "Gốm Việt Nam – Một truyền thống riêng biệt",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/VI/Articles/3101/72682/gom-viet-nam-mot-truyen-thong-rieng-biet.html"
+    },
+    "letrunghung": {
+      "title": "Nhà Lê Trung hưng, 1533–1788",
+      "publisher": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài, Bộ Ngoại giao",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xx.-nha-le-trung-hung-255-nam-1533-1788-.html"
+    },
+    "phohienlife": {
+      "title": "Đô thị thương cảng Phố Hiến",
+      "publisher": "Bảo tàng Lịch sử Quốc gia — giới thiệu chuyên khảo Đăng Trường",
+      "url": "https://baotanglichsu.vn/VI/Articles/3129/14646/djo-thi-thuong-cang-pho-hien.html"
+    },
+    "hoianlife": {
+      "title": "Di tích kiến trúc nghệ thuật Đô thị cổ Hội An",
+      "publisher": "Cục Di sản văn hóa",
+      "url": "https://dsvh.gov.vn/di-tich-kien-truc-nghe-thuat-do-thi-co-hoi-an-2942"
+    },
+    "quangtrungdocs": {
+      "title": "Văn bản Quang Trung lưu giữ tại Bảo tàng Lịch sử Quốc gia",
+      "publisher": "Bảo tàng Lịch sử Quốc gia — Đinh Quỳnh Hoa",
+      "url": "https://baotanglichsu.vn/vi/Articles/3101/18710/van-ban-quang-trung-luu-giu-tai-bao-tang-lich-su-quoc-gia.html"
+    },
+    "minhadmin": {
+      "title": "Tổ chức bộ máy chính quyền địa phương nhìn từ cải cách của vua Minh Mệnh",
+      "publisher": "Trung tâm Lưu trữ quốc gia I",
+      "url": "https://www.archives.org.vn/gioi-thieu-tai-lieu-nghiep-vu/to-chuc-bo-may-chinh-quyen-dia-phuong-nhin-tu-cai-cach-cua-vua-minh-menh.htm"
+    },
+    "nguyencongtru": {
+      "title": "Nguyễn Công Trứ – Nhà khẩn hoang kiệt xuất qua tài liệu cổ",
+      "publisher": "Ban Quản lý khu di tích Nguyễn Du — bài Nguyễn Hồng Nhung, Trung tâm Lưu trữ quốc gia I",
+      "url": "https://nguyendu.com.vn/vi/nguyen-cong-tru---nha-khan-hoang-kiet-xuat-qua-tai-lieu-co-5E99EFC17963540A9EC72A12A8740345.html"
+    },
+    "trinhletter": {
+      "title": "Thư của chúa Trịnh Tráng trong Lưu trữ Vatican",
+      "publisher": "Viện Nghiên cứu Hán Nôm, Viện Hàn lâm Khoa học xã hội Việt Nam",
+      "url": "https://hannom.vass.gov.vn/van-hoa-thuong-thuc-han-nom/di-san-han-nom-tren-truong-quoc-te-thu-cua-chua-trinh-trang-trong-luu-tru-vatican-576269"
+    },
+    "division1775": {
+      "title": "Hoạt động của quân đội thời chúa Nguyễn (Phần 2): chiến tranh và chiến dịch 1774–1775",
+      "publisher": "Cổng thông tin Visit Huế — Sở Văn hóa, Thể thao và Du lịch thành phố Huế",
+      "url": "https://visithue.vn/HOAT-DONG-CUA-QUAN-DOI-THOI-CHUA-NGUYEN-Phan-2.html/?pid=MTc3MzV8Y3NkbGRs0"
+    },
+    "modern-truongdinh": {
+      "title": "Trương Định khởi nghĩa chống Pháp ở Gia Định",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/3097/15047/thang-9-1861-truong-djinhtruong-cong-djinh-khoi-nghia-chong-phap-o-gia-djinh.html"
+    },
+    "modern-colonialsociety": {
+      "title": "Đảng Cộng sản Việt Nam ra đời – bối cảnh xã hội thuộc địa và các khuynh hướng yêu nước",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/2002/68220/djang-cong-san-viet-nam-ra-djoi-buoc-ngoat-lich-su-cua-cach-mang-viet-nam.html"
+    },
+    "modern-democraticpress": {
+      "title": "Nhóm báo chí cách mạng thời kỳ 1936–1939",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/4053/nhom-bao-chi-cach-mang-thoi-ky-1936-1939"
+    },
+    "modern-vietminh1941": {
+      "title": "19/5/1941: Thành lập Mặt trận Việt Minh",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/3097/16382/19-5-1941-thanh-lap-mat-tran-viet-minh.html"
+    },
+    "modern-famine1945": {
+      "title": "Nạn đói 1944–1945: Ký ức 70 năm không thể phai mờ",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/2002/68183/nan-djoi-1944-1945-ky-uc-70-nam-khong-the-phai-mo.html"
+    },
+    "modern-literacy1945": {
+      "title": "Bình dân học vụ – thắp sáng tương lai",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/VI/Articles/3090/75718/thong-tin-bao-chi-trung-bay-chuyen-dje-binh-dan-hoc-vu-thap-sang-tuong-lai.html"
+    },
+    "modern-giap": {
+      "title": "Kỷ niệm ngày mất Đại tướng Võ Nguyên Giáp – Tổng Tư lệnh, chỉ huy trưởng Điện Biên Phủ",
+      "publisher": "Bảo tàng Chiến thắng Điện Biên Phủ",
+      "url": "https://btctdbp.svhttdl.dienbien.gov.vn/portal/pages/2021-10-5/Ky-niem-8-nam-ngay-mat-cua-Dai-tuong-Vo-Nguyen-Giabxol8rxhpnr0.aspx"
+    },
+    "modern-wartimeeducation": {
+      "title": "Hồ Chí Minh với việc xây dựng nền giáo dục phục vụ kháng chiến, 1945–1954",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/VI/Articles/3096/18167/chu-tich-ho-chi-minh-voi-viec-xay-dung-nen-giao-duc-phuc-vu-khang-chien-1945-1954.html"
+    },
+    "modern-northernsociety": {
+      "title": "Vai trò của hậu phương miền Bắc trong Đại thắng mùa Xuân năm 1975",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/VI/Articles/3096/73891/vai-tro-cua-hau-phuong-mien-bac-trong-djai-thang-mua-xuan-nam-1975.html"
+    },
+    "modern-recovery1973": {
+      "title": "Khôi phục và phát triển kinh tế, dồn sức chi viện cho miền Nam",
+      "publisher": "Cổng Thông tin điện tử Chính phủ",
+      "url": "https://chinhphu.vn/giai-doan-1955-1975-xay-dung-cnxh-va-dau-tranh-thong-nhat-dat-nuoc/5-khoi-phuc-va-phat-trien-kinh-te-don-suc-chi-vien-cho-mien-nam-2871"
+    },
+    "modern-rationing": {
+      "title": "Hiện vật thời kỳ bao cấp trước năm 1985",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/4087/68961/hien-vat-thoi-ky-bao-cap-truoc-nam-1985.html"
+    },
+    "modern-premiers": {
+      "title": "Thủ tướng Chính phủ các nhiệm kỳ từ năm 1945 – tư liệu các nhiệm kỳ lịch sử",
+      "publisher": "Cổng Thông tin điện tử Chính phủ",
+      "url": "https://chinhphu.vn/thu-tuong-chinh-phu-cac-nhiem-ky-tu-1945-den-nay-70558"
+    },
+    "modern-khoan10": {
+      "title": "Chính phủ nhiệm kỳ Quốc hội khóa VIII, 1987–1992 – triển khai Nghị quyết 10 năm 1988",
+      "publisher": "Cổng Thông tin điện tử Chính phủ",
+      "url": "https://chinhphu.vn/giai-doan-1986-2003-muoi-tam-nam-su-nghiep-doi-moi/i-chinh-phu-nhiem-ky-quoc-hoi-khoa-viii-1987-1992-2916"
+    },
+    "modern-trade1986": {
+      "title": "Giai đoạn 1986–2006: phát triển công thương và hội nhập kinh tế",
+      "publisher": "Bộ Công Thương",
+      "url": "https://moit.gov.vn/gioi-thieu/cac-thoi-ky-phat-trien/giai-doan-1986-2006.html"
+    },
+    "modern-aseantrade": {
+      "title": "Tăng cường hợp tác thương mại Việt Nam–ASEAN, 7/8/2007",
+      "publisher": "Bộ Ngoại giao",
+      "url": "https://mofa.gov.vn/vi/tin-chi-tiet/chi-tiet/tang-cuong-hop-tac-thuong-mai-viet-nam-asean-589.html"
+    },
+    "modern-thanglongunesco": {
+      "title": "Central Sector of the Imperial Citadel of Thang Long – Hanoi",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1328/"
+    },
+    "bronze_chronology2022": {
+      "title": "Copper-base metal supply during the northern Vietnamese Bronze and Iron Ages — Pryce et al.",
+      "publisher": "Archaeological and Anthropological Sciences; institutional record at The Chinese University of Hong Kong",
+      "url": "https://research.cuhk.edu.hk/en/publications/copper-base-metal-supply-during-the-northern-vietnamese-bronze-an-2/"
+    },
+    "hoabinh2021": {
+      "title": "Văn hóa Hòa Bình ở Việt Nam sau gần một thế kỷ phát hiện và nghiên cứu — Nguyễn Khắc Sử",
+      "publisher": "Bảo tàng Lịch sử Quốc gia, Thông báo khoa học 2021",
+      "url": "https://baotanglichsuquocgia.vn/DataFiles/2021/10/News/Ti%E1%BA%BFng%20Vi%E1%BB%87t/12.10.2021/Thong%20bao%20khoa%20hoc/Van%20hoa%20Hoa%20Binh%20sau...%20Nguyen%20Khac%20Su.pdf"
+    },
+    "hoabinh_economy2023": {
+      "title": "Các hoạt động kinh tế của cư dân văn hóa Hòa Bình từ 20.000 đến 7.000 năm BP — Nguyễn Khắc Sử",
+      "publisher": "Bảo tàng Lịch sử Quốc gia, Thông báo khoa học số 1, 2023",
+      "url": "https://baotanglichsu.vn/DataFiles/2023/09/News/Tieng%20Viet/20.9.2023/Thong%20bao%20khoa%20h%E1%BB%8Dc%20s%C3%B3%201%20nam%202023/008.pdf"
+    },
+    "horeforms": {
+      "title": "Những cải cách của Hồ Quý Ly cuối thế kỷ XIV – đầu thế kỷ XV",
+      "publisher": "Bảo tàng Lịch sử Quốc gia — Lê Khiêm tổng hợp từ Nguyễn Quang Ngọc và Phạm Ái Phương",
+      "url": "https://baotanglichsu.vn/VI/Articles/3098/14720/nhung-cai-cach-cua-ho-quy-ly-cuoi-the-ky-xiv-djau-the-ky-xv.html"
+    },
+    "hoexams": {
+      "title": "Những cải cách trong thi cử triều Hồ",
+      "publisher": "Bảo tàng Lịch sử Quốc gia — Đinh Văn Niêm, đăng lại bee.net.vn",
+      "url": "https://baotanglichsu.vn/vi/Articles/3091/6355/nhung-cai-cach-trong-thi-cu-trieu-ho.html"
+    },
+    "bach1288object": {
+      "title": "Cọc Bạch Đằng — hồ sơ hiện vật năm 1288",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/1002/28186/coc-bach-djang.html"
+    },
+    "thanglongexhibit": {
+      "title": "Kinh đô mãi muôn đời",
+      "publisher": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+      "url": "https://trungbayonline.hoangthanhthanglong.vn/GpThuDo/Index"
+    },
+    "modern-thanglong2010": {
+      "title": "Mít tinh, diễu binh, diễu hành kỷ niệm 1000 năm Thăng Long - Hà Nội",
+      "publisher": "Báo Điện tử Chính phủ / Cổng thông tin Hà Nội, 10/10/2010",
+      "url": "https://baochinhphu.vn/mit-tinh-dieu-binh-dieu-hanh-ky-niem-1000-nam-thang-long-ha-noi-10240164.htm"
+    },
+    "modern-border1979-vna": {
+      "title": "Cuộc chiến đấu bảo vệ biên giới phía Bắc 1979",
+      "publisher": "Thông tấn xã Việt Nam — Nhân vật và Sự kiện",
+      "url": "https://nvsk.vnanet.vn/su-kien/cuoc-chien-dau-bao-ve-bien-gioi-phia-bac-1979-2-141783.vna"
+    },
+    "modern-border1979-vov": {
+      "title": "Cuộc chiến bảo vệ biên giới phía Bắc: Để thế hệ trẻ hiểu rõ về lịch sử",
+      "publisher": "Đài Tiếng nói Việt Nam, 25/9/2019; dẫn PGS.TS Đinh Quang Hải, Viện trưởng Viện Sử học",
+      "url": "https://vov.gov.vn/cuoc-chien-bao-ve-bien-gioi-phia-bac-de-the-he-tre-hieu-ro-ve-lich-su-dtnew-104439?keyDevice=true"
+    },
+    "modern-rvn1955-frus": {
+      "title": "Despatch From the Ambassador in Vietnam (Reinhardt) to the Department of State, 29 November 1955",
+      "publisher": "U.S. Department of State, Office of the Historian — FRUS 1955–1957, Vietnam, Volume I, document 278",
+      "url": "https://history.state.gov/historicaldocuments/frus1955-57v01/d278"
+    },
+    "modern-premiers-readable": {
+      "title": "Các Thủ tướng tiền nhiệm",
+      "publisher": "Cổng Thông tin điện tử Chính phủ",
+      "url": "https://phamminhchinh.chinhphu.vn/cac-thu-tuong-tien-nhiem.htm"
+    },
+    "macEarlyControl": {
+      "title": "Lãnh thổ và quá trình giành quyền kiểm soát của Nam–Bắc triều, 1533–1554",
+      "publisher": "Viện Hàn lâm Khoa học xã hội Việt Nam — Viện Sử học",
+      "url": "https://vass.gov.vn/bai-nghien-cuu-khxh/nha-mac-voi-su-nghiep-bao-ve-chu-quyen-lanh-tho-quoc-gia-thoi-ky-dong-do-tai-thang-long-1527-1592-560480"
+    },
+    "hatien1708": {
+      "title": "Mạc Cửu và việc Hà Tiên quy thuộc chúa Nguyễn năm 1708 qua Mộc bản",
+      "publisher": "Cục Văn thư và Lưu trữ nhà nước — Trung tâm Lưu trữ quốc gia IV",
+      "url": "https://luutru.gov.vn/cong-bo-gioi-thieu-tai-lieu/mac-cuu-%E2%80%93-nguoi-co-cong-khai-pha-vung-dat-ha-tien.htm"
+    },
+    "admin2025resolution": {
+      "title": "Nghị quyết 202/2025/QH15 và thời điểm chính quyền mới hoạt động",
+      "publisher": "Cổng Thông tin điện tử Chính phủ / Quốc hội",
+      "url": "https://xaydungchinhsach.chinhphu.vn/quoc-hoi-thong-qua-nghi-quyet-sap-xep-don-vi-hanh-chinh-cap-tinh-119250612101356465.htm"
+    }
+  },
+  "eventNotes": [
+    {
+      "stage": 1,
+      "year": 938,
+      "context": "Sau khi Dương Đình Nghệ bị Kiều Công Tiễn sát hại, Nam Hán đưa quân tiến đánh; Ngô Quyền tổ chức kháng chiến.",
+      "result": "Quân Nam Hán thất bại trên sông Bạch Đằng; Ngô Quyền xưng vương vào năm 939.",
+      "sourceIds": [
+        "ngo938"
+      ]
+    },
+    {
+      "stage": 3,
+      "year": 1858,
+      "context": "Liên quân Pháp – Tây Ban Nha tấn công Đà Nẵng ngày 1/9/1858.",
+      "result": "Mở đầu cuộc xâm lược; từ năm 1859 chiến sự mở rộng vào Gia Định.",
+      "sourceIds": [
+        "invasion1858",
+        "colonial"
+      ]
+    },
+    {
+      "stage": 3,
+      "year": 1905,
+      "context": "Đông Du gắn với Phan Bội Châu và Duy Tân Hội, tổ chức thanh niên sang Nhật Bản học tập.",
+      "result": "Phong trào bị đàn áp từ năm 1908, các lãnh tụ bị trục xuất năm 1909; phân biệt với Duy Tân gắn với Phan Châu Trinh.",
+      "sourceIds": [
+        "dongdu",
+        "duytan"
+      ]
+    },
+    {
+      "stage": 4,
+      "year": 1945,
+      "context": "Nam Bộ kháng chiến từ ngày 23/9/1945 khi quân Pháp trở lại xâm lược.",
+      "result": "Kháng chiến lan rộng; mốc này khác với Toàn quốc kháng chiến ngày 19/12/1946.",
+      "sourceIds": [
+        "nambo1945",
+        "military1945"
+      ],
+      "recordLabel": "23/9/1945 · Nam Bộ kháng chiến"
+    },
+    {
+      "stage": 4,
+      "year": 1954,
+      "context": "Chiến thắng Điện Biên Phủ ngày 7/5/1954 và các văn kiện Genève tháng 7/1954 là những mốc khác nhau.",
+      "result": "Giới tuyến quân sự gần vĩ tuyến 17 được đặt ra để đình chỉ chiến sự và tập kết quân, không phải ranh giới chính trị hay biên giới quốc gia.",
+      "sourceIds": [
+        "military1945",
+        "genevaagreement",
+        "genevadeclaration"
+      ]
+    },
+    {
+      "stage": 4,
+      "year": 1973,
+      "context": "Bốn bên ký Hiệp định Paris ngày 27/1/1973: Việt Nam Dân chủ Cộng hòa, Hoa Kỳ, Việt Nam Cộng hòa và Chính phủ Cách mạng lâm thời Cộng hòa miền Nam Việt Nam.",
+      "result": "Quy định Hoa Kỳ và các lực lượng nước ngoài liên quan rút quân trong 60 ngày; chiến sự ở miền Nam chưa chấm dứt ngay.",
+      "sourceIds": [
+        "paris1973",
+        "paristext"
+      ]
+    },
+    {
+      "stage": 4,
+      "year": 1975,
+      "context": "Ngày 30/4/1975 đánh dấu kết thúc Chiến dịch Hồ Chí Minh và chấm dứt cục diện chia cắt Bắc–Nam.",
+      "result": "Hai chính phủ còn tồn tại trong giai đoạn chuyển tiếp; thống nhất về mặt Nhà nước hoàn thành năm 1976.",
+      "sourceIds": [
+        "military1945",
+        "prg",
+        "unification1976"
+      ],
+      "recordLabel": "30/4/1975"
+    },
+    {
+      "stage": 5,
+      "year": 1979,
+      "context": "Trung Quốc tiến công biên giới phía Bắc ngày 17/2/1979.",
+      "result": "Việc rút quân tháng 3/1979 không kết thúc mọi xung đột; giao tranh và căng thẳng còn kéo dài trong thập niên 1980.",
+      "sourceIds": [
+        "north1979",
+        "modern-border1979-vov"
+      ]
+    },
+    {
+      "stage": 5,
+      "year": 2007,
+      "context": "Hồ sơ gia nhập WTO được thông qua năm 2006.",
+      "result": "Việt Nam chính thức trở thành thành viên WTO ngày 11/1/2007.",
+      "sourceIds": [
+        "wto"
+      ]
+    }
+  ],
+  "notes": [
+    "Đã soạn đủ 14 tiểu kỳ của giai đoạn 0 và 1; không thay đổi các mốc phân kỳ đã được rà soát.",
+    "Các trường government của tiểu kỳ khảo cổ nêu giới hạn tư liệu, không phục dựng chức quan, thủ lĩnh hoặc biên giới; people được để rỗng khi không có cá nhân lịch sử xác định.",
+    "Khoảng 208–179 TCN của Âu Lạc vẫn được gắn rõ với giả thuyết sử học; Đông Sơn không kết thúc khi Văn Lang hay Âu Lạc kết thúc.",
+    "Mai Thúc Loan 713–722 được quy thuộc khảo cứu Phan Huy Lê; Phùng Hưng chỉ được ghi cuối thế kỷ VIII vì nguồn có khác biệt niên đại.",
+    "Nguồn han_administration là bản đăng lại Việt Nam sử lược, chỉ dùng cho mốc 111 TCN và cấu trúc cai trị khái quát; không dùng các phát biểu cũ về việc cư dân chưa biết nông nghiệp hoặc các phán xét văn hóa trong tác phẩm.",
+    "Nguồn aulac có một dòng ghi năm khai quật 2024–2027 không phù hợp thời điểm bài viết; không sử dụng dòng đó. Thông tin về khuôn đúc được đối chiếu bằng nguồn nationalnames đã có.",
+    "Các chi tiết miễn thuế của Trưng Vương và dựng chùa Khai Quốc được quy thuộc phần giới thiệu sử liệu, không trình bày như chứng cứ khảo cổ trực tiếp.",
+    "Đã đối chiếu trực tiếp nguồn ngo938: chiến thắng diễn ra năm 938, việc xưng vương diễn ra mùa xuân năm 939.",
+    "Các trường life của chặng Ngô và cát cứ được để null: chưa có nguồn riêng đủ chắc cho mô tả đời sống toàn chặng; không thay bằng ghi chú niên đại.",
+    "Không sao chép các lỗi niên đại 981 cho việc Lê Hoàn lên ngôi trên trang trưng bày Ngô–Đinh–Tiền Lê; dùng lehoan xác định 980 và dinhunification xác định nhà Đinh 968–980.",
+    "Nguồn về tiền Đinh thảo luận cách đọc Thái/Đại trên tiền; bản thảo dùng tên gọi thông dụng kèm “thường được gọi”, không khẳng định cuộc tranh luận đã kết thúc.",
+    "Chặng Lê Trung hưng bao trùm về thời gian với Mạc, Trịnh–Nguyễn và Tây Sơn; 1789 là cách phân kỳ đã được duyệt trong đầu vào, trong khi nhiều nguồn ghi kết thúc 1788.",
+    "Chặng Trịnh–Nguyễn dùng chiến tranh 1627–1672, còn 1774–1775 là bước chuyển cục diện chia cắt; không mô tả là chiến tranh liên tục đến 1775.",
+    "Nhà Trần: 1225 âm lịch/1226 dương lịch theo ghi chú đã duyệt; 1258 là Mông Cổ, 1285 và 1287–1288 là Nguyên.",
+    "Bản đồ ranh giới không được xác định bởi các đoạn văn này; mọi phạm vi lãnh thổ trong dữ liệu bản đồ vẫn cần nhãn ước lượng riêng.",
+    "Các nguồn mới đã được mở và đọc; riêng bài tịch điền là PDF không có lớp văn bản, đã xem ảnh trang đầu để kiểm tra ghi chép năm 987.",
+    "Đủ 13 phân kỳ: giai đoạn 3 có 4, giai đoạn 4 có 4, giai đoạn 5 có 5; chỉ số stage và subperiod bắt đầu từ 0 như dữ liệu gốc.",
+    "life=null ở phân kỳ 1858–1884 vì nguồn được kiểm chứng tập trung vào chiến tranh và bộ máy cai trị, chưa đủ để viết một câu khái quát đời sống toàn phân kỳ.",
+    "Phân kỳ 1954–1973 phân biệt Quốc gia Việt Nam trước ngày 26/10/1955, Việt Nam Cộng hòa từ năm 1955 và Chính phủ Cách mạng lâm thời từ năm 1969, tồn tại đến 1976.",
+    "Các câu về đời sống ở những phân kỳ chiến tranh được giới hạn rõ địa bàn; không suy rộng điều kiện miền Bắc thành điều kiện của cả nước.",
+    "Phân kỳ từ năm 2007 dùng những mốc lịch sử cố định đã kiểm chứng, không khẳng định thành tựu trong tương lai hoặc nêu chính khách đương nhiệm; outcome chỉ ghi quá trình còn tiếp diễn.",
+    "Nguồn Thủ tướng các nhiệm kỳ chỉ dùng để xác nhận các chức vụ lịch sử của Phạm Văn Đồng, Võ Văn Kiệt và Phan Văn Khải, không dùng để suy đoán nhân sự hiện thời.",
+    "Các mục people có thể bao gồm tập thể tham gia lịch sử; phân kỳ đang tiếp diễn dùng tập thể đàm phán/doanh nghiệp và cộng đồng bảo tồn di sản."
+  ]
+}

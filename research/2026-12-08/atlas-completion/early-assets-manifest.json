@@ -1,0 +1,214 @@
+{
+  "reviewedOn": "2026-12-08",
+  "images": [
+    {
+      "itemId": "media-early-phung-pottery",
+      "localPath": "/workspace/scratch/23ea8a7d62dd/atlas-completion/early-assets/media-early-phung-pottery.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Phung_Nguyen_Culture_Pottery.jpg/960px-Phung_Nguyen_Culture_Pottery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "bytes": 83468,
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phung_Nguyen_Culture_Pottery.jpg",
+      "creator": "Gary Todd",
+      "error": null
+    },
+    {
+      "itemId": "media-early-phung-spear",
+      "localPath": "/workspace/scratch/23ea8a7d62dd/atlas-completion/early-assets/media-early-phung-spear.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Phung_Nguyen_Culture_Stone_Spear.jpg/960px-Phung_Nguyen_Culture_Stone_Spear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "bytes": 351705,
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phung_Nguyen_Culture_Stone_Spear.jpg",
+      "creator": "Gary Todd",
+      "error": null
+    },
+    {
+      "itemId": "media-early-dongdau-pottery",
+      "localPath": "/workspace/scratch/23ea8a7d62dd/atlas-completion/early-assets/media-early-dongdau-pottery.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Dong_Dau_Culture_Pottery_Pot.jpg/960px-Dong_Dau_Culture_Pottery_Pot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "bytes": 106958,
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dong_Dau_Culture_Pottery_Pot.jpg",
+      "creator": "Gary Todd",
+      "error": null
+    },
+    {
+      "itemId": "media-early-dongdau-bracelet",
+      "localPath": "/workspace/scratch/23ea8a7d62dd/atlas-completion/early-assets/media-early-dongdau-bracelet.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Dong_Dau_Culture_Stone_Bracelet.jpg/960px-Dong_Dau_Culture_Stone_Bracelet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "bytes": 93526,
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dong_Dau_Culture_Stone_Bracelet.jpg",
+      "creator": "Gary Todd",
+      "error": null
+    },
+    {
+      "itemId": "media-early-gomun-hooks",
+      "localPath": "/workspace/scratch/23ea8a7d62dd/atlas-completion/early-assets/media-early-gomun-hooks.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Go_Mun_Bronze_Fishhooks.jpg/960px-Go_Mun_Bronze_Fishhooks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "bytes": 141130,
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Go_Mun_Bronze_Fishhooks.jpg",
+      "creator": "Gary Todd",
+      "error": null
+    },
+    {
+      "itemId": "media-early-gomun-pottery",
+      "localPath": "/workspace/scratch/23ea8a7d62dd/atlas-completion/early-assets/media-early-gomun-pottery.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Go_Mun_Pottery.jpg/960px-Go_Mun_Pottery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "bytes": 104956,
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Go_Mun_Pottery.jpg",
+      "creator": "Gary Todd",
+      "error": null
+    },
+    {
+      "itemId": "media-early-dongson-drum",
+      "localPath": "/workspace/scratch/23ea8a7d62dd/atlas-completion/early-assets/media-early-dongson-drum.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Dong_Son_Bronze_Drum_04.jpg/960px-Dong_Son_Bronze_Drum_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "bytes": 98915,
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dong_Son_Bronze_Drum_04.jpg",
+      "creator": "Gary Todd",
+      "error": null
+    },
+    {
+      "itemId": "media-early-coloa-drum",
+      "localPath": "/workspace/scratch/23ea8a7d62dd/atlas-completion/early-assets/media-early-coloa-drum.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Co_Loa_drums.JPG/960px-Co_Loa_drums.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "bytes": 164295,
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Co_Loa_drums.JPG",
+      "creator": "Daaé",
+      "error": null
+    },
+    {
+      "itemId": "media-early-trung-temple",
+      "localPath": "/workspace/scratch/23ea8a7d62dd/atlas-completion/early-assets/media-early-trung-temple.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Hai_B%C3%A0_Tr%C6%B0ng_Temple_%28M%C3%AA_Linh%29_20230123_%2834%29.png/960px-Hai_B%C3%A0_Tr%C6%B0ng_Temple_%28M%C3%AA_Linh%29_20230123_%2834%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "bytes": 1231888,
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hai_B%C3%A0_Tr%C6%B0ng_Temple_(M%C3%AA_Linh)_20230123_(34).png",
+      "creator": "Ltn12345",
+      "error": null
+    },
+    {
+      "itemId": "media-early-hoa-lu",
+      "localPath": "/workspace/scratch/23ea8a7d62dd/atlas-completion/early-assets/media-early-hoa-lu.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Dinh_Bo_Linh_Shrine%2C_Hoa_L%C6%B0%2C_Ninh_B%C3%ACnh%2C_Vietnam%2C_20240203_1458_5685.jpg/960px-Dinh_Bo_Linh_Shrine%2C_Hoa_L%C6%B0%2C_Ninh_B%C3%ACnh%2C_Vietnam%2C_20240203_1458_5685.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "bytes": 621518,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dinh_Bo_Linh_Shrine,_Hoa_L%C6%B0,_Ninh_B%C3%ACnh,_Vietnam,_20240203_1458_5685.jpg",
+      "creator": "Jakub Hałun",
+      "error": null
+    },
+    {
+      "itemId": "media-early-le-dai-hanh",
+      "localPath": "/workspace/scratch/23ea8a7d62dd/atlas-completion/early-assets/media-early-le-dai-hanh.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Temple_of_Emperor_Le_Dai_Hanh%2C_Hoa_L%C6%B0%2C_Ninh_B%C3%ACnh%2C_Vietnam%2C_20240203_1525_5704.jpg/960px-Temple_of_Emperor_Le_Dai_Hanh%2C_Hoa_L%C6%B0%2C_Ninh_B%C3%ACnh%2C_Vietnam%2C_20240203_1525_5704.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "bytes": 299774,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Temple_of_Emperor_Le_Dai_Hanh,_Hoa_L%C6%B0,_Ninh_B%C3%ACnh,_Vietnam,_20240203_1525_5704.jpg",
+      "creator": "Jakub Hałun",
+      "error": null
+    },
+    {
+      "itemId": "media-early-thang-long",
+      "localPath": "/workspace/scratch/23ea8a7d62dd/atlas-completion/early-assets/media-early-thang-long.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Thang_Long_Citadel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "bytes": 123685,
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thang_Long_Citadel.jpg",
+      "creator": "Minhle817",
+      "error": null
+    },
+    {
+      "itemId": "media-early-ho-citadel",
+      "localPath": "/workspace/scratch/23ea8a7d62dd/atlas-completion/early-assets/media-early-ho-citadel.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Ho_dynasty%27s_citadel%2C_Vietnam.jpg/1280px-Ho_dynasty%27s_citadel%2C_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "bytes": 364157,
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ho_dynasty%27s_citadel,_Vietnam.jpg",
+      "creator": "Loi Nguyen Duc",
+      "error": null
+    },
+    {
+      "itemId": "media-early-lam-kinh",
+      "localPath": "/workspace/scratch/23ea8a7d62dd/atlas-completion/early-assets/media-early-lam-kinh.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Lam_Kinh.jpg/960px-Lam_Kinh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "bytes": 150542,
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lam_Kinh.jpg",
+      "creator": "Bùi Lê Việt Cường",
+      "error": null
+    },
+    {
+      "itemId": "media-early-mac-ceramics",
+      "localPath": "/workspace/scratch/23ea8a7d62dd/atlas-completion/early-assets/media-early-mac-ceramics.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Mac_Dynasty_Ceramic_Bricks%2C_16th_Century_%289735664337%29.jpg/960px-Mac_Dynasty_Ceramic_Bricks%2C_16th_Century_%289735664337%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "bytes": 106754,
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mac_Dynasty_Ceramic_Bricks,_16th_Century_(9735664337).jpg",
+      "creator": "Gary Todd from Xinzheng, China",
+      "error": null
+    },
+    {
+      "itemId": "media-early-hoi-an",
+      "localPath": "/workspace/scratch/23ea8a7d62dd/atlas-completion/early-assets/media-early-hoi-an.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/H%E1%BB%99i_An%2C_Ch%C3%B9a_C%E1%BA%A7u%2C_2020-01_CN-01.jpg/960px-H%E1%BB%99i_An%2C_Ch%C3%B9a_C%E1%BA%A7u%2C_2020-01_CN-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "bytes": 230526,
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An,_Ch%C3%B9a_C%E1%BA%A7u,_2020-01_CN-01.jpg",
+      "creator": "Steffen Schmitz (more photos)",
+      "error": null
+    },
+    {
+      "itemId": "media-early-hue",
+      "localPath": "/workspace/scratch/23ea8a7d62dd/atlas-completion/early-assets/media-early-hue.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Gate_in_Imperial_City%2C_Hu%E1%BA%BF_%28III%29.jpg/960px-Gate_in_Imperial_City%2C_Hu%E1%BA%BF_%28III%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "bytes": 239308,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gate_in_Imperial_City,_Hu%E1%BA%BF_(III).jpg",
+      "creator": "This Photo was taken by Supanut Arunoprayote.\n\nFeel free to use any of my images, but please mention me as the author and may send me a message.  (สามารถใช้ภาพได้อิสระ แต่กรุณาใส่เครดิตผู้ถ่ายและอาจส่งข้อความบอกกล่าวด้วย) \n\n\n\nPlease do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+      "error": null
+    },
+    {
+      "itemId": "media-early-taberd-map",
+      "localPath": "/workspace/scratch/23ea8a7d62dd/atlas-completion/early-assets/media-early-taberd-map.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Map_of_Annam_Taberd.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "bytes": 408860,
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Map_of_Annam_Taberd.jpg",
+      "creator": "Jean-Louis Taberd",
+      "error": null
+    },
+    {
+      "itemId": "media-early-dainam-map",
+      "localPath": "/workspace/scratch/23ea8a7d62dd/atlas-completion/early-assets/media-early-dainam-map.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/DaiNamNhatThongToanDo_1834-1838.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "bytes": 911076,
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:DaiNamNhatThongToanDo_1834-1838.jpg",
+      "creator": "Tác giả và niên đại cần đối chiếu; không sử dụng quy tác giả của trang ảnh như kết luận chắc chắn",
+      "error": null
+    }
+  ]
+}

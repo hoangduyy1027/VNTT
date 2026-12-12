@@ -1,0 +1,119 @@
+{
+  "reviewedOn": "2026-12-05",
+  "facts": 96,
+  "newSources": 81,
+  "notes": [
+    {
+      "section": "ancient",
+      "note": "Checked sources by browser search/open on 2026-12-05. All new sources above were opened; the surviving British Museum collection descriptions on Google Arts & Culture are institution-authored records."
+    },
+    {
+      "section": "ancient",
+      "note": "Existing source IDs are reused from reference.json. Reopened ankhe, neolithic_museum, phung_spindle, phung_pottery, predongson, gomun_fishing, culture1_10, trung40, vanxuan, khuc_reform and ngo938 to verify details."
+    },
+    {
+      "section": "ancient",
+      "note": "Archaeological dates are approximate. Rounded BCE values for Vietnamese years-before-present labels are navigation positions, not exact conversions. The dates of the archaeological cultures do not identify political borders or reigns."
+    },
+    {
+      "section": "ancient",
+      "note": "Cổ Loa moulds are dated broadly to the 3rd–2nd centuries BCE by their source. The displayed period uses the audited Âu Lạc convention (c. 208–179 BCE), with aulac retained as the chronology source. No claim that a complete legendary crossbow was excavated."
+    },
+    {
+      "section": "ancient",
+      "note": "The Nok source covers c. 500 BCE–200 CE. Stage 0 entry is explicitly anchored to the approximate beginning of that tradition (c. 500 BCE), not to all surviving figures or the end of the culture."
+    },
+    {
+      "section": "ancient",
+      "note": "Óc Eo entry dates the archaeological exchange context, not the arrival date of a named traveller. The source discusses Indian mediation; the fact avoids assuming direct Roman visits or treating every gold object as circulating currency."
+    },
+    {
+      "section": "ancient",
+      "note": "Avoided unverified superlatives, legendary childhood stories, and identifying any excavated stake field as certainly belonging to 938. The Bạch Đằng fact paraphrases the historical tactical account only."
+    },
+    {
+      "section": "ancient",
+      "note": "Rhind date follows the Open University approximation c. 1650 BCE. Dates vary by chronology in museum literature; the text presents an approximate copying date."
+    },
+    {
+      "section": "ancient",
+      "note": "Every webpage supports at most two facts. The predongson page supports the Đồng Đậu figurine fact and provides chronology context for the Phùng Nguyên square-mouth jar. Derived Vietnamese text per source is below 200 whitespace words, conservatively counting the full text of every linked fact."
+    },
+    {
+      "section": "ancient",
+      "note": "Fallback retrievals checked: Roman Inscriptions of Britain https://romaninscriptionsofbritain.org/inscriptions/TabVindol291 (opened); British Library https://idp.bl.uk/blog/the-diamond-sutra/ (opened). Original csad subdomain failed, and a focused IDP learning page returned a challenge, so supported accessible institutional alternatives are retained in sources."
+    },
+    {
+      "section": "middle",
+      "note": "Đúng 32 fact: mỗi stage 2 và 3 có 8 Việt Nam, 8 thế giới. Văn bản mỗi fact được kiểm đếm theo từ tách bởi khoảng trắng, trong khoảng 35–65."
+    },
+    {
+      "section": "middle",
+      "note": "Các sourceId letichdien, hoianlife, quangtrungdocs, nguyencongtru, modern-famine1945 dùng metadata đã có trong reference.json; không lặp metadata."
+    },
+    {
+      "section": "middle",
+      "note": "Các khoảng thế kỷ là quy ước hiển thị gần đúng: Hội An 1601–1700; Tô Tụng cuối thế kỷ XI đặt khoảng 1080–1100; Angkor Wat đầu thế kỷ XII đặt 1101–1150. Đây không phải ngày khởi đầu/kết thúc chính xác."
+    },
+    {
+      "section": "middle",
+      "note": "Genji dùng mốc có bằng chứng nhật ký 1008, không coi là năm hoàn thành chắc chắn. Christine dùng niên đại bản chép tay khoảng 1410–1414, không lặp lỗi trang University of London gọi sách được in năm 1405."
+    },
+    {
+      "section": "middle",
+      "note": "Không dùng năm sinh đang có cách ghi khác nhau của Lê Hữu Trác; chỉ dùng mốc cơ bản hoàn thành sách khoảng 1770. Không quy mọi phần bổ sung của sách về năm đó."
+    },
+    {
+      "section": "middle",
+      "note": "Nguồn lưu trữ cho Nhà hát Lớn ghi khởi công 1901, sơ bộ hoàn thành 1911; một bài khác ghi 1902 nên ưu tiên hồ sơ công trình được Trung tâm Lưu trữ quốc gia I giới thiệu."
+    },
+    {
+      "section": "middle",
+      "note": "Không đưa số tử vong chính xác hoặc một nguyên nhân duy nhất cho nạn đói 1944–1945. Không nêu các khẳng định đầu tiên/lớn nhất về Genji, Gutenberg, Angkor, máy bay hay kháng sinh."
+    },
+    {
+      "section": "middle",
+      "note": "Nhóm Trịnh Hòa được diễn đạt là tổ chức chuỗi hành trình, vì nguồn ghi chuyến thứ hai ông không trực tiếp đi. Không dùng số đo bảo thuyền đang gây tranh luận."
+    },
+    {
+      "section": "middle",
+      "note": "Trang Smithsonian trả lỗi khi open, nhưng kết quả chỉ mục chi tiết hỗ trợ ngày bay, bốn lượt bay, 12 giây và 59 giây. Đã thêm trang National Park Service mở được để kiểm chứng đóng góp Charlie Taylor. Công bố radium đối chiếu bản văn gốc Académie des sciences; mốc polonium đối chiếu Library of Congress. Không tạo URL suy đoán."
+    },
+    {
+      "section": "middle",
+      "note": "Penicillin đặt năm 1928 cho phát hiện ban đầu và diễn đạt rõ các nghiên cứu về sau mới đưa tới sản xuất thuốc; các đóng góp tiếp theo nêu khái quát, không gán hoàn tất vào 1928."
+    },
+    {
+      "section": "middle",
+      "note": "Mỗi nguồn mới hỗ trợ tối đa 2 fact, tổng số từ dẫn xuất dưới giới hạn 200 từ/nguồn; không trích nguyên văn dài."
+    },
+    {
+      "section": "modern",
+      "note": "Đúng 32 facts: mỗi stage 4 và 5 có 8 vn, 8 world. Stage 4 dùng mốc 1945–1975; stage 5 chỉ dùng sự kiện chính từ 1976 trở đi."
+    },
+    {
+      "section": "modern",
+      "note": "Đếm độ dài text theo khoảng trắng; mọi text nằm trong khoảng 35–65 từ. Nội dung diễn đạt mới bằng tiếng Việt, không dùng trích dẫn dài."
+    },
+    {
+      "section": "modern",
+      "note": "Mỗi nguồn được dùng cho tối đa một fact, trừ các facts có hai nguồn bổ trợ; lượng diễn giải từ mỗi trang dưới 200 từ."
+    },
+    {
+      "section": "modern",
+      "note": "modern-literacy1945 và un1977 được dùng lại từ reference.json đã kiểm định; mọi nguồn còn lại được tìm kiếm và yêu cầu mở trang trong lượt nghiên cứu này."
+    },
+    {
+      "section": "modern",
+      "note": "Một số URL Liên Hợp Quốc, Smithsonian, FIFA và Quốc hội trả về lỗi mở hoặc không có dòng đọc được; nội dung liên quan vẫn được công cụ tìm kiếm cung cấp trực tiếp từ các trang chính thức. Không dùng sự thiếu truy cập để suy đoán chi tiết mới."
+    },
+    {
+      "section": "modern",
+      "note": "Bug năm 1947 không được mô tả là nguồn gốc của từ bug, và không quy việc tìm thấy con bướm cho riêng Grace Hopper. Phương pháp Tôn Thất Tùng dùng mốc công bố 1963 thay vì các mốc ca mổ thường bị nhầm."
+    },
+    {
+      "section": "modern",
+      "note": "Thể thao nằm trong topic culture hoặc people vì danh sách topic không có sports. Dữ kiện năm 1997 không dùng số người dùng Internet hiện tại; di sản Huế không dùng số di sản hiện hành."
+    }
+  ]
+}

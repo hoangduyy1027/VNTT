@@ -1,0 +1,49 @@
+{
+  "checkedAt": "2026-12-08",
+  "passed": true,
+  "content": {
+    "questions": 280,
+    "facts": 200,
+    "formats": 4,
+    "identityDossiers": 17,
+    "periods": 41,
+    "minimumQuestionsPerPeriod": 6,
+    "levels": 3,
+    "factTopics": 8,
+    "vietnamFacts": 96,
+    "worldFacts": 104
+  },
+  "checks": [
+    "Content schemas, unique IDs and unique question-content signatures; all source references resolve",
+    "Practice/exam scoring for all four formats; partial credit and visible per-statement verdicts",
+    "Stable shuffled answer order across reload, answer keys preserved",
+    "Progressive clues, streaks and mistakes; no penalty for hints",
+    "Fresh question selection, current-lesson review and wrong-answer follow-up",
+    "Unrelated draft and historical attempts preserved; absolute exam timer unchanged",
+    "Reading, glossary, six-stage overview, year lookup and native Back/Forward regressions",
+    "Collection search, filters, chronological ordering, six-era diversity and pagination",
+    "Five-minute rotation, dismissal cooldown, no repeated facts within 200-story cycle",
+    "Legacy catalog migration, reload, background/BFCache and storage failure fallback",
+    "Re-embedding deterministic; source historical readings and map data byte-identical to baseline; all prior84 questions and96 facts retained",
+    "git diff --check"
+  ],
+  "executedTests": [
+    "scripts/qa-learning.cjs",
+    "scripts/qa-learning-toast.cjs",
+    "scripts/qa-learning-regressions/review_qa.cjs",
+    "scripts/qa-learning-regressions/beginner_qa.cjs",
+    "scripts/qa-learning-regressions/navigation_facts_qa.cjs",
+    "scripts/qa-learning-regressions/fact_toast_qa.cjs",
+    "scripts/qa-learning-regressions/reading_qa.cjs",
+    "scripts/qa-editorial.cjs"
+  ],
+  "browser": {
+    "desktop": "Observed dashboard, identity clue reveal, selected-answer grading and explanation, and expanded 200-story collection in managed preview.",
+    "mobile": "Behavior and responsive CSS checked; narrow browser layout not visually verified."
+  },
+  "provenanceNotes": [
+    "New Vietnam items paraphrase existing reviewed source-backed readings; new world stories cite UNESCO, museums, scientific institutions and official organizational histories.",
+    "Clarified that the Central Committee elected Nguyen Van Linh as General Secretary in December1986; wording checked against the official Sixth Congress record.",
+    "This release expands self-practice and discoveries; it is not a new audit of every historical map or of all exam curriculum coverage."
+  ]
+}

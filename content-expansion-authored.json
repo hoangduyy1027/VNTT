@@ -1,0 +1,2823 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-08",
+  "questions": [
+    {
+      "id": "rev-expand-authored-1858-process",
+      "stage": 3,
+      "subperiod": 0,
+      "type": "choice",
+      "topic": "events",
+      "level": "apply",
+      "sourceIds": [
+        "invasion1858",
+        "colonial",
+        "modern-truongdinh",
+        "party1930"
+      ],
+      "prompt": "Một sơ đồ nối 1858, 1862 và 1884. Nhận xét nào diễn tả đúng quá trình được học?",
+      "options": [
+        "Pháp mở rộng xâm lược và từng bước áp đặt chế độ cai trị.",
+        "Việt Nam chuyển sang một chế độ thuộc địa đồng nhất ngay ngày 1/9/1858.",
+        "Triều Nguyễn chấm dứt tồn tại ngay sau cuộc tấn công Đà Nẵng.",
+        "Chế độ bảo hộ ở Bắc Kỳ được áp đặt trước cuộc tấn công năm 1858."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Cuộc tấn công năm 1858 mở đầu quá trình; các vùng bị chiếm và các hiệp ước hình thành dần trong những thập niên sau.",
+        "Xâm lược và áp đặt cai trị diễn ra qua nhiều bước.",
+        "Triều Nguyễn tiếp tục tồn tại với quyền lực bị thu hẹp.",
+        "Các hiệp ước bảo hộ thuộc các năm 1883–1884."
+      ],
+      "explanation": "Cuộc tấn công năm 1858 mở đầu quá trình; các vùng bị chiếm và các hiệp ước hình thành dần trong những thập niên sau.",
+      "pitfall": "Không gộp toàn bộ quá trình xâm lược thành một ngày duy nhất.",
+      "hint": "Tách rõ bối cảnh, chủ thể và kết quả; đối chiếu từng chi tiết với bài đọc."
+    },
+    {
+      "id": "rev-expand-authored-protectorate-meaning",
+      "stage": 3,
+      "subperiod": 0,
+      "type": "choice",
+      "topic": "government",
+      "level": "apply",
+      "sourceIds": [
+        "invasion1858",
+        "colonial",
+        "modern-truongdinh",
+        "party1930"
+      ],
+      "prompt": "Thấy triều Nguyễn còn tồn tại sau năm 1884, một bạn kết luận Việt Nam vẫn hoàn toàn tự chủ. Nên sửa thế nào?",
+      "options": [
+        "Nam Kỳ, Bắc Kỳ và Trung Kỳ đều có chế độ pháp lý giống hệt nhau.",
+        "Sự tồn tại của triều đình không đồng nghĩa quyền tự chủ còn nguyên vẹn.",
+        "Có vua thì mọi quyết định ngoại giao đều độc lập với Pháp.",
+        "Bảo hộ chỉ là một quan hệ trao đổi thương mại."
+      ],
+      "answer": 1,
+      "optionExplanations": [
+        "Nam Kỳ là thuộc địa; Bắc Kỳ và Trung Kỳ chịu chế độ bảo hộ.",
+        "Cần phân biệt danh nghĩa của triều đình với quyền quyết định thực tế, đồng thời nhận ra các chế độ cai trị khác nhau giữa ba kỳ.",
+        "Chế độ bảo hộ hạn chế nghiêm trọng quyền lực thực tế của triều đình.",
+        "Bảo hộ ở đây là một hình thức cai trị thuộc địa."
+      ],
+      "explanation": "Cần phân biệt danh nghĩa của triều đình với quyền quyết định thực tế, đồng thời nhận ra các chế độ cai trị khác nhau giữa ba kỳ.",
+      "pitfall": "Đọc tên thiết chế cùng quyền lực thực tế của nó.",
+      "hint": "Tách rõ bối cảnh, chủ thể và kết quả; đối chiếu từng chi tiết với bài đọc."
+    },
+    {
+      "id": "rev-expand-authored-rescue-methods",
+      "stage": 3,
+      "subperiod": 1,
+      "type": "choice",
+      "topic": "figures",
+      "level": "apply",
+      "sourceIds": [
+        "dongdu",
+        "duytan",
+        "depth-duytan-museum"
+      ],
+      "prompt": "Vì sao không nên gộp Đông Du với phong trào Duy Tân thành một cách cứu nước?",
+      "options": [
+        "Duy Tân hoàn toàn không quan tâm đến việc học.",
+        "Tên gọi khác nhau nhưng mọi tổ chức và lãnh đạo đều trùng nhau.",
+        "Hai khuynh hướng khác trọng tâm hoạt động và phương thức vận động.",
+        "Cả hai chỉ tổ chức học tập tại Nhật và do Phan Bội Châu đứng đầu."
+      ],
+      "answer": 2,
+      "optionExplanations": [
+        "Mở mang dân trí và học mới là nội dung quan trọng của Duy Tân.",
+        "Không được đồng nhất phong trào Duy Tân với Duy Tân Hội.",
+        "Đông Du gắn với Phan Bội Châu và việc đưa thanh niên sang Nhật; Duy Tân gắn với Phan Châu Trinh và vận động cải cách, học mới, thực nghiệp.",
+        "Đưa thanh niên sang Nhật là nét nổi bật của Đông Du."
+      ],
+      "explanation": "Đông Du gắn với Phan Bội Châu và việc đưa thanh niên sang Nhật; Duy Tân gắn với Phan Châu Trinh và vận động cải cách, học mới, thực nghiệp.",
+      "pitfall": "Phân biệt cả tên tổ chức lẫn phương thức cứu nước.",
+      "hint": "Tách rõ bối cảnh, chủ thể và kết quả; đối chiếu từng chi tiết với bài đọc."
+    },
+    {
+      "id": "rev-expand-authored-colonial-economy",
+      "stage": 3,
+      "subperiod": 1,
+      "type": "choice",
+      "topic": "society",
+      "level": "apply",
+      "sourceIds": [
+        "canvuong",
+        "dongdu",
+        "duytan",
+        "colonial",
+        "modern-colonialsociety",
+        "party1930"
+      ],
+      "prompt": "Từ sự phát triển của đồn điền, mỏ và đường giao thông thuộc địa, có thể rút ra điều gì?",
+      "options": [
+        "Có đường sắt chứng tỏ ách cai trị thuộc địa đã chấm dứt.",
+        "Khai thác mỏ khiến mọi tầng lớp xã hội có lợi ích giống nhau.",
+        "Xã hội Việt Nam không có thay đổi nào trước năm 1930.",
+        "Kinh tế và cơ cấu xã hội biến đổi, trong đó có sự hình thành tầng lớp công nhân."
+      ],
+      "answer": 3,
+      "optionExplanations": [
+        "Một công trình kinh tế không tự xác nhận độc lập chính trị.",
+        "Biến đổi kinh tế không xóa khác biệt về lợi ích và địa vị.",
+        "Các hoạt động khai thác thuộc địa đã tác động đến kinh tế, xã hội.",
+        "Công trình, cơ sở sản xuất và quan hệ lao động cần được đọc cùng nhau; sự hình thành công nhân là một thay đổi xã hội được bài học nêu."
+      ],
+      "explanation": "Công trình, cơ sở sản xuất và quan hệ lao động cần được đọc cùng nhau; sự hình thành công nhân là một thay đổi xã hội được bài học nêu.",
+      "pitfall": "Tránh suy từ một dấu hiệu hiện đại hóa sang kết luận về quyền tự chủ.",
+      "hint": "Tách rõ bối cảnh, chủ thể và kết quả; đối chiếu từng chi tiết với bài đọc."
+    },
+    {
+      "id": "rev-expand-authored-democratic-demands",
+      "stage": 3,
+      "subperiod": 2,
+      "type": "choice",
+      "topic": "events",
+      "level": "apply",
+      "sourceIds": [
+        "party1930",
+        "modern-colonialsociety",
+        "modern-democraticpress"
+      ],
+      "prompt": "Khi làm bảng về phong trào 1936–1939, nên đặt nhóm yêu cầu nào vào cột trọng tâm trực tiếp?",
+      "options": [
+        "Tự do, dân sinh và dân chủ.",
+        "Hoàn thành thống nhất Nhà nước sau chiến tranh.",
+        "Thi hành các cam kết gia nhập WTO.",
+        "Tổ chức tập kết quân theo Genève."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Bài học nêu các yêu cầu tự do, dân sinh, dân chủ của cuộc vận động 1936–1939; cần đặt yêu cầu đấu tranh vào đúng hoàn cảnh.",
+        "Đây là nhiệm vụ của bối cảnh năm 1975–1976.",
+        "WTO thuộc tiến trình hội nhập nhiều thập niên sau.",
+        "Genève là mốc năm 1954, không thuộc cuộc vận động 1936–1939."
+      ],
+      "explanation": "Bài học nêu các yêu cầu tự do, dân sinh, dân chủ của cuộc vận động 1936–1939; cần đặt yêu cầu đấu tranh vào đúng hoàn cảnh.",
+      "pitfall": "Không mang nhiệm vụ của thời kỳ sau gán cho phong trào trước đó.",
+      "hint": "Tách rõ bối cảnh, chủ thể và kết quả; đối chiếu từng chi tiết với bài đọc."
+    },
+    {
+      "id": "rev-expand-authored-press-organization",
+      "stage": 3,
+      "subperiod": 2,
+      "type": "choice",
+      "topic": "society",
+      "level": "apply",
+      "sourceIds": [
+        "party1930",
+        "modern-colonialsociety",
+        "modern-democraticpress"
+      ],
+      "prompt": "Tư liệu về báo chí công khai trong thập niên 1930 cho thấy phương thức hoạt động nào?",
+      "options": [
+        "Báo công khai chứng minh chính quyền thuộc địa không còn cai trị.",
+        "Kết hợp đấu tranh công khai với hoạt động bí mật để vận động quần chúng.",
+        "Chỉ đấu tranh quân sự, không có hoạt động tuyên truyền.",
+        "Mọi hoạt động bí mật đều bị thay thế hoàn toàn."
+      ],
+      "answer": 1,
+      "optionExplanations": [
+        "Chính quyền thuộc địa vẫn tồn tại trong bối cảnh này.",
+        "Một phong trào có thể sử dụng nhiều hình thức; báo chí công khai là kênh vận động, không đồng nghĩa đã có độc lập hay hoạt động bí mật chấm dứt.",
+        "Báo chí là một hình thức truyền bá tư tưởng và vận động.",
+        "Bài đọc nêu sự kết hợp, không phải loại bỏ một phương thức."
+      ],
+      "explanation": "Một phong trào có thể sử dụng nhiều hình thức; báo chí công khai là kênh vận động, không đồng nghĩa đã có độc lập hay hoạt động bí mật chấm dứt.",
+      "pitfall": "Phân biệt hình thức đấu tranh với tình trạng chính quyền.",
+      "hint": "Tách rõ bối cảnh, chủ thể và kết quả; đối chiếu từng chi tiết với bài đọc."
+    },
+    {
+      "id": "rev-expand-authored-march-august",
+      "stage": 3,
+      "subperiod": 3,
+      "type": "choice",
+      "topic": "events",
+      "level": "apply",
+      "sourceIds": [
+        "party1930",
+        "august1945",
+        "modern-vietminh1941",
+        "modern-famine1945"
+      ],
+      "prompt": "Vì sao cần tách đảo chính Nhật–Pháp tháng 3/1945 khỏi Cách mạng tháng Tám?",
+      "options": [
+        "Tháng 3/1945 đã diễn ra lễ tuyên bố độc lập ngày 2/9.",
+        "Nhật chỉ xuất hiện ở Đông Dương sau Cách mạng tháng Tám.",
+        "Đây là hai biến cố khác nhau về chủ thể và nội dung thay đổi quyền lực.",
+        "Cả hai đều là việc nhân dân Việt Nam giành chính quyền trên cả nước."
+      ],
+      "answer": 2,
+      "optionExplanations": [
+        "Các mốc tháng 3, tháng 8 và tháng 9 không trùng nhau.",
+        "Quân Nhật đã vào Đông Dương từ năm 1940.",
+        "Tháng 3/1945 làm thay đổi cục diện cai trị; Cách mạng tháng Tám gắn với việc giành chính quyền của lực lượng cách mạng và nhân dân.",
+        "Đảo chính tháng 3 là biến cố giữa các lực lượng cai trị Nhật–Pháp."
+      ],
+      "explanation": "Tháng 3/1945 làm thay đổi cục diện cai trị; Cách mạng tháng Tám gắn với việc giành chính quyền của lực lượng cách mạng và nhân dân.",
+      "pitfall": "Không ghép các sự kiện cùng năm thành một sự kiện.",
+      "hint": "Tách rõ bối cảnh, chủ thể và kết quả; đối chiếu từng chi tiết với bài đọc."
+    },
+    {
+      "id": "rev-expand-authored-vietminh-front",
+      "stage": 3,
+      "subperiod": 3,
+      "type": "choice",
+      "topic": "government",
+      "level": "apply",
+      "sourceIds": [
+        "modern-vietminh1941",
+        "depth-hcm-roles"
+      ],
+      "prompt": "Một sơ đồ ghi “Việt Minh = toàn bộ bộ máy nhà nước sau 1945”. Cách chỉnh phù hợp là gì?",
+      "options": [
+        "Giữ nguyên vì mặt trận và chính phủ luôn là một tổ chức.",
+        "Đổi thành một triều đại mới được lập năm 1941.",
+        "Xóa vai trò tập hợp quần chúng vì chỉ có lực lượng vũ trang.",
+        "Phân biệt mặt trận tập hợp lực lượng với chính đảng và thiết chế nhà nước."
+      ],
+      "answer": 3,
+      "optionExplanations": [
+        "Mặt trận và chính phủ có chức năng, tổ chức khác nhau.",
+        "Việt Minh là mặt trận, không phải vương triều.",
+        "Mặt trận hướng tới tập hợp rộng rãi các tầng lớp.",
+        "Việt Minh ra đời năm 1941 để tập hợp lực lượng giải phóng dân tộc; không được đồng nhất mặt trận với Đảng hay Chính phủ."
+      ],
+      "explanation": "Việt Minh ra đời năm 1941 để tập hợp lực lượng giải phóng dân tộc; không được đồng nhất mặt trận với Đảng hay Chính phủ.",
+      "pitfall": "Đừng dùng chung một tên cho các thiết chế khác chức năng.",
+      "hint": "Tách rõ bối cảnh, chủ thể và kết quả; đối chiếu từng chi tiết với bài đọc."
+    },
+    {
+      "id": "rev-expand-authored-state-building",
+      "stage": 4,
+      "subperiod": 0,
+      "type": "choice",
+      "topic": "government",
+      "level": "apply",
+      "sourceIds": [
+        "august1945",
+        "modern-literacy1945",
+        "nambo1945",
+        "military1945"
+      ],
+      "prompt": "Một nhóm chỉ học các trận đánh sau 1945 mà bỏ chống đói, học chữ và xây dựng chính quyền. Họ đang bỏ sót điều gì?",
+      "options": [
+        "Việc bảo vệ độc lập gắn với tổ chức nhà nước và giải quyết nhu cầu đời sống.",
+        "Chống đói và giáo dục không liên quan đến nhiệm vụ nhà nước.",
+        "Bình dân học vụ là tên một đơn vị quân đội.",
+        "Sau tuyên bố độc lập không còn khó khăn cần xử lý."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Năm 1945–1946 cần được hiểu qua cả kiến quốc và bảo vệ chính quyền, với những nhiệm vụ kinh tế, xã hội và tổ chức cấp bách.",
+        "Đây là những công việc cấp bách của chính quyền mới.",
+        "Phong trào nhằm chống nạn mù chữ.",
+        "Chính quyền phải đối mặt đồng thời nhiều thách thức."
+      ],
+      "explanation": "Năm 1945–1946 cần được hiểu qua cả kiến quốc và bảo vệ chính quyền, với những nhiệm vụ kinh tế, xã hội và tổ chức cấp bách.",
+      "pitfall": "Không thu hẹp lịch sử chính quyền mới thành lịch sử chiến trận.",
+      "hint": "Tách rõ bối cảnh, chủ thể và kết quả; đối chiếu từng chi tiết với bài đọc."
+    },
+    {
+      "id": "rev-expand-authored-preliminary-limits",
+      "stage": 4,
+      "subperiod": 0,
+      "type": "choice",
+      "topic": "diplomacy",
+      "level": "apply",
+      "sourceIds": [
+        "depth-preliminary1946",
+        "depth-hcm-governmentbio"
+      ],
+      "prompt": "Khi nhận xét Hiệp định Sơ bộ 6/3/1946, cách lập luận nào thận trọng và đúng bối cảnh?",
+      "options": [
+        "Văn kiện chỉ có ý nghĩa khi bỏ qua tình hình thực lực lúc đó.",
+        "Xem đây là cuộc thương lượng nhằm xử lý tình thế, với điều khoản và giới hạn cụ thể.",
+        "Ký hiệp định đồng nghĩa mọi xung đột kết thúc vĩnh viễn.",
+        "Đây chính là Hiệp định Paris quy định quân Mỹ rút năm 1973."
+      ],
+      "answer": 1,
+      "optionExplanations": [
+        "Hoàn cảnh và tương quan lực lượng cần được xem xét.",
+        "Việc ký kết năm 1946 phải đặt trong hoàn cảnh nhiều sức ép; không nên suy từ một văn kiện sang kết luận mọi mục tiêu đã đạt.",
+        "Thương lượng không tự xóa toàn bộ xung đột và sức ép.",
+        "Hai văn kiện khác nhau về thời điểm và bối cảnh."
+      ],
+      "explanation": "Việc ký kết năm 1946 phải đặt trong hoàn cảnh nhiều sức ép; không nên suy từ một văn kiện sang kết luận mọi mục tiêu đã đạt.",
+      "pitfall": "Đọc riêng mục tiêu thương lượng, điều khoản và diễn biến tiếp theo.",
+      "hint": "Tách rõ bối cảnh, chủ thể và kết quả; đối chiếu từng chi tiết với bài đọc."
+    },
+    {
+      "id": "rev-expand-authored-resistance-education",
+      "stage": 4,
+      "subperiod": 1,
+      "type": "choice",
+      "topic": "society",
+      "level": "apply",
+      "sourceIds": [
+        "nambo1945",
+        "military1945",
+        "vietnamstate",
+        "modern-giap",
+        "modern-wartimeeducation",
+        "genevaagreement",
+        "genevadeclaration"
+      ],
+      "prompt": "Trường học vẫn hoạt động trong kháng chiến chống Pháp gợi cách hiểu nào về “kháng chiến và kiến quốc”?",
+      "options": [
+        "Bình dân học vụ chỉ dành cho người đã biết chữ.",
+        "Sản xuất và giáo dục luôn tách khỏi nhu cầu kháng chiến.",
+        "Việc học và xây dựng đời sống vẫn tiếp diễn trong điều kiện chiến tranh.",
+        "Kiến quốc phải đợi tới khi hoàn toàn hết chiến sự mới bắt đầu."
+      ],
+      "answer": 2,
+      "optionExplanations": [
+        "Phong trào xuất phát từ nhiệm vụ chống mù chữ.",
+        "Bài đọc cho thấy sự gắn bó giữa học tập, sản xuất và kháng chiến.",
+        "Tư liệu về trường học và Bình dân học vụ cho thấy nhiệm vụ xây dựng xã hội không biến mất khi chiến tranh diễn ra.",
+        "Giáo dục được tổ chức ngay trong thời gian kháng chiến."
+      ],
+      "explanation": "Tư liệu về trường học và Bình dân học vụ cho thấy nhiệm vụ xây dựng xã hội không biến mất khi chiến tranh diễn ra.",
+      "pitfall": "Không coi chiến tranh là toàn bộ đời sống của một thời kỳ.",
+      "hint": "Tách rõ bối cảnh, chủ thể và kết quả; đối chiếu từng chi tiết với bài đọc."
+    },
+    {
+      "id": "rev-expand-authored-geneva-map",
+      "stage": 4,
+      "subperiod": 1,
+      "type": "choice",
+      "topic": "diplomacy",
+      "level": "apply",
+      "sourceIds": [
+        "genevaagreement",
+        "genevadeclaration"
+      ],
+      "prompt": "Một bản đồ tô hai phía giới tuyến năm 1954 như hai quốc gia vĩnh viễn. Điểm nào cần sửa trước?",
+      "options": [
+        "Ghi giới tuyến là biên giới quốc gia được xác lập vĩnh viễn.",
+        "Dùng cùng chú thích cho Genève 1954 và mọi bản đồ của mọi năm.",
+        "Bỏ mọi thông tin về đình chiến và tập kết quân.",
+        "Chú thích đây là giới tuyến quân sự tạm thời để đình chiến và tập kết quân."
+      ],
+      "answer": 3,
+      "optionExplanations": [
+        "Tuyên bố cuối cùng không coi đó là ranh giới chính trị hay lãnh thổ.",
+        "Dữ liệu bản đồ phải gắn với mốc và phạm vi áp dụng.",
+        "Đó là nội dung quan trọng để hiểu đúng giới tuyến.",
+        "Cần phân biệt giới tuyến tập kết lực lượng với biên giới quốc gia; đình chiến chưa có nghĩa thống nhất đã hoàn thành."
+      ],
+      "explanation": "Cần phân biệt giới tuyến tập kết lực lượng với biên giới quốc gia; đình chiến chưa có nghĩa thống nhất đã hoàn thành.",
+      "pitfall": "Màu trên bản đồ phải được giải thích bằng loại dữ liệu và văn kiện.",
+      "hint": "Tách rõ bối cảnh, chủ thể và kết quả; đối chiếu từng chi tiết với bài đọc."
+    },
+    {
+      "id": "rev-expand-authored-war-strategy-comparison",
+      "stage": 4,
+      "subperiod": 2,
+      "type": "choice",
+      "topic": "wars",
+      "level": "apply",
+      "sourceIds": [
+        "depth-special-war",
+        "depth-local-war",
+        "depth-us-strategies"
+      ],
+      "prompt": "Muốn phân biệt chiến tranh đặc biệt với chiến tranh cục bộ, nên ưu tiên tiêu chí nào?",
+      "options": [
+        "Lực lượng trực tiếp giữ vai trò chiến đấu và cách Hoa Kỳ can dự.",
+        "Chỉ nhìn hai tên gọi mà bỏ qua lực lượng tham chiến.",
+        "Dùng ngày gia nhập ASEAN làm tiêu chí của hai chiến lược.",
+        "Coi cả hai đều đã rút hết quân Mỹ trước năm 1965."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Chiến tranh đặc biệt dựa chủ yếu vào quân đội Sài Gòn với hỗ trợ Mỹ; chiến tranh cục bộ có quân chiến đấu Mỹ và đồng minh tham chiến trực tiếp.",
+        "Tên gọi không thay thế việc so sánh nội dung.",
+        "ASEAN không phải tiêu chí phân loại các chiến lược chiến tranh này.",
+        "Chiến tranh cục bộ gắn với quân chiến đấu Mỹ tham chiến trực tiếp."
+      ],
+      "explanation": "Chiến tranh đặc biệt dựa chủ yếu vào quân đội Sài Gòn với hỗ trợ Mỹ; chiến tranh cục bộ có quân chiến đấu Mỹ và đồng minh tham chiến trực tiếp.",
+      "pitfall": "So sánh cùng tiêu chí thay vì học riêng hai đoạn định nghĩa.",
+      "hint": "Tách rõ bối cảnh, chủ thể và kết quả; đối chiếu từng chi tiết với bài đọc."
+    },
+    {
+      "id": "rev-expand-authored-vietnamization-process",
+      "stage": 4,
+      "subperiod": 2,
+      "type": "choice",
+      "topic": "wars",
+      "level": "apply",
+      "sourceIds": [
+        "depth-us-ending",
+        "depth-us-strategies"
+      ],
+      "prompt": "Một bạn hiểu “Việt Nam hóa chiến tranh từ 1969” là quân Mỹ rút hết ngay năm đó. Nên giải thích thế nào?",
+      "options": [
+        "Việt Nam hóa là tên một hiệp định thương mại.",
+        "Đó là quá trình chuyển vai trò và rút dần, quân Mỹ vẫn còn hiện diện và tác chiến.",
+        "Tên chiến lược xác nhận mọi đơn vị Mỹ đã rời đi từ đầu 1969.",
+        "Chính sách này có nghĩa chiến tranh đã kết thúc trước Paris."
+      ],
+      "answer": 1,
+      "optionExplanations": [
+        "Đây là khái niệm về chiến lược chiến tranh.",
+        "Cần đọc thay đổi vai trò của các lực lượng theo thời gian, không biến năm mở đầu chiến lược thành một ngày hoàn tất rút quân.",
+        "Việc chuyển giao và rút quân diễn ra theo quá trình.",
+        "Chiến sự tiếp tục và Paris được ký năm 1973."
+      ],
+      "explanation": "Cần đọc thay đổi vai trò của các lực lượng theo thời gian, không biến năm mở đầu chiến lược thành một ngày hoàn tất rút quân.",
+      "pitfall": "Năm mở đầu một quá trình không đồng nghĩa mọi việc đã hoàn tất.",
+      "hint": "Tách rõ bối cảnh, chủ thể và kết quả; đối chiếu từng chi tiết với bài đọc."
+    },
+    {
+      "id": "rev-expand-authored-paris-aftermath",
+      "stage": 4,
+      "subperiod": 3,
+      "type": "choice",
+      "topic": "diplomacy",
+      "level": "apply",
+      "sourceIds": [
+        "paris1973",
+        "paristext",
+        "prg",
+        "modern-recovery1973",
+        "military1945",
+        "unification1976"
+      ],
+      "prompt": "Tư liệu cho thấy chiến sự tiếp tục sau tháng 1/1973. Nhận xét phù hợp nhất là gì?",
+      "options": [
+        "Chỉ cần có chữ ký thì không thể còn bất kỳ xung đột nào.",
+        "Chiến sự sau Paris chứng minh văn kiện được ký năm 1976.",
+        "Cần phân biệt điều khoản của hiệp định với diễn biến thực tế sau ký kết.",
+        "Hiệp định Paris không hề có nội dung ngừng bắn hoặc rút quân."
+      ],
+      "answer": 2,
+      "optionExplanations": [
+        "Diễn biến sau ký kết không tự được bảo đảm bởi văn bản.",
+        "Hiệp định Paris được ký ngày 27/1/1973.",
+        "Văn kiện đặt ra khuôn khổ và nghĩa vụ, còn lịch sử sau ký kết cần được xem xét bằng tư liệu thực tế.",
+        "Văn kiện có các điều khoản đó nhưng việc thực thi là vấn đề khác."
+      ],
+      "explanation": "Văn kiện đặt ra khuôn khổ và nghĩa vụ, còn lịch sử sau ký kết cần được xem xét bằng tư liệu thực tế.",
+      "pitfall": "Không đồng nhất mục tiêu văn kiện với kết quả đã diễn ra.",
+      "hint": "Tách rõ bối cảnh, chủ thể và kết quả; đối chiếu từng chi tiết với bài đọc."
+    },
+    {
+      "id": "rev-expand-authored-1975-and-1976",
+      "stage": 4,
+      "subperiod": 3,
+      "type": "choice",
+      "topic": "government",
+      "level": "apply",
+      "sourceIds": [
+        "military1945",
+        "unification1976",
+        "parliament1976"
+      ],
+      "prompt": "Vì sao một bài học có thể nhắc cả 30/4/1975 và 2/7/1976 mà không coi hai mốc thay thế nhau?",
+      "options": [
+        "Cả hai là cùng ngày theo hai cách viết năm.",
+        "Năm 1976 mới ký Hiệp định Paris rút quân Mỹ.",
+        "Đã có thắng lợi quân sự thì không cần bước thống nhất cơ quan quyền lực.",
+        "Hai mốc phản ánh kết thúc cục diện chiến tranh, chia cắt và hoàn thành thống nhất về mặt Nhà nước."
+      ],
+      "answer": 3,
+      "optionExplanations": [
+        "Đây là hai sự kiện ở hai năm khác nhau.",
+        "Paris được ký năm 1973.",
+        "Tiến trình thống nhất Nhà nước còn có các bước tổ chức và pháp lý.",
+        "Thắng lợi năm 1975 mở đường; hiệp thương, Tổng tuyển cử và quyết định của Quốc hội năm 1976 hoàn thành thống nhất Nhà nước."
+      ],
+      "explanation": "Thắng lợi năm 1975 mở đường; hiệp thương, Tổng tuyển cử và quyết định của Quốc hội năm 1976 hoàn thành thống nhất Nhà nước.",
+      "pitfall": "Phân biệt kết quả quân sự với tiến trình tổ chức nhà nước.",
+      "hint": "Tách rõ bối cảnh, chủ thể và kết quả; đối chiếu từng chi tiết với bài đọc."
+    },
+    {
+      "id": "rev-expand-authored-election-role",
+      "stage": 5,
+      "subperiod": 0,
+      "type": "choice",
+      "topic": "government",
+      "level": "apply",
+      "sourceIds": [
+        "unification1976",
+        "prg",
+        "parliament1976"
+      ],
+      "prompt": "Tổng tuyển cử chung ngày 25/4/1976 đóng vai trò nào trong tiến trình thống nhất?",
+      "options": [
+        "Bầu Quốc hội chung để hình thành cơ quan quyền lực của cả nước.",
+        "Thay thế chiến thắng quân sự ngày 30/4/1975 bằng một trận đánh mới.",
+        "Đưa Việt Nam gia nhập WTO ngay trong năm 1976.",
+        "Lập lại hai Quốc hội riêng biệt và chấm dứt hiệp thương."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Tổng tuyển cử là bước tổ chức quan trọng nối giai đoạn hiệp thương với các quyết định của Quốc hội khóa VI.",
+        "Tổng tuyển cử là hoạt động bầu cử, không phải trận đánh.",
+        "WTO là mốc năm 2007.",
+        "Mục tiêu là bầu Quốc hội chung của cả nước."
+      ],
+      "explanation": "Tổng tuyển cử là bước tổ chức quan trọng nối giai đoạn hiệp thương với các quyết định của Quốc hội khóa VI.",
+      "pitfall": "Đọc đúng chức năng của bầu cử trong tiến trình thống nhất.",
+      "hint": "Tách rõ bối cảnh, chủ thể và kết quả; đối chiếu từng chi tiết với bài đọc."
+    },
+    {
+      "id": "rev-expand-authored-two-governments-transition",
+      "stage": 5,
+      "subperiod": 0,
+      "type": "choice",
+      "topic": "government",
+      "level": "apply",
+      "sourceIds": [
+        "unification1976",
+        "prg",
+        "parliament1976"
+      ],
+      "prompt": "Thấy hai chính phủ còn tồn tại trong giai đoạn hiệp thương sau 1975, nên hiểu điều gì?",
+      "options": [
+        "Thống nhất Nhà nước được hoàn thành từ năm 1954.",
+        "Thống nhất Nhà nước cần một tiến trình chuyển tiếp sau khi chiến tranh kết thúc.",
+        "Vì thế không có thay đổi lớn nào xảy ra trong năm 1975.",
+        "Chính phủ Cách mạng lâm thời là tên khác của nhà Nguyễn."
+      ],
+      "answer": 1,
+      "optionExplanations": [
+        "Bài học đặt việc hoàn thành thống nhất Nhà nước vào năm 1976.",
+        "Sự tồn tại chuyển tiếp của các thiết chế giúp hiểu vì sao cần hiệp thương và một cuộc Tổng tuyển cử chung.",
+        "Năm 1975 có ý nghĩa riêng về kết thúc chiến tranh và chia cắt.",
+        "Đây là thiết chế trong bối cảnh chính trị hiện đại."
+      ],
+      "explanation": "Sự tồn tại chuyển tiếp của các thiết chế giúp hiểu vì sao cần hiệp thương và một cuộc Tổng tuyển cử chung.",
+      "pitfall": "Không bỏ qua giai đoạn chuyển tiếp giữa thắng lợi và tổ chức nhà nước chung.",
+      "hint": "Tách rõ bối cảnh, chủ thể và kết quả; đối chiếu từng chi tiết với bài đọc."
+    },
+    {
+      "id": "rev-expand-authored-rationing-source",
+      "stage": 5,
+      "subperiod": 1,
+      "type": "choice",
+      "topic": "society",
+      "level": "apply",
+      "sourceIds": [
+        "modern-rationing",
+        "southwest",
+        "north1979",
+        "modern-premiers",
+        "un1977",
+        "doimoi",
+        "modern-border1979-vov"
+      ],
+      "prompt": "Một phiếu phân phối nhu yếu phẩm thời bao cấp giúp tìm hiểu trực tiếp nhất nội dung nào?",
+      "options": [
+        "Kết quả từng trận đánh biên giới.",
+        "Điều khoản gia nhập ASEAN và WTO.",
+        "Cách tổ chức cung cấp hàng hóa và sinh hoạt của gia đình.",
+        "Ranh giới chính xác của mọi tỉnh, thành trong cùng năm."
+      ],
+      "answer": 2,
+      "optionExplanations": [
+        "Đây là loại tư liệu về phân phối, không phải biên niên chiến trận.",
+        "Không thể đọc điều khoản của các tổ chức ấy từ tem phiếu.",
+        "Hiện vật phải được đọc theo chức năng của nó: tem phiếu gắn với chế độ phân phối và đời sống tiêu dùng.",
+        "Phiếu phân phối không phải dữ liệu địa giới."
+      ],
+      "explanation": "Hiện vật phải được đọc theo chức năng của nó: tem phiếu gắn với chế độ phân phối và đời sống tiêu dùng.",
+      "pitfall": "Không bắt một loại hiện vật trả lời mọi câu hỏi lịch sử.",
+      "hint": "Tách rõ bối cảnh, chủ thể và kết quả; đối chiếu từng chi tiết với bài đọc."
+    },
+    {
+      "id": "rev-expand-authored-1979-end-date",
+      "stage": 5,
+      "subperiod": 1,
+      "type": "choice",
+      "topic": "wars",
+      "level": "apply",
+      "sourceIds": [
+        "north1979",
+        "modern-border1979-vov"
+      ],
+      "prompt": "Khi ghi chú chiến tranh biên giới phía Bắc, vì sao cần thận trọng với câu “mọi giao tranh kết thúc tháng 3/1979”?",
+      "options": [
+        "Tháng 3/1979 là mốc mở đầu Đổi mới toàn diện.",
+        "Không có xung đột nào ở phía Bắc trong năm 1979.",
+        "Ngày kết thúc một đợt chiến sự luôn là ngày hết toàn bộ xung đột.",
+        "Giao tranh ở khu vực biên giới còn tiếp diễn sau mốc đó."
+      ],
+      "answer": 3,
+      "optionExplanations": [
+        "Đổi mới gắn với Đại hội VI năm 1986.",
+        "Bài học xác định cuộc chiến bảo vệ biên giới năm 1979.",
+        "Phải phân biệt một đợt chiến sự với quá trình xung đột kéo dài.",
+        "Mốc tháng 3/1979 không nên được dùng để phủ nhận các đợt giao tranh về sau; phạm vi của mốc phải được ghi rõ."
+      ],
+      "explanation": "Mốc tháng 3/1979 không nên được dùng để phủ nhận các đợt giao tranh về sau; phạm vi của mốc phải được ghi rõ.",
+      "pitfall": "Không lấy điểm kết thúc một chặng làm điểm kết thúc mọi diễn biến.",
+      "hint": "Tách rõ bối cảnh, chủ thể và kết quả; đối chiếu từng chi tiết với bài đọc."
+    },
+    {
+      "id": "rev-expand-authored-reform-scope",
+      "stage": 5,
+      "subperiod": 2,
+      "type": "choice",
+      "topic": "society",
+      "level": "apply",
+      "sourceIds": [
+        "doimoi",
+        "modern-khoan10",
+        "depth-pre1986-vna"
+      ],
+      "prompt": "Một sơ đồ mô tả Đổi mới như việc đổi mọi cơ chế ngay trong một ngày năm 1986. Nên chỉnh thế nào?",
+      "options": [
+        "Nêu năm 1986 là bước ngoặt đường lối và thể hiện quá trình triển khai, điều chỉnh tiếp theo.",
+        "Xóa hết các mốc trước và sau 1986 vì không liên quan.",
+        "Đổi mới chỉ là thay quốc hiệu.",
+        "Khoán 10 năm 1988 chứng minh Đại hội VI diễn ra năm 1988."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Trước 1986 đã có tìm tòi cải tiến; từ Đại hội VI, quá trình đổi mới tiếp tục qua những chính sách và điều chỉnh cụ thể.",
+        "Có những tìm tòi trước đó và nhiều thay đổi được thực hiện sau đó.",
+        "Đổi mới liên quan tư duy, cơ chế và chính sách phát triển.",
+        "Hai mốc khác nhau về thời điểm và nội dung."
+      ],
+      "explanation": "Trước 1986 đã có tìm tòi cải tiến; từ Đại hội VI, quá trình đổi mới tiếp tục qua những chính sách và điều chỉnh cụ thể.",
+      "pitfall": "Phân biệt bước ngoặt chủ trương với toàn bộ thời gian thực hiện.",
+      "hint": "Tách rõ bối cảnh, chủ thể và kết quả; đối chiếu từng chi tiết với bài đọc."
+    },
+    {
+      "id": "rev-expand-authored-khoan10-households",
+      "stage": 5,
+      "subperiod": 2,
+      "type": "choice",
+      "topic": "society",
+      "level": "apply",
+      "sourceIds": [
+        "modern-khoan10"
+      ],
+      "prompt": "Theo nội dung về Khoán 10 năm 1988, vai trò nào của hộ nông dân được nhấn mạnh?",
+      "options": [
+        "Thay thế tư cách thành viên của Việt Nam trong ASEAN.",
+        "Chủ động đầu tư lao động và vốn cho sản xuất.",
+        "Chỉ tham gia hoạt động ngoại giao giữa các chính phủ.",
+        "Không còn tham gia sản xuất nông nghiệp."
+      ],
+      "answer": 1,
+      "optionExplanations": [
+        "ASEAN thuộc một khuôn khổ đối ngoại khác.",
+        "Bài học dùng Khoán 10 để chỉ ra thay đổi trong quản lý nông nghiệp và động lực sản xuất của hộ.",
+        "Khoán 10 ở đây thuộc đổi mới quản lý nông nghiệp.",
+        "Chính sách nhằm khuyến khích đầu tư cho sản xuất."
+      ],
+      "explanation": "Bài học dùng Khoán 10 để chỉ ra thay đổi trong quản lý nông nghiệp và động lực sản xuất của hộ.",
+      "pitfall": "Gắn từng chính sách với lĩnh vực và chủ thể trực tiếp của nó.",
+      "hint": "Tách rõ bối cảnh, chủ thể và kết quả; đối chiếu từng chi tiết với bài đọc."
+    },
+    {
+      "id": "rev-expand-authored-wto-application",
+      "stage": 5,
+      "subperiod": 3,
+      "type": "choice",
+      "topic": "diplomacy",
+      "level": "apply",
+      "sourceIds": [
+        "wto"
+      ],
+      "prompt": "Một thẻ ghi “1995: Việt Nam đã là thành viên WTO”. Cách sửa nào đúng?",
+      "options": [
+        "Đổi WTO thành quốc hiệu được Quốc hội quyết định năm 1976.",
+        "Đổi ngày gia nhập WTO thành ngày Việt Nam gia nhập ASEAN.",
+        "Năm 1995 nộp đơn; tư cách thành viên có hiệu lực ngày 11/1/2007.",
+        "Giữ nguyên vì nộp đơn và gia nhập luôn diễn ra cùng ngày."
+      ],
+      "answer": 2,
+      "optionExplanations": [
+        "WTO là tổ chức thương mại, không phải quốc hiệu.",
+        "Đây là hai tổ chức và hai mốc gia nhập khác nhau.",
+        "Nộp đơn, đàm phán, thông qua hồ sơ và tư cách thành viên là các bước cần được phân biệt.",
+        "Nộp đơn mở đầu một quá trình đàm phán."
+      ],
+      "explanation": "Nộp đơn, đàm phán, thông qua hồ sơ và tư cách thành viên là các bước cần được phân biệt.",
+      "pitfall": "Đừng gộp năm bắt đầu thủ tục với ngày có hiệu lực.",
+      "hint": "Tách rõ bối cảnh, chủ thể và kết quả; đối chiếu từng chi tiết với bài đọc."
+    },
+    {
+      "id": "rev-expand-authored-asean-wto-type",
+      "stage": 5,
+      "subperiod": 3,
+      "type": "choice",
+      "topic": "diplomacy",
+      "level": "apply",
+      "sourceIds": [
+        "asean",
+        "wto",
+        "evfta"
+      ],
+      "prompt": "Vì sao nên đặt ASEAN và WTO vào hai dòng riêng trong bảng đối ngoại?",
+      "options": [
+        "Cả hai đều là tên gọi của một hiệp định song phương Việt Nam–EU.",
+        "Chỉ vì hai chữ viết tắt dài ngắn khác nhau.",
+        "Vì tham gia một tổ chức tự động chấm dứt mọi quan hệ khác.",
+        "Một bên là hiệp hội khu vực, một bên là tổ chức thương mại toàn cầu."
+      ],
+      "answer": 3,
+      "optionExplanations": [
+        "Hiệp định với EU ở đây là EVFTA.",
+        "Khác biệt quan trọng là phạm vi và tính chất của khuôn khổ.",
+        "Các khuôn khổ hợp tác có thể cùng tồn tại.",
+        "Phân biệt loại khuôn khổ giúp đọc đúng mục tiêu và phạm vi hội nhập, thay vì chỉ ghép tên với năm."
+      ],
+      "explanation": "Phân biệt loại khuôn khổ giúp đọc đúng mục tiêu và phạm vi hội nhập, thay vì chỉ ghép tên với năm.",
+      "pitfall": "Học cả tính chất tổ chức bên cạnh mốc gia nhập.",
+      "hint": "Tách rõ bối cảnh, chủ thể và kết quả; đối chiếu từng chi tiết với bài đọc."
+    },
+    {
+      "id": "rev-expand-authored-evfta-status",
+      "stage": 5,
+      "subperiod": 4,
+      "type": "choice",
+      "topic": "diplomacy",
+      "level": "apply",
+      "sourceIds": [
+        "evfta"
+      ],
+      "prompt": "Một bài giới thiệu viết “Việt Nam gia nhập tổ chức EVFTA năm 2020”. Nên sửa trọng tâm nào?",
+      "options": [
+        "EVFTA là hiệp định thương mại tự do, có hiệu lực từ ngày 1/8/2020.",
+        "Giữ nguyên vì mọi chữ viết tắt đều là tên tổ chức quốc tế.",
+        "Đổi thành việc ký Hiệp định Genève năm 2020.",
+        "Ghi đây là ngày đổi quốc hiệu của Việt Nam."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Cần phân biệt tư cách thành viên tổ chức với việc ký và thực hiện một hiệp định.",
+        "Chữ viết tắt cũng có thể là tên hiệp định.",
+        "Genève là văn kiện ở bối cảnh năm 1954.",
+        "Quyết định quốc hiệu hiện nay thuộc mốc năm 1976."
+      ],
+      "explanation": "Cần phân biệt tư cách thành viên tổ chức với việc ký và thực hiện một hiệp định.",
+      "pitfall": "Đọc đúng loại văn kiện và ngày hiệu lực.",
+      "hint": "Tách rõ bối cảnh, chủ thể và kết quả; đối chiếu từng chi tiết với bài đọc."
+    },
+    {
+      "id": "rev-expand-authored-growth-evidence",
+      "stage": 5,
+      "subperiod": 4,
+      "type": "choice",
+      "topic": "society",
+      "level": "apply",
+      "sourceIds": [
+        "depth-poverty2022"
+      ],
+      "prompt": "Khi đọc thành tựu Đổi mới, vì sao không nên suy “GDP tăng thì mọi hộ đều khá lên như nhau”?",
+      "options": [
+        "Vì giai đoạn hiện nay đã có kết quả cuối cùng bất biến.",
+        "Quy mô sản xuất không tự cho biết phân phối lợi ích và mức an toàn sinh kế của từng hộ.",
+        "Vì một chỉ số tăng trưởng đo trực tiếp thu nhập của từng hộ.",
+        "Vì chỉ cần một số liệu là kết luận được mọi mục tiêu xã hội đã hoàn thành."
+      ],
+      "answer": 1,
+      "optionExplanations": [
+        "Đây là quá trình còn tiếp diễn.",
+        "Bài học phân biệt tăng trưởng với phân phối, cơ hội và nguy cơ tái nghèo; cần đánh giá thành tựu cùng những giới hạn còn tồn tại.",
+        "Chỉ số tổng hợp không thể thay thế dữ liệu phân phối và hộ gia đình.",
+        "Cần nhiều loại bằng chứng và phạm vi đánh giá phù hợp."
+      ],
+      "explanation": "Bài học phân biệt tăng trưởng với phân phối, cơ hội và nguy cơ tái nghèo; cần đánh giá thành tựu cùng những giới hạn còn tồn tại.",
+      "pitfall": "Tránh dùng một chỉ số để thay cho toàn bộ bức tranh xã hội.",
+      "hint": "Tách rõ bối cảnh, chủ thể và kết quả; đối chiếu từng chi tiết với bài đọc."
+    },
+    {
+      "id": "rev-expand-authored-3-0-detective",
+      "stage": 3,
+      "subperiod": 0,
+      "type": "truefalse",
+      "topic": "society",
+      "level": "understand",
+      "sourceIds": [
+        "invasion1858",
+        "colonial",
+        "modern-truongdinh",
+        "party1930"
+      ],
+      "prompt": "Đối chiếu đoạn đọc và xác định từng nhận định đúng hay sai.",
+      "passage": "Liên quân Pháp – Tây Ban Nha tấn công Đà Nẵng ngày 1/9/1858, mở đầu quá trình xâm lược rồi mở rộng chiến tranh vào Nam Kỳ và ra Bắc Kỳ. Triều Nguyễn tiếp tục tồn tại nhưng mất dần quyền kiểm soát, trong khi Pháp thiết lập sự cai trị ở các vùng chiếm đóng. Trương Định: Lãnh đạo nghĩa quân ở Gò Công, tiếp tục chống Pháp sau Hòa ước Nhâm Tuất năm 1862. Các hiệp ước năm 1883–1884 áp đặt chế độ bảo hộ ở Bắc Kỳ và Trung Kỳ, còn Nam Kỳ đã trở thành thuộc địa Pháp.",
+      "statements": [
+        {
+          "text": "Triều Nguyễn tiếp tục tồn tại trong quá trình Pháp mở rộng cai trị.",
+          "answer": true,
+          "explanation": "Bài đọc phân biệt sự tồn tại của triều đình với quyền kiểm soát bị thu hẹp."
+        },
+        {
+          "text": "Cả ba kỳ đều được mô tả là thuộc địa với cùng một chế độ cai trị.",
+          "answer": false,
+          "explanation": "Nam Kỳ là thuộc địa; Bắc Kỳ và Trung Kỳ chịu chế độ bảo hộ."
+        },
+        {
+          "text": "Chiếm đóng quân sự và thiết lập cai trị là một quá trình có nhiều bước.",
+          "answer": true,
+          "explanation": "Bài đọc nối cuộc tấn công năm 1858 với các vùng chiếm đóng và hiệp ước về sau."
+        }
+      ],
+      "explanation": "Đối chiếu từng nhận định với phạm vi và cách diễn đạt trong đoạn đọc; một chi tiết đúng không làm cả câu đúng nếu phần còn lại sai.",
+      "pitfall": "Chú ý những cách gộp sai thời điểm, chủ thể hoặc kết quả.",
+      "hint": "Tách mỗi nhận định thành các ý nhỏ rồi đối chiếu lần lượt."
+    },
+    {
+      "id": "rev-expand-authored-3-1-detective",
+      "stage": 3,
+      "subperiod": 1,
+      "type": "truefalse",
+      "topic": "society",
+      "level": "understand",
+      "sourceIds": [
+        "canvuong",
+        "dongdu",
+        "duytan",
+        "colonial",
+        "modern-colonialsociety",
+        "party1930"
+      ],
+      "prompt": "Đối chiếu đoạn đọc và xác định từng nhận định đúng hay sai.",
+      "passage": "Sau khi Pháp áp đặt chế độ cai trị, các cuộc khởi nghĩa và những khuynh hướng cứu nước mới nối tiếp nhau từ Cần Vương đến đầu thế kỷ XX. Bắc Kỳ và Trung Kỳ chịu chế độ bảo hộ, Nam Kỳ là thuộc địa, còn quyền lực triều Nguyễn bị hạn chế. Hàm Nghi: Gắn với phong trào Cần Vương. Phan Bội Châu: Tổ chức Đông Du, đưa thanh niên sang Nhật học tập. Phan Châu Trinh: Cổ vũ Duy Tân, mở mang dân trí và dân sinh. Khai thác đồn điền, mỏ và giao thông thuộc địa làm biến đổi kinh tế, đồng thời hình thành tầng lớp công nhân. Các phong trào chưa giành được độc lập; những tổ chức và tư tưởng mới tiếp tục xuất hiện trước bước ngoặt năm 1930.",
+      "statements": [
+        {
+          "text": "Đồn điền và mỏ là những hoạt động được nhắc đến trong biến đổi kinh tế.",
+          "answer": true,
+          "explanation": "Đó là các lĩnh vực khai thác thuộc địa được nêu."
+        },
+        {
+          "text": "Các phong trào đầu thế kỷ XX đã giành được độc lập trước năm 1930.",
+          "answer": false,
+          "explanation": "Bài học xác định các phong trào chưa đạt mục tiêu độc lập."
+        },
+        {
+          "text": "Có thể theo dõi cả khuynh hướng cứu nước lẫn thay đổi xã hội trong cùng thời kỳ.",
+          "answer": true,
+          "explanation": "Đây là hai mặt được trình bày trong bài."
+        }
+      ],
+      "explanation": "Đối chiếu từng nhận định với phạm vi và cách diễn đạt trong đoạn đọc; một chi tiết đúng không làm cả câu đúng nếu phần còn lại sai.",
+      "pitfall": "Chú ý những cách gộp sai thời điểm, chủ thể hoặc kết quả.",
+      "hint": "Tách mỗi nhận định thành các ý nhỏ rồi đối chiếu lần lượt."
+    },
+    {
+      "id": "rev-expand-authored-3-2-detective",
+      "stage": 3,
+      "subperiod": 2,
+      "type": "truefalse",
+      "topic": "society",
+      "level": "understand",
+      "sourceIds": [
+        "party1930",
+        "modern-colonialsociety",
+        "modern-democraticpress"
+      ],
+      "prompt": "Đối chiếu đoạn đọc và xác định từng nhận định đúng hay sai.",
+      "passage": "Đảng Cộng sản Việt Nam ra đời năm 1930, tiếp đó là cao trào 1930–1931 và cuộc vận động dân chủ 1936–1939 với các yêu cầu tự do, dân sinh, dân chủ. Chính quyền thuộc địa Pháp tiếp tục cai trị, trong khi các tổ chức cách mạng kết hợp hoạt động bí mật với đấu tranh công khai. Nguyễn Ái Quốc: Chủ trì việc hợp nhất các tổ chức cộng sản, thành lập Đảng năm 1930. Nguyễn Văn Cừ: Sáng lập báo Dân Chúng trong phong trào dân chủ. Báo chí cách mạng công khai bằng tiếng Việt và tiếng Pháp trở thành diễn đàn truyền bá tư tưởng và vận động quần chúng. Chiến tranh thế giới thứ hai bùng nổ đặt phong trào trước bối cảnh mới và chuyển hướng sang nhiệm vụ giải phóng dân tộc.",
+      "statements": [
+        {
+          "text": "Báo chí công khai có cả tiếng Việt và tiếng Pháp.",
+          "answer": true,
+          "explanation": "Bài đọc nêu hai ngôn ngữ trong hoạt động báo chí cách mạng."
+        },
+        {
+          "text": "Báo chí chỉ để giải trí, không gắn với vận động quần chúng.",
+          "answer": false,
+          "explanation": "Bài đọc nhấn mạnh truyền bá tư tưởng và vận động."
+        },
+        {
+          "text": "Hoạt động công khai có thể kết hợp với hoạt động bí mật.",
+          "answer": true,
+          "explanation": "Đây là cách tổ chức hoạt động được nêu trong bài."
+        }
+      ],
+      "explanation": "Đối chiếu từng nhận định với phạm vi và cách diễn đạt trong đoạn đọc; một chi tiết đúng không làm cả câu đúng nếu phần còn lại sai.",
+      "pitfall": "Chú ý những cách gộp sai thời điểm, chủ thể hoặc kết quả.",
+      "hint": "Tách mỗi nhận định thành các ý nhỏ rồi đối chiếu lần lượt."
+    },
+    {
+      "id": "rev-expand-authored-3-3-detective",
+      "stage": 3,
+      "subperiod": 3,
+      "type": "truefalse",
+      "topic": "society",
+      "level": "understand",
+      "sourceIds": [
+        "party1930",
+        "august1945",
+        "modern-vietminh1941",
+        "modern-famine1945"
+      ],
+      "prompt": "Đối chiếu đoạn đọc và xác định từng nhận định đúng hay sai.",
+      "passage": "Chiến tranh thế giới thứ hai, quân Nhật vào Đông Dương năm 1940 và cuộc đảo chính Pháp tháng 3/1945 làm thay đổi cục diện cai trị. Bộ máy thuộc địa Pháp tồn tại dưới sức ép quân sự Nhật đến tháng 3/1945; các tổ chức Việt Minh phát triển lực lượng giành chính quyền. Nguyễn Ái Quốc – Hồ Chí Minh: Chủ trì Hội nghị Trung ương tháng 5/1941, gắn với sự thành lập Mặt trận Việt Minh. Nạn đói 1944–1945 gây thảm họa, đồng thời các cuộc phá kho thóc cứu đói trở thành một hình thức vận động quần chúng. Cách mạng tháng Tám giành chính quyền ở nhiều địa phương, mở đường cho sự ra đời của nước Việt Nam Dân chủ Cộng hòa ngày 2/9/1945.",
+      "statements": [
+        {
+          "text": "Nạn đói 1944–1945 là một phần quan trọng của bối cảnh.",
+          "answer": true,
+          "explanation": "Thảm họa nạn đói được đặt trong hoàn cảnh chiến tranh."
+        },
+        {
+          "text": "Đảo chính Nhật–Pháp diễn ra sau ngày 2/9/1945.",
+          "answer": false,
+          "explanation": "Đảo chính diễn ra tháng 3/1945, trước mốc tuyên bố độc lập."
+        },
+        {
+          "text": "Phá kho thóc cứu đói còn gắn với vận động quần chúng.",
+          "answer": true,
+          "explanation": "Bài học nêu cả ý nghĩa đời sống lẫn tổ chức quần chúng."
+        }
+      ],
+      "explanation": "Đối chiếu từng nhận định với phạm vi và cách diễn đạt trong đoạn đọc; một chi tiết đúng không làm cả câu đúng nếu phần còn lại sai.",
+      "pitfall": "Chú ý những cách gộp sai thời điểm, chủ thể hoặc kết quả.",
+      "hint": "Tách mỗi nhận định thành các ý nhỏ rồi đối chiếu lần lượt."
+    },
+    {
+      "id": "rev-expand-authored-4-0-detective",
+      "stage": 4,
+      "subperiod": 0,
+      "type": "truefalse",
+      "topic": "society",
+      "level": "understand",
+      "sourceIds": [
+        "august1945",
+        "modern-literacy1945",
+        "nambo1945",
+        "military1945"
+      ],
+      "prompt": "Đối chiếu đoạn đọc và xác định từng nhận định đúng hay sai.",
+      "passage": "Sau Cách mạng tháng Tám, nền độc lập vừa tuyên bố đối mặt với nạn đói, nạn mù chữ và việc quân Pháp trở lại xâm lược. Chính phủ Việt Nam Dân chủ Cộng hòa xây dựng bộ máy nhà nước mới đồng thời tổ chức bảo vệ chính quyền cách mạng. Hồ Chí Minh: Chủ tịch Chính phủ, đọc Tuyên ngôn Độc lập và phát động chống nạn mù chữ. Phong trào Bình dân học vụ khởi động từ tháng 9/1945, thu hút người dân nhiều lứa tuổi học chữ quốc ngữ. Nam Bộ kháng chiến từ ngày 23/9/1945; tình thế tiếp tục căng thẳng và chuyển sang Toàn quốc kháng chiến ngày 19/12/1946.",
+      "statements": [
+        {
+          "text": "Xây dựng bộ máy nhà nước mới là một nhiệm vụ sau Cách mạng tháng Tám.",
+          "answer": true,
+          "explanation": "Chính quyền phải tổ chức cơ quan mới đồng thời bảo vệ độc lập."
+        },
+        {
+          "text": "Chống mù chữ chỉ được quan tâm sau khi mọi chiến sự đã kết thúc.",
+          "answer": false,
+          "explanation": "Bình dân học vụ khởi động từ tháng 9/1945."
+        },
+        {
+          "text": "Nam Bộ kháng chiến năm 1945 cần phân biệt với Toàn quốc kháng chiến năm 1946.",
+          "answer": true,
+          "explanation": "Hai mốc thể hiện những chặng khác nhau của cuộc kháng chiến."
+        }
+      ],
+      "explanation": "Đối chiếu từng nhận định với phạm vi và cách diễn đạt trong đoạn đọc; một chi tiết đúng không làm cả câu đúng nếu phần còn lại sai.",
+      "pitfall": "Chú ý những cách gộp sai thời điểm, chủ thể hoặc kết quả.",
+      "hint": "Tách mỗi nhận định thành các ý nhỏ rồi đối chiếu lần lượt."
+    },
+    {
+      "id": "rev-expand-authored-4-1-detective",
+      "stage": 4,
+      "subperiod": 1,
+      "type": "truefalse",
+      "topic": "society",
+      "level": "understand",
+      "sourceIds": [
+        "nambo1945",
+        "military1945",
+        "vietnamstate",
+        "modern-giap",
+        "modern-wartimeeducation",
+        "genevaagreement",
+        "genevadeclaration"
+      ],
+      "prompt": "Đối chiếu đoạn đọc và xác định từng nhận định đúng hay sai.",
+      "passage": "Toàn quốc kháng chiến từ ngày 19/12/1946 mở rộng cuộc chiến vốn đã bắt đầu ở Nam Bộ năm 1945, kéo dài đến Điện Biên Phủ và Genève năm 1954. Việt Nam Dân chủ Cộng hòa tổ chức kháng chiến, còn Pháp và các chính quyền liên quan duy trì bộ máy tại vùng kiểm soát. Hồ Chí Minh: Lãnh đạo nhà nước kháng chiến. Võ Nguyên Giáp: Tổng Tư lệnh, chỉ huy trưởng Chiến dịch Điện Biên Phủ. Bình dân học vụ và trường học tiếp tục hoạt động trong chiến tranh, gắn việc học với sản xuất và phục vụ kháng chiến. Các văn kiện Genève quy định đình chỉ chiến sự và tập kết quân; giới tuyến gần vĩ tuyến 17 chỉ là giới tuyến quân sự tạm thời.",
+      "statements": [
+        {
+          "text": "Giáo dục vẫn được tổ chức trong chiến tranh.",
+          "answer": true,
+          "explanation": "Bình dân học vụ và trường học tiếp tục hoạt động."
+        },
+        {
+          "text": "Genève xác lập một biên giới quốc gia vĩnh viễn ở vĩ tuyến 17.",
+          "answer": false,
+          "explanation": "Giới tuyến là quân sự tạm thời, không phải biên giới quốc gia."
+        },
+        {
+          "text": "Cần phân biệt vai trò lãnh đạo nhà nước với chức trách chỉ huy một chiến dịch.",
+          "answer": true,
+          "explanation": "Bài đọc nêu vai trò của Hồ Chí Minh và Võ Nguyên Giáp theo chức trách khác nhau."
+        }
+      ],
+      "explanation": "Đối chiếu từng nhận định với phạm vi và cách diễn đạt trong đoạn đọc; một chi tiết đúng không làm cả câu đúng nếu phần còn lại sai.",
+      "pitfall": "Chú ý những cách gộp sai thời điểm, chủ thể hoặc kết quả.",
+      "hint": "Tách mỗi nhận định thành các ý nhỏ rồi đối chiếu lần lượt."
+    },
+    {
+      "id": "rev-expand-authored-4-2-detective",
+      "stage": 4,
+      "subperiod": 2,
+      "type": "truefalse",
+      "topic": "society",
+      "level": "understand",
+      "sourceIds": [
+        "genevaagreement",
+        "genevadeclaration",
+        "vietnamstate",
+        "rvn1955",
+        "prgestablished",
+        "prg",
+        "modern-northernsociety",
+        "paris1973",
+        "paristext"
+      ],
+      "prompt": "Đối chiếu đoạn đọc và xác định từng nhận định đúng hay sai.",
+      "passage": "Sau Genève năm 1954, giới tuyến quân sự tạm thời gần vĩ tuyến 17 chia khu vực tập kết quân, không phải biên giới quốc gia. Miền Bắc do Việt Nam Dân chủ Cộng hòa quản lý; ở miền Nam, Quốc gia Việt Nam được thay bằng Việt Nam Cộng hòa năm 1955 và Chính phủ Cách mạng lâm thời ra đời năm 1969. Huỳnh Tấn Phát: Chủ tịch Chính phủ Cách mạng lâm thời. Nguyễn Thị Bình: Bộ trưởng Ngoại giao Chính phủ Cách mạng lâm thời. Ở miền Bắc, người dân vừa sản xuất vừa chiến đấu, tham gia các phong trào lao động và chi viện chiến trường miền Nam. Các chuyển biến quân sự và đàm phán dẫn đến Hiệp định Paris năm 1973, song chiến tranh chưa kết thúc.",
+      "statements": [
+        {
+          "text": "Người dân miền Bắc vừa sản xuất vừa chiến đấu, chi viện miền Nam.",
+          "answer": true,
+          "explanation": "Đời sống xã hội gắn nhiều nhiệm vụ cùng lúc."
+        },
+        {
+          "text": "Hiệp định Paris được ký đồng nghĩa chiến tranh đã kết thúc ngay trong năm 1973.",
+          "answer": false,
+          "explanation": "Chiến tranh còn tiếp diễn sau hiệp định."
+        },
+        {
+          "text": "Chính phủ Cách mạng lâm thời ra đời năm 1969.",
+          "answer": true,
+          "explanation": "Đây là thiết chế được nêu trong phần chính quyền."
+        }
+      ],
+      "explanation": "Đối chiếu từng nhận định với phạm vi và cách diễn đạt trong đoạn đọc; một chi tiết đúng không làm cả câu đúng nếu phần còn lại sai.",
+      "pitfall": "Chú ý những cách gộp sai thời điểm, chủ thể hoặc kết quả.",
+      "hint": "Tách mỗi nhận định thành các ý nhỏ rồi đối chiếu lần lượt."
+    },
+    {
+      "id": "rev-expand-authored-4-3-detective",
+      "stage": 4,
+      "subperiod": 3,
+      "type": "truefalse",
+      "topic": "society",
+      "level": "understand",
+      "sourceIds": [
+        "paris1973",
+        "paristext",
+        "prg",
+        "modern-recovery1973",
+        "military1945",
+        "unification1976"
+      ],
+      "prompt": "Đối chiếu đoạn đọc và xác định từng nhận định đúng hay sai.",
+      "passage": "Hiệp định Paris ngày 27/1/1973 quy định Hoa Kỳ và các lực lượng nước ngoài liên quan rút quân, nhưng chiến sự ở miền Nam vẫn tiếp diễn. Việt Nam Dân chủ Cộng hòa, Việt Nam Cộng hòa và Chính phủ Cách mạng lâm thời tiếp tục tồn tại trong cục diện kiểm soát đan xen. Nguyễn Thị Bình: Đại diện Chính phủ Cách mạng lâm thời ký Hiệp định Paris. Huỳnh Tấn Phát: Chủ tịch Chính phủ Cách mạng lâm thời trong giai đoạn chuyển tiếp. Miền Bắc khôi phục cơ sở sản xuất và giao thông sau chiến tranh phá hoại, đồng thời tiếp tục chi viện miền Nam. Thắng lợi mùa Xuân và ngày 30/4/1975 chấm dứt cục diện chia cắt Bắc–Nam; thống nhất về mặt Nhà nước được hoàn thành năm 1976.",
+      "statements": [
+        {
+          "text": "Miền Bắc khôi phục giao thông và sản xuất sau chiến tranh phá hoại.",
+          "answer": true,
+          "explanation": "Bài đọc nêu rõ việc khôi phục cơ sở và tiếp tục chi viện."
+        },
+        {
+          "text": "Mọi thiết chế của cả nước đã hợp nhất hoàn toàn ngay khi ký Paris.",
+          "answer": false,
+          "explanation": "Tiến trình thống nhất Nhà nước hoàn thành năm 1976."
+        },
+        {
+          "text": "Các chính quyền tiếp tục tồn tại trong cục diện kiểm soát đan xen sau Paris.",
+          "answer": true,
+          "explanation": "Bài học không coi ký hiệp định là lập tức chỉ còn một bộ máy chung."
+        }
+      ],
+      "explanation": "Đối chiếu từng nhận định với phạm vi và cách diễn đạt trong đoạn đọc; một chi tiết đúng không làm cả câu đúng nếu phần còn lại sai.",
+      "pitfall": "Chú ý những cách gộp sai thời điểm, chủ thể hoặc kết quả.",
+      "hint": "Tách mỗi nhận định thành các ý nhỏ rồi đối chiếu lần lượt."
+    },
+    {
+      "id": "rev-expand-authored-5-0-detective",
+      "stage": 5,
+      "subperiod": 0,
+      "type": "truefalse",
+      "topic": "society",
+      "level": "understand",
+      "sourceIds": [
+        "unification1976",
+        "prg",
+        "parliament1976"
+      ],
+      "prompt": "Đối chiếu đoạn đọc và xác định từng nhận định đúng hay sai.",
+      "passage": "Sau khi chiến tranh kết thúc năm 1975, việc thống nhất các cơ quan quyền lực của hai miền trở thành nhiệm vụ trung tâm. Việt Nam Dân chủ Cộng hòa và Chính phủ Cách mạng lâm thời Cộng hòa miền Nam Việt Nam còn tồn tại trong giai đoạn hiệp thương và chuẩn bị nhà nước chung. Trường Chinh: Chủ tịch Hội đồng bầu cử toàn quốc năm 1976. Phạm Hùng: Phó Chủ tịch Hội đồng bầu cử toàn quốc. Cử tri hai miền tham gia cuộc Tổng tuyển cử chung ngày 25/4/1976, bầu Quốc hội của cả nước. Quốc hội khóa VI quyết định quốc hiệu Cộng hòa xã hội chủ nghĩa Việt Nam ngày 2/7/1976, hoàn thành thống nhất về mặt Nhà nước.",
+      "statements": [
+        {
+          "text": "Cử tri hai miền tham gia cuộc Tổng tuyển cử chung năm 1976.",
+          "answer": true,
+          "explanation": "Cuộc bầu cử ngày 25/4/1976 bầu Quốc hội của cả nước."
+        },
+        {
+          "text": "Hiệp thương có mục tiêu duy trì vĩnh viễn hai nhà nước riêng.",
+          "answer": false,
+          "explanation": "Hiệp thương và Tổng tuyển cử chuẩn bị nhà nước chung."
+        },
+        {
+          "text": "Quyết định quốc hiệu là một nội dung của Quốc hội khóa VI.",
+          "answer": true,
+          "explanation": "Quốc hội quyết định quốc hiệu vào ngày 2/7/1976."
+        }
+      ],
+      "explanation": "Đối chiếu từng nhận định với phạm vi và cách diễn đạt trong đoạn đọc; một chi tiết đúng không làm cả câu đúng nếu phần còn lại sai.",
+      "pitfall": "Chú ý những cách gộp sai thời điểm, chủ thể hoặc kết quả.",
+      "hint": "Tách mỗi nhận định thành các ý nhỏ rồi đối chiếu lần lượt."
+    },
+    {
+      "id": "rev-expand-authored-5-1-detective",
+      "stage": 5,
+      "subperiod": 1,
+      "type": "truefalse",
+      "topic": "society",
+      "level": "understand",
+      "sourceIds": [
+        "modern-rationing",
+        "southwest",
+        "north1979",
+        "modern-premiers",
+        "un1977",
+        "doimoi",
+        "modern-border1979-vov"
+      ],
+      "prompt": "Đối chiếu đoạn đọc và xác định từng nhận định đúng hay sai.",
+      "passage": "Đất nước khôi phục sau chiến tranh trong điều kiện kinh tế khó khăn, đồng thời phải chiến đấu bảo vệ biên giới Tây Nam và phía Bắc. Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam quản lý nền kinh tế chủ yếu theo cơ chế kế hoạch hóa tập trung và bao cấp. Phạm Văn Đồng: Thủ tướng rồi Chủ tịch Hội đồng Bộ trưởng trong các nhiệm kỳ 1976–1987. Nhiều nhu yếu phẩm được phân phối bằng tem phiếu, gắn sinh hoạt gia đình với chế độ cung cấp hàng hóa. Việt Nam gia nhập Liên Hợp Quốc năm 1977; khó khăn kinh tế dẫn đến yêu cầu Đổi mới năm 1986, trong khi giao tranh biên giới phía Bắc còn kéo dài sau tháng 3/1979.",
+      "statements": [
+        {
+          "text": "Kinh tế thời kỳ này chủ yếu theo kế hoạch tập trung và bao cấp.",
+          "answer": true,
+          "explanation": "Đây là cơ chế quản lý được nêu trong bài."
+        },
+        {
+          "text": "Tem phiếu là nguồn trực tiếp để xác định mọi biên giới lịch sử.",
+          "answer": false,
+          "explanation": "Tem phiếu giúp tìm hiểu phân phối hàng hóa và đời sống."
+        },
+        {
+          "text": "Bảo vệ biên giới và khôi phục sau chiến tranh diễn ra trong cùng bối cảnh.",
+          "answer": true,
+          "explanation": "Bài học đặt cả hai nhiệm vụ trong những năm khó khăn sau chiến tranh."
+        }
+      ],
+      "explanation": "Đối chiếu từng nhận định với phạm vi và cách diễn đạt trong đoạn đọc; một chi tiết đúng không làm cả câu đúng nếu phần còn lại sai.",
+      "pitfall": "Chú ý những cách gộp sai thời điểm, chủ thể hoặc kết quả.",
+      "hint": "Tách mỗi nhận định thành các ý nhỏ rồi đối chiếu lần lượt."
+    },
+    {
+      "id": "rev-expand-authored-5-2-detective",
+      "stage": 5,
+      "subperiod": 2,
+      "type": "truefalse",
+      "topic": "society",
+      "level": "understand",
+      "sourceIds": [
+        "doimoi",
+        "modern-khoan10",
+        "modern-trade1986",
+        "asean",
+        "us1995"
+      ],
+      "prompt": "Đối chiếu đoạn đọc và xác định từng nhận định đúng hay sai.",
+      "passage": "Đại hội VI năm 1986 khởi xướng Đổi mới trong bối cảnh đất nước cần khắc phục khó khăn kinh tế và cải thiện đời sống. Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam từng bước đổi mới cơ chế quản lý, mở rộng hoạt động sản xuất và quan hệ kinh tế đối ngoại. Nguyễn Văn Linh: Được Ban Chấp hành Trung ương khóa VI bầu làm Tổng Bí thư tại Hội nghị lần thứ nhất, tháng 12/1986. Trường Chinh: Trình bày Báo cáo chính trị tại Đại hội VI. Nghị quyết 10 năm 1988 đổi mới quản lý nông nghiệp, khuyến khích hộ nông dân đầu tư lao động và vốn cho sản xuất. Những chuyển đổi kinh tế đi cùng mở rộng đối ngoại, dẫn tới bình thường hóa quan hệ Việt Nam–Hoa Kỳ và gia nhập ASEAN trong tháng 7/1995.",
+      "statements": [
+        {
+          "text": "Đổi mới được khởi xướng tại Đại hội VI năm 1986.",
+          "answer": true,
+          "explanation": "Đây là mốc bước ngoặt đường lối được sử dụng."
+        },
+        {
+          "text": "Khoán 10 thuộc nội dung đổi mới quản lý nông nghiệp.",
+          "answer": true,
+          "explanation": "Nghị quyết 10 năm 1988 liên quan sản xuất nông nghiệp."
+        },
+        {
+          "text": "Mọi mục tiêu Đổi mới đều hoàn tất ngay năm 1986.",
+          "answer": false,
+          "explanation": "Bài học mô tả quá trình từng bước và tiếp tục điều chỉnh."
+        }
+      ],
+      "explanation": "Đối chiếu từng nhận định với phạm vi và cách diễn đạt trong đoạn đọc; một chi tiết đúng không làm cả câu đúng nếu phần còn lại sai.",
+      "pitfall": "Chú ý những cách gộp sai thời điểm, chủ thể hoặc kết quả.",
+      "hint": "Tách mỗi nhận định thành các ý nhỏ rồi đối chiếu lần lượt."
+    },
+    {
+      "id": "rev-expand-authored-5-3-detective",
+      "stage": 5,
+      "subperiod": 3,
+      "type": "truefalse",
+      "topic": "society",
+      "level": "understand",
+      "sourceIds": [
+        "asean",
+        "us1995",
+        "modern-trade1986",
+        "wto",
+        "modern-premiers",
+        "modern-aseantrade"
+      ],
+      "prompt": "Đối chiếu đoạn đọc và xác định từng nhận định đúng hay sai.",
+      "passage": "Gia nhập ASEAN và bình thường hóa quan hệ với Hoa Kỳ năm 1995 mở đầu một giai đoạn mở rộng hợp tác khu vực và quốc tế. Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam tiếp tục Đổi mới, xây dựng chính sách thương mại và đàm phán tham gia các thể chế kinh tế quốc tế. Võ Văn Kiệt: Thủ tướng trong nhiệm kỳ Quốc hội khóa IX, 1992–1997. Phan Văn Khải: Thủ tướng từ năm 1997 đến tháng 6/2006. Thương mại với ASEAN mở rộng, với các mặt hàng xuất khẩu như gạo, dệt may, thủy sản và linh kiện điện tử. Việt Nam chính thức trở thành thành viên WTO ngày 11/1/2007, sau quá trình đàm phán và thông qua hồ sơ gia nhập.",
+      "statements": [
+        {
+          "text": "Năm 1995 có cả gia nhập ASEAN và bình thường hóa quan hệ với Hoa Kỳ.",
+          "answer": true,
+          "explanation": "Bài đọc đặt hai mốc đối ngoại trong cùng năm."
+        },
+        {
+          "text": "WTO là tên gọi khác của ASEAN.",
+          "answer": false,
+          "explanation": "Hai tổ chức có phạm vi và tính chất khác nhau."
+        },
+        {
+          "text": "Đàm phán gia nhập là quá trình cần phân biệt với ngày có tư cách thành viên.",
+          "answer": true,
+          "explanation": "Ngày thành viên WTO có hiệu lực là 11/1/2007."
+        }
+      ],
+      "explanation": "Đối chiếu từng nhận định với phạm vi và cách diễn đạt trong đoạn đọc; một chi tiết đúng không làm cả câu đúng nếu phần còn lại sai.",
+      "pitfall": "Chú ý những cách gộp sai thời điểm, chủ thể hoặc kết quả.",
+      "hint": "Tách mỗi nhận định thành các ý nhỏ rồi đối chiếu lần lượt."
+    },
+    {
+      "id": "rev-expand-authored-5-4-detective",
+      "stage": 5,
+      "subperiod": 4,
+      "type": "truefalse",
+      "topic": "society",
+      "level": "understand",
+      "sourceIds": [
+        "wto",
+        "evfta",
+        "us2023",
+        "modern-thanglongunesco"
+      ],
+      "prompt": "Đối chiếu đoạn đọc và xác định từng nhận định đúng hay sai.",
+      "passage": "Từ khi gia nhập WTO năm 2007, Việt Nam tiếp tục mở rộng các khuôn khổ hợp tác và thương mại quốc tế, trong đó có EVFTA. Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam thực hiện các cam kết hội nhập và phát triển hợp tác quốc tế. Các nhà đàm phán và doanh nghiệp: Tham gia tiến trình hội nhập thương mại và hoạt động kinh tế quốc tế. Cộng đồng bảo tồn di sản: Góp phần gìn giữ các giá trị văn hóa của Hoàng thành Thăng Long. Trong đời sống văn hóa, Khu trung tâm Hoàng thành Thăng Long được UNESCO ghi danh Di sản thế giới năm 2010. Giai đoạn vẫn tiếp diễn; EVFTA có hiệu lực ngày 1/8/2020 là một mốc hội nhập đã được xác nhận.",
+      "statements": [
+        {
+          "text": "Hoàng thành Thăng Long được UNESCO ghi danh năm 2010.",
+          "answer": true,
+          "explanation": "Đây là mốc di sản được bài đọc xác nhận."
+        },
+        {
+          "text": "EVFTA có hiệu lực ngày 1/8/2020.",
+          "answer": true,
+          "explanation": "Mốc hiệu lực khác với thời điểm ký hiệp định."
+        },
+        {
+          "text": "Giai đoạn hội nhập hiện nay đã kết thúc và có kết quả cuối cùng.",
+          "answer": false,
+          "explanation": "Bài học xác định giai đoạn vẫn đang tiếp diễn."
+        }
+      ],
+      "explanation": "Đối chiếu từng nhận định với phạm vi và cách diễn đạt trong đoạn đọc; một chi tiết đúng không làm cả câu đúng nếu phần còn lại sai.",
+      "pitfall": "Chú ý những cách gộp sai thời điểm, chủ thể hoặc kết quả.",
+      "hint": "Tách mỗi nhận định thành các ý nhỏ rồi đối chiếu lần lượt."
+    },
+    {
+      "id": "rev-expand-authored-3-0-connections",
+      "stage": 3,
+      "subperiod": 0,
+      "type": "match",
+      "topic": "government",
+      "level": "understand",
+      "sourceIds": [
+        "invasion1858",
+        "colonial",
+        "modern-truongdinh",
+        "party1930"
+      ],
+      "prompt": "Ghép đúng các nhân vật, thiết chế hoặc mốc với vai trò trong thời kỳ đang học.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Đà Nẵng, 1/9/1858",
+          "right": "Mở đầu cuộc tấn công của liên quân Pháp–Tây Ban Nha"
+        },
+        {
+          "id": "p2",
+          "left": "Trương Định ở Gò Công",
+          "right": "Lãnh đạo nghĩa quân tiếp tục chống Pháp sau hòa ước 1862"
+        },
+        {
+          "id": "p3",
+          "left": "Bắc Kỳ và Trung Kỳ, 1883–1884",
+          "right": "Bị áp đặt chế độ bảo hộ"
+        }
+      ],
+      "explanation": "Các cặp liên kết đúng chủ thể hoặc mốc với vai trò được trình bày trong bài đọc.",
+      "pitfall": "Không hoán đổi vai trò của hai thiết chế hay hai nhân vật chỉ vì cùng hoạt động trong một thời kỳ.",
+      "hint": "Tìm chủ thể thực hiện hành động và phân biệt nó với mục tiêu hoặc kết quả."
+    },
+    {
+      "id": "rev-expand-authored-3-1-connections",
+      "stage": 3,
+      "subperiod": 1,
+      "type": "match",
+      "topic": "government",
+      "level": "understand",
+      "sourceIds": [
+        "canvuong",
+        "dongdu",
+        "duytan",
+        "colonial",
+        "modern-colonialsociety",
+        "party1930"
+      ],
+      "prompt": "Ghép đúng các nhân vật, thiết chế hoặc mốc với vai trò trong thời kỳ đang học.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Hàm Nghi",
+          "right": "Gắn với phong trào Cần Vương"
+        },
+        {
+          "id": "p2",
+          "left": "Phan Bội Châu",
+          "right": "Tổ chức đưa thanh niên sang Nhật học tập"
+        },
+        {
+          "id": "p3",
+          "left": "Phan Châu Trinh",
+          "right": "Cổ vũ Duy Tân, mở mang dân trí và dân sinh"
+        }
+      ],
+      "explanation": "Các cặp liên kết đúng chủ thể hoặc mốc với vai trò được trình bày trong bài đọc.",
+      "pitfall": "Không hoán đổi vai trò của hai thiết chế hay hai nhân vật chỉ vì cùng hoạt động trong một thời kỳ.",
+      "hint": "Tìm chủ thể thực hiện hành động và phân biệt nó với mục tiêu hoặc kết quả."
+    },
+    {
+      "id": "rev-expand-authored-3-2-connections",
+      "stage": 3,
+      "subperiod": 2,
+      "type": "match",
+      "topic": "government",
+      "level": "understand",
+      "sourceIds": [
+        "party1930",
+        "modern-colonialsociety",
+        "modern-democraticpress"
+      ],
+      "prompt": "Ghép đúng các nhân vật, thiết chế hoặc mốc với vai trò trong thời kỳ đang học.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Nguyễn Ái Quốc",
+          "right": "Chủ trì hội nghị hợp nhất các tổ chức cộng sản năm 1930"
+        },
+        {
+          "id": "p2",
+          "left": "Nguyễn Văn Cừ",
+          "right": "Sáng lập báo Dân Chúng"
+        },
+        {
+          "id": "p3",
+          "left": "Báo chí công khai",
+          "right": "Diễn đàn truyền bá tư tưởng và vận động quần chúng"
+        }
+      ],
+      "explanation": "Các cặp liên kết đúng chủ thể hoặc mốc với vai trò được trình bày trong bài đọc.",
+      "pitfall": "Không hoán đổi vai trò của hai thiết chế hay hai nhân vật chỉ vì cùng hoạt động trong một thời kỳ.",
+      "hint": "Tìm chủ thể thực hiện hành động và phân biệt nó với mục tiêu hoặc kết quả."
+    },
+    {
+      "id": "rev-expand-authored-3-3-connections",
+      "stage": 3,
+      "subperiod": 3,
+      "type": "match",
+      "topic": "government",
+      "level": "understand",
+      "sourceIds": [
+        "party1930",
+        "august1945",
+        "modern-vietminh1941",
+        "modern-famine1945"
+      ],
+      "prompt": "Ghép đúng các nhân vật, thiết chế hoặc mốc với vai trò trong thời kỳ đang học.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Nhật vào Đông Dương",
+          "right": "Một biến đổi của bối cảnh chiến tranh từ năm 1940"
+        },
+        {
+          "id": "p2",
+          "left": "Việt Minh",
+          "right": "Mặt trận tập hợp lực lượng giải phóng dân tộc"
+        },
+        {
+          "id": "p3",
+          "left": "Phá kho thóc cứu đói",
+          "right": "Hoạt động gắn cứu đói với vận động quần chúng"
+        }
+      ],
+      "explanation": "Các cặp liên kết đúng chủ thể hoặc mốc với vai trò được trình bày trong bài đọc.",
+      "pitfall": "Không hoán đổi vai trò của hai thiết chế hay hai nhân vật chỉ vì cùng hoạt động trong một thời kỳ.",
+      "hint": "Tìm chủ thể thực hiện hành động và phân biệt nó với mục tiêu hoặc kết quả."
+    },
+    {
+      "id": "rev-expand-authored-4-0-connections",
+      "stage": 4,
+      "subperiod": 0,
+      "type": "match",
+      "topic": "government",
+      "level": "understand",
+      "sourceIds": [
+        "august1945",
+        "modern-literacy1945",
+        "nambo1945",
+        "military1945"
+      ],
+      "prompt": "Ghép đúng các nhân vật, thiết chế hoặc mốc với vai trò trong thời kỳ đang học.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Bình dân học vụ",
+          "right": "Chống nạn mù chữ"
+        },
+        {
+          "id": "p2",
+          "left": "Chính phủ Việt Nam Dân chủ Cộng hòa",
+          "right": "Tổ chức nhà nước mới và bảo vệ chính quyền"
+        },
+        {
+          "id": "p3",
+          "left": "Nam Bộ kháng chiến",
+          "right": "Cuộc kháng chiến bắt đầu tại Nam Bộ ngày 23/9/1945"
+        }
+      ],
+      "explanation": "Các cặp liên kết đúng chủ thể hoặc mốc với vai trò được trình bày trong bài đọc.",
+      "pitfall": "Không hoán đổi vai trò của hai thiết chế hay hai nhân vật chỉ vì cùng hoạt động trong một thời kỳ.",
+      "hint": "Tìm chủ thể thực hiện hành động và phân biệt nó với mục tiêu hoặc kết quả."
+    },
+    {
+      "id": "rev-expand-authored-4-1-connections",
+      "stage": 4,
+      "subperiod": 1,
+      "type": "match",
+      "topic": "government",
+      "level": "understand",
+      "sourceIds": [
+        "nambo1945",
+        "military1945",
+        "vietnamstate",
+        "modern-giap",
+        "modern-wartimeeducation",
+        "genevaagreement",
+        "genevadeclaration"
+      ],
+      "prompt": "Ghép đúng các nhân vật, thiết chế hoặc mốc với vai trò trong thời kỳ đang học.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Võ Nguyên Giáp",
+          "right": "Chỉ huy trưởng Chiến dịch Điện Biên Phủ"
+        },
+        {
+          "id": "p2",
+          "left": "Bình dân học vụ và trường học",
+          "right": "Hoạt động giáo dục vẫn tiếp diễn trong kháng chiến"
+        },
+        {
+          "id": "p3",
+          "left": "Giới tuyến quân sự tạm thời",
+          "right": "Phân chia khu vực tập kết lực lượng theo đình chiến"
+        }
+      ],
+      "explanation": "Các cặp liên kết đúng chủ thể hoặc mốc với vai trò được trình bày trong bài đọc.",
+      "pitfall": "Không hoán đổi vai trò của hai thiết chế hay hai nhân vật chỉ vì cùng hoạt động trong một thời kỳ.",
+      "hint": "Tìm chủ thể thực hiện hành động và phân biệt nó với mục tiêu hoặc kết quả."
+    },
+    {
+      "id": "rev-expand-authored-4-2-connections",
+      "stage": 4,
+      "subperiod": 2,
+      "type": "match",
+      "topic": "government",
+      "level": "understand",
+      "sourceIds": [
+        "genevaagreement",
+        "genevadeclaration",
+        "vietnamstate",
+        "rvn1955",
+        "prgestablished",
+        "prg",
+        "modern-northernsociety",
+        "paris1973",
+        "paristext"
+      ],
+      "prompt": "Ghép đúng các nhân vật, thiết chế hoặc mốc với vai trò trong thời kỳ đang học.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Huỳnh Tấn Phát",
+          "right": "Chủ tịch Chính phủ Cách mạng lâm thời"
+        },
+        {
+          "id": "p2",
+          "left": "Nguyễn Thị Bình",
+          "right": "Bộ trưởng Ngoại giao Chính phủ Cách mạng lâm thời"
+        },
+        {
+          "id": "p3",
+          "left": "Hậu phương miền Bắc",
+          "right": "Vừa sản xuất, vừa chiến đấu và chi viện miền Nam"
+        }
+      ],
+      "explanation": "Các cặp liên kết đúng chủ thể hoặc mốc với vai trò được trình bày trong bài đọc.",
+      "pitfall": "Không hoán đổi vai trò của hai thiết chế hay hai nhân vật chỉ vì cùng hoạt động trong một thời kỳ.",
+      "hint": "Tìm chủ thể thực hiện hành động và phân biệt nó với mục tiêu hoặc kết quả."
+    },
+    {
+      "id": "rev-expand-authored-4-3-connections",
+      "stage": 4,
+      "subperiod": 3,
+      "type": "match",
+      "topic": "government",
+      "level": "understand",
+      "sourceIds": [
+        "paris1973",
+        "paristext",
+        "prg",
+        "modern-recovery1973",
+        "military1945",
+        "unification1976"
+      ],
+      "prompt": "Ghép đúng các nhân vật, thiết chế hoặc mốc với vai trò trong thời kỳ đang học.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Hiệp định Paris",
+          "right": "Khuôn khổ ngừng bắn và rút quân Hoa Kỳ năm 1973"
+        },
+        {
+          "id": "p2",
+          "left": "Khôi phục ở miền Bắc",
+          "right": "Phục hồi sản xuất, giao thông và tiếp tục chi viện"
+        },
+        {
+          "id": "p3",
+          "left": "Tiến trình năm 1976",
+          "right": "Hoàn thành thống nhất về mặt Nhà nước"
+        }
+      ],
+      "explanation": "Các cặp liên kết đúng chủ thể hoặc mốc với vai trò được trình bày trong bài đọc.",
+      "pitfall": "Không hoán đổi vai trò của hai thiết chế hay hai nhân vật chỉ vì cùng hoạt động trong một thời kỳ.",
+      "hint": "Tìm chủ thể thực hiện hành động và phân biệt nó với mục tiêu hoặc kết quả."
+    },
+    {
+      "id": "rev-expand-authored-5-0-connections",
+      "stage": 5,
+      "subperiod": 0,
+      "type": "match",
+      "topic": "government",
+      "level": "understand",
+      "sourceIds": [
+        "unification1976",
+        "prg",
+        "parliament1976"
+      ],
+      "prompt": "Ghép đúng các nhân vật, thiết chế hoặc mốc với vai trò trong thời kỳ đang học.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Hiệp thương",
+          "right": "Chuẩn bị tổ chức nhà nước chung"
+        },
+        {
+          "id": "p2",
+          "left": "Tổng tuyển cử 25/4/1976",
+          "right": "Bầu Quốc hội của cả nước"
+        },
+        {
+          "id": "p3",
+          "left": "Quốc hội khóa VI, 2/7/1976",
+          "right": "Quyết định quốc hiệu Cộng hòa xã hội chủ nghĩa Việt Nam"
+        }
+      ],
+      "explanation": "Các cặp liên kết đúng chủ thể hoặc mốc với vai trò được trình bày trong bài đọc.",
+      "pitfall": "Không hoán đổi vai trò của hai thiết chế hay hai nhân vật chỉ vì cùng hoạt động trong một thời kỳ.",
+      "hint": "Tìm chủ thể thực hiện hành động và phân biệt nó với mục tiêu hoặc kết quả."
+    },
+    {
+      "id": "rev-expand-authored-5-1-connections",
+      "stage": 5,
+      "subperiod": 1,
+      "type": "match",
+      "topic": "government",
+      "level": "understand",
+      "sourceIds": [
+        "modern-rationing",
+        "southwest",
+        "north1979",
+        "modern-premiers",
+        "un1977",
+        "doimoi",
+        "modern-border1979-vov"
+      ],
+      "prompt": "Ghép đúng các nhân vật, thiết chế hoặc mốc với vai trò trong thời kỳ đang học.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Tem phiếu",
+          "right": "Phân phối nhiều nhu yếu phẩm trong đời sống bao cấp"
+        },
+        {
+          "id": "p2",
+          "left": "Gia nhập Liên Hợp Quốc năm 1977",
+          "right": "Mốc đối ngoại trong giai đoạn tái thiết"
+        },
+        {
+          "id": "p3",
+          "left": "Chiến đấu ở biên giới Tây Nam và phía Bắc",
+          "right": "Nhiệm vụ bảo vệ đất nước sau chiến tranh"
+        }
+      ],
+      "explanation": "Các cặp liên kết đúng chủ thể hoặc mốc với vai trò được trình bày trong bài đọc.",
+      "pitfall": "Không hoán đổi vai trò của hai thiết chế hay hai nhân vật chỉ vì cùng hoạt động trong một thời kỳ.",
+      "hint": "Tìm chủ thể thực hiện hành động và phân biệt nó với mục tiêu hoặc kết quả."
+    },
+    {
+      "id": "rev-expand-authored-5-2-connections",
+      "stage": 5,
+      "subperiod": 2,
+      "type": "match",
+      "topic": "government",
+      "level": "understand",
+      "sourceIds": [
+        "doimoi",
+        "modern-khoan10",
+        "modern-trade1986",
+        "asean",
+        "us1995"
+      ],
+      "prompt": "Ghép đúng các nhân vật, thiết chế hoặc mốc với vai trò trong thời kỳ đang học.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Đại hội VI",
+          "right": "Khởi xướng đường lối Đổi mới năm 1986"
+        },
+        {
+          "id": "p2",
+          "left": "Nghị quyết 10 năm 1988",
+          "right": "Đổi mới quản lý nông nghiệp"
+        },
+        {
+          "id": "p3",
+          "left": "Gia nhập ASEAN năm 1995",
+          "right": "Mở rộng hợp tác trong khu vực"
+        }
+      ],
+      "explanation": "Các cặp liên kết đúng chủ thể hoặc mốc với vai trò được trình bày trong bài đọc.",
+      "pitfall": "Không hoán đổi vai trò của hai thiết chế hay hai nhân vật chỉ vì cùng hoạt động trong một thời kỳ.",
+      "hint": "Tìm chủ thể thực hiện hành động và phân biệt nó với mục tiêu hoặc kết quả."
+    },
+    {
+      "id": "rev-expand-authored-5-3-connections",
+      "stage": 5,
+      "subperiod": 3,
+      "type": "match",
+      "topic": "government",
+      "level": "understand",
+      "sourceIds": [
+        "asean",
+        "us1995",
+        "modern-trade1986",
+        "wto",
+        "modern-premiers",
+        "modern-aseantrade"
+      ],
+      "prompt": "Ghép đúng các nhân vật, thiết chế hoặc mốc với vai trò trong thời kỳ đang học.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Gia nhập ASEAN",
+          "right": "Tham gia hiệp hội khu vực năm 1995"
+        },
+        {
+          "id": "p2",
+          "left": "Bình thường hóa quan hệ Việt Nam–Hoa Kỳ",
+          "right": "Mốc mở rộng quan hệ đối ngoại trong năm 1995"
+        },
+        {
+          "id": "p3",
+          "left": "Thành viên WTO",
+          "right": "Tư cách thành viên có hiệu lực ngày 11/1/2007"
+        }
+      ],
+      "explanation": "Các cặp liên kết đúng chủ thể hoặc mốc với vai trò được trình bày trong bài đọc.",
+      "pitfall": "Không hoán đổi vai trò của hai thiết chế hay hai nhân vật chỉ vì cùng hoạt động trong một thời kỳ.",
+      "hint": "Tìm chủ thể thực hiện hành động và phân biệt nó với mục tiêu hoặc kết quả."
+    },
+    {
+      "id": "rev-expand-authored-5-4-connections",
+      "stage": 5,
+      "subperiod": 4,
+      "type": "match",
+      "topic": "government",
+      "level": "understand",
+      "sourceIds": [
+        "wto",
+        "evfta",
+        "us2023",
+        "modern-thanglongunesco"
+      ],
+      "prompt": "Ghép đúng các nhân vật, thiết chế hoặc mốc với vai trò trong thời kỳ đang học.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "WTO",
+          "right": "Tổ chức thương mại toàn cầu"
+        },
+        {
+          "id": "p2",
+          "left": "Hoàng thành Thăng Long, 2010",
+          "right": "Mốc ghi danh Di sản thế giới"
+        },
+        {
+          "id": "p3",
+          "left": "EVFTA",
+          "right": "Hiệp định thương mại tự do Việt Nam–Liên minh châu Âu"
+        }
+      ],
+      "explanation": "Các cặp liên kết đúng chủ thể hoặc mốc với vai trò được trình bày trong bài đọc.",
+      "pitfall": "Không hoán đổi vai trò của hai thiết chế hay hai nhân vật chỉ vì cùng hoạt động trong một thời kỳ.",
+      "hint": "Tìm chủ thể thực hiện hành động và phân biệt nó với mục tiêu hoặc kết quả."
+    },
+    {
+      "id": "rev-expand-authored-3-0-timeline",
+      "stage": 3,
+      "subperiod": 0,
+      "type": "order",
+      "topic": "events",
+      "level": "remember",
+      "sourceIds": [
+        "invasion1858",
+        "colonial",
+        "modern-truongdinh"
+      ],
+      "prompt": "Xếp các mốc liên quan đến thời kỳ này từ sớm đến muộn.",
+      "items": [
+        {
+          "id": "e1",
+          "text": "Liên quân tấn công Đà Nẵng (1858)"
+        },
+        {
+          "id": "e2",
+          "text": "Hòa ước Nhâm Tuất (1862)"
+        },
+        {
+          "id": "e3",
+          "text": "Hiệp ước áp đặt bảo hộ năm 1884"
+        }
+      ],
+      "correctOrder": [
+        "e1",
+        "e2",
+        "e3"
+      ],
+      "explanation": "Thứ tự là: Liên quân tấn công Đà Nẵng (1858) → Hòa ước Nhâm Tuất (1862) → Hiệp ước áp đặt bảo hộ năm 1884. Các mốc chuyển tiếp có thể nằm ở thời kỳ kế tiếp; chúng được dùng để nối diễn biến trước và sau.",
+      "pitfall": "Phân biệt năm bắt đầu một quá trình, thời điểm ký và ngày có hiệu lực khi cùng xuất hiện.",
+      "hint": "Đọc trọn ngày, tháng, năm; nếu là khoảng thời gian, dùng mốc bắt đầu được ghi rõ."
+    },
+    {
+      "id": "rev-expand-authored-3-1-timeline",
+      "stage": 3,
+      "subperiod": 1,
+      "type": "order",
+      "topic": "events",
+      "level": "remember",
+      "sourceIds": [
+        "canvuong",
+        "dongdu",
+        "depth-hcm-youth1925"
+      ],
+      "prompt": "Xếp các mốc liên quan đến thời kỳ này từ sớm đến muộn.",
+      "items": [
+        {
+          "id": "e1",
+          "text": "Phong trào Cần Vương bắt đầu (1885)"
+        },
+        {
+          "id": "e2",
+          "text": "Phong trào Đông Du bắt đầu (1905)"
+        },
+        {
+          "id": "e3",
+          "text": "Hội Việt Nam Cách mạng Thanh niên ra đời (1925)"
+        }
+      ],
+      "correctOrder": [
+        "e1",
+        "e2",
+        "e3"
+      ],
+      "explanation": "Thứ tự là: Phong trào Cần Vương bắt đầu (1885) → Phong trào Đông Du bắt đầu (1905) → Hội Việt Nam Cách mạng Thanh niên ra đời (1925). Các mốc chuyển tiếp có thể nằm ở thời kỳ kế tiếp; chúng được dùng để nối diễn biến trước và sau.",
+      "pitfall": "Phân biệt năm bắt đầu một quá trình, thời điểm ký và ngày có hiệu lực khi cùng xuất hiện.",
+      "hint": "Đọc trọn ngày, tháng, năm; nếu là khoảng thời gian, dùng mốc bắt đầu được ghi rõ."
+    },
+    {
+      "id": "rev-expand-authored-3-2-timeline",
+      "stage": 3,
+      "subperiod": 2,
+      "type": "order",
+      "topic": "events",
+      "level": "remember",
+      "sourceIds": [
+        "party1930"
+      ],
+      "prompt": "Xếp các mốc liên quan đến thời kỳ này từ sớm đến muộn.",
+      "items": [
+        {
+          "id": "e1",
+          "text": "Đảng Cộng sản Việt Nam ra đời (1930)"
+        },
+        {
+          "id": "e2",
+          "text": "Cuộc vận động dân chủ bắt đầu (1936)"
+        },
+        {
+          "id": "e3",
+          "text": "Chiến tranh thế giới thứ hai bùng nổ (1939)"
+        }
+      ],
+      "correctOrder": [
+        "e1",
+        "e2",
+        "e3"
+      ],
+      "explanation": "Thứ tự là: Đảng Cộng sản Việt Nam ra đời (1930) → Cuộc vận động dân chủ bắt đầu (1936) → Chiến tranh thế giới thứ hai bùng nổ (1939). Các mốc chuyển tiếp có thể nằm ở thời kỳ kế tiếp; chúng được dùng để nối diễn biến trước và sau.",
+      "pitfall": "Phân biệt năm bắt đầu một quá trình, thời điểm ký và ngày có hiệu lực khi cùng xuất hiện.",
+      "hint": "Đọc trọn ngày, tháng, năm; nếu là khoảng thời gian, dùng mốc bắt đầu được ghi rõ."
+    },
+    {
+      "id": "rev-expand-authored-3-3-timeline",
+      "stage": 3,
+      "subperiod": 3,
+      "type": "order",
+      "topic": "events",
+      "level": "remember",
+      "sourceIds": [
+        "party1930",
+        "modern-vietminh1941",
+        "august1945"
+      ],
+      "prompt": "Xếp các mốc liên quan đến thời kỳ này từ sớm đến muộn.",
+      "items": [
+        {
+          "id": "e1",
+          "text": "Quân Nhật vào Đông Dương (1940)"
+        },
+        {
+          "id": "e2",
+          "text": "Việt Minh ra đời (1941)"
+        },
+        {
+          "id": "e3",
+          "text": "Nhật đảo chính Pháp (tháng 3/1945)"
+        },
+        {
+          "id": "e4",
+          "text": "Cách mạng tháng Tám (1945)"
+        }
+      ],
+      "correctOrder": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ],
+      "explanation": "Thứ tự là: Quân Nhật vào Đông Dương (1940) → Việt Minh ra đời (1941) → Nhật đảo chính Pháp (tháng 3/1945) → Cách mạng tháng Tám (1945). Các mốc chuyển tiếp có thể nằm ở thời kỳ kế tiếp; chúng được dùng để nối diễn biến trước và sau.",
+      "pitfall": "Phân biệt năm bắt đầu một quá trình, thời điểm ký và ngày có hiệu lực khi cùng xuất hiện.",
+      "hint": "Đọc trọn ngày, tháng, năm; nếu là khoảng thời gian, dùng mốc bắt đầu được ghi rõ."
+    },
+    {
+      "id": "rev-expand-authored-4-0-timeline",
+      "stage": 4,
+      "subperiod": 0,
+      "type": "order",
+      "topic": "events",
+      "level": "remember",
+      "sourceIds": [
+        "august1945",
+        "depth-hcm-governmentbio",
+        "depth-preliminary1946"
+      ],
+      "prompt": "Xếp các mốc liên quan đến thời kỳ này từ sớm đến muộn.",
+      "items": [
+        {
+          "id": "e1",
+          "text": "Tuyên bố độc lập (2/9/1945)"
+        },
+        {
+          "id": "e2",
+          "text": "Tổng tuyển cử đầu tiên (6/1/1946)"
+        },
+        {
+          "id": "e3",
+          "text": "Ký Hiệp định Sơ bộ (6/3/1946)"
+        }
+      ],
+      "correctOrder": [
+        "e1",
+        "e2",
+        "e3"
+      ],
+      "explanation": "Thứ tự là: Tuyên bố độc lập (2/9/1945) → Tổng tuyển cử đầu tiên (6/1/1946) → Ký Hiệp định Sơ bộ (6/3/1946). Các mốc chuyển tiếp có thể nằm ở thời kỳ kế tiếp; chúng được dùng để nối diễn biến trước và sau.",
+      "pitfall": "Phân biệt năm bắt đầu một quá trình, thời điểm ký và ngày có hiệu lực khi cùng xuất hiện.",
+      "hint": "Đọc trọn ngày, tháng, năm; nếu là khoảng thời gian, dùng mốc bắt đầu được ghi rõ."
+    },
+    {
+      "id": "rev-expand-authored-4-1-timeline",
+      "stage": 4,
+      "subperiod": 1,
+      "type": "order",
+      "topic": "events",
+      "level": "remember",
+      "sourceIds": [
+        "depth-vietbac1947",
+        "depth-border-turningpoint",
+        "depth-dbp-campaign"
+      ],
+      "prompt": "Xếp các mốc liên quan đến thời kỳ này từ sớm đến muộn.",
+      "items": [
+        {
+          "id": "e1",
+          "text": "Chiến dịch Việt Bắc (1947)"
+        },
+        {
+          "id": "e2",
+          "text": "Chiến dịch Biên giới (1950)"
+        },
+        {
+          "id": "e3",
+          "text": "Chiến dịch Điện Biên Phủ (1954)"
+        }
+      ],
+      "correctOrder": [
+        "e1",
+        "e2",
+        "e3"
+      ],
+      "explanation": "Thứ tự là: Chiến dịch Việt Bắc (1947) → Chiến dịch Biên giới (1950) → Chiến dịch Điện Biên Phủ (1954). Các mốc chuyển tiếp có thể nằm ở thời kỳ kế tiếp; chúng được dùng để nối diễn biến trước và sau.",
+      "pitfall": "Phân biệt năm bắt đầu một quá trình, thời điểm ký và ngày có hiệu lực khi cùng xuất hiện.",
+      "hint": "Đọc trọn ngày, tháng, năm; nếu là khoảng thời gian, dùng mốc bắt đầu được ghi rõ."
+    },
+    {
+      "id": "rev-expand-authored-4-2-timeline",
+      "stage": 4,
+      "subperiod": 2,
+      "type": "order",
+      "topic": "events",
+      "level": "remember",
+      "sourceIds": [
+        "depth-us-strategies",
+        "depth-special-war",
+        "depth-local-war",
+        "depth-us-ending"
+      ],
+      "prompt": "Xếp các mốc liên quan đến thời kỳ này từ sớm đến muộn.",
+      "items": [
+        {
+          "id": "e1",
+          "text": "Chiến tranh đặc biệt bắt đầu theo khung phân kỳ học tập (1961)"
+        },
+        {
+          "id": "e2",
+          "text": "Chiến tranh cục bộ bắt đầu theo khung phân kỳ học tập (1965)"
+        },
+        {
+          "id": "e3",
+          "text": "Việt Nam hóa chiến tranh bắt đầu theo khung phân kỳ học tập (1969)"
+        }
+      ],
+      "correctOrder": [
+        "e1",
+        "e2",
+        "e3"
+      ],
+      "explanation": "Thứ tự là: Chiến tranh đặc biệt bắt đầu theo khung phân kỳ học tập (1961) → Chiến tranh cục bộ bắt đầu theo khung phân kỳ học tập (1965) → Việt Nam hóa chiến tranh bắt đầu theo khung phân kỳ học tập (1969). Các mốc chuyển tiếp có thể nằm ở thời kỳ kế tiếp; chúng được dùng để nối diễn biến trước và sau.",
+      "pitfall": "Phân biệt năm bắt đầu một quá trình, thời điểm ký và ngày có hiệu lực khi cùng xuất hiện.",
+      "hint": "Đọc trọn ngày, tháng, năm; nếu là khoảng thời gian, dùng mốc bắt đầu được ghi rõ."
+    },
+    {
+      "id": "rev-expand-authored-4-3-timeline",
+      "stage": 4,
+      "subperiod": 3,
+      "type": "order",
+      "topic": "events",
+      "level": "remember",
+      "sourceIds": [
+        "paris1973",
+        "military1945",
+        "unification1976"
+      ],
+      "prompt": "Xếp các mốc liên quan đến thời kỳ này từ sớm đến muộn.",
+      "items": [
+        {
+          "id": "e1",
+          "text": "Ký Hiệp định Paris (27/1/1973)"
+        },
+        {
+          "id": "e2",
+          "text": "Ngày 30/4/1975"
+        },
+        {
+          "id": "e3",
+          "text": "Hoàn thành thống nhất Nhà nước (1976)"
+        }
+      ],
+      "correctOrder": [
+        "e1",
+        "e2",
+        "e3"
+      ],
+      "explanation": "Thứ tự là: Ký Hiệp định Paris (27/1/1973) → Ngày 30/4/1975 → Hoàn thành thống nhất Nhà nước (1976). Các mốc chuyển tiếp có thể nằm ở thời kỳ kế tiếp; chúng được dùng để nối diễn biến trước và sau.",
+      "pitfall": "Phân biệt năm bắt đầu một quá trình, thời điểm ký và ngày có hiệu lực khi cùng xuất hiện.",
+      "hint": "Đọc trọn ngày, tháng, năm; nếu là khoảng thời gian, dùng mốc bắt đầu được ghi rõ."
+    },
+    {
+      "id": "rev-expand-authored-5-0-timeline",
+      "stage": 5,
+      "subperiod": 0,
+      "type": "order",
+      "topic": "events",
+      "level": "remember",
+      "sourceIds": [
+        "unification1976",
+        "parliament1976"
+      ],
+      "prompt": "Xếp các mốc liên quan đến thời kỳ này từ sớm đến muộn.",
+      "items": [
+        {
+          "id": "e1",
+          "text": "Chiến tranh kết thúc, bước vào chuyển tiếp (1975)"
+        },
+        {
+          "id": "e2",
+          "text": "Tổng tuyển cử chung (25/4/1976)"
+        },
+        {
+          "id": "e3",
+          "text": "Quốc hội quyết định quốc hiệu (2/7/1976)"
+        }
+      ],
+      "correctOrder": [
+        "e1",
+        "e2",
+        "e3"
+      ],
+      "explanation": "Thứ tự là: Chiến tranh kết thúc, bước vào chuyển tiếp (1975) → Tổng tuyển cử chung (25/4/1976) → Quốc hội quyết định quốc hiệu (2/7/1976). Các mốc chuyển tiếp có thể nằm ở thời kỳ kế tiếp; chúng được dùng để nối diễn biến trước và sau.",
+      "pitfall": "Phân biệt năm bắt đầu một quá trình, thời điểm ký và ngày có hiệu lực khi cùng xuất hiện.",
+      "hint": "Đọc trọn ngày, tháng, năm; nếu là khoảng thời gian, dùng mốc bắt đầu được ghi rõ."
+    },
+    {
+      "id": "rev-expand-authored-5-1-timeline",
+      "stage": 5,
+      "subperiod": 1,
+      "type": "order",
+      "topic": "events",
+      "level": "remember",
+      "sourceIds": [
+        "un1977",
+        "north1979",
+        "doimoi"
+      ],
+      "prompt": "Xếp các mốc liên quan đến thời kỳ này từ sớm đến muộn.",
+      "items": [
+        {
+          "id": "e1",
+          "text": "Việt Nam gia nhập Liên Hợp Quốc (1977)"
+        },
+        {
+          "id": "e2",
+          "text": "Chiến tranh bảo vệ biên giới phía Bắc (1979)"
+        },
+        {
+          "id": "e3",
+          "text": "Đại hội VI khởi xướng Đổi mới (1986)"
+        }
+      ],
+      "correctOrder": [
+        "e1",
+        "e2",
+        "e3"
+      ],
+      "explanation": "Thứ tự là: Việt Nam gia nhập Liên Hợp Quốc (1977) → Chiến tranh bảo vệ biên giới phía Bắc (1979) → Đại hội VI khởi xướng Đổi mới (1986). Các mốc chuyển tiếp có thể nằm ở thời kỳ kế tiếp; chúng được dùng để nối diễn biến trước và sau.",
+      "pitfall": "Phân biệt năm bắt đầu một quá trình, thời điểm ký và ngày có hiệu lực khi cùng xuất hiện.",
+      "hint": "Đọc trọn ngày, tháng, năm; nếu là khoảng thời gian, dùng mốc bắt đầu được ghi rõ."
+    },
+    {
+      "id": "rev-expand-authored-5-2-timeline",
+      "stage": 5,
+      "subperiod": 2,
+      "type": "order",
+      "topic": "events",
+      "level": "remember",
+      "sourceIds": [
+        "doimoi",
+        "modern-khoan10",
+        "asean"
+      ],
+      "prompt": "Xếp các mốc liên quan đến thời kỳ này từ sớm đến muộn.",
+      "items": [
+        {
+          "id": "e1",
+          "text": "Đại hội VI khởi xướng Đổi mới (1986)"
+        },
+        {
+          "id": "e2",
+          "text": "Nghị quyết 10 về nông nghiệp (1988)"
+        },
+        {
+          "id": "e3",
+          "text": "Gia nhập ASEAN (1995)"
+        }
+      ],
+      "correctOrder": [
+        "e1",
+        "e2",
+        "e3"
+      ],
+      "explanation": "Thứ tự là: Đại hội VI khởi xướng Đổi mới (1986) → Nghị quyết 10 về nông nghiệp (1988) → Gia nhập ASEAN (1995). Các mốc chuyển tiếp có thể nằm ở thời kỳ kế tiếp; chúng được dùng để nối diễn biến trước và sau.",
+      "pitfall": "Phân biệt năm bắt đầu một quá trình, thời điểm ký và ngày có hiệu lực khi cùng xuất hiện.",
+      "hint": "Đọc trọn ngày, tháng, năm; nếu là khoảng thời gian, dùng mốc bắt đầu được ghi rõ."
+    },
+    {
+      "id": "rev-expand-authored-5-3-timeline",
+      "stage": 5,
+      "subperiod": 3,
+      "type": "order",
+      "topic": "events",
+      "level": "remember",
+      "sourceIds": [
+        "asean",
+        "wto"
+      ],
+      "prompt": "Xếp các mốc liên quan đến thời kỳ này từ sớm đến muộn.",
+      "items": [
+        {
+          "id": "e1",
+          "text": "Gia nhập ASEAN (1995)"
+        },
+        {
+          "id": "e2",
+          "text": "Thông qua hồ sơ gia nhập WTO (2006)"
+        },
+        {
+          "id": "e3",
+          "text": "Tư cách thành viên WTO có hiệu lực (2007)"
+        }
+      ],
+      "correctOrder": [
+        "e1",
+        "e2",
+        "e3"
+      ],
+      "explanation": "Thứ tự là: Gia nhập ASEAN (1995) → Thông qua hồ sơ gia nhập WTO (2006) → Tư cách thành viên WTO có hiệu lực (2007). Các mốc chuyển tiếp có thể nằm ở thời kỳ kế tiếp; chúng được dùng để nối diễn biến trước và sau.",
+      "pitfall": "Phân biệt năm bắt đầu một quá trình, thời điểm ký và ngày có hiệu lực khi cùng xuất hiện.",
+      "hint": "Đọc trọn ngày, tháng, năm; nếu là khoảng thời gian, dùng mốc bắt đầu được ghi rõ."
+    },
+    {
+      "id": "rev-expand-authored-5-4-timeline",
+      "stage": 5,
+      "subperiod": 4,
+      "type": "order",
+      "topic": "events",
+      "level": "remember",
+      "sourceIds": [
+        "wto",
+        "modern-thanglongunesco",
+        "evfta"
+      ],
+      "prompt": "Xếp các mốc liên quan đến thời kỳ này từ sớm đến muộn.",
+      "items": [
+        {
+          "id": "e1",
+          "text": "Thành viên WTO (2007)"
+        },
+        {
+          "id": "e2",
+          "text": "Hoàng thành Thăng Long được UNESCO ghi danh (2010)"
+        },
+        {
+          "id": "e3",
+          "text": "EVFTA có hiệu lực (2020)"
+        }
+      ],
+      "correctOrder": [
+        "e1",
+        "e2",
+        "e3"
+      ],
+      "explanation": "Thứ tự là: Thành viên WTO (2007) → Hoàng thành Thăng Long được UNESCO ghi danh (2010) → EVFTA có hiệu lực (2020). Các mốc chuyển tiếp có thể nằm ở thời kỳ kế tiếp; chúng được dùng để nối diễn biến trước và sau.",
+      "pitfall": "Phân biệt năm bắt đầu một quá trình, thời điểm ký và ngày có hiệu lực khi cùng xuất hiện.",
+      "hint": "Đọc trọn ngày, tháng, năm; nếu là khoảng thời gian, dùng mốc bắt đầu được ghi rõ."
+    },
+    {
+      "id": "rev-expand-authored-identity-au-lac",
+      "stage": 0,
+      "subperiod": 6,
+      "type": "choice",
+      "topic": "figures",
+      "level": "understand",
+      "sourceIds": [
+        "aulac",
+        "vanlang_aulac_museum"
+      ],
+      "prompt": "Người đứng đầu gắn với trung tâm Cổ Loa trong hồ sơ này là ai?",
+      "presentation": "identity",
+      "clues": [
+        "Gắn với nhà nước Âu Lạc.",
+        "Được sử liệu giới thiệu với tên Thục Phán.",
+        "Cổ Loa là trung tâm được nhắc tới trong thời kỳ này."
+      ],
+      "options": [
+        "Lạc tướng",
+        "An Dương Vương",
+        "Hùng Vương",
+        "Triệu Đà"
+      ],
+      "answer": 1,
+      "explanation": "An Dương Vương: Gắn với nhà nước Âu Lạc. Được sử liệu giới thiệu với tên Thục Phán. Cổ Loa là trung tâm được nhắc tới trong thời kỳ này.",
+      "optionExplanations": [
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ.",
+        "Khớp các manh mối: Gắn với nhà nước Âu Lạc.; Được sử liệu giới thiệu với tên Thục Phán.; Cổ Loa là trung tâm được nhắc tới trong thời kỳ này.",
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ.",
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ."
+      ],
+      "hint": "Bạn có thể mở lần lượt các manh mối, rồi đối chiếu cả ba thay vì dựa vào một từ quen thuộc.",
+      "pitfall": "Đừng đồng nhất những nhân vật gần tên, cùng thời hoặc cùng hoạt động trong một lĩnh vực."
+    },
+    {
+      "id": "rev-expand-authored-identity-trung",
+      "stage": 1,
+      "subperiod": 2,
+      "type": "choice",
+      "topic": "figures",
+      "level": "understand",
+      "sourceIds": [
+        "trung40",
+        "earlyindependence"
+      ],
+      "prompt": "Nữ thủ lĩnh trong hồ sơ tự chủ đầu Công nguyên là ai?",
+      "presentation": "identity",
+      "clues": [
+        "Gắn với cuộc khởi nghĩa năm 40.",
+        "Được suy tôn làm vua sau thắng lợi.",
+        "Mê Linh là trung tâm chính quyền được bài học nêu."
+      ],
+      "options": [
+        "Nguyễn Thị Định",
+        "Sương Nguyệt Anh",
+        "Trưng Trắc",
+        "Bà Triệu"
+      ],
+      "answer": 2,
+      "explanation": "Trưng Trắc: Gắn với cuộc khởi nghĩa năm 40. Được suy tôn làm vua sau thắng lợi. Mê Linh là trung tâm chính quyền được bài học nêu.",
+      "optionExplanations": [
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ.",
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ.",
+        "Khớp các manh mối: Gắn với cuộc khởi nghĩa năm 40.; Được suy tôn làm vua sau thắng lợi.; Mê Linh là trung tâm chính quyền được bài học nêu.",
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ."
+      ],
+      "hint": "Bạn có thể mở lần lượt các manh mối, rồi đối chiếu cả ba thay vì dựa vào một từ quen thuộc.",
+      "pitfall": "Đừng đồng nhất những nhân vật gần tên, cùng thời hoặc cùng hoạt động trong một lĩnh vực."
+    },
+    {
+      "id": "rev-expand-authored-identity-ly-bi",
+      "stage": 1,
+      "subperiod": 4,
+      "type": "choice",
+      "topic": "figures",
+      "level": "understand",
+      "sourceIds": [
+        "vanxuan"
+      ],
+      "prompt": "Nhân vật gắn với quốc hiệu Vạn Xuân trong hồ sơ này là ai?",
+      "presentation": "identity",
+      "clues": [
+        "Lãnh đạo cuộc khởi nghĩa chống nhà Lương.",
+        "Xưng đế năm 544.",
+        "Lập ban văn và ban võ khi gây dựng Vạn Xuân."
+      ],
+      "options": [
+        "Lý Phật Tử",
+        "Khúc Hạo",
+        "Dương Đình Nghệ",
+        "Lý Bí"
+      ],
+      "answer": 3,
+      "explanation": "Lý Bí: Lãnh đạo cuộc khởi nghĩa chống nhà Lương. Xưng đế năm 544. Lập ban văn và ban võ khi gây dựng Vạn Xuân.",
+      "optionExplanations": [
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ.",
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ.",
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ.",
+        "Khớp các manh mối: Lãnh đạo cuộc khởi nghĩa chống nhà Lương.; Xưng đế năm 544.; Lập ban văn và ban võ khi gây dựng Vạn Xuân."
+      ],
+      "hint": "Bạn có thể mở lần lượt các manh mối, rồi đối chiếu cả ba thay vì dựa vào một từ quen thuộc.",
+      "pitfall": "Đừng đồng nhất những nhân vật gần tên, cùng thời hoặc cùng hoạt động trong một lĩnh vực."
+    },
+    {
+      "id": "rev-expand-authored-identity-ngo",
+      "stage": 1,
+      "subperiod": 6,
+      "type": "choice",
+      "topic": "figures",
+      "level": "understand",
+      "sourceIds": [
+        "ngo938",
+        "ngodinhmuseum"
+      ],
+      "prompt": "Vị chỉ huy ở bước ngoặt thế kỷ X trong hồ sơ này là ai?",
+      "presentation": "identity",
+      "clues": [
+        "Gắn với cuộc chiến chống Nam Hán.",
+        "Chiến thắng Bạch Đằng diễn ra năm 938.",
+        "Sau thắng lợi, ông xưng vương năm 939."
+      ],
+      "options": [
+        "Ngô Quyền",
+        "Đinh Bộ Lĩnh",
+        "Lê Hoàn",
+        "Khúc Thừa Dụ"
+      ],
+      "answer": 0,
+      "explanation": "Ngô Quyền: Gắn với cuộc chiến chống Nam Hán. Chiến thắng Bạch Đằng diễn ra năm 938. Sau thắng lợi, ông xưng vương năm 939.",
+      "optionExplanations": [
+        "Khớp các manh mối: Gắn với cuộc chiến chống Nam Hán.; Chiến thắng Bạch Đằng diễn ra năm 938.; Sau thắng lợi, ông xưng vương năm 939.",
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ.",
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ.",
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ."
+      ],
+      "hint": "Bạn có thể mở lần lượt các manh mối, rồi đối chiếu cả ba thay vì dựa vào một từ quen thuộc.",
+      "pitfall": "Đừng đồng nhất những nhân vật gần tên, cùng thời hoặc cùng hoạt động trong một lĩnh vực."
+    },
+    {
+      "id": "rev-expand-authored-identity-dinh",
+      "stage": 2,
+      "subperiod": 2,
+      "type": "choice",
+      "topic": "figures",
+      "level": "understand",
+      "sourceIds": [
+        "dinhunification",
+        "nationalnames",
+        "ngodinhmuseum",
+        "dinhcoin",
+        "lehoan"
+      ],
+      "prompt": "Người gây dựng Đại Cồ Việt sau thời cát cứ là ai?",
+      "presentation": "identity",
+      "clues": [
+        "Gắn với việc chấm dứt cục diện mười hai sứ quân.",
+        "Lên ngôi hoàng đế năm 968.",
+        "Chọn Hoa Lư làm kinh đô của triều mới."
+      ],
+      "options": [
+        "Lý Công Uẩn",
+        "Đinh Bộ Lĩnh",
+        "Ngô Xương Văn",
+        "Lê Hoàn"
+      ],
+      "answer": 1,
+      "explanation": "Đinh Bộ Lĩnh: Gắn với việc chấm dứt cục diện mười hai sứ quân. Lên ngôi hoàng đế năm 968. Chọn Hoa Lư làm kinh đô của triều mới.",
+      "optionExplanations": [
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ.",
+        "Khớp các manh mối: Gắn với việc chấm dứt cục diện mười hai sứ quân.; Lên ngôi hoàng đế năm 968.; Chọn Hoa Lư làm kinh đô của triều mới.",
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ.",
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ."
+      ],
+      "hint": "Bạn có thể mở lần lượt các manh mối, rồi đối chiếu cả ba thay vì dựa vào một từ quen thuộc.",
+      "pitfall": "Đừng đồng nhất những nhân vật gần tên, cùng thời hoặc cùng hoạt động trong một lĩnh vực."
+    },
+    {
+      "id": "rev-expand-authored-identity-le-hoan",
+      "stage": 2,
+      "subperiod": 3,
+      "type": "choice",
+      "topic": "figures",
+      "level": "understand",
+      "sourceIds": [
+        "lehoan",
+        "nationalnames",
+        "letichdien",
+        "ly",
+        "landhistory"
+      ],
+      "prompt": "Nhà vua được nhận diện qua các mốc 980 và 987 là ai?",
+      "presentation": "identity",
+      "clues": [
+        "Lên ngôi khi triều Đinh gặp khủng hoảng.",
+        "Gắn với nhà Tiền Lê và kinh đô Hoa Lư.",
+        "Thực hiện lễ cày tịch điền ở Đọi Sơn năm 987."
+      ],
+      "options": [
+        "Lê Thánh Tông",
+        "Nguyễn Huệ",
+        "Lê Hoàn",
+        "Lê Lợi"
+      ],
+      "answer": 2,
+      "explanation": "Lê Hoàn: Lên ngôi khi triều Đinh gặp khủng hoảng. Gắn với nhà Tiền Lê và kinh đô Hoa Lư. Thực hiện lễ cày tịch điền ở Đọi Sơn năm 987.",
+      "optionExplanations": [
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ.",
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ.",
+        "Khớp các manh mối: Lên ngôi khi triều Đinh gặp khủng hoảng.; Gắn với nhà Tiền Lê và kinh đô Hoa Lư.; Thực hiện lễ cày tịch điền ở Đọi Sơn năm 987.",
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ."
+      ],
+      "hint": "Bạn có thể mở lần lượt các manh mối, rồi đối chiếu cả ba thay vì dựa vào một từ quen thuộc.",
+      "pitfall": "Đừng đồng nhất những nhân vật gần tên, cùng thời hoặc cùng hoạt động trong một lĩnh vực."
+    },
+    {
+      "id": "rev-expand-authored-identity-ly-thaito",
+      "stage": 2,
+      "subperiod": 4,
+      "type": "choice",
+      "topic": "figures",
+      "level": "understand",
+      "sourceIds": [
+        "ly",
+        "nationalnames",
+        "tran",
+        "militaryearly"
+      ],
+      "prompt": "Nhân vật gắn với quyết định dời đô năm 1010 là ai?",
+      "presentation": "identity",
+      "clues": [
+        "Gắn với việc mở đầu triều Lý năm 1009.",
+        "Quyết định chuyển kinh đô ra Thăng Long.",
+        "Kinh đô trước đó là Hoa Lư."
+      ],
+      "options": [
+        "Lê Hoàn",
+        "Trần Thái Tông",
+        "Hồ Quý Ly",
+        "Lý Công Uẩn (Lý Thái Tổ)"
+      ],
+      "answer": 3,
+      "explanation": "Lý Công Uẩn (Lý Thái Tổ): Gắn với việc mở đầu triều Lý năm 1009. Quyết định chuyển kinh đô ra Thăng Long. Kinh đô trước đó là Hoa Lư.",
+      "optionExplanations": [
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ.",
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ.",
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ.",
+        "Khớp các manh mối: Gắn với việc mở đầu triều Lý năm 1009.; Quyết định chuyển kinh đô ra Thăng Long.; Kinh đô trước đó là Hoa Lư."
+      ],
+      "hint": "Bạn có thể mở lần lượt các manh mối, rồi đối chiếu cả ba thay vì dựa vào một từ quen thuộc.",
+      "pitfall": "Đừng đồng nhất những nhân vật gần tên, cùng thời hoặc cùng hoạt động trong một lĩnh vực."
+    },
+    {
+      "id": "rev-expand-authored-identity-ho",
+      "stage": 2,
+      "subperiod": 6,
+      "type": "choice",
+      "topic": "figures",
+      "level": "understand",
+      "sourceIds": [
+        "ho",
+        "horeforms",
+        "hoexams"
+      ],
+      "prompt": "Nhân vật trong bước chuyển từ Trần sang Hồ là ai?",
+      "presentation": "identity",
+      "clues": [
+        "Thay nhà Trần, lập nhà Hồ năm 1400.",
+        "Quốc hiệu của triều mới là Đại Ngu.",
+        "Năm 1401, con nối ngôi còn ông làm thượng hoàng."
+      ],
+      "options": [
+        "Hồ Quý Ly",
+        "Hồ Hán Thương",
+        "Trần Thủ Độ",
+        "Mạc Đăng Dung"
+      ],
+      "answer": 0,
+      "explanation": "Hồ Quý Ly: Thay nhà Trần, lập nhà Hồ năm 1400. Quốc hiệu của triều mới là Đại Ngu. Năm 1401, con nối ngôi còn ông làm thượng hoàng.",
+      "optionExplanations": [
+        "Khớp các manh mối: Thay nhà Trần, lập nhà Hồ năm 1400.; Quốc hiệu của triều mới là Đại Ngu.; Năm 1401, con nối ngôi còn ông làm thượng hoàng.",
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ.",
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ.",
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ."
+      ],
+      "hint": "Bạn có thể mở lần lượt các manh mối, rồi đối chiếu cả ba thay vì dựa vào một từ quen thuộc.",
+      "pitfall": "Đừng đồng nhất những nhân vật gần tên, cùng thời hoặc cùng hoạt động trong một lĩnh vực."
+    },
+    {
+      "id": "rev-expand-authored-identity-le-loi",
+      "stage": 2,
+      "subperiod": 8,
+      "type": "choice",
+      "topic": "figures",
+      "level": "understand",
+      "sourceIds": [
+        "leandmac",
+        "lelaw",
+        "lethanhtong",
+        "mac"
+      ],
+      "prompt": "Thủ lĩnh đi từ Lam Sơn đến ngôi vua năm 1428 là ai?",
+      "presentation": "identity",
+      "clues": [
+        "Gắn với cuộc khởi nghĩa Lam Sơn.",
+        "Lên ngôi sau thắng lợi của lực lượng khởi nghĩa.",
+        "Mở đầu triều Lê sơ năm 1428."
+      ],
+      "options": [
+        "Nguyễn Trãi",
+        "Lê Lợi",
+        "Lê Hoàn",
+        "Lê Thánh Tông"
+      ],
+      "answer": 1,
+      "explanation": "Lê Lợi: Gắn với cuộc khởi nghĩa Lam Sơn. Lên ngôi sau thắng lợi của lực lượng khởi nghĩa. Mở đầu triều Lê sơ năm 1428.",
+      "optionExplanations": [
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ.",
+        "Khớp các manh mối: Gắn với cuộc khởi nghĩa Lam Sơn.; Lên ngôi sau thắng lợi của lực lượng khởi nghĩa.; Mở đầu triều Lê sơ năm 1428.",
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ.",
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ."
+      ],
+      "hint": "Bạn có thể mở lần lượt các manh mối, rồi đối chiếu cả ba thay vì dựa vào một từ quen thuộc.",
+      "pitfall": "Đừng đồng nhất những nhân vật gần tên, cùng thời hoặc cùng hoạt động trong một lĩnh vực."
+    },
+    {
+      "id": "rev-expand-authored-identity-quangtrung",
+      "stage": 2,
+      "subperiod": 12,
+      "type": "choice",
+      "topic": "figures",
+      "level": "understand",
+      "sourceIds": [
+        "tayson",
+        "quangtrungdocs",
+        "landhistory",
+        "rachgam",
+        "nguyen"
+      ],
+      "prompt": "Nhân vật mang niên hiệu Quang Trung trong hồ sơ này là ai?",
+      "presentation": "identity",
+      "clues": [
+        "Là một nhân vật lãnh đạo phong trào Tây Sơn.",
+        "Lên ngôi hoàng đế năm 1788.",
+        "Các chiếu lệnh dưới thời ông thúc đẩy khuyến nông và việc dịch sách."
+      ],
+      "options": [
+        "Nguyễn Ánh",
+        "Lê Chiêu Thống",
+        "Nguyễn Huệ",
+        "Nguyễn Nhạc"
+      ],
+      "answer": 2,
+      "explanation": "Nguyễn Huệ: Là một nhân vật lãnh đạo phong trào Tây Sơn. Lên ngôi hoàng đế năm 1788. Các chiếu lệnh dưới thời ông thúc đẩy khuyến nông và việc dịch sách.",
+      "optionExplanations": [
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ.",
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ.",
+        "Khớp các manh mối: Là một nhân vật lãnh đạo phong trào Tây Sơn.; Lên ngôi hoàng đế năm 1788.; Các chiếu lệnh dưới thời ông thúc đẩy khuyến nông và việc dịch sách.",
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ."
+      ],
+      "hint": "Bạn có thể mở lần lượt các manh mối, rồi đối chiếu cả ba thay vì dựa vào một từ quen thuộc.",
+      "pitfall": "Đừng đồng nhất những nhân vật gần tên, cùng thời hoặc cùng hoạt động trong một lĩnh vực."
+    },
+    {
+      "id": "rev-expand-authored-identity-phan-boichau",
+      "stage": 3,
+      "subperiod": 1,
+      "type": "choice",
+      "topic": "figures",
+      "level": "understand",
+      "sourceIds": [
+        "dongdu"
+      ],
+      "prompt": "Nhân vật vận động Đông Du trong hồ sơ này là ai?",
+      "presentation": "identity",
+      "clues": [
+        "Hoạt động tìm đường cứu nước đầu thế kỷ XX.",
+        "Gắn với việc sang Nhật tìm kiếm sự giúp đỡ.",
+        "Tổ chức đưa thanh niên Việt Nam sang Nhật học tập."
+      ],
+      "options": [
+        "Phan Châu Trinh",
+        "Nguyễn Văn Cừ",
+        "Trương Định",
+        "Phan Bội Châu"
+      ],
+      "answer": 3,
+      "explanation": "Phan Bội Châu: Hoạt động tìm đường cứu nước đầu thế kỷ XX. Gắn với việc sang Nhật tìm kiếm sự giúp đỡ. Tổ chức đưa thanh niên Việt Nam sang Nhật học tập.",
+      "optionExplanations": [
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ.",
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ.",
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ.",
+        "Khớp các manh mối: Hoạt động tìm đường cứu nước đầu thế kỷ XX.; Gắn với việc sang Nhật tìm kiếm sự giúp đỡ.; Tổ chức đưa thanh niên Việt Nam sang Nhật học tập."
+      ],
+      "hint": "Bạn có thể mở lần lượt các manh mối, rồi đối chiếu cả ba thay vì dựa vào một từ quen thuộc.",
+      "pitfall": "Đừng đồng nhất những nhân vật gần tên, cùng thời hoặc cùng hoạt động trong một lĩnh vực."
+    },
+    {
+      "id": "rev-expand-authored-identity-phan-chautrinh",
+      "stage": 3,
+      "subperiod": 1,
+      "type": "choice",
+      "topic": "figures",
+      "level": "understand",
+      "sourceIds": [
+        "duytan",
+        "depth-duytan-museum"
+      ],
+      "prompt": "Nhà vận động Duy Tân được gợi qua dân trí, dân sinh là ai?",
+      "presentation": "identity",
+      "clues": [
+        "Hoạt động trong phong trào cứu nước đầu thế kỷ XX.",
+        "Gắn với khuynh hướng Duy Tân.",
+        "Chú trọng mở mang dân trí, dân sinh và cải cách xã hội."
+      ],
+      "options": [
+        "Phan Châu Trinh",
+        "Phan Bội Châu",
+        "Hàm Nghi",
+        "Nguyễn Văn Linh"
+      ],
+      "answer": 0,
+      "explanation": "Phan Châu Trinh: Hoạt động trong phong trào cứu nước đầu thế kỷ XX. Gắn với khuynh hướng Duy Tân. Chú trọng mở mang dân trí, dân sinh và cải cách xã hội.",
+      "optionExplanations": [
+        "Khớp các manh mối: Hoạt động trong phong trào cứu nước đầu thế kỷ XX.; Gắn với khuynh hướng Duy Tân.; Chú trọng mở mang dân trí, dân sinh và cải cách xã hội.",
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ.",
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ.",
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ."
+      ],
+      "hint": "Bạn có thể mở lần lượt các manh mối, rồi đối chiếu cả ba thay vì dựa vào một từ quen thuộc.",
+      "pitfall": "Đừng đồng nhất những nhân vật gần tên, cùng thời hoặc cùng hoạt động trong một lĩnh vực."
+    },
+    {
+      "id": "rev-expand-authored-identity-hcm",
+      "stage": 4,
+      "subperiod": 0,
+      "type": "choice",
+      "topic": "figures",
+      "level": "understand",
+      "sourceIds": [
+        "august1945",
+        "modern-literacy1945",
+        "nambo1945",
+        "military1945"
+      ],
+      "prompt": "Người đứng đầu Chính phủ lâm thời được nhắc trong hồ sơ năm 1945 là ai?",
+      "presentation": "identity",
+      "clues": [
+        "Đứng đầu Chính phủ lâm thời năm 1945.",
+        "Đọc Tuyên ngôn Độc lập ngày 2/9/1945.",
+        "Phát động nhiệm vụ chống nạn mù chữ sau khi chính quyền mới ra đời."
+      ],
+      "options": [
+        "Phạm Hùng",
+        "Hồ Chí Minh",
+        "Trường Chinh",
+        "Võ Nguyên Giáp"
+      ],
+      "answer": 1,
+      "explanation": "Hồ Chí Minh: Đứng đầu Chính phủ lâm thời năm 1945. Đọc Tuyên ngôn Độc lập ngày 2/9/1945. Phát động nhiệm vụ chống nạn mù chữ sau khi chính quyền mới ra đời.",
+      "optionExplanations": [
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ.",
+        "Khớp các manh mối: Đứng đầu Chính phủ lâm thời năm 1945.; Đọc Tuyên ngôn Độc lập ngày 2/9/1945.; Phát động nhiệm vụ chống nạn mù chữ sau khi chính quyền mới ra đời.",
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ.",
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ."
+      ],
+      "hint": "Bạn có thể mở lần lượt các manh mối, rồi đối chiếu cả ba thay vì dựa vào một từ quen thuộc.",
+      "pitfall": "Đừng đồng nhất những nhân vật gần tên, cùng thời hoặc cùng hoạt động trong một lĩnh vực."
+    },
+    {
+      "id": "rev-expand-authored-identity-giap",
+      "stage": 4,
+      "subperiod": 1,
+      "type": "choice",
+      "topic": "figures",
+      "level": "understand",
+      "sourceIds": [
+        "modern-giap"
+      ],
+      "prompt": "Vị chỉ huy chiến dịch trong hồ sơ năm 1954 là ai?",
+      "presentation": "identity",
+      "clues": [
+        "Là một nhà lãnh đạo quân sự trong kháng chiến.",
+        "Giữ chức Tổng Tư lệnh.",
+        "Là chỉ huy trưởng Chiến dịch Điện Biên Phủ."
+      ],
+      "options": [
+        "Huỳnh Tấn Phát",
+        "Nguyễn Văn Cừ",
+        "Võ Nguyên Giáp",
+        "Trần Đại Nghĩa"
+      ],
+      "answer": 2,
+      "explanation": "Võ Nguyên Giáp: Là một nhà lãnh đạo quân sự trong kháng chiến. Giữ chức Tổng Tư lệnh. Là chỉ huy trưởng Chiến dịch Điện Biên Phủ.",
+      "optionExplanations": [
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ.",
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ.",
+        "Khớp các manh mối: Là một nhà lãnh đạo quân sự trong kháng chiến.; Giữ chức Tổng Tư lệnh.; Là chỉ huy trưởng Chiến dịch Điện Biên Phủ.",
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ."
+      ],
+      "hint": "Bạn có thể mở lần lượt các manh mối, rồi đối chiếu cả ba thay vì dựa vào một từ quen thuộc.",
+      "pitfall": "Đừng đồng nhất những nhân vật gần tên, cùng thời hoặc cùng hoạt động trong một lĩnh vực."
+    },
+    {
+      "id": "rev-expand-authored-identity-binh",
+      "stage": 4,
+      "subperiod": 2,
+      "type": "choice",
+      "topic": "figures",
+      "level": "understand",
+      "sourceIds": [
+        "prg",
+        "paris1973"
+      ],
+      "prompt": "Nữ chính khách trong hồ sơ về Hội nghị Paris là ai?",
+      "presentation": "identity",
+      "clues": [
+        "Hoạt động trong bối cảnh đấu tranh thống nhất đất nước.",
+        "Giữ chức Bộ trưởng Ngoại giao Chính phủ Cách mạng lâm thời.",
+        "Dẫn đầu phái đoàn của chính phủ này tại Hội nghị Paris."
+      ],
+      "options": [
+        "Nguyễn Thị Định",
+        "Sương Nguyệt Anh",
+        "Thái Thị Liên",
+        "Nguyễn Thị Bình"
+      ],
+      "answer": 3,
+      "explanation": "Nguyễn Thị Bình: Hoạt động trong bối cảnh đấu tranh thống nhất đất nước. Giữ chức Bộ trưởng Ngoại giao Chính phủ Cách mạng lâm thời. Dẫn đầu phái đoàn của chính phủ này tại Hội nghị Paris.",
+      "optionExplanations": [
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ.",
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ.",
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ.",
+        "Khớp các manh mối: Hoạt động trong bối cảnh đấu tranh thống nhất đất nước.; Giữ chức Bộ trưởng Ngoại giao Chính phủ Cách mạng lâm thời.; Dẫn đầu phái đoàn của chính phủ này tại Hội nghị Paris."
+      ],
+      "hint": "Bạn có thể mở lần lượt các manh mối, rồi đối chiếu cả ba thay vì dựa vào một từ quen thuộc.",
+      "pitfall": "Đừng đồng nhất những nhân vật gần tên, cùng thời hoặc cùng hoạt động trong một lĩnh vực."
+    },
+    {
+      "id": "rev-expand-authored-identity-truongchinh",
+      "stage": 5,
+      "subperiod": 0,
+      "type": "choice",
+      "topic": "figures",
+      "level": "understand",
+      "sourceIds": [
+        "unification1976"
+      ],
+      "prompt": "Người giữ chức trách bầu cử toàn quốc trong hồ sơ năm 1976 là ai?",
+      "presentation": "identity",
+      "clues": [
+        "Gắn với tiến trình thống nhất Nhà nước sau năm 1975.",
+        "Tham gia tổ chức cuộc Tổng tuyển cử chung năm 1976.",
+        "Là Chủ tịch Hội đồng bầu cử toàn quốc; Phạm Hùng là Phó Chủ tịch."
+      ],
+      "options": [
+        "Trường Chinh",
+        "Phạm Hùng",
+        "Phạm Văn Đồng",
+        "Võ Văn Kiệt"
+      ],
+      "answer": 0,
+      "explanation": "Trường Chinh: Gắn với tiến trình thống nhất Nhà nước sau năm 1975. Tham gia tổ chức cuộc Tổng tuyển cử chung năm 1976. Là Chủ tịch Hội đồng bầu cử toàn quốc; Phạm Hùng là Phó Chủ tịch.",
+      "optionExplanations": [
+        "Khớp các manh mối: Gắn với tiến trình thống nhất Nhà nước sau năm 1975.; Tham gia tổ chức cuộc Tổng tuyển cử chung năm 1976.; Là Chủ tịch Hội đồng bầu cử toàn quốc; Phạm Hùng là Phó Chủ tịch.",
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ.",
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ.",
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ."
+      ],
+      "hint": "Bạn có thể mở lần lượt các manh mối, rồi đối chiếu cả ba thay vì dựa vào một từ quen thuộc.",
+      "pitfall": "Đừng đồng nhất những nhân vật gần tên, cùng thời hoặc cùng hoạt động trong một lĩnh vực."
+    },
+    {
+      "id": "rev-expand-authored-identity-nguyenvanlinh",
+      "stage": 5,
+      "subperiod": 2,
+      "type": "choice",
+      "topic": "figures",
+      "level": "understand",
+      "sourceIds": [
+        "doimoi"
+      ],
+      "prompt": "Người được Trung ương khóa VI bầu làm Tổng Bí thư vào tháng 12/1986 là ai?",
+      "presentation": "identity",
+      "clues": [
+        "Hoạt động lãnh đạo trong bối cảnh khởi đầu Đổi mới.",
+        "Gắn với Đại hội VI của Đảng năm 1986.",
+        "Được Ban Chấp hành Trung ương khóa VI bầu làm Tổng Bí thư tại Hội nghị lần thứ nhất."
+      ],
+      "options": [
+        "Võ Văn Kiệt",
+        "Nguyễn Văn Linh",
+        "Trường Chinh",
+        "Phan Văn Khải"
+      ],
+      "answer": 1,
+      "explanation": "Nguyễn Văn Linh: Hoạt động lãnh đạo trong bối cảnh khởi đầu Đổi mới. Gắn với Đại hội VI của Đảng năm 1986. Được Ban Chấp hành Trung ương khóa VI bầu làm Tổng Bí thư tại Hội nghị lần thứ nhất.",
+      "optionExplanations": [
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ.",
+        "Khớp các manh mối: Hoạt động lãnh đạo trong bối cảnh khởi đầu Đổi mới.; Gắn với Đại hội VI của Đảng năm 1986.; Được Ban Chấp hành Trung ương khóa VI bầu làm Tổng Bí thư tại Hội nghị lần thứ nhất.",
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ.",
+        "Tên này không khớp đầy đủ chức trách, thời điểm và hoạt động trong hồ sơ."
+      ],
+      "hint": "Bạn có thể mở lần lượt các manh mối, rồi đối chiếu cả ba thay vì dựa vào một từ quen thuộc.",
+      "pitfall": "Đừng đồng nhất những nhân vật gần tên, cùng thời hoặc cùng hoạt động trong một lĩnh vực."
+    }
+  ],
+  "sources": {}
+}

@@ -1,0 +1,1794 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-08",
+  "questions": [
+    {
+      "id": "rev-expand-dynasty-0-victory-and-state",
+      "stage": 2,
+      "subperiod": 0,
+      "topic": "government",
+      "level": "apply",
+      "type": "choice",
+      "prompt": "Một sơ đồ tách Bạch Đằng năm 938 khỏi việc Ngô Quyền xưng vương năm 939. Cách tách này giúp hiểu điều gì?",
+      "explanation": "Một diễn biến quân sự có thể mở đường cho thay đổi chính trị; hai quá trình cần được theo dõi riêng trong niên biểu.",
+      "pitfall": "Đừng xem chiến thắng quân sự và việc dựng bộ máy nhà nước là một hành động duy nhất.",
+      "hint": "Xác định mốc nào nói về chiến trận, mốc nào nói về ngôi vua và tổ chức triều đình.",
+      "sourceIds": [
+        "ngo938",
+        "ngodinhmuseum"
+      ],
+      "options": [
+        "Đánh thắng ngoại xâm và tổ chức chính quyền là những bước có liên hệ nhưng khác nội dung.",
+        "Năm 938 mới xuất hiện các quan văn võ, còn năm 939 chỉ diễn ra một trận đánh.",
+        "Việc xưng vương chứng tỏ đến năm 939 Nam Hán vẫn giữ quyền cai trị ở Cổ Loa.",
+        "Hai mốc khác nhau cho thấy có hai người mang tên Ngô Quyền."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Chiến thắng tạo điều kiện cho việc xây dựng chính quyền; bước sau thể hiện qua ngôi vương, kinh đô và thiết chế.",
+        "Phương án đã đảo nội dung hai mốc.",
+        "Tư liệu không dùng mốc 939 để xác nhận Nam Hán còn cai trị tại Cổ Loa.",
+        "Hai mốc nói về các hoạt động khác nhau của cùng Ngô Quyền."
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-0-reading-institutions",
+      "stage": 2,
+      "subperiod": 0,
+      "topic": "government",
+      "level": "understand",
+      "type": "match",
+      "prompt": "Ghép mỗi chi tiết về triều Ngô với phương diện tổ chức nhà nước mà nó phản ánh.",
+      "explanation": "Các chi tiết về quan chức, nghi lễ và kinh đô cho thấy việc xây dựng chính quyền qua nhiều mặt.",
+      "pitfall": "Nghi lễ hay tên kinh đô không tự mô tả đầy đủ quyền kiểm soát trên mọi địa phương.",
+      "hint": "Đọc công dụng của từng thiết chế thay vì chỉ nhớ ba cụm từ.",
+      "sourceIds": [
+        "ngodinhmuseum"
+      ],
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Đặt quan văn, quan võ",
+          "right": "Tổ chức nhân sự phục vụ việc cai trị"
+        },
+        {
+          "id": "p2",
+          "left": "Quy định nghi lễ triều đình",
+          "right": "Xây dựng quy tắc và nghi thức của vương triều"
+        },
+        {
+          "id": "p3",
+          "left": "Chọn Cổ Loa làm nơi đóng đô",
+          "right": "Xác lập trung tâm chính trị"
+        }
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-0-power-after-founder",
+      "stage": 2,
+      "subperiod": 0,
+      "topic": "government",
+      "level": "understand",
+      "type": "truefalse",
+      "prompt": "Từ đoạn đọc, đánh giá những cách lý giải sự suy yếu của chính quyền Ngô.",
+      "explanation": "Đoạn đọc gợi một quá trình phân tán quyền lực trong nước, không mô tả một lần tái chiếm của Nam Hán.",
+      "pitfall": "Phân biệt khủng hoảng chính quyền trong nước với mất độc lập trước ngoại xâm.",
+      "hint": "Kiểm tra xem nhận định nào thực sự được nêu, nhận định nào tự thêm một cuộc tái xâm lược.",
+      "sourceIds": [
+        "ngodinhmuseum",
+        "militaryearly"
+      ],
+      "passage": "Tư liệu tổng hợp: Ngô Quyền mất năm 944. Sau đó tranh chấp trong triều và sự nổi lên của các thế lực địa phương làm chính quyền suy yếu, dẫn đến cục diện cát cứ giữa thế kỷ X.",
+      "statements": [
+        {
+          "text": "Sự suy yếu cần được xem xét ở cả tranh chấp trong triều lẫn quyền lực địa phương.",
+          "answer": true,
+          "explanation": "Đoạn đọc nêu hai nhóm diễn biến cùng tác động đến chính quyền."
+        },
+        {
+          "text": "Có thể suy ra đất nước lập tức trở lại dưới quyền Nam Hán sau năm 944.",
+          "answer": false,
+          "explanation": "Suy yếu và cát cứ không đồng nghĩa với việc một triều đình bên ngoài tái lập đô hộ."
+        },
+        {
+          "text": "Cát cứ là một hệ quả chính trị của quá trình suy yếu quyền lực trung ương.",
+          "answer": true,
+          "explanation": "Các thế lực địa phương phát triển khi khả năng quản lý thống nhất suy giảm."
+        }
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-1-tran-lam-alliance",
+      "stage": 2,
+      "subperiod": 1,
+      "topic": "figures",
+      "level": "understand",
+      "type": "choice",
+      "prompt": "Vai trò nào của Trần Lãm được nêu trong quá trình Đinh Bộ Lĩnh tập hợp lực lượng?",
+      "explanation": "Quá trình chấm dứt cát cứ còn có việc liên kết lực lượng, bên cạnh những cuộc đánh dẹp.",
+      "pitfall": "Đừng chỉ nhớ một người chiến thắng rồi bỏ qua những lực lượng đã tham gia quá trình thống nhất.",
+      "hint": "Tìm địa bàn và mối liên hệ của Trần Lãm trong phần nhân vật.",
+      "sourceIds": [
+        "militaryearly"
+      ],
+      "options": [
+        "Vị vua lập nhà Đinh và đặt quốc hiệu Đại Cồ Việt.",
+        "Người đưa kinh đô từ Hoa Lư ra Thăng Long.",
+        "Tướng nhà Tống tiến công Đại Cồ Việt năm 981.",
+        "Thủ lĩnh Bố Hải Khẩu liên kết với Đinh Bộ Lĩnh."
+      ],
+      "answer": 3,
+      "optionExplanations": [
+        "Đây là vai trò của Đinh Bộ Lĩnh.",
+        "Việc dời đô năm 1010 gắn với Lý Thái Tổ.",
+        "Vai trò được đoạn đọc nêu không thuộc lực lượng nhà Tống.",
+        "Trần Lãm là một đầu mối liên kết lực lượng, không phải người sáng lập triều Đinh."
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-1-places-and-functions",
+      "stage": 2,
+      "subperiod": 1,
+      "topic": "government",
+      "level": "understand",
+      "type": "match",
+      "prompt": "Ghép tên địa bàn hoặc quốc hiệu với ý nghĩa của nó trong bài về cát cứ.",
+      "explanation": "Tên căn cứ, địa bàn của một thủ lĩnh và quốc hiệu thuộc những loại thông tin khác nhau.",
+      "pitfall": "Không coi mọi địa danh trong bài đều là kinh đô hoặc tên của một quốc gia.",
+      "hint": "Xác định từng tên đang chỉ một nơi chốn hay tên nước.",
+      "sourceIds": [
+        "militaryearly",
+        "dinhunification",
+        "nationalnames"
+      ],
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Hoa Lư",
+          "right": "Căn cứ của lực lượng do Đinh Bộ Lĩnh đứng đầu"
+        },
+        {
+          "id": "p2",
+          "left": "Bố Hải Khẩu",
+          "right": "Địa bàn gắn với thủ lĩnh Trần Lãm"
+        },
+        {
+          "id": "p3",
+          "left": "Đại Cồ Việt",
+          "right": "Quốc hiệu được đặt khi triều Đinh thành lập năm 968"
+        }
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-1-unification-process",
+      "stage": 2,
+      "subperiod": 1,
+      "topic": "government",
+      "level": "apply",
+      "type": "truefalse",
+      "prompt": "Một bản tóm tắt về mười hai sứ quân có các nhận định sau. Hãy đối chiếu với đoạn đọc.",
+      "explanation": "Bài học cần thể hiện chiều chuyển biến từ phân tán sang thống nhất, thay vì chỉ liệt kê các tên thủ lĩnh.",
+      "pitfall": "Không đảo mốc kết thúc một cục diện thành mốc mở đầu của nó.",
+      "hint": "Theo dõi động từ chỉ quá trình: kiểm soát riêng, tập hợp, chấm dứt, lên ngôi.",
+      "sourceIds": [
+        "militaryearly",
+        "dinhunification",
+        "nationalnames"
+      ],
+      "passage": "Tư liệu tổng hợp: Sau khi Ngô Xương Văn mất năm 965, các thủ lĩnh kiểm soát những vùng riêng. Đinh Bộ Lĩnh từ Hoa Lư tập hợp lực lượng, chấm dứt cục diện cát cứ và lên ngôi năm 968.",
+      "statements": [
+        {
+          "text": "Cát cứ phản ánh việc quyền quản lý đất nước bị phân tán.",
+          "answer": true,
+          "explanation": "Mỗi thủ lĩnh nắm một vùng và thiếu trung ương đủ sức quản lý thống nhất."
+        },
+        {
+          "text": "Năm 968 là mốc bắt đầu cục diện mười hai sứ quân.",
+          "answer": false,
+          "explanation": "Theo đoạn đọc, năm 968 gắn với kết quả chấm dứt cát cứ và lập triều Đinh."
+        },
+        {
+          "text": "Tập hợp lực lượng và xây dựng một chính quyền thống nhất là hai phần gắn với quá trình này.",
+          "answer": true,
+          "explanation": "Đoạn đọc nối hoạt động của Đinh Bộ Lĩnh với kết quả chính trị năm 968."
+        }
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-2-coin-evidence",
+      "stage": 2,
+      "subperiod": 2,
+      "topic": "society",
+      "level": "apply",
+      "type": "choice",
+      "prompt": "Một trưng bày giới thiệu đồng tiền thường gọi là Thái Bình hưng bảo thời Đinh. Kết luận nào phù hợp nhất với loại tư liệu này?",
+      "explanation": "Tiền cổ là chứng cứ vật chất có giá trị, nhưng phạm vi kết luận phải tương xứng với thông tin mà hiện vật cung cấp.",
+      "pitfall": "Không suy từ một di vật ra mọi mặt của nhà nước và đời sống.",
+      "hint": "Phân biệt điều quan sát được ở tiền với những dữ kiện khác cần nguồn riêng.",
+      "sourceIds": [
+        "dinhcoin",
+        "ngodinhmuseum"
+      ],
+      "options": [
+        "Tên thường gọi của đồng tiền chứng minh mọi chi tiết cách đọc chữ đều đã hết tranh luận.",
+        "Một đồng tiền đủ cho biết mức sống của toàn bộ dân cư thời Đinh.",
+        "Đây là một di vật để tìm hiểu hoạt động đúc tiền và kinh tế thời Đinh.",
+        "Chỉ từ đồng tiền có thể xác định chính xác biên giới Đại Cồ Việt."
+      ],
+      "answer": 2,
+      "optionExplanations": [
+        "Nguồn nghiên cứu còn thảo luận cách đọc chữ Thái hay Đại trên tiền.",
+        "Mức sống toàn dân cần nhiều loại chứng cứ hơn một hiện vật.",
+        "Di vật tiền tệ cung cấp thông tin về việc đúc tiền; cần kết hợp thêm các nguồn khác để hiểu kinh tế.",
+        "Vật lưu thông không tự xác định đường biên quốc gia."
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-2-dinh-lien-diplomacy",
+      "stage": 2,
+      "subperiod": 2,
+      "topic": "diplomacy",
+      "level": "remember",
+      "type": "choice",
+      "prompt": "Trong bài về triều Đinh, Đinh Liễn được giới thiệu ở vai trò đối ngoại nào?",
+      "explanation": "Việc xây dựng nhà nước thời Đinh có cả tổ chức trong nước và quan hệ với triều đình bên ngoài.",
+      "pitfall": "Phân biệt hoạt động sứ bộ với chức năng chỉ huy quân sự hoặc việc dời đô.",
+      "hint": "Tìm nhân vật mang danh xưng Nam Việt vương và công việc gắn với ông.",
+      "sourceIds": [
+        "dinhunification"
+      ],
+      "options": [
+        "Dời đô từ Hoa Lư ra Thăng Long.",
+        "Lãnh đạo khởi nghĩa Lam Sơn.",
+        "Tổ chức cải cách hành chính cấp tỉnh năm 1831–1832.",
+        "Tham gia các sứ bộ giao hảo với nhà Tống."
+      ],
+      "answer": 3,
+      "optionExplanations": [
+        "Dời đô ra Thăng Long thuộc thời Lý.",
+        "Lam Sơn do Lê Lợi lãnh đạo ở thế kỷ XV.",
+        "Cải cách này thuộc triều Minh Mệnh, xa sau thời Đinh.",
+        "Vai trò đối ngoại của Đinh Liễn được ghi cùng danh xưng Nam Việt vương."
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-2-central-state",
+      "stage": 2,
+      "subperiod": 2,
+      "topic": "government",
+      "level": "understand",
+      "type": "truefalse",
+      "prompt": "Đọc đoạn mô tả và đánh giá các nhận định về việc tổ chức nhà nước thời Đinh.",
+      "explanation": "Nhà nước được tìm hiểu qua quốc hiệu, kinh đô và các thiết chế, không chỉ qua tên vua.",
+      "pitfall": "Đừng dùng quốc hiệu, kinh đô và tên triều đại thay thế cho nhau.",
+      "hint": "Chia thông tin trong đoạn thành tên nước, nơi đặt triều đình và công cụ quản lý.",
+      "sourceIds": [
+        "dinhunification",
+        "nationalnames",
+        "ngodinhmuseum"
+      ],
+      "passage": "Tư liệu tổng hợp: Triều Đinh đặt kinh đô tại Hoa Lư, tổ chức quan văn võ và quân đội để củng cố quyền lực trung ương. Quốc hiệu Đại Cồ Việt được sử dụng từ mốc lập triều năm 968.",
+      "statements": [
+        {
+          "text": "Bộ máy quan lại và quân đội là những công cụ củng cố quyền lực triều đình.",
+          "answer": true,
+          "explanation": "Đoạn đọc gắn việc tổ chức hai lực lượng này với quyền lực trung ương."
+        },
+        {
+          "text": "Đại Cồ Việt là tên kinh đô, còn Hoa Lư là tên nước.",
+          "answer": false,
+          "explanation": "Đại Cồ Việt là quốc hiệu; Hoa Lư là kinh đô."
+        },
+        {
+          "text": "Lập triều mới chỉ có ý nghĩa đổi tên người đứng đầu, không liên quan tổ chức cai trị.",
+          "answer": false,
+          "explanation": "Đoạn đọc còn nêu việc tổ chức quan lại, quân đội và trung tâm chính trị."
+        }
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-2-crisis-transition",
+      "stage": 2,
+      "subperiod": 2,
+      "topic": "events",
+      "level": "understand",
+      "type": "order",
+      "prompt": "Sắp xếp các bước từ việc lập triều Đinh đến cuộc chuyển ngôi Tiền Lê.",
+      "explanation": "Nhà Đinh được xây dựng sau thống nhất cát cứ; biến cố trong triều năm 979 mở ra khủng hoảng trước cuộc chuyển ngôi năm 980.",
+      "pitfall": "Không đồng nhất năm triều đình khủng hoảng với năm Lê Hoàn lên ngôi.",
+      "hint": "Đặt mốc thành lập trước biến cố kế vị, rồi mới tới triều đại tiếp theo.",
+      "sourceIds": [
+        "dinhunification",
+        "lehoan"
+      ],
+      "items": [
+        {
+          "id": "e1",
+          "text": "Đinh Bộ Lĩnh lập triều Đinh năm 968"
+        },
+        {
+          "id": "e2",
+          "text": "Đinh Tiên Hoàng và Đinh Liễn bị sát hại năm 979"
+        },
+        {
+          "id": "e3",
+          "text": "Lê Hoàn lên ngôi năm 980"
+        }
+      ],
+      "correctOrder": [
+        "e1",
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-2-people-transition",
+      "stage": 2,
+      "subperiod": 2,
+      "topic": "figures",
+      "level": "understand",
+      "type": "match",
+      "prompt": "Ghép nhân vật với vai trò cụ thể trong nhà Đinh và cuộc chuyển tiếp sang Tiền Lê.",
+      "explanation": "Ba vai trò phản ánh sáng lập vương triều, hoạt động đối ngoại và chuyển tiếp chính quyền.",
+      "pitfall": "Không gộp các nhân vật cùng xuất hiện trong một thời kỳ thành cùng một chức năng.",
+      "hint": "Dựa vào nhiệm vụ và mốc chuyển tiếp, thay vì chỉ ghép theo họ tên.",
+      "sourceIds": [
+        "dinhunification",
+        "lehoan"
+      ],
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Đinh Tiên Hoàng",
+          "right": "Người sáng lập triều Đinh sau khi chấm dứt cát cứ"
+        },
+        {
+          "id": "p2",
+          "left": "Đinh Liễn",
+          "right": "Nam Việt vương tham gia việc giao hảo với nhà Tống"
+        },
+        {
+          "id": "p3",
+          "left": "Lê Hoàn",
+          "right": "Người lên ngôi năm 980 sau khủng hoảng của triều Đinh"
+        }
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-3-duong-thai-hau",
+      "stage": 2,
+      "subperiod": 3,
+      "topic": "figures",
+      "level": "understand",
+      "type": "choice",
+      "prompt": "Vai trò của Dương Thái hậu trong tình thế năm 980 được bài học giới thiệu như thế nào?",
+      "explanation": "Tìm hiểu nhân vật cần gắn quyết định với tình thế đương thời và nhiệm vụ bảo vệ đất nước.",
+      "pitfall": "Không tách quyết định chuyển ngôi khỏi bối cảnh khủng hoảng và nguy cơ chiến tranh.",
+      "hint": "Đọc đồng thời phần bối cảnh và phần nhân vật của bài.",
+      "sourceIds": [
+        "lehoan"
+      ],
+      "options": [
+        "Lãnh đạo khởi nghĩa chống quân Minh từ Lam Sơn.",
+        "Đặt quốc hiệu Đại Việt và dời đô ra Thăng Long.",
+        "Sáng lập chính quyền Mạc tại Thăng Long.",
+        "Ủng hộ việc tôn Lê Hoàn lên ngôi khi đất nước đứng trước nguy cơ ngoại xâm."
+      ],
+      "answer": 3,
+      "optionExplanations": [
+        "Đây là bối cảnh của Lê Lợi ở thế kỷ XV.",
+        "Hai việc này thuộc thời Lý và cũng không diễn ra trong cùng một năm.",
+        "Nhà Mạc ra đời ở thế kỷ XVI.",
+        "Bài đọc đặt quyết định chính trị này vào bối cảnh nhà Tống chuẩn bị tiến công."
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-3-continuity-and-security",
+      "stage": 2,
+      "subperiod": 3,
+      "topic": "government",
+      "level": "understand",
+      "type": "truefalse",
+      "prompt": "Đánh giá các nhận định về tính tiếp nối và nhiệm vụ của triều Tiền Lê.",
+      "explanation": "Sự chuyển triều có cả yếu tố kế thừa trung tâm chính trị và yêu cầu ứng phó một tình thế mới.",
+      "pitfall": "Không xem một chiến thắng là lời giải cho mọi nhiệm vụ của nhà nước.",
+      "hint": "Kiểm tra nơi đóng đô và hai nhóm nhiệm vụ: chống ngoại xâm, xây dựng đất nước.",
+      "sourceIds": [
+        "lehoan",
+        "nationalnames",
+        "letichdien"
+      ],
+      "passage": "Tư liệu tổng hợp: Lê Hoàn lên ngôi năm 980, nhà Tiền Lê tiếp tục đóng đô ở Hoa Lư. Cuộc kháng chiến chống Tống năm 981 thắng lợi, sau đó triều đình tiếp tục chăm lo việc xây dựng đất nước.",
+      "statements": [
+        {
+          "text": "Thay đổi vương triều không nhất thiết đi kèm việc dời kinh đô.",
+          "answer": true,
+          "explanation": "Triều Tiền Lê tiếp tục sử dụng Hoa Lư."
+        },
+        {
+          "text": "Thắng lợi năm 981 cho phép bỏ qua hoàn toàn việc tổ chức chính quyền và sản xuất.",
+          "answer": false,
+          "explanation": "Bảo vệ độc lập không thay thế nhiệm vụ quản lý và xây dựng đất nước."
+        },
+        {
+          "text": "Trong giai đoạn này, nhiệm vụ bảo vệ độc lập đi cùng việc duy trì một chính quyền trong nước.",
+          "answer": true,
+          "explanation": "Bài đọc đồng thời mô tả kháng chiến và bộ máy quân chủ."
+        }
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-3-state-defense-production",
+      "stage": 2,
+      "subperiod": 3,
+      "topic": "events",
+      "level": "understand",
+      "type": "order",
+      "prompt": "Sắp xếp các mốc để thấy nhiệm vụ xây dựng và bảo vệ đất nước thời Tiền Lê.",
+      "explanation": "Các mốc lần lượt phản ánh chuyển ngôi, bảo vệ độc lập, khuyến nông rồi một lần chuyển triều về sau.",
+      "pitfall": "Không đặt lễ tịch điền trước cuộc kháng chiến hoặc xem lễ ấy là mốc kết thúc triều Tiền Lê.",
+      "hint": "Phân biệt nội dung chính trị, quân sự và sản xuất, sau đó đọc thứ tự thời gian.",
+      "sourceIds": [
+        "lehoan",
+        "letichdien",
+        "ly"
+      ],
+      "items": [
+        {
+          "id": "e1",
+          "text": "Lê Hoàn lên ngôi năm 980"
+        },
+        {
+          "id": "e2",
+          "text": "Kháng chiến chống Tống thắng lợi năm 981"
+        },
+        {
+          "id": "e3",
+          "text": "Lê Hoàn cày tịch điền ở Đọi Sơn năm 987"
+        },
+        {
+          "id": "e4",
+          "text": "Triều Lý thay nhà Tiền Lê năm 1009"
+        }
+      ],
+      "correctOrder": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-4-quoc-hieu-vs-dynasty",
+      "stage": 2,
+      "subperiod": 4,
+      "topic": "government",
+      "level": "apply",
+      "type": "choice",
+      "prompt": "Một hiện vật được ghi là “thời Lý, quốc hiệu Đại Việt”. Vì sao hai tên này có thể cùng xuất hiện?",
+      "explanation": "Tên triều đại giúp xác định dòng vua; quốc hiệu là tên của nhà nước trong một giai đoạn.",
+      "pitfall": "Không coi mọi tên riêng trong niên biểu đều thuộc cùng một loại.",
+      "hint": "Xác định mỗi tên đang trả lời câu hỏi “triều nào?” hay “nước mang tên gì?”.",
+      "sourceIds": [
+        "ly",
+        "nationalnames"
+      ],
+      "options": [
+        "Đại Việt là tên riêng của Lý Thường Kiệt.",
+        "Tên triều đại phải đổi mỗi lần kinh đô được sửa chữa.",
+        "Lý là tên vương triều, còn Đại Việt là quốc hiệu được dùng từ năm 1054.",
+        "Lý và Đại Việt là tên của hai nước hoàn toàn tách biệt."
+      ],
+      "answer": 2,
+      "optionExplanations": [
+        "Đại Việt là quốc hiệu, không phải tên một nhân vật.",
+        "Không có quy tắc như vậy trong nội dung bài học.",
+        "Hai tên mô tả hai loại thông tin khác nhau của cùng bối cảnh lịch sử.",
+        "Tư liệu không trình bày đây là hai nước tách biệt."
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-4-roles-of-three-ly",
+      "stage": 2,
+      "subperiod": 4,
+      "topic": "figures",
+      "level": "remember",
+      "type": "match",
+      "prompt": "Ghép ba nhân vật thời Lý với công việc tiêu biểu của từng người.",
+      "explanation": "Các vai trò thuộc ba mặt: xây dựng trung tâm chính trị, quốc hiệu và bảo vệ đất nước.",
+      "pitfall": "Không ghép mọi sự kiện thời Lý vào một vị vua hoặc một mốc 1010.",
+      "hint": "Phân loại công việc trước khi ghép tên nhân vật.",
+      "sourceIds": [
+        "ly",
+        "nationalnames",
+        "militaryearly"
+      ],
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Lý Thái Tổ",
+          "right": "Lập triều Lý và quyết định chuyển kinh đô ra Thăng Long"
+        },
+        {
+          "id": "p2",
+          "left": "Lý Thánh Tông",
+          "right": "Đổi quốc hiệu thành Đại Việt"
+        },
+        {
+          "id": "p3",
+          "left": "Lý Thường Kiệt",
+          "right": "Tướng lĩnh trong cuộc chiến chống Tống 1075–1077"
+        }
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-4-agriculture-and-learning",
+      "stage": 2,
+      "subperiod": 4,
+      "topic": "society",
+      "level": "understand",
+      "type": "truefalse",
+      "prompt": "Từ đoạn đọc về chính sách thời Lý, đánh giá các nhận định sau.",
+      "explanation": "Thành tựu ở một thiết chế cần được đọc đúng phạm vi; không suy diễn thành điều kiện chung của toàn xã hội.",
+      "pitfall": "Phân biệt sự xuất hiện của một cơ sở với mức phổ cập của lĩnh vực đó.",
+      "hint": "Tìm bằng chứng trực tiếp cho từng kết luận; chú ý những từ tuyệt đối như “mọi người”.",
+      "sourceIds": [
+        "ly"
+      ],
+      "passage": "Tư liệu tổng hợp: Triều đình thời Lý quan tâm đến nông nghiệp và đê điều, đồng thời phát triển giáo dục với Văn Miếu, Quốc Tử Giám và củng cố hệ thống luật pháp.",
+      "statements": [
+        {
+          "text": "Xây đê và khuyến nông phản ánh sự quan tâm đến sản xuất.",
+          "answer": true,
+          "explanation": "Hai hoạt động này gắn với điều kiện canh tác và tổ chức sản xuất nông nghiệp."
+        },
+        {
+          "text": "Việc có Văn Miếu, Quốc Tử Giám đủ chứng minh mọi người dân đều được đi học.",
+          "answer": false,
+          "explanation": "Sự tồn tại của một cơ sở giáo dục không tự chứng minh mức tiếp cận của toàn dân."
+        },
+        {
+          "text": "Có thể tìm hiểu xây dựng đất nước thời Lý qua nhiều lĩnh vực ngoài quân sự.",
+          "answer": true,
+          "explanation": "Đoạn đọc có cả nông nghiệp, giáo dục và luật pháp."
+        }
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-4-two-evidence-fields",
+      "stage": 2,
+      "subperiod": 4,
+      "topic": "society",
+      "level": "apply",
+      "type": "choice",
+      "prompt": "Khi tìm hiểu việc xây dựng đất nước thời Lý, vì sao nên đặt tư liệu về đê điều cạnh tư liệu về giáo dục?",
+      "explanation": "Đọc lịch sử theo nhiều loại tư liệu giúp tránh thu hẹp một triều đại thành danh sách các trận đánh.",
+      "pitfall": "Bổ sung góc nhìn không có nghĩa đồng nhất các lĩnh vực hoặc coi đã bao quát mọi vấn đề.",
+      "hint": "Nêu riêng nhu cầu xã hội mà mỗi nhóm chính sách đáp ứng.",
+      "sourceIds": [
+        "ly"
+      ],
+      "options": [
+        "Để bỏ phần quân sự vì hai loại tư liệu đã giải thích toàn bộ lịch sử thời Lý.",
+        "Để thấy triều đình đồng thời giải quyết những nhu cầu thuộc sản xuất và đào tạo.",
+        "Để kết luận đê điều là tên khác của Quốc Tử Giám.",
+        "Để chứng minh chính sách kinh tế và giáo dục có cùng đối tượng, cùng cách thực hiện."
+      ],
+      "answer": 1,
+      "optionExplanations": [
+        "Không có một cặp tư liệu nào thay thế toàn bộ các lĩnh vực lịch sử.",
+        "Hai nhóm tư liệu phản ánh những mặt bổ sung của việc tổ chức quốc gia.",
+        "Đê điều là công trình liên quan nước và canh tác, không phải tên trường học.",
+        "Hai lĩnh vực có liên hệ nhưng không đồng nhất về đối tượng và phương thức."
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-4-policy-and-field",
+      "stage": 2,
+      "subperiod": 4,
+      "topic": "government",
+      "level": "understand",
+      "type": "match",
+      "prompt": "Ghép thiết chế hoặc chính sách được nguồn bảo tàng giới thiệu với lĩnh vực phù hợp.",
+      "explanation": "Luật, cơ sở giáo dục và công trình thủy lợi là ba dấu vết khác nhau của hoạt động tổ chức quốc gia thời Lý.",
+      "pitfall": "Tên một cơ quan hoặc văn bản không phải tên một vương triều mới.",
+      "hint": "Dựa vào chức năng của văn bản, trường học và công trình.",
+      "sourceIds": [
+        "ly"
+      ],
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Hình Thư",
+          "right": "Luật pháp"
+        },
+        {
+          "id": "p2",
+          "left": "Văn Miếu – Quốc Tử Giám",
+          "right": "Giáo dục và đào tạo"
+        },
+        {
+          "id": "p3",
+          "left": "Hệ thống đê điều",
+          "right": "Thủy lợi và nông nghiệp"
+        }
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-5-thai-tong-1258",
+      "stage": 2,
+      "subperiod": 5,
+      "topic": "figures",
+      "level": "remember",
+      "type": "choice",
+      "prompt": "Trong bài về triều Trần, Trần Thái Tông được giới thiệu với vai trò nào ở mốc năm 1258?",
+      "explanation": "Cần phân biệt vị vua đầu triều Trần với các tướng lĩnh và các nhân vật thuộc giai đoạn sau.",
+      "pitfall": "Không dùng riêng tên gọi “nhà Trần” để thay thế việc xác định vai trò của từng người.",
+      "hint": "Tìm nhân vật vừa là vua đầu triều, vừa được gắn với mốc 1258.",
+      "sourceIds": [
+        "mongol1258",
+        "tran"
+      ],
+      "options": [
+        "Người sáng lập triều Hồ và đặt quốc hiệu Đại Ngu.",
+        "Lãnh đạo khởi nghĩa Lam Sơn từ năm 1418.",
+        "Nghệ nhân đứng tên trên đồ gốm thời Mạc.",
+        "Vị vua đầu triều Trần tham gia chỉ huy kháng chiến."
+      ],
+      "answer": 3,
+      "optionExplanations": [
+        "Đây là vai trò của Hồ Quý Ly trong bối cảnh khác.",
+        "Lê Lợi gắn với khởi nghĩa Lam Sơn.",
+        "Đặng Huyền Thông là nghệ nhân được bài thời Mạc nhắc đến.",
+        "Bài học liên hệ Trần Thái Tông với cuộc kháng chiến năm 1258."
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-5-learning-and-culture",
+      "stage": 2,
+      "subperiod": 5,
+      "topic": "society",
+      "level": "understand",
+      "type": "match",
+      "prompt": "Ghép những nét đời sống thời Trần với phương diện mà chúng phản ánh.",
+      "explanation": "Chính quyền, kinh tế và văn hóa tạo nên những góc nhìn bổ sung khi tìm hiểu một thời kỳ.",
+      "pitfall": "Sự phát triển một lĩnh vực không có nghĩa các lĩnh vực còn lại không tồn tại hoặc ngừng biến đổi.",
+      "hint": "Đọc mỗi chi tiết theo hoạt động mà nó mô tả, thay vì chỉ theo niên đại.",
+      "sourceIds": [
+        "tran"
+      ],
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Quốc học viện",
+          "right": "Tổ chức giáo dục"
+        },
+        {
+          "id": "p2",
+          "left": "Chữ Nôm được sử dụng trong văn học",
+          "right": "Hoạt động sáng tác và biểu đạt bằng tiếng Việt"
+        },
+        {
+          "id": "p3",
+          "left": "Nông nghiệp và công thương nghiệp phát triển",
+          "right": "Hoạt động sản xuất và trao đổi"
+        }
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-5-development-and-defense",
+      "stage": 2,
+      "subperiod": 5,
+      "topic": "society",
+      "level": "apply",
+      "type": "choice",
+      "prompt": "Nếu chỉ kể ba cuộc kháng chiến khi giới thiệu thời Trần, phần nào trong bài học sẽ bị bỏ sót?",
+      "explanation": "Một bức tranh thời Trần cần cả hoạt động bảo vệ độc lập lẫn đời sống và thiết chế trong nước.",
+      "pitfall": "Không để phần quân sự thay thế toàn bộ lịch sử xã hội.",
+      "hint": "Đối chiếu các mục chính quyền, đời sống và nhân vật ngoài phần chiến tranh.",
+      "sourceIds": [
+        "tran"
+      ],
+      "options": [
+        "Những tư liệu chứng minh nhà Trần không có hoạt động văn hóa.",
+        "Việc tổ chức nhà nước, sản xuất, giáo dục và văn học trong đời sống Đại Việt.",
+        "Mọi thông tin về đối phương xâm lược trong cả ba cuộc chiến.",
+        "Toàn bộ các mốc niên đại đã nêu trong phần kháng chiến."
+      ],
+      "answer": 1,
+      "optionExplanations": [
+        "Bài có tư liệu về giáo dục và văn học, nên kết luận không có văn hóa là sai.",
+        "Bài học còn nêu nhiều mặt xây dựng quốc gia bên cạnh hoạt động quân sự.",
+        "Ba cuộc kháng chiến đã gắn với các đối phương được xác định.",
+        "Kể ba cuộc chiến vẫn có thể giữ các niên đại; vấn đề ở đây là thiếu lĩnh vực đời sống."
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-5-invasions-to-transition",
+      "stage": 2,
+      "subperiod": 5,
+      "topic": "events",
+      "level": "understand",
+      "type": "order",
+      "prompt": "Sắp xếp các mốc kháng chiến và chuyển triều sau đây.",
+      "explanation": "Ba cuộc kháng chiến thuộc thế kỷ XIII, trong khi cuộc chuyển sang nhà Hồ diễn ra muộn hơn.",
+      "pitfall": "Không xem hai năm 1287 và 1288 của cùng một cuộc kháng chiến là hai cuộc xâm lược riêng trong danh sách này.",
+      "hint": "Nhận diện khoảng năm của từng cuộc chiến trước khi xếp cùng mốc chuyển triều.",
+      "sourceIds": [
+        "tran",
+        "mongol1258",
+        "ho"
+      ],
+      "items": [
+        {
+          "id": "e1",
+          "text": "Kháng chiến chống Mông Cổ năm 1258"
+        },
+        {
+          "id": "e2",
+          "text": "Kháng chiến chống Nguyên năm 1285"
+        },
+        {
+          "id": "e3",
+          "text": "Cuộc kháng chiến chống Nguyên 1287–1288"
+        },
+        {
+          "id": "e4",
+          "text": "Nhà Hồ thay triều Trần năm 1400"
+        }
+      ],
+      "correctOrder": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-5-reading-war-range",
+      "stage": 2,
+      "subperiod": 5,
+      "topic": "wars",
+      "level": "apply",
+      "type": "choice",
+      "prompt": "Cách ghi “kháng chiến 1287–1288” nên được hiểu thế nào trong niên biểu đang học?",
+      "explanation": "Cần phân biệt khoảng thời gian của chiến dịch hoặc cuộc chiến với thời điểm một trận đánh cụ thể.",
+      "pitfall": "Không đếm số cuộc chiến bằng số năm xuất hiện trong nhãn thời gian.",
+      "hint": "Xem nhãn đang gọi tên cả cuộc kháng chiến hay một trận đánh.",
+      "sourceIds": [
+        "tran",
+        "bach1288object"
+      ],
+      "options": [
+        "Hai cuộc kháng chiến hoàn toàn riêng biệt, mỗi năm một cuộc.",
+        "Một trận đánh duy nhất kéo dài liên tục suốt hai năm.",
+        "Một mốc ước lượng không gắn với bất kỳ tư liệu nào.",
+        "Một cuộc kháng chiến có diễn biến qua hai năm dương lịch."
+      ],
+      "answer": 3,
+      "optionExplanations": [
+        "Trong cách phân kỳ của bài, đây là một cuộc kháng chiến, không phải hai cuộc riêng.",
+        "Khoảng năm của cuộc kháng chiến không có nghĩa một trận đánh diễn ra liên tục suốt thời gian đó.",
+        "Bài nêu nguồn cho các cuộc kháng chiến; một khoảng năm không tự là dấu hiệu thiếu tư liệu.",
+        "Khoảng năm cho biết tiến trình được theo dõi từ 1287 sang 1288."
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-6-dai-ngu-tay-do",
+      "stage": 2,
+      "subperiod": 6,
+      "topic": "government",
+      "level": "remember",
+      "type": "choice",
+      "prompt": "Cặp quốc hiệu – kinh đô nào đúng với triều Hồ trong bài học?",
+      "explanation": "Tên nước và nơi đặt kinh đô cần được gắn đúng với mốc chuyển triều năm 1400.",
+      "pitfall": "Đừng mặc định mọi triều đại ở thời kỳ này đều dùng một quốc hiệu và một kinh đô.",
+      "hint": "Tìm hai danh từ được giới thiệu trực tiếp trong mục chính quyền.",
+      "sourceIds": [
+        "ho"
+      ],
+      "options": [
+        "Đại Ngu – Tây Đô.",
+        "Đại Việt – Hoa Lư.",
+        "Đại Cồ Việt – Thăng Long.",
+        "Vạn Xuân – Huế."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Bài đọc xác định Đại Ngu là quốc hiệu và Tây Đô là kinh đô của triều Hồ.",
+        "Cặp này không mô tả thiết chế được nêu của triều Hồ.",
+        "Đây không phải cặp quốc hiệu – kinh đô của nhà Hồ.",
+        "Hai tên thuộc những bối cảnh khác nhau và không phải đáp án cho triều Hồ."
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-6-succession-and-health",
+      "stage": 2,
+      "subperiod": 6,
+      "topic": "figures",
+      "level": "understand",
+      "type": "match",
+      "prompt": "Ghép nhân vật hoặc cơ quan với vai trò trong bài về nhà Hồ.",
+      "explanation": "Người lập triều, người nối ngôi và cơ quan chuyên môn thuộc những vị trí khác nhau trong hoạt động của chính quyền.",
+      "pitfall": "Một cơ quan chăm sóc sức khỏe không phải tên một nhân vật hay một kinh đô.",
+      "hint": "Tách các thông tin về kế vị và hoạt động phục vụ đời sống.",
+      "sourceIds": [
+        "ho",
+        "horeforms"
+      ],
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Hồ Quý Ly",
+          "right": "Người sáng lập triều Hồ, sau làm thượng hoàng"
+        },
+        {
+          "id": "p2",
+          "left": "Hồ Hán Thương",
+          "right": "Vị vua nối ngôi từ năm 1401"
+        },
+        {
+          "id": "p3",
+          "left": "Quảng tế thự",
+          "right": "Cơ quan chữa bệnh cho dân được nhà Hồ lập"
+        }
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-6-examination-reading",
+      "stage": 2,
+      "subperiod": 6,
+      "topic": "society",
+      "level": "understand",
+      "type": "truefalse",
+      "prompt": "Đọc tư liệu về thi cử và đánh giá các nhận định.",
+      "explanation": "Tư liệu về quy chế giúp nhận diện thay đổi trong tuyển chọn nhân tài, nhưng không đủ để suy ra mức phổ cập giáo dục.",
+      "pitfall": "Phân biệt bổ sung nội dung thi với xóa bỏ hệ thống cũ hoặc phổ cập giáo dục.",
+      "hint": "Đọc kỹ quan hệ “bên cạnh” trong đoạn, rồi xét phạm vi của kết luận.",
+      "sourceIds": [
+        "hoexams"
+      ],
+      "passage": "Tư liệu tổng hợp theo bài của Bảo tàng Lịch sử Quốc gia: Năm 1404, Hồ Hán Thương quy định chu kỳ thi Hội và bổ sung phần thi chữ viết, toán pháp bên cạnh nội dung Nho học.",
+      "statements": [
+        {
+          "text": "Nội dung thi được mở rộng, không chỉ gồm việc đọc và làm văn theo kinh sách.",
+          "answer": true,
+          "explanation": "Đoạn đọc còn nêu chữ viết và toán pháp."
+        },
+        {
+          "text": "Việc thêm toán pháp có nghĩa toàn bộ nội dung Nho học bị bãi bỏ.",
+          "answer": false,
+          "explanation": "Toán pháp được bổ sung bên cạnh nội dung Nho học."
+        },
+        {
+          "text": "Chỉ từ quy chế thi có thể kết luận mọi người dân đều được học và dự thi.",
+          "answer": false,
+          "explanation": "Quy chế tuyển chọn không tự chứng minh mức tiếp cận của toàn xã hội."
+        }
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-6-succession-and-invasion",
+      "stage": 2,
+      "subperiod": 6,
+      "topic": "events",
+      "level": "understand",
+      "type": "order",
+      "prompt": "Sắp xếp các mốc của triều Hồ từ thành lập đến thất bại.",
+      "explanation": "Thành lập triều đại, chuyển ngôi và chiến tranh là những bước riêng của một giai đoạn ngắn.",
+      "pitfall": "Không đặt cuộc tiến công của nhà Minh trước lúc triều Hồ được thành lập.",
+      "hint": "Xếp mốc thiết lập chính quyền trước mốc kế vị, rồi mới tới cuộc tiến công và kết quả.",
+      "sourceIds": [
+        "ho"
+      ],
+      "items": [
+        {
+          "id": "e1",
+          "text": "Hồ Quý Ly lập triều Hồ năm 1400"
+        },
+        {
+          "id": "e2",
+          "text": "Hồ Hán Thương nối ngôi năm 1401"
+        },
+        {
+          "id": "e3",
+          "text": "Quân Minh tiến công từ năm 1406"
+        },
+        {
+          "id": "e4",
+          "text": "Nhà Hồ thất bại năm 1407"
+        }
+      ],
+      "correctOrder": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-6-evaluate-short-reign",
+      "stage": 2,
+      "subperiod": 6,
+      "topic": "government",
+      "level": "apply",
+      "type": "choice",
+      "prompt": "Một người cho rằng “nhà Hồ tồn tại ngắn nên không cần tìm hiểu cải cách”. Cách phản hồi nào hợp lý nhất?",
+      "explanation": "Đánh giá lịch sử phải dựa vào các việc cụ thể, đồng thời phân biệt chủ trương, thực hiện và kết quả.",
+      "pitfall": "Không suy từ thời gian ngắn hoặc một kết cục sang kết luận tuyệt đối về mọi lĩnh vực.",
+      "hint": "Tách câu hỏi “triều đại kéo dài bao lâu?” khỏi “đã làm gì, đạt đến đâu?”.",
+      "sourceIds": [
+        "ho",
+        "horeforms",
+        "hoexams"
+      ],
+      "options": [
+        "Thời gian tồn tại không thay thế việc khảo sát các chính sách cụ thể và kết quả của chúng.",
+        "Chỉ cần biết triều đại kéo dài bao lâu là đủ đánh giá mọi chính sách.",
+        "Có cải cách đồng nghĩa tất cả mục tiêu của triều Hồ đều đã thành công.",
+        "Một triều đại thất bại quân sự thì mọi tư liệu về giáo dục đều không còn giá trị."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Cần tìm hiểu nội dung, hoàn cảnh, tác động và hạn chế của chính sách, không chỉ số năm cầm quyền.",
+        "Số năm không phản ánh đầy đủ nội dung hoặc hiệu quả quản lý.",
+        "Đề ra cải cách và thực hiện thành công toàn bộ là hai việc khác nhau.",
+        "Thất bại quân sự không xóa giá trị thông tin của tư liệu giáo dục."
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-7-letters-and-labor",
+      "stage": 2,
+      "subperiod": 7,
+      "topic": "society",
+      "level": "understand",
+      "type": "truefalse",
+      "prompt": "Đọc đoạn tư liệu tổng hợp và đánh giá các nhận định về Minh thuộc, Lam Sơn.",
+      "explanation": "Có thể đọc cùng một thời kỳ qua chính sách cai trị, đời sống cư dân và nhiều hoạt động đấu tranh khác nhau.",
+      "pitfall": "Không nhầm bên thực hiện chính sách cai trị với bên tổ chức kháng cự.",
+      "hint": "Xác định mỗi nhân vật hoặc hoạt động thuộc phía nào trước khi đánh giá.",
+      "sourceIds": [
+        "militaryearly",
+        "leandmac"
+      ],
+      "passage": "Tư liệu tổng hợp: Chính quyền Minh thu thuế, khai thác tài nguyên và bắt thợ thủ công phục dịch. Trong cuộc đấu tranh Lam Sơn, Nguyễn Trãi tham mưu, soạn thư từ và văn kiện cho lực lượng do Lê Lợi lãnh đạo.",
+      "statements": [
+        {
+          "text": "Tư liệu về thợ thủ công giúp tìm hiểu gánh nặng mà một bộ phận cư dân phải chịu.",
+          "answer": true,
+          "explanation": "Việc bắt thợ phục dịch thuộc thông tin về chính sách cai trị và đời sống xã hội."
+        },
+        {
+          "text": "Vai trò soạn thư từ, văn kiện cho thấy đấu tranh không chỉ được thể hiện qua trận đánh.",
+          "answer": true,
+          "explanation": "Hoạt động tham mưu và văn kiện bổ sung góc nhìn về phương thức đấu tranh."
+        },
+        {
+          "text": "Nguyễn Trãi được đoạn đọc giới thiệu là người đứng đầu bộ máy cai trị của nhà Minh.",
+          "answer": false,
+          "explanation": "Ông được nêu ở phía lực lượng Lam Sơn, không phải chính quyền Minh."
+        }
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-7-craft-workers-as-evidence",
+      "stage": 2,
+      "subperiod": 7,
+      "topic": "society",
+      "level": "apply",
+      "type": "choice",
+      "prompt": "Chi tiết “thợ thủ công bị bắt phục dịch chính quyền Minh” phù hợp nhất với câu hỏi nghiên cứu nào?",
+      "explanation": "Mỗi loại chi tiết trả lời tốt những câu hỏi nhất định; sử dụng đúng phạm vi giúp tránh suy diễn.",
+      "pitfall": "Không dùng một tư liệu lao động để kết luận về mọi lĩnh vực lịch sử.",
+      "hint": "Hãy tìm câu hỏi cùng loại thông tin với nội dung “bắt thợ phục dịch”.",
+      "sourceIds": [
+        "militaryearly"
+      ],
+      "options": [
+        "Triều Lê sơ đã mở những khoa thi nào trong thế kỷ XVI?",
+        "Ai thiết kế toàn bộ các công trình quân sự của nghĩa quân Lam Sơn?",
+        "Chế độ cai trị tác động đến lao động và đời sống cư dân như thế nào?",
+        "Vị trí từng đường biên của Đại Việt hiện nay được xác định ra sao?"
+      ],
+      "answer": 2,
+      "optionExplanations": [
+        "Tư liệu này thuộc thời Minh thuộc, không trả lời danh mục khoa thi về sau.",
+        "Đoạn đọc không xác định người thiết kế công trình quân sự.",
+        "Đây là chứng cứ trực tiếp về việc huy động lao động và sức ép lên cư dân.",
+        "Chi tiết về lao động không cung cấp dữ liệu đường biên hiện nay."
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-7-actors-and-social-position",
+      "stage": 2,
+      "subperiod": 7,
+      "topic": "figures",
+      "level": "understand",
+      "type": "match",
+      "prompt": "Ghép đối tượng trong bài Minh thuộc – Lam Sơn với vị trí hoặc hoạt động tương ứng.",
+      "explanation": "Bài học kết hợp vai trò lãnh đạo, đóng góp của người tham mưu và hoàn cảnh của các nhóm cư dân.",
+      "pitfall": "Phân biệt vai trò lịch sử với địa vị xã hội; không phải mọi người được nhắc tên đều là người cầm quyền.",
+      "hint": "Tìm động từ mô tả hoạt động của từng người hoặc nhóm người.",
+      "sourceIds": [
+        "leandmac",
+        "militaryearly"
+      ],
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Lê Lợi",
+          "right": "Người lãnh đạo lực lượng Lam Sơn"
+        },
+        {
+          "id": "p2",
+          "left": "Nguyễn Trãi",
+          "right": "Tham mưu, soạn thư từ và văn kiện đấu tranh"
+        },
+        {
+          "id": "p3",
+          "left": "Thợ thủ công dưới ách cai trị Minh",
+          "right": "Một bộ phận cư dân bị bắt đi phục dịch"
+        }
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-8-law-and-social-hierarchy",
+      "stage": 2,
+      "subperiod": 8,
+      "topic": "government",
+      "level": "apply",
+      "type": "truefalse",
+      "prompt": "Dựa vào đoạn đọc về Quốc triều hình luật, hãy đánh giá các nhận định.",
+      "explanation": "Bộ luật vừa là thành tựu quản lý vừa phản ánh trật tự xã hội; không nên gán ngay các nguyên tắc hiện đại cho mọi quy định xưa.",
+      "pitfall": "Tránh hai kết luận cực đoan: tất cả hoàn toàn bình đẳng hoặc đặc quyền hoàn toàn vô hạn.",
+      "hint": "Đối chiếu các từ “một số”, “khác nhau” và “không tuyệt đối”.",
+      "sourceIds": [
+        "lelaw"
+      ],
+      "passage": "Tư liệu tổng hợp từ nghiên cứu của Bảo tàng Lịch sử Quốc gia: Pháp luật thời Lê sơ quy định những đặc quyền khác nhau cho một số nhóm quan lại, quý tộc. Các ưu đãi pháp lý ấy không áp dụng tuyệt đối trong mọi trường hợp.",
+      "statements": [
+        {
+          "text": "Khi tìm hiểu luật thời Lê sơ, cần đặt quy định trong cơ cấu xã hội quân chủ đương thời.",
+          "answer": true,
+          "explanation": "Đoạn đọc cho thấy địa vị xã hội liên quan cách áp dụng một số quy định."
+        },
+        {
+          "text": "Có bộ luật thành văn đồng nghĩa mọi người được áp dụng mọi điều khoản hoàn toàn giống nhau.",
+          "answer": false,
+          "explanation": "Tư liệu nêu các đặc quyền dành cho những nhóm khác nhau."
+        },
+        {
+          "text": "Có đặc quyền nghĩa là quý tộc được miễn mọi hình phạt bất kể hành vi nào.",
+          "answer": false,
+          "explanation": "Đoạn đọc nói rõ ưu đãi không có hiệu lực tuyệt đối trong mọi trường hợp."
+        }
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-8-thanh-tong-context",
+      "stage": 2,
+      "subperiod": 8,
+      "topic": "figures",
+      "level": "understand",
+      "type": "choice",
+      "prompt": "Trong tiến trình thời Lê sơ, vai trò nào phù hợp với Lê Thánh Tông?",
+      "explanation": "Vai trò một vị vua cần đặt đúng chặng của vương triều: sáng lập hoặc tiếp tục xây dựng, cải cách.",
+      "pitfall": "Không dùng chung họ Lê để đồng nhất các nhân vật thuộc những triều và nhiệm vụ khác nhau.",
+      "hint": "Tìm vị vua được bài học giới thiệu ở lĩnh vực quản lý và giáo dục, thay vì buổi đầu Lam Sơn.",
+      "sourceIds": [
+        "lethanhtong",
+        "leandmac"
+      ],
+      "options": [
+        "Mở đầu triều Tiền Lê trước cuộc kháng chiến năm 981.",
+        "Cải cách quản lý và phát triển giáo dục ở thế kỷ XV.",
+        "Lãnh đạo khởi nghĩa Lam Sơn từ buổi đầu năm 1418.",
+        "Sáng lập nhà Mạc năm 1527 sau khi chấm dứt Lê sơ."
+      ],
+      "answer": 1,
+      "optionExplanations": [
+        "Lê Hoàn gắn với triều Tiền Lê, khác với Lê sơ.",
+        "Bài đọc gắn Lê Thánh Tông với hoạt động quản lý và giáo dục trong thời Lê sơ.",
+        "Lê Lợi là người lãnh đạo Lam Sơn, không phải Lê Thánh Tông.",
+        "Mạc Đăng Dung là người sáng lập nhà Mạc."
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-8-domains-of-building",
+      "stage": 2,
+      "subperiod": 8,
+      "topic": "society",
+      "level": "understand",
+      "type": "match",
+      "prompt": "Ghép những hoạt động thời Lê sơ với lĩnh vực lịch sử cần tìm hiểu.",
+      "explanation": "Việc khôi phục và phát triển quốc gia được thể hiện qua nhiều mặt đời sống, không chỉ một lĩnh vực.",
+      "pitfall": "Một hoạt động có thể liên quan nhiều mặt, nhưng ở đây hãy ghép với lĩnh vực trực tiếp nhất được bài nêu.",
+      "hint": "Xác định đối tượng của luật, bia tiến sĩ và hoạt động khai khẩn.",
+      "sourceIds": [
+        "lelaw",
+        "lethanhtong",
+        "leandmac"
+      ],
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Xây dựng Quốc triều hình luật",
+          "right": "Quản lý nhà nước và luật pháp"
+        },
+        {
+          "id": "p2",
+          "left": "Dựng bia ghi danh tiến sĩ",
+          "right": "Giáo dục khoa cử và việc tôn vinh người học"
+        },
+        {
+          "id": "p3",
+          "left": "Đẩy mạnh khẩn hoang",
+          "right": "Sản xuất nông nghiệp và sử dụng đất"
+        }
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-9-ruler-artisan-and-restoration",
+      "stage": 2,
+      "subperiod": 9,
+      "topic": "figures",
+      "level": "understand",
+      "type": "match",
+      "prompt": "Ghép nhân vật hoặc lực lượng với vai trò trong bối cảnh thời Mạc.",
+      "explanation": "Bên cạnh chính quyền và tranh chấp quyền lực, tên người thợ còn mở một hướng tìm hiểu lịch sử thủ công nghiệp.",
+      "pitfall": "Tên xuất hiện trong cùng một thời kỳ không có nghĩa mọi người đều là vua hoặc tướng.",
+      "hint": "Phân biệt việc lập triều, làm nghề thủ công và tham gia cục diện chính trị.",
+      "sourceIds": [
+        "mac",
+        "macceramics",
+        "leandmac"
+      ],
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Mạc Đăng Dung",
+          "right": "Người sáng lập vương triều Mạc năm 1527"
+        },
+        {
+          "id": "p2",
+          "left": "Đặng Huyền Thông",
+          "right": "Nghệ nhân có tên trên minh văn gốm"
+        },
+        {
+          "id": "p3",
+          "left": "Lực lượng phục hồi nhà Lê từ năm 1533",
+          "right": "Một phía trong cục diện Nam–Bắc triều"
+        }
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-9-ceramic-inscriptions",
+      "stage": 2,
+      "subperiod": 9,
+      "topic": "society",
+      "level": "apply",
+      "type": "choice",
+      "prompt": "Một chân đèn gốm thời Mạc có chữ ghi người làm và người cung tiến. Giá trị nổi bật của dòng chữ này là gì?",
+      "explanation": "Hiện vật thủ công có thể lưu lại tên người bình thường trong lịch sử, bổ sung cho niên biểu vua chúa.",
+      "pitfall": "Đừng mở rộng kết luận vượt quá nội dung dòng minh văn.",
+      "hint": "Nhìn xem chữ trên đồ vật đang ghi ai và hoạt động gì.",
+      "sourceIds": [
+        "macceramics"
+      ],
+      "options": [
+        "Cung cấp thông tin để tìm hiểu người thợ, người đặt hoặc dâng đồ thờ và sinh hoạt tín ngưỡng.",
+        "Tự xác định chính xác phạm vi quyền lực của triều Mạc trong toàn quốc.",
+        "Chứng minh tất cả sản phẩm gốm thời Mạc do cùng một người làm.",
+        "Cho biết toàn bộ nội dung một khoa thi tiến sĩ thời Mạc."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Minh văn giúp liên hệ hiện vật với các cá nhân và hoạt động xã hội cụ thể.",
+        "Một đồ thờ không thay thế tư liệu về ranh giới hoặc mức kiểm soát chính trị.",
+        "Tên trên một hiện vật không chứng minh nguồn gốc của mọi sản phẩm khác.",
+        "Dòng chữ về chế tác và cung tiến không phải danh sách một khoa thi."
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-9-concurrent-governments",
+      "stage": 2,
+      "subperiod": 9,
+      "topic": "government",
+      "level": "understand",
+      "type": "truefalse",
+      "prompt": "Đánh giá các nhận định khi đọc hai niên biểu Mạc và Lê Trung hưng.",
+      "explanation": "Thời kỳ có nhiều trung tâm quyền lực cần sơ đồ thể hiện sự đồng thời, thay vì ép thành chuỗi thay thế ngay lập tức.",
+      "pitfall": "Không sửa các khoảng năm chồng lấn chỉ để làm sơ đồ trông đơn giản.",
+      "hint": "Hỏi hai chính quyền có cùng tồn tại hay chính quyền sau lập tức thay chính quyền trước.",
+      "sourceIds": [
+        "mac",
+        "leandmac"
+      ],
+      "passage": "Tư liệu tổng hợp: Nhà Mạc thành lập năm 1527. Nhà Lê được phục hồi từ năm 1533, tạo cục diện Nam–Bắc triều. Hai chính quyền đối đầu và tồn tại đồng thời trong một khoảng thời gian.",
+      "statements": [
+        {
+          "text": "Hai niên biểu có thể chồng lấn vì có những chính quyền cùng tồn tại.",
+          "answer": true,
+          "explanation": "Sự chồng lấn phản ánh cục diện chính trị, không nhất thiết là lỗi ghi năm."
+        },
+        {
+          "text": "Nhà Lê được phục hồi năm 1533 đồng nghĩa nhà Mạc chấm dứt ngay trong năm ấy.",
+          "answer": false,
+          "explanation": "Đoạn đọc nêu sự cùng tồn tại và đối đầu."
+        },
+        {
+          "text": "Chỉ dùng một cột “triều trước – triều sau” nối tiếp sẽ làm mất một phần đặc điểm thời kỳ.",
+          "answer": true,
+          "explanation": "Kiểu sơ đồ chỉ nối tiếp khó biểu diễn các chính quyền đồng thời."
+        }
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-9-mac-political-phases",
+      "stage": 2,
+      "subperiod": 9,
+      "topic": "events",
+      "level": "understand",
+      "type": "order",
+      "prompt": "Sắp xếp các mốc để phân biệt những chặng tồn tại của nhà Mạc.",
+      "explanation": "Trong niên biểu này, nhà Mạc có chặng đóng đô ở Thăng Long và chặng tiếp tục tồn tại ở Cao Bằng.",
+      "pitfall": "Mất kinh đô không tự đồng nghĩa mọi chính quyền của một dòng họ chấm dứt ngay ở mọi nơi.",
+      "hint": "Phân biệt mốc lập triều, xuất hiện đối thủ, mất kinh đô và chặng tồn tại về sau.",
+      "sourceIds": [
+        "mac",
+        "leandmac"
+      ],
+      "items": [
+        {
+          "id": "e1",
+          "text": "Mạc Đăng Dung lập triều Mạc năm 1527"
+        },
+        {
+          "id": "e2",
+          "text": "Nhà Lê được phục hồi từ năm 1533"
+        },
+        {
+          "id": "e3",
+          "text": "Nhà Mạc mất Thăng Long năm 1592"
+        },
+        {
+          "id": "e4",
+          "text": "Các chính quyền Mạc ở Cao Bằng chấm dứt năm 1677"
+        }
+      ],
+      "correctOrder": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-9-evidence-beyond-battles",
+      "stage": 2,
+      "subperiod": 9,
+      "topic": "society",
+      "level": "understand",
+      "type": "choice",
+      "prompt": "Để bổ sung cho phần chiến tranh Nam–Bắc triều, nhóm tư liệu nào giúp tìm hiểu đời sống thủ công thời Mạc?",
+      "explanation": "Lựa chọn tư liệu theo câu hỏi nghiên cứu giúp mở rộng lịch sử từ biến động chính trị sang lao động và đời sống.",
+      "pitfall": "Tư liệu về một mặt lịch sử không đương nhiên đủ cho những mặt còn lại.",
+      "hint": "Tìm nhóm tư liệu phản ánh trực tiếp người làm, sản phẩm và niên đại sản xuất.",
+      "sourceIds": [
+        "macceramics"
+      ],
+      "options": [
+        "Chỉ danh sách các trận đánh giữa hai chính quyền.",
+        "Chỉ mốc triều Mạc mất Thăng Long.",
+        "Một bản đồ tỉnh hiện nay không kèm nguồn lịch sử.",
+        "Chân đèn, lư hương có minh văn ghi niên đại và người chế tác."
+      ],
+      "answer": 3,
+      "optionExplanations": [
+        "Danh sách trận đánh có giá trị riêng nhưng không thay thế chứng cứ về nghề thủ công.",
+        "Một mốc chính trị không mô tả đầy đủ hoạt động sản xuất.",
+        "Bản đồ hiện nay không tự chứng minh đời sống thủ công thế kỷ XVI.",
+        "Đây là những tư liệu vật chất gắn trực tiếp với sản xuất và sử dụng đồ gốm."
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-10-restoration-and-return",
+      "stage": 2,
+      "subperiod": 10,
+      "topic": "figures",
+      "level": "understand",
+      "type": "choice",
+      "prompt": "Nhóm nhân vật nào được ghép đúng với các bước phục hồi và củng cố nhà Lê?",
+      "explanation": "Phục hồi một vương triều là một tiến trình với nhiều nhân vật và chặng hoạt động.",
+      "pitfall": "Không gộp việc khởi dựng lực lượng với một thắng lợi về sau thành cùng một sự kiện.",
+      "hint": "Đối chiếu động từ “tổ chức phục hồi” và “đưa trở lại Thăng Long”.",
+      "sourceIds": [
+        "letrunghung"
+      ],
+      "options": [
+        "Nguyễn Kim tổ chức lực lượng phục hồi triều Lê; Trịnh Tùng đưa vua Lê trở lại Thăng Long sau thắng lợi năm 1592.",
+        "Trịnh Tùng sáng lập nhà Mạc; Nguyễn Kim mất Thăng Long năm 1592.",
+        "Nguyễn Kim lập triều Nguyễn năm 1802; Trịnh Tùng mở đầu triều Lý.",
+        "Cả Nguyễn Kim và Trịnh Tùng đều là nghệ nhân gốm có tên trên minh văn."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Cặp này phân biệt công việc của hai nhân vật trong những chặng khác nhau.",
+        "Vai trò sáng lập nhà Mạc thuộc Mạc Đăng Dung; cặp ghép này không phù hợp.",
+        "Triều Nguyễn năm 1802 gắn với Nguyễn Ánh, còn triều Lý có trước rất lâu.",
+        "Bài giới thiệu họ trong bối cảnh tổ chức lực lượng và quyền lực chính trị."
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-10-pho-hien-river-port",
+      "stage": 2,
+      "subperiod": 10,
+      "topic": "society",
+      "level": "remember",
+      "type": "choice",
+      "prompt": "Theo tư liệu giới thiệu Phố Hiến, đặc điểm nào giúp hình dung đây là một đô thị thương cảng?",
+      "explanation": "Có thể hình dung một đô thị xưa qua hạ tầng giao thông, không gian cư trú và hoạt động trao đổi.",
+      "pitfall": "Đừng coi mọi địa danh trong lịch sử quân chủ đều là kinh đô hoặc chiến trường.",
+      "hint": "Tìm những chi tiết mô tả hàng hóa, tàu thuyền và cấu trúc phố xá.",
+      "sourceIds": [
+        "phohienlife"
+      ],
+      "options": [
+        "Là tên gọi khác của kinh đô Cổ Loa thời Ngô.",
+        "Có bến cảng sông, khu phường phố và hoạt động tàu thuyền buôn bán.",
+        "Là nơi chỉ dùng để tổ chức lễ đăng quang của mọi vua Lê.",
+        "Là một căn cứ quân sự không có hoạt động kinh tế."
+      ],
+      "answer": 1,
+      "optionExplanations": [
+        "Phố Hiến không phải tên khác của Cổ Loa.",
+        "Tư liệu mô tả Phố Hiến như một đầu mối kinh tế và không gian đô thị.",
+        "Nguồn không mô tả Phố Hiến chỉ có chức năng đăng quang.",
+        "Tư liệu nhấn mạnh ngành nghề và buôn bán, không phải nơi không có kinh tế."
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-10-reading-port-evidence",
+      "stage": 2,
+      "subperiod": 10,
+      "topic": "society",
+      "level": "apply",
+      "type": "match",
+      "prompt": "Ghép chi tiết về Phố Hiến với hướng tìm hiểu trực tiếp nhất từ chi tiết đó.",
+      "explanation": "Những chi tiết vật chất và sinh hoạt xã hội cho phép tiếp cận một đô thị từ nhiều hướng.",
+      "pitfall": "Mỗi chi tiết có thể liên hệ nhiều lĩnh vực; ở đây cần chọn hướng trực tiếp được tư liệu gợi ra.",
+      "hint": "Phân biệt phương tiện trao đổi, cấu trúc đô thị và sinh hoạt văn hóa.",
+      "sourceIds": [
+        "phohienlife"
+      ],
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Bến cảng sông và tàu thuyền cập bến",
+          "right": "Hạ tầng và mạng lưới giao thương"
+        },
+        {
+          "id": "p2",
+          "left": "Các khu phường phố, ngành nghề",
+          "right": "Không gian và hoạt động kinh tế đô thị"
+        },
+        {
+          "id": "p3",
+          "left": "Tín ngưỡng, lễ hội và cộng đồng Việt – Hoa",
+          "right": "Tiếp xúc văn hóa và đời sống cộng đồng"
+        }
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-10-restoration-long-process",
+      "stage": 2,
+      "subperiod": 10,
+      "topic": "events",
+      "level": "understand",
+      "type": "order",
+      "prompt": "Sắp xếp các mốc của thời Lê Trung hưng theo cách phân kỳ được dùng trên web.",
+      "explanation": "Thời Lê Trung hưng không chỉ là một biến cố phục hồi mà còn có các giai đoạn tồn tại dài về sau.",
+      "pitfall": "Mốc kết thúc có thể được trình bày khác nhau tùy sự kiện và cách phân kỳ; không tự biến mọi mốc cuối thập niên 1780 thành một ngày duy nhất.",
+      "hint": "Đặt việc phục hồi trước việc trở lại kinh đô và chặng kết thúc về sau.",
+      "sourceIds": [
+        "letrunghung",
+        "leandmac",
+        "tayson"
+      ],
+      "items": [
+        {
+          "id": "e1",
+          "text": "Nhà Lê được phục hồi từ năm 1533"
+        },
+        {
+          "id": "e2",
+          "text": "Vua Lê trở lại Thăng Long sau thắng lợi năm 1592"
+        },
+        {
+          "id": "e3",
+          "text": "Triều Lê kết thúc trong những biến động Tây Sơn cuối thập niên 1780"
+        }
+      ],
+      "correctOrder": [
+        "e1",
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-10-trieu-dai-vs-control",
+      "stage": 2,
+      "subperiod": 10,
+      "topic": "government",
+      "level": "apply",
+      "type": "choice",
+      "prompt": "Khi một trang tài liệu ghi “thời Lê Trung hưng”, thông tin nào vẫn cần được xác định thêm để hiểu quyền lực tại một địa phương?",
+      "explanation": "Đọc tên triều đại là bước định hướng; phân tích chính quyền địa phương còn cần mốc năm và vùng kiểm soát.",
+      "pitfall": "Không biến một nhãn thời kỳ thành câu trả lời chung cho mọi địa phương và mọi năm.",
+      "hint": "Hỏi thêm hai điều: ở đâu và vào thời điểm nào?",
+      "sourceIds": [
+        "letrunghung",
+        "landhistory"
+      ],
+      "options": [
+        "Địa phương thuộc vùng nào và chính quyền nào thực sự quản lý vào mốc đang xét.",
+        "Chỉ cần biết họ của nhà vua là đủ suy ra cùng một bộ máy cho mọi vùng.",
+        "Tên triều đại đủ để xác định ranh giới tỉnh hiện nay.",
+        "Mọi giai đoạn mang tên Lê đều có cùng một người đứng đầu và một trung tâm quyền lực."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Danh nghĩa vương triều cần được phân biệt với thực quyền và phạm vi quản lý theo thời gian.",
+        "Bối cảnh vua Lê, chúa Trịnh và chúa Nguyễn cho thấy không thể suy đơn giản như vậy.",
+        "Địa giới hiện nay là loại dữ liệu khác, cần tư liệu riêng.",
+        "Những người cầm quyền và trung tâm quyền lực biến đổi theo thời gian."
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-11-regional-actors",
+      "stage": 2,
+      "subperiod": 11,
+      "topic": "figures",
+      "level": "remember",
+      "type": "match",
+      "prompt": "Ghép nhân vật hoặc địa điểm với vai trò tiêu biểu trong bài Đàng Ngoài – Đàng Trong.",
+      "explanation": "Nhân vật cầm quyền và đô thị thương mại giúp nhận diện các mặt khác nhau của không gian lịch sử.",
+      "pitfall": "Đừng chỉ ghép theo một từ “Nguyễn” hay “Trịnh”; hãy đọc vùng và hoạt động cụ thể.",
+      "hint": "Phân biệt hai người đứng đầu chính quyền với một trung tâm giao thương.",
+      "sourceIds": [
+        "trinhletter",
+        "landhistory",
+        "hoianlife"
+      ],
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Trịnh Tráng",
+          "right": "Chúa Trịnh cai quản Đàng Ngoài đầu thế kỷ XVII"
+        },
+        {
+          "id": "p2",
+          "left": "Nguyễn Phúc Nguyên",
+          "right": "Chúa Nguyễn củng cố chính quyền Đàng Trong đầu thế kỷ XVII"
+        },
+        {
+          "id": "p3",
+          "left": "Hội An",
+          "right": "Đô thị thương mại với thương nhân Việt, Hoa, Nhật và tàu buôn nước ngoài"
+        }
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-11-trinh-letter-contacts",
+      "stage": 2,
+      "subperiod": 11,
+      "topic": "diplomacy",
+      "level": "apply",
+      "type": "truefalse",
+      "prompt": "Từ tư liệu về thư của Trịnh Tráng năm 1627, đánh giá các nhận định sau.",
+      "explanation": "Thư từ giúp bổ sung một lát cắt cụ thể của lịch sử quan hệ, nhưng cần giữ đúng quy mô chứng cứ.",
+      "pitfall": "Không từ một văn bản ngoại giao suy ra trải nghiệm giống nhau của toàn xã hội.",
+      "hint": "Xét nội dung thực sự của thư và mức độ khái quát mà nó cho phép.",
+      "sourceIds": [
+        "trinhletter"
+      ],
+      "passage": "Tư liệu tổng hợp theo Viện Nghiên cứu Hán Nôm: Một bức thư của Trịnh Tráng năm 1627 hiện lưu tại Vatican được khắc trên lá đồng. Nội dung liên quan giáo sĩ, thiên văn, địa lý và giao hảo buôn bán.",
+      "statements": [
+        {
+          "text": "Bức thư là tư liệu để tìm hiểu tiếp xúc tri thức và giao thương Đông – Tây.",
+          "answer": true,
+          "explanation": "Những chủ đề trong thư cho phép nghiên cứu nhiều mặt tiếp xúc."
+        },
+        {
+          "text": "Tư liệu này đủ để khẳng định mọi tầng lớp dân cư Đàng Ngoài đều đã tiếp xúc trực tiếp với giáo sĩ.",
+          "answer": false,
+          "explanation": "Một bức thư từ cấp chính quyền không mô tả mức tiếp xúc của toàn dân."
+        },
+        {
+          "text": "Đang có xung đột trong nước không có nghĩa mọi quan hệ trao đổi với bên ngoài đều chấm dứt.",
+          "answer": true,
+          "explanation": "Bức thư cho thấy vẫn có việc giao hảo và tiếp xúc trong bối cảnh phân tranh."
+        }
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-11-1774-1775-context",
+      "stage": 2,
+      "subperiod": 11,
+      "topic": "events",
+      "level": "understand",
+      "type": "choice",
+      "prompt": "Diễn biến nào làm thay đổi cục diện phân chia trong lúc phong trào Tây Sơn phát triển?",
+      "explanation": "Cục diện phân tranh cuối thế kỷ XVIII biến đổi dưới tác động của nhiều lực lượng, không chỉ hai tập đoàn Trịnh và Nguyễn.",
+      "pitfall": "Không dùng riêng mốc kết thúc các cuộc chiến chính năm 1672 để coi cục diện về sau không còn biến động.",
+      "hint": "Tìm diễn biến cùng thế kỷ với sự phát triển của Tây Sơn.",
+      "sourceIds": [
+        "division1775",
+        "landhistory"
+      ],
+      "options": [
+        "Lê Hoàn lên ngôi năm 980.",
+        "Ngô Quyền đóng đô ở Cổ Loa năm 939.",
+        "Nhà Minh thiết lập cai trị năm 1407.",
+        "Quân Trịnh tiến vào Thuận Hóa năm 1774–1775."
+      ],
+      "answer": 3,
+      "optionExplanations": [
+        "Mốc 980 thuộc một bối cảnh trước đó nhiều thế kỷ.",
+        "Mốc 939 không thuộc cục diện Trịnh–Nguyễn.",
+        "Minh thuộc xảy ra trước các cuộc phân tranh Trịnh–Nguyễn rất lâu.",
+        "Đây là diễn biến quân sự cùng bối cảnh với quá trình Tây Sơn lớn mạnh."
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-12-leaders-and-opponent",
+      "stage": 2,
+      "subperiod": 12,
+      "topic": "figures",
+      "level": "understand",
+      "type": "match",
+      "prompt": "Ghép các nhân vật trong bối cảnh Tây Sơn với vai trò được bài học nêu.",
+      "explanation": "Những người cùng mang họ Nguyễn có vai trò và vị trí rất khác nhau trong cục diện chính trị.",
+      "pitfall": "Không đồng nhất họ tên với việc cùng thuộc một chính quyền hoặc cùng một thời điểm lên ngôi.",
+      "hint": "Đối chiếu niên hiệu và quan hệ giữa các lực lượng trước khi ghép.",
+      "sourceIds": [
+        "tayson",
+        "quangtrungdocs",
+        "nguyen",
+        "landhistory"
+      ],
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Nguyễn Nhạc",
+          "right": "Xưng đế năm 1778, dùng niên hiệu Thái Đức"
+        },
+        {
+          "id": "p2",
+          "left": "Nguyễn Huệ",
+          "right": "Lên ngôi Quang Trung năm 1788"
+        },
+        {
+          "id": "p3",
+          "left": "Nguyễn Ánh",
+          "right": "Đối đầu với các chính quyền Tây Sơn, lập triều Nguyễn năm 1802"
+        }
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-12-multiple-authorities",
+      "stage": 2,
+      "subperiod": 12,
+      "topic": "government",
+      "level": "understand",
+      "type": "truefalse",
+      "prompt": "Đọc đoạn tư liệu và đánh giá cách biểu diễn chính quyền Tây Sơn.",
+      "explanation": "Lịch sử chính quyền và bản đồ cần thể hiện được sự đồng thời, cạnh tranh và biến đổi phạm vi kiểm soát.",
+      "pitfall": "Đừng lấy một tên gọi chung làm bằng chứng về quyền lực thống nhất, liên tục ở mọi nơi.",
+      "hint": "Tìm những từ chỉ nhiều chính quyền và quan hệ tranh chấp trong đoạn.",
+      "sourceIds": [
+        "tayson",
+        "quangtrungdocs",
+        "landhistory"
+      ],
+      "passage": "Tư liệu tổng hợp: Nguyễn Nhạc và Nguyễn Huệ có các lần xưng đế riêng. Những chính quyền Tây Sơn cùng tồn tại trong một khoảng thời gian và tranh chấp với lực lượng Nguyễn Ánh.",
+      "statements": [
+        {
+          "text": "Một nhãn “Tây Sơn” có thể bao gồm những trung tâm quyền lực khác nhau.",
+          "answer": true,
+          "explanation": "Đoạn đọc lưu ý sự tồn tại đồng thời của các chính quyền Tây Sơn."
+        },
+        {
+          "text": "Có thể mặc định mọi vùng đều do một vị vua Tây Sơn duy nhất trực tiếp quản lý trong toàn bộ giai đoạn.",
+          "answer": false,
+          "explanation": "Tư liệu không cho phép giả định một trung tâm và một phạm vi bất biến như vậy."
+        },
+        {
+          "text": "Muốn dựng bản đồ theo mốc, cần đối chiếu thêm vùng kiểm soát cụ thể của các lực lượng.",
+          "answer": true,
+          "explanation": "Tên phong trào hoặc vương triều không thay thế dữ liệu không gian theo thời điểm."
+        }
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-12-agricultural-document",
+      "stage": 2,
+      "subperiod": 12,
+      "topic": "society",
+      "level": "apply",
+      "type": "choice",
+      "prompt": "Bảo tàng lưu một văn bản năm 1790 về cách thi hành chiếu khuyến nông của Quang Trung. Tư liệu này bổ sung rõ nhất cho hướng tìm hiểu nào?",
+      "explanation": "Tư liệu chỉ đạo cho thấy chính quyền đặt ra công việc gì; đánh giá kết quả còn cần các chứng cứ khác.",
+      "pitfall": "Phân biệt chủ trương chính sách với mức thực hiện trong đời sống.",
+      "hint": "Nhìn vào đối tượng điều chỉnh của văn bản và giới hạn thông tin nó chứa.",
+      "sourceIds": [
+        "quangtrungdocs"
+      ],
+      "options": [
+        "Việc mọi chính sách khuyến nông đã hoàn thành đầy đủ ở từng làng.",
+        "Ranh giới pháp lý hiện nay của các tỉnh miền Trung.",
+        "Chủ trương quản lý sản xuất và phục hồi đời sống bên cạnh hoạt động quân sự.",
+        "Số quân chính xác của mọi trận đánh Tây Sơn."
+      ],
+      "answer": 2,
+      "optionExplanations": [
+        "Văn bản chỉ đạo là chứng cứ về chủ trương và tổ chức thực hiện, chưa đủ chứng minh kết quả toàn bộ.",
+        "Địa giới hiện nay cần nguồn riêng, không suy từ lệnh khuyến nông.",
+        "Văn bản liên quan trực tiếp tới việc điều hành nông nghiệp.",
+        "Một lệnh khuyến nông không cung cấp quân số mọi trận đánh."
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-12-nguyen-thiep-invitation",
+      "stage": 2,
+      "subperiod": 12,
+      "topic": "figures",
+      "level": "understand",
+      "type": "choice",
+      "prompt": "Những thư Nguyễn Huệ mời Nguyễn Thiếp giúp việc mở ra góc nhìn nào về hoạt động của chính quyền?",
+      "explanation": "Nhân vật có thể đóng góp bằng tri thức và tham gia công việc chính quyền, không chỉ qua chiến công quân sự.",
+      "pitfall": "Không biến người được nhà vua mời thành người giữ ngôi vua.",
+      "hint": "Xác định ai viết thư, ai nhận thư và mục đích liên hệ giữa họ.",
+      "sourceIds": [
+        "quangtrungdocs"
+      ],
+      "options": [
+        "Việc mọi hoạt động của Nguyễn Huệ đều chỉ diễn ra trên chiến trường.",
+        "Việc Nguyễn Thiếp là vua đứng đầu một chính quyền Tây Sơn.",
+        "Việc danh sách người nhận thư tự xác định toàn bộ cơ cấu bộ máy nhà nước.",
+        "Việc tìm kiếm và sử dụng đóng góp của người có học."
+      ],
+      "answer": 3,
+      "optionExplanations": [
+        "Các thư và hoạt động hội kiến bổ sung thông tin ngoài mặt trận quân sự.",
+        "Nguyễn Thiếp là người được mời giúp việc, không được nguồn giới thiệu là vua Tây Sơn.",
+        "Một nhóm thư có giá trị nhưng không thay thế mọi tư liệu tổ chức bộ máy.",
+        "Lời mời giúp việc và hội kiến là dấu vết cụ thể của việc vận động người có học tham gia."
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-13-hue-as-capital",
+      "stage": 2,
+      "subperiod": 13,
+      "topic": "government",
+      "level": "remember",
+      "type": "choice",
+      "prompt": "Sau khi lập triều Nguyễn năm 1802, Gia Long đặt kinh đô ở đâu theo bài học?",
+      "explanation": "Việc xác định kinh đô giúp đặt bộ máy trung ương trong không gian lịch sử của từng triều.",
+      "pitfall": "Không dùng kinh đô quen thuộc của một triều đại để thay thế cho mọi triều sau.",
+      "hint": "Tìm trung tâm chính trị được giới thiệu ở đầu bài Nguyễn.",
+      "sourceIds": [
+        "nguyen",
+        "nationalnames"
+      ],
+      "options": [
+        "Huế.",
+        "Cổ Loa.",
+        "Hoa Lư.",
+        "Tây Đô."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Huế là kinh đô của triều Nguyễn được bài đọc nêu.",
+        "Cổ Loa gắn với những thời kỳ sớm hơn, trong đó có triều Ngô.",
+        "Hoa Lư gắn với triều Đinh và Tiền Lê.",
+        "Tây Đô là kinh đô được bài về triều Hồ giới thiệu."
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-13-province-reform",
+      "stage": 2,
+      "subperiod": 13,
+      "topic": "government",
+      "level": "understand",
+      "type": "truefalse",
+      "prompt": "Đánh giá các nhận định về cải cách hành chính 1831–1832.",
+      "explanation": "Đọc lịch sử hành chính cần cả lãnh thổ theo mốc và cơ chế quản lý, không chỉ danh sách tên.",
+      "pitfall": "Không đồng nhất tên loại đơn vị với đường ranh bất biến.",
+      "hint": "Tách câu hỏi về đơn vị hành chính khỏi câu hỏi về chức trách quản lý.",
+      "sourceIds": [
+        "minhadmin"
+      ],
+      "passage": "Tư liệu tổng hợp theo Trung tâm Lưu trữ quốc gia I: Minh Mệnh tổ chức lại đơn vị hành chính địa phương, thống nhất cách gọi cấp tỉnh và thiết lập các chức quan, cơ quan phụ trách từng công việc.",
+      "statements": [
+        {
+          "text": "Cải cách có cả nội dung sắp xếp đơn vị lẫn tổ chức bộ máy quản lý.",
+          "answer": true,
+          "explanation": "Nguồn nêu tên đơn vị và các chức trách trong chính quyền địa phương."
+        },
+        {
+          "text": "Tên gọi “tỉnh” cho phép chép nguyên ranh giới tỉnh hiện nay vào bản đồ năm 1832.",
+          "answer": false,
+          "explanation": "Cùng tên loại đơn vị không có nghĩa địa giới giữ nguyên qua thời gian."
+        },
+        {
+          "text": "Để hiểu cải cách, chỉ đếm số tỉnh là đủ, không cần đọc chức năng của quan lại.",
+          "answer": false,
+          "explanation": "Tổ chức và phân công công việc cũng là nội dung quan trọng của cuộc cải cách."
+        }
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-13-provincial-offices",
+      "stage": 2,
+      "subperiod": 13,
+      "topic": "government",
+      "level": "remember",
+      "type": "match",
+      "prompt": "Ghép cơ quan hoặc chức quan địa phương thời Minh Mệnh với lĩnh vực phụ trách.",
+      "explanation": "Sự phân công cho thấy bộ máy địa phương có các nhiệm vụ chuyên trách, thay vì chỉ có một chức danh chung.",
+      "pitfall": "Chức trách hành chính, tư pháp và giáo dục không phải cùng một loại công việc.",
+      "hint": "Dựa vào phạm vi công việc được tư liệu lưu trữ nêu cho từng cơ quan hoặc chức quan.",
+      "sourceIds": [
+        "minhadmin"
+      ],
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Ty Bố chính",
+          "right": "Hành chính, dân sự và thuế khóa"
+        },
+        {
+          "id": "p2",
+          "left": "Ty Án sát",
+          "right": "An ninh trật tự và luật pháp"
+        },
+        {
+          "id": "p3",
+          "left": "Đốc học",
+          "right": "Việc học và giáo dục tại địa phương"
+        }
+      ]
+    },
+    {
+      "id": "rev-expand-dynasty-13-reclamation-policy",
+      "stage": 2,
+      "subperiod": 13,
+      "topic": "society",
+      "level": "apply",
+      "type": "choice",
+      "prompt": "Việc cấp ruộng, hỗ trợ nông cụ và lương thực trong những chương trình khai khẩn cho thấy điều gì?",
+      "explanation": "Chính sách sử dụng đất cần được nhìn cùng lao động, công cụ và điều kiện sống của người dân.",
+      "pitfall": "Phân biệt dự kiến hỗ trợ với bằng chứng về kết quả cho mọi người.",
+      "hint": "Liên hệ ruộng đất với những vật dụng và nguồn lực cần để canh tác.",
+      "sourceIds": [
+        "nguyencongtru"
+      ],
+      "options": [
+        "Khai khẩn chỉ là việc đổi tên một vùng đất trên giấy.",
+        "Chỉ cần một lệnh là có thể coi mọi gia đình đã có đời sống ổn định.",
+        "Hoạt động này đồng nghĩa đã bỏ toàn bộ sản xuất nông nghiệp ở các vùng cũ.",
+        "Tổ chức khẩn hoang gắn với việc tạo điều kiện để dân cư sản xuất và định cư."
+      ],
+      "answer": 3,
+      "optionExplanations": [
+        "Tư liệu nêu việc cung cấp điều kiện sản xuất cụ thể, không chỉ tên gọi.",
+        "Kết quả thực tế của từng hộ cần thêm chứng cứ, không suy từ chủ trương chung.",
+        "Khai khẩn vùng mới không có nghĩa từ bỏ mọi vùng canh tác trước đó.",
+        "Những hỗ trợ vật chất cho thấy yêu cầu tổ chức đời sống tại vùng mới khai khẩn."
+      ]
+    }
+  ],
+  "facts": [],
+  "sources": {}
+}

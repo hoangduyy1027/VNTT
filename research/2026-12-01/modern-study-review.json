@@ -1,0 +1,140 @@
+{
+  "reviewedOn": "2026-12-01",
+  "topics": [
+    "revolution-state-1945-1946",
+    "resistance-france-1946-1954",
+    "resistance-us-1954-1975",
+    "thong-nhat-tai-thiet-1975-1986",
+    "doi-moi-tu-1986",
+    "ho-chi-minh-1911-1945",
+    "ho-chi-minh-1945-1969",
+    "doi-ngoai-the-ky-xx-hoi-nhap"
+  ],
+  "tables": [
+    "compare-france-us-resistances",
+    "compare-us-war-strategies",
+    "truoc-va-trong-doi-moi",
+    "ba-giai-doan-doi-moi",
+    "ho-chi-minh-bon-moc",
+    "geneve-paris-doi-chieu"
+  ],
+  "newSourceCount": 31,
+  "method": "Educational synthesis with sources on every topic block, misconception and comparison row; reviewed against institutional and treaty sources.",
+  "notes": [
+    {
+      "section": "wars",
+      "note": "Ba chủ đề có 6 khối nội dung/chủ đề; nội dung khối được viết theo bối cảnh, mục tiêu/lực lượng, diễn biến/phương pháp, kết quả, ý nghĩa/bài học. Các bài học là tổng hợp giáo dục từ nguồn dẫn, không phải trích dẫn nguyên văn."
+    },
+    {
+      "section": "wars",
+      "note": "Tổng cộng 5 giải thích ngộ nhận: tháng Tám và 2/9; Nam Bộ 1945 và Toàn quốc 1946; giới tuyến Genève; Paris và kết thúc chiến tranh; 1975 và thống nhất nhà nước 1976."
+    },
+    {
+      "section": "wars",
+      "note": "Giữ phân biệt Hiệp định đình chỉ chiến sự đề ngày 20/7/1954 với Tuyên bố cuối cùng ngày 21/7; không gọi giới tuyến quân sự là biên giới quốc gia."
+    },
+    {
+      "section": "wars",
+      "note": "Tên bốn bên Paris đã được kiểm tra trong hồ sơ điều ước Liên Hợp Quốc; thời hạn rút quân 60 ngày dựa Điều 5 văn bản đăng trong UNTS tập 935."
+    },
+    {
+      "section": "wars",
+      "note": "Các nhãn chiến tranh đơn phương/đặc biệt/cục bộ/Việt Nam hóa được dùng theo khung phân kỳ thường gặp ở tài liệu lịch sử Việt Nam; các nguồn có thể kéo dài Việt Nam hóa tới 1975. Bảng dùng 1969–1973 cho chặng rút quân và Paris, giải thích rõ chiến tranh còn tiếp tục."
+    },
+    {
+      "section": "wars",
+      "note": "Không sử dụng số quân, thương vong hay phạm vi lãnh thổ cụ thể trong các bài tổng thuật vì chúng cần đối chiếu chuyên biệt; không giải thích thắng lợi bằng một cá nhân hoặc một nguyên nhân duy nhất."
+    },
+    {
+      "section": "wars",
+      "note": "Trang Quốc hội toàn văn Hiến pháp 1946 có lúc không trả lớp văn bản cho công cụ mở; mốc thông qua được đối chiếu với kết quả tìm kiếm từ chính trang và tư liệu Ban Nội chính. Hai trang Quân đội nhân dân từng gặp vòng chuyển hướng đã được thay bằng bản Thông cáo năm 1954 và tổng thuật của Bộ Công an."
+    },
+    {
+      "section": "wars",
+      "note": "Nguồn Đông–Xuân trên cổng cơ quan nhà nước có dòng kể ngày nhảy dù không khớp mốc 20/11/1953 đã kiểm chứng ở nguồn khác; không dùng dòng này. Nguồn Office of the Historian đã ngừng cập nhật bộ Milestones, nhưng nội dung được dùng cho sự kiện lịch sử cố định, không cho tình hình hiện tại."
+    },
+    {
+      "section": "wars",
+      "note": "Nguồn Thông cáo 1954 được dùng cho mốc chiến dịch và đóng góp của chiến trường/hậu phương; không dùng các thống kê ban đầu về thương vong, tù binh hoặc phạm vi kiểm soát. Nguồn tổng thuật có ngôn ngữ chính luận; bản soạn diễn đạt lại theo văn phong giáo dục, không chép các từ miệt thị."
+    },
+    {
+      "section": "reform",
+      "note": "Hai bài có 6 khối, mỗi bài nằm trong khoảng 250–400 từ tính bằng khoảng trắng, chưa kể phần đính chính và bảng."
+    },
+    {
+      "section": "reform",
+      "note": "Phân kỳ theo Bộ GDĐT giữ nguyên 1986–1995, 1996–2006 và từ 2006; nhãn chuyển tiếp năm 2006 được giải thích, không tự sửa thành 2007."
+    },
+    {
+      "section": "reform",
+      "note": "Không dùng thống kê số học trong phần nội dung. Thành tựu giảm nghèo chỉ giới hạn giai đoạn 2010–2020 của báo cáo World Bank 2022; không suy rộng thành nghèo đói đã chấm dứt."
+    },
+    {
+      "section": "reform",
+      "note": "Nguồn Bảo tàng về bao cấp có lối diễn đạt tuyệt đối về mua bán tự do; bản thảo đã đối chiếu Bộ Công Thương để phản ánh trao đổi và thương nghiệp ngoài quốc doanh vẫn tồn tại."
+    },
+    {
+      "section": "reform",
+      "note": "Chỉ dùng nội dung lịch sử cố định ở các trang có thanh tin mới; không lấy dữ kiện đương nhiệm hay mục tiêu tương lai làm kết quả lịch sử."
+    },
+    {
+      "section": "reform",
+      "note": "Nguồn ASEAN được xác nhận bằng kết quả tìm kiếm chính thức sau khi mở trực tiếp trả 403; trang Bộ Công Thương 1986–2006 không dùng do timeout."
+    },
+    {
+      "section": "hcm-diplomacy",
+      "note": "Ba chủ đề dùng chỉ số stage/subperiod từ đầu vào; 1945 được nối cả giai đoạn 3 và tiểu kỳ 4/0 như yêu cầu."
+    },
+    {
+      "section": "hcm-diplomacy",
+      "note": "Nguồn mới đã mở đọc. Bản Hiệp định Sơ bộ là PDF ảnh: đã kiểm tra ảnh trang đầu, gồm tên đại diện Hồ Chí Minh và Vũ Hồng Khanh, ngày ký và điều khoản đầu."
+    },
+    {
+      "section": "hcm-diplomacy",
+      "note": "Trang tiểu sử Chính phủ có dòng ghi ngày ra đi 3/6/1911; không dùng dòng ấy. Mốc 5/6/1911 được kiểm tra ở Bảo tàng Hồ Chí Minh và hồ sơ TTXVN."
+    },
+    {
+      "section": "hcm-diplomacy",
+      "note": "Hồ sơ TTXVN có dòng ghi Quốc hội bầu Chủ tịch nước vào tháng 1/1946; bản thảo chỉ dùng năm 1946 và đối chiếu tiểu sử Chính phủ, không sao chép tháng này."
+    },
+    {
+      "section": "hcm-diplomacy",
+      "note": "Không chốt ngày bắt đầu/kết thúc hội nghị hợp nhất năm 1930 vì các ấn bản tiểu sử có cách ghi khác; chỉ dùng năm 1930 và vai trò được các nguồn xác nhận."
+    },
+    {
+      "section": "hcm-diplomacy",
+      "note": "Nguồn ASEAN trang mốc thời gian bị 403 khi mở; công cụ tìm kiếm vẫn trả nguyên nội dung mốc 28/7/1995. Đã đối chiếu thêm trang About ASEAN và Tuyên bố kết nạp lưu tại Centre for International Law, National University of Singapore."
+    },
+    {
+      "section": "hcm-diplomacy",
+      "note": "Phân biệt Tuyên bố cuối cùng Genève không có chữ ký với các hiệp định đình chỉ chiến sự được ký giữa các bộ chỉ huy; tránh gọi cả chín đoàn là bên ký hiệp định đình chiến Việt Nam."
+    },
+    {
+      "section": "hcm-diplomacy",
+      "note": "Bảng Paris xác định bốn bên tham gia, đồng thời ghi nhận bản ký giữa Hoa Kỳ và Việt Nam Dân chủ Cộng hòa trong hồ sơ UNTS; không rút giản thành chỉ hai bên hoặc gọi Pháp là bên ký Paris."
+    },
+    {
+      "section": "hcm-diplomacy",
+      "note": "Bản thảo không trích dài, không suy dựng biên giới cụ thể và không quy kết kết quả lịch sử cho một cá nhân duy nhất."
+    }
+  ],
+  "validation": {
+    "automated": {
+      "topics": 8,
+      "comparisonTables": 6,
+      "uniqueMisconceptions": 15,
+      "contextualPeriodViews": 13,
+      "existingPeriodChapters": 41,
+      "existingMilestones": 79,
+      "remainingMapReconstructions": 46,
+      "checks": "All four reading modes, contextual filters, source references, table structure, period transitions, cross-stage year lookup, map exclusions, existing settings and navigation passed."
+    },
+    "browser": {
+      "desktopViewport": 1363,
+      "mobileFrameViewport": 390,
+      "mobileClientWidth": 375,
+      "mobileDocumentWidth": 375,
+      "checks": "Observed comparison mode and misconception explanations on desktop; reform topic and contained comparison table overflow in a narrow iframe viewport."
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "date": "2026-12-09",
+  "questionRecordsPreserved": 487,
+  "checks": [
+    "Skip link transfers keyboard focus to main",
+    "Unavailable notification setting replaced by working preferences",
+    "Theme, menu language, text scale and fact preference persist across reload",
+    "Blocked storage degrades gracefully",
+    "Home stage card opens the promised period list",
+    "Atlas coverage table is cached and expanded subgroups stay open",
+    "Map selection survives layer toggles only while its feature remains visible",
+    "Converted question passage renders once and saved draft still grades",
+    "Question navigation includes textual and spoken correct/incorrect verdicts",
+    "Mobile drawer hides floating fact and returns main interaction"
+  ]
+}

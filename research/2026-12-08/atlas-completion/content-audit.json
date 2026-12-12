@@ -1,0 +1,107 @@
+{
+  "reviewedOn": "2026-12-08",
+  "filesReviewed": [
+    {
+      "file": "subperiod-reading.json",
+      "scope": "41 period entries: chronological transitions, named roles and interpretive qualifications"
+    },
+    {
+      "file": "historical-content-review.json",
+      "scope": "Source registry, review method and retained uncertainty; structural citation cross-check"
+    },
+    {
+      "file": "modern-study.json",
+      "scope": "8 topics and 7 comparison tables, focusing treaties, HCM, reform and 1975–1976 distinction"
+    },
+    {
+      "file": "beginner-content.json",
+      "scope": "41 lesson goals/takeaways and consistency with source readings"
+    },
+    {
+      "file": "review-bank.json",
+      "scope": "280 question definitions: answer/schema scan and cross-layer consistency; no conflicting keys for identical question content"
+    },
+    {
+      "file": "historical-facts.json",
+      "scope": "200 fact narratives: date/name claim scan and institutional source spot checks"
+    }
+  ],
+  "findings": [
+    {
+      "file": "subperiod-reading.json",
+      "path": "/entries/38/people/0/role",
+      "id": "stage5-subperiod2-nguyenvanlinh-role",
+      "before": "Được bầu làm Tổng Bí thư tại Đại hội VI.",
+      "after": "Được Ban Chấp hành Trung ương khóa VI bầu làm Tổng Bí thư tại Hội nghị lần thứ nhất, tháng 12/1986.",
+      "reason": "The existing shorthand can imply the Congress directly elected the General Secretary. The official record distinguishes Congress election of the Central Committee from its first plenum election of the General Secretary. The new identity quiz already uses the more precise institution; bring the reading and derived passage into consistency.",
+      "sourceUrls": [
+        "https://tulieuvankien.dangcongsan.vn/ban-chap-hanh-trung-uong-dang/dai-hoi-dang/lan-thu-vi/dai-hoi-dai-bieu-toan-quoc-lan-thu-vi-cua-dang-19"
+      ],
+      "refIds": [
+        "turn634184346view1"
+      ],
+      "severity": "precision",
+      "relatedChanges": [
+        {
+          "file": "review-bank.json",
+          "id": "rev-expand-authored-5-2-detective",
+          "path": "passage",
+          "action": "Replace the same old role phrase or regenerate authored question passage after correcting the reading. The answer key does not change."
+        },
+        {
+          "file": "content-expansion-authored.json",
+          "id": "rev-expand-authored-5-2-detective",
+          "path": "passage",
+          "action": "Regenerate from corrected reading through scripts/build-modern-practice.py; ensure future rebuilds retain correction."
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "sourceReferenceArraysChecked": 811,
+    "unresolvedSourceIds": [],
+    "identicalQuestionGroupsWithConflictingKeys": [],
+    "importantDistinctionsRetained": [
+      "Cách mạng tháng Tám versus declaration of independence on2September1945",
+      "Southern resistance23September1945 versus nationwide resistance19December1946",
+      "1954temporary military demarcation versus nationalboundary; final declaration versus signed armistice",
+      "Paris1973four-partyparticipation and foreignforceswithin-treaty-scope withdrawal, not instant end of hostilities",
+      "30April1975versus reunification of state institutions in1976",
+      "WTOaccessionapplication1995 and actual membership11January2007",
+      "Archaeological cultures versus named states, estimated earlydates and noncoinciding territorial/cultural ranges"
+    ]
+  },
+  "nonBlockingSourceNotes": [
+    {
+      "id": "sanchi-date-qualified",
+      "file": "historical-facts.json",
+      "factId": "fact-expand-world-sanchi-gateways",
+      "observation": "The current fact follows UNESCO OUV paragraph (ornamented in1stcenturyCE), while ASI describes elaborately carved gateways in1stcenturyBC. These descriptions might refer to building versus later ornamentation; no proof that the fact is simply wrong. Prefer explicit attribution and SCN, or a qualified1stcenturyBCE–CE range if generalizing. Do not silently change toBCEasacertaincorrection.",
+      "sourceUrls": [
+        "https://whc.unesco.org/en/list/524",
+        "https://asi.nic.in/pages/WorldHeritageBuddhistMonumentsatSanchi"
+      ],
+      "refIds": [
+        "turn106130344view0",
+        "turn106130344view1"
+      ]
+    },
+    {
+      "id": "tamtho-direct-source",
+      "factId": "fact-a-tamtho-chicken",
+      "observation": "Museum object record explicitly supports the7th–8thcentury label, despite broad kiln-range descriptions elsewhere. Keep object-specific attribution; adding direct objectrecord would improve traceability. No date correction confirmed.",
+      "sourceUrls": [
+        "https://baotanglichsu.vn/VI/Articles/1002/28145/am-voi-hinh-djau-ga.html"
+      ],
+      "refIds": [
+        "turn766752316view0"
+      ]
+    }
+  ],
+  "limitations": [
+    "Bounded textual and cross-layer review, not a full specialist review of every source or all280answer explanations.",
+    "No independent validation of map geometry, island sovereignty, historic coastline or legal boundaries; delegated map research owns those checks.",
+    "Institutional webpages can disagree in detail; unresolved scholarly chronology is retained as a qualification, not forced into a single exact date.",
+    "No guarantee of100%accuracy or complete coverage of Vietnamese history or examination curriculum."
+  ]
+}

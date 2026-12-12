@@ -1,0 +1,38 @@
+{
+  "reviewedOn": "2026-12-05",
+  "features": [
+    "Browser Back/Forward between views and historical selections",
+    "URL and same-tab snapshot restoration on reload",
+    "One entry for a timeline drag; question changes replace the current attempt entry",
+    "Answers and absolute deadlines stay in the authoritative saved attempt",
+    "Green/red feedback per statement and selected option with explicit correctness labels",
+    "Practice-only reasoning hints",
+    "96 source-backed facts across six stages, evenly split between Vietnam and world history",
+    "Fact search, stage/region/topic filters and progressive loading"
+  ],
+  "facts": 96,
+  "vietnamFacts": 48,
+  "worldFacts": 48,
+  "hints": 60,
+  "newSourceRecords": 81,
+  "feedbackContrastRatios": [
+    6.24,
+    6.09,
+    9.39,
+    8.21
+  ],
+  "automatedChecks": "History navigation, reload, grading, timed attempts, fact discovery, 79 milestones, 41 period chapters, 8 modern-study topics and existing map exclusions passed.",
+  "browserQA": {
+    "status": "unverified",
+    "reason": "Cloud browser URL policy rejected acquiring the local preview tab; no alternate browser-control route was attempted."
+  },
+  "unchangedEmbeddedData": [
+    "territory-data",
+    "administration-data",
+    "modern-study-data"
+  ],
+  "additionalSourceChecks": [
+    "Museum exhibition text confirms Tam Tho chicken-head ewer dated seventh–eighth centuries.",
+    "British Museum collection description confirms the Sutton Hoo purse lid attachment and materials."
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "checkedAt": "2026-12-09",
+  "visitedPeriods": 41,
+  "studyPoints": 60,
+  "images": 27,
+  "videos": 17,
+  "periodsWithCuratedMedia": 30,
+  "legendSymbols": 15,
+  "verified": [
+    "All41periods show sourced study locations with explicit time scope",
+    "Source links and Vietnamese precision labels",
+    "15legend symbols match the map categories",
+    "Image assets and metadata present locally; all17videos have live oEmbed title/channel evidence",
+    "Point selection, source card and returned keyboard focus",
+    "Year/type/layer filters and graticule controls",
+    "No invented borders in missing or excluded periods; no date extrapolation of2009/2025administrative shapes",
+    "Contextual media cards, caption/attribution and on-demand modal",
+    "Image failure fallback; no video frame before user action; external YouTube fallback; close removes player",
+    "Navigation snapshots retain new preferences",
+    "No duplicate element IDs or runtime exceptions"
+  ],
+  "limitations": [
+    "Coordinates include explicitly approximate locality references, not uniformly surveyed positions",
+    "Several historical outlines and administrative boundaries remain unavailable; the UI reports this",
+    "Playback availability of YouTube depends on provider, region and browser; metadata confirmation alone does not prove all playback"
+  ]
+}

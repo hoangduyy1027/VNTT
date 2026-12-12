@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "date": "2026-12-09",
+  "addedQuestions": 89,
+  "multipleChoiceQuestions": 369,
+  "coverage": {
+    "ww1": {
+      "questions": 18,
+      "completeGuidedRounds": 2
+    },
+    "interwar": {
+      "questions": 27,
+      "completeGuidedRounds": 3
+    },
+    "ww2": {
+      "questions": 44,
+      "completeGuidedRounds": 5
+    }
+  },
+  "checks": [
+    "All new questions have four option explanations, hints, pitfalls and resolvable sources",
+    "Every thematic track covers all five learning steps and application questions",
+    "Guided rounds reach every question and prioritize unseen or not-yet-correct questions",
+    "Correct/incorrect grading, four-option feedback and targeted retry",
+    "Manual period/stage change clears incompatible thematic scope",
+    "Thematic filter and guided setting survive URL/reload without losing the draft",
+    "Exam mode withholds feedback and retains the timer",
+    "Reflection prompt after each thematic result"
+  ]
+}

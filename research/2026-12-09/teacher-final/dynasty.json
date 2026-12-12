@@ -1,0 +1,425 @@
+{
+  "findings": [
+    {
+      "severity": "low",
+      "file": "subperiod-reading.json",
+      "pathOrId": "entries[stage=2,subperiod=10].people[name=Trịnh Tùng].role",
+      "issue": "Chú thích hiện nói đưa vua Lê về Thăng Long sau thắng lợi năm1592. Câu không sai vì có chữ “sau”, nhưng học sinh dễ nhập mốc chiếm kinh1592 với mốc đón Lê Thế Tông1593.",
+      "proposedText": "Giành lại Thăng Long năm 1592; đón vua Lê Thế Tông về kinh năm 1593.",
+      "sourceUrls": [
+        "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xx.-nha-le-trung-hung-255-nam-1533-1788-.html"
+      ]
+    },
+    {
+      "severity": "pedagogical",
+      "file": "beginner-content.json",
+      "pathOrId": "lessons[stage=2,subperiod=4].goal",
+      "issue": "Mục tiêu “Ghi nhớ việc dời đô, đổi quốc hiệu và phát triển giáo dục thời Lý” chủ yếu đòi nhớ sự kiện, trong khi bài đã đủ dữ liệu để hình thành giải thích.",
+      "proposedText": "Giải thích việc dời đô, đổi quốc hiệu và phát triển giáo dục phản ánh những mặt nào của công cuộc xây dựng nhà nước thời Lý.",
+      "sourceUrls": [
+        "https://www.baotanglichsutphcm.com.vn/trung-bay/trung-bay-thuong-xuyen/lich-su-viet-nam-tu-thoi-nguyen-thuy-den-thoi-nguyen/phong-4-thoi-ly-1009-1225"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "stage": 2,
+      "subperiod": 0,
+      "leadQuestion": "Vì sao cần học cả chiến thắng năm 938 và việc dựng chính quyền năm 939?",
+      "connections": [
+        "Bạch Đằng năm 938 đánh bại cuộc xâm lược của Nam Hán.",
+        "Năm 939, Ngô Quyền xưng vương, đặt kinh đô và tổ chức triều đình.",
+        "Sau khi ông mất, tranh chấp trong triều và thế lực địa phương cho thấy việc duy trì chính quyền còn nhiều khó khăn."
+      ],
+      "distinction": {
+        "title": "Giành độc lập và xây dựng nhà nước",
+        "text": "Chiến thắng quân sự mở điều kiện cho việc dựng chính quyền; nó không tự bảo đảm một bộ máy trung ương ổn định lâu dài."
+      },
+      "selfExplain": {
+        "prompt": "Hãy dùng hai mốc 938 và 939 để giải thích vì sao giữ nước cần gắn với dựng nước.",
+        "expectedPoints": [
+          "Nêu được đối tượng và kết quả của chiến thắng năm 938.",
+          "Chỉ ra việc xưng vương, đặt kinh đô và quan chức thuộc nhiệm vụ tổ chức nhà nước.",
+          "Không coi thắng trận là bằng chứng mọi tranh chấp trong nước đã được giải quyết."
+        ]
+      },
+      "sourceIds": [
+        "ngo938",
+        "ngodinhmuseum",
+        "militaryearly"
+      ]
+    },
+    {
+      "stage": 2,
+      "subperiod": 1,
+      "leadQuestion": "Đinh Bộ Lĩnh đã giải quyết vấn đề phân tán quyền lực bằng những cách nào?",
+      "connections": [
+        "Quyền lực trung ương suy yếu khiến nhiều thủ lĩnh kiểm soát các vùng riêng.",
+        "Đinh Bộ Lĩnh tập hợp lực lượng ở Hoa Lư, có liên kết với Trần Lãm và tiến hành đánh dẹp.",
+        "Năm 968, việc lên ngôi hoàng đế và đặt quốc hiệu Đại Cồ Việt đánh dấu bước xây dựng chính quyền mới."
+      ],
+      "distinction": {
+        "title": "Thống nhất không chỉ là danh sách trận đánh",
+        "text": "Cần xem cả việc tập hợp, liên kết lực lượng và tổ chức chính quyền. Không suy từ tên các sứ quân ra những đường ranh chính xác khi chưa có tư liệu phù hợp."
+      },
+      "selfExplain": {
+        "prompt": "Vì sao chỉ kể tên mười hai sứ quân chưa đủ giải thích việc Đinh Bộ Lĩnh chấm dứt cát cứ?",
+        "expectedPoints": [
+          "Tên thủ lĩnh cho biết các trung tâm quyền lực, chưa giải thích quan hệ giữa họ.",
+          "Cần nêu hoạt động liên kết và đánh dẹp của Đinh Bộ Lĩnh.",
+          "Liên hệ kết quả chính trị với việc lập nhà nước Đại Cồ Việt năm 968."
+        ]
+      },
+      "sourceIds": [
+        "militaryearly",
+        "dinhunification",
+        "nationalnames"
+      ]
+    },
+    {
+      "stage": 2,
+      "subperiod": 2,
+      "leadQuestion": "Những dấu hiệu nào cho thấy triều Đinh đang xây dựng một nhà nước độc lập?",
+      "connections": [
+        "Sau khi chấm dứt cát cứ, triều Đinh xác lập quốc hiệu Đại Cồ Việt và kinh đô Hoa Lư.",
+        "Quan văn võ, quân đội, hoạt động đối ngoại và di vật tiền đúc mở những góc nhìn khác nhau về nhà nước.",
+        "Biến cố trong triều năm 979 dẫn đến khủng hoảng trước cuộc chuyển ngôi năm 980."
+      ],
+      "distinction": {
+        "title": "Hiện vật và giới hạn của kết luận",
+        "text": "Một đồng tiền là chứng cứ về đúc tiền và hoạt động kinh tế; chỉ hiện vật ấy chưa đủ chứng minh mức lưu hành tiền trong mọi vùng hay đời sống của mọi nhóm cư dân."
+      },
+      "selfExplain": {
+        "prompt": "Chọn một thiết chế và một hiện vật trong bài, rồi giải thích mỗi loại giúp hiểu triều Đinh ở mặt nào.",
+        "expectedPoints": [
+          "Kinh đô hoặc hệ thống quan chức giúp tìm hiểu tổ chức quyền lực.",
+          "Tiền đúc giúp tìm hiểu một mặt kinh tế và kỹ thuật.",
+          "Nêu giới hạn: một hiện vật không đại diện toàn bộ nền kinh tế."
+        ]
+      },
+      "sourceIds": [
+        "dinhunification",
+        "nationalnames",
+        "ngodinhmuseum",
+        "dinhcoin",
+        "lehoan"
+      ]
+    },
+    {
+      "stage": 2,
+      "subperiod": 3,
+      "leadQuestion": "Vì sao việc giữ nước và chăm lo sản xuất cùng xuất hiện trong bài về Tiền Lê?",
+      "connections": [
+        "Lê Hoàn lên ngôi khi triều Đinh khủng hoảng và nguy cơ tiến công từ nhà Tống xuất hiện.",
+        "Kháng chiến năm 981 bảo vệ nền độc lập; hoạt động khuyến nông phản ánh một mặt công việc trong nước.",
+        "Kinh đô Hoa Lư được kế thừa, trong khi việc tổ chức chính quyền và đời sống vẫn tiếp tục qua các cuộc chuyển triều."
+      ],
+      "distinction": {
+        "title": "Tiền Lê và Lê sơ",
+        "text": "Đây là hai triều đại khác nhau: Tiền Lê gắn với Lê Hoàn cuối thế kỷ X; Lê sơ do Lê Lợi lập năm 1428. Chữ Lê chung không biến hai giai đoạn thành một triều liên tục."
+      },
+      "selfExplain": {
+        "prompt": "Lễ cày tịch điền cho biết điều gì và chưa đủ để kết luận điều gì về nông nghiệp?",
+        "expectedPoints": [
+          "Cho thấy triều đình coi trọng việc khuyến khích nông nghiệp.",
+          "Cần thêm tư liệu sản xuất, ruộng đất và đời sống để đánh giá hiệu quả trên thực tế.",
+          "Không đồng nhất một nghi lễ với mức sung túc của toàn xã hội."
+        ]
+      },
+      "sourceIds": [
+        "lehoan",
+        "nationalnames",
+        "letichdien",
+        "ly",
+        "leandmac"
+      ]
+    },
+    {
+      "stage": 2,
+      "subperiod": 4,
+      "leadQuestion": "Dời đô, đổi quốc hiệu và phát triển giáo dục phản ánh những mặt nào của việc xây dựng đất nước?",
+      "connections": [
+        "Triều Lý hình thành năm 1009, rồi chuyển kinh đô từ Hoa Lư ra Thăng Long năm 1010.",
+        "Quốc hiệu Đại Việt từ năm 1054 cùng những thiết chế quản lý, luật pháp và giáo dục cho thấy nhiều mặt xây dựng nhà nước.",
+        "Bảo vệ đất nước và phát triển đời sống cùng diễn ra trong một vương triều, không phải hai câu chuyện tách biệt."
+      ],
+      "distinction": {
+        "title": "Tên triều đại, quốc hiệu và kinh đô",
+        "text": "Lý là tên vương triều; Đại Việt là quốc hiệu; Thăng Long là kinh đô. Ba khái niệm trả lời ba câu hỏi khác nhau, và các mốc 1009, 1010, 1054 không thể đổi chỗ cho nhau."
+      },
+      "selfExplain": {
+        "prompt": "Vì sao không nên giới thiệu thời Lý chỉ bằng chiến tranh chống Tống?",
+        "expectedPoints": [
+          "Cần bổ sung tổ chức quyền lực, sản xuất và giáo dục.",
+          "Dùng việc dời đô hoặc các cơ sở giáo dục làm ví dụ cụ thể.",
+          "Phân biệt việc lập thiết chế với mức hưởng lợi thực tế của toàn dân."
+        ]
+      },
+      "sourceIds": [
+        "ly",
+        "nationalnames",
+        "militaryearly",
+        "tran"
+      ]
+    },
+    {
+      "stage": 2,
+      "subperiod": 5,
+      "leadQuestion": "Làm thế nào ghép lịch sử kháng chiến với đời sống Đại Việt thời Trần?",
+      "connections": [
+        "Nhà Trần kế tiếp nhà Lý và tiếp tục tổ chức chính quyền, quân đội.",
+        "Các cuộc kháng chiến thế kỷ XIII diễn ra trong bối cảnh nền sản xuất, giáo dục và văn học cũng có những hoạt động riêng.",
+        "Thắng lợi giữ nước không làm lịch sử dừng lại: cuối triều còn có biến động dẫn đến việc nhà Hồ thay ngôi năm 1400."
+      ],
+      "distinction": {
+        "title": "Ba cuộc kháng chiến và một trận đánh",
+        "text": "Năm 1258 là kháng chiến chống Mông Cổ; các lần 1285 và 1287–1288 là chống quân Nguyên. Bạch Đằng năm 1288 là một trận tiêu biểu, không phải tên gọi thay cho cả ba cuộc kháng chiến."
+      },
+      "selfExplain": {
+        "prompt": "Nếu làm một trang giới thiệu thời Trần, em sẽ chọn thêm hai loại tư liệu nào ngoài tư liệu chiến trận?",
+        "expectedPoints": [
+          "Có thể chọn tư liệu về giáo dục hoặc chữ Nôm để làm rõ đời sống văn hóa.",
+          "Có thể chọn tư liệu sản xuất hay tổ chức chính quyền để bổ sung bối cảnh xã hội.",
+          "Giải thích mỗi loại tư liệu trả lời câu hỏi nào, thay vì chỉ nêu tên."
+        ]
+      },
+      "sourceIds": [
+        "tran",
+        "mongol1258",
+        "bach1288object",
+        "ho"
+      ]
+    },
+    {
+      "stage": 2,
+      "subperiod": 6,
+      "leadQuestion": "Có thể đánh giá các cải cách của Hồ Quý Ly chỉ bằng việc nhà Hồ tồn tại ngắn không?",
+      "connections": [
+        "Một số cải cách được khởi đầu khi Hồ Quý Ly còn hoạt động cuối thời Trần.",
+        "Nhà Hồ lập năm 1400, tiếp tục những chính sách về quản lý, thi cử và một số mặt đời sống.",
+        "Cuộc tiến công của quân Minh năm 1406 và thất bại năm 1407 là một quá trình cần phân tích bên cạnh lịch sử cải cách."
+      ],
+      "distinction": {
+        "title": "Chủ trương, thực hiện và kết quả",
+        "text": "Một chính sách được ban hành chưa đồng nghĩa đã đạt mục tiêu. Ngược lại, thất bại quân sự cũng không thay thế việc xem xét từng cải cách, điều kiện thực hiện và ảnh hưởng của nó."
+      },
+      "selfExplain": {
+        "prompt": "Vì sao cần đọc cải cách Hồ Quý Ly theo cả cuối thời Trần và triều Hồ?",
+        "expectedPoints": [
+          "Một số chính sách đã xuất hiện trước khi vương triều Hồ được lập.",
+          "Niên đại triều đại không trùng hoàn toàn với quá trình hoạt động của một nhân vật.",
+          "Đánh giá riêng nội dung chính sách, việc thực hiện và kết quả."
+        ]
+      },
+      "sourceIds": [
+        "ho",
+        "horeforms",
+        "hoexams"
+      ]
+    },
+    {
+      "stage": 2,
+      "subperiod": 7,
+      "leadQuestion": "Khởi nghĩa Lam Sơn đã đi từ hoàn cảnh bị đô hộ đến xây dựng chính quyền mới như thế nào?",
+      "connections": [
+        "Sau năm 1407, chính quyền Minh áp đặt cai trị và khai thác cư dân, tài nguyên.",
+        "Từ năm 1418, nghĩa quân Lam Sơn xây dựng lực lượng, căn cứ và mở rộng hoạt động đấu tranh.",
+        "Thắng lợi năm 1427 được tiếp nối bằng việc Lê Lợi lên ngôi năm 1428 và xây dựng triều Lê sơ."
+      ],
+      "distinction": {
+        "title": "Thắng lợi kháng chiến và lập triều",
+        "text": "Kết thúc đấu tranh quân sự và xác lập vương triều là các bước liên quan nhưng khác nội dung. Giai đoạn Minh thuộc cũng nhắc rằng nền độc lập từ thế kỷ X có những lần bị gián đoạn."
+      },
+      "selfExplain": {
+        "prompt": "Dùng hai mốc 1427 và 1428 để giải thích quan hệ giữa giành lại chủ quyền và tổ chức đất nước.",
+        "expectedPoints": [
+          "Năm 1427 gắn với kết thúc thắng lợi của khởi nghĩa Lam Sơn.",
+          "Năm 1428 gắn với việc lên ngôi và mở đầu triều Lê sơ.",
+          "Nêu được xây dựng chính quyền là nhiệm vụ tiếp nối, không chỉ là một trận đánh khác."
+        ]
+      },
+      "sourceIds": [
+        "leandmac",
+        "militaryearly"
+      ]
+    },
+    {
+      "stage": 2,
+      "subperiod": 8,
+      "leadQuestion": "Luật pháp và bia tiến sĩ giúp hiểu cách tổ chức xã hội thời Lê sơ ra sao?",
+      "connections": [
+        "Triều Lê sơ được lập sau thắng lợi Lam Sơn, với yêu cầu khôi phục và tổ chức đất nước.",
+        "Quản lý nhà nước, luật pháp, khẩn hoang và khoa cử là những lĩnh vực có quan hệ nhưng cần được xem xét bằng các tư liệu khác nhau.",
+        "Thành tựu và những biến động cuối triều cần đặt trong từng chặng, thay vì gán một nhận xét chung cho toàn bộ thời Lê sơ."
+      ],
+      "distinction": {
+        "title": "Luật thời quân chủ và nguyên tắc bình đẳng hiện nay",
+        "text": "Quốc triều hình luật là thành tựu quản lý của thời đại, đồng thời phản ánh trật tự và đặc quyền xã hội. Không thể suy ngay từ việc có bộ luật sang bình đẳng pháp lý như cách hiểu hiện nay."
+      },
+      "selfExplain": {
+        "prompt": "Vì sao nên đọc một bộ luật cùng tư liệu về khoa cử và đời sống cư dân?",
+        "expectedPoints": [
+          "Bộ luật giúp nhận diện quy định và trật tự xã hội.",
+          "Khoa cử cho biết một con đường tuyển chọn người vào bộ máy.",
+          "Cần tư liệu đời sống để kiểm tra việc quy định được thực hiện và tác động ra sao."
+        ]
+      },
+      "sourceIds": [
+        "leandmac",
+        "lelaw",
+        "lethanhtong",
+        "mac"
+      ]
+    },
+    {
+      "stage": 2,
+      "subperiod": 9,
+      "leadQuestion": "Vì sao niên biểu nhà Mạc và nhà Lê Trung hưng có những năm trùng nhau?",
+      "connections": [
+        "Nhà Mạc được lập năm 1527; lực lượng phục hồi nhà Lê xuất hiện từ năm 1533.",
+        "Nhiều trung tâm quyền lực tồn tại trong cùng một thời gian, với phạm vi kiểm soát biến đổi.",
+        "Nhà Mạc mất Thăng Long năm 1592 nhưng tiếp tục có chính quyền tại Cao Bằng đến năm 1677."
+      ],
+      "distinction": {
+        "title": "Mất kinh đô không luôn là chấm dứt mọi chính quyền",
+        "text": "Mốc 1592 nói về việc mất Thăng Long. Khi nói nhà Mạc còn ở Cao Bằng đến 1677, cần ghi rõ địa bàn và chặng tồn tại; không tô một vùng kiểm soát bất biến suốt toàn khoảng năm."
+      },
+      "selfExplain": {
+        "prompt": "Một hiện vật gốm có tên người thợ giúp bổ sung gì cho niên biểu Nam–Bắc triều?",
+        "expectedPoints": [
+          "Bổ sung dấu vết về lao động thủ công và người chế tác.",
+          "Minh văn có thể cung cấp niên đại, người đặt hoặc dâng đồ thờ.",
+          "Cho thấy đời sống xã hội không thể rút gọn vào tranh chấp giữa các triều."
+        ]
+      },
+      "sourceIds": [
+        "mac",
+        "leandmac",
+        "macceramics"
+      ]
+    },
+    {
+      "stage": 2,
+      "subperiod": 10,
+      "leadQuestion": "Tên “Lê Trung hưng” có cho biết đầy đủ ai thực sự quản lý một vùng đất không?",
+      "connections": [
+        "Nhà Lê được phục hồi từ năm 1533, trong khi nhà Mạc vẫn tồn tại.",
+        "Vua Lê giữ ngôi; thực quyền ở Đàng Ngoài dần tập trung vào chúa Trịnh, còn chúa Nguyễn xây dựng chính quyền ở Đàng Trong.",
+        "Trong bối cảnh phân chia quyền lực, các đô thị như Phố Hiến vẫn có hoạt động giao thương và tiếp xúc văn hóa."
+      ],
+      "distinction": {
+        "title": "Danh nghĩa vương triều và quyền lực thực tế",
+        "text": "Cần hỏi đồng thời ba điều: năm nào, địa bàn nào và lực lượng nào đang quản lý. Một tên triều đại chung chưa đủ để xác định quyền kiểm soát ở mọi nơi."
+      },
+      "selfExplain": {
+        "prompt": "Vì sao không nên vẽ bản đồ thời Lê Trung hưng bằng một màu rồi bỏ qua chú thích?",
+        "expectedPoints": [
+          "Nhiều lực lượng cùng tồn tại hoặc quản lý các vùng khác nhau.",
+          "Cần ghi rõ mốc năm và loại phạm vi đang biểu diễn.",
+          "Hình phục dựng không tự xác nhận mức kiểm soát thực tế ở từng địa phương."
+        ]
+      },
+      "sourceIds": [
+        "letrunghung",
+        "leandmac",
+        "landhistory",
+        "phohienlife"
+      ]
+    },
+    {
+      "stage": 2,
+      "subperiod": 11,
+      "leadQuestion": "Vì sao ngừng các cuộc chiến Trịnh–Nguyễn không đồng nghĩa chấm dứt chia cắt?",
+      "connections": [
+        "Các cuộc chiến chủ yếu giữa hai tập đoàn diễn ra trong giai đoạn 1627–1672.",
+        "Sau đó, Đàng Ngoài và Đàng Trong vẫn có các bộ máy quản lý riêng.",
+        "Đến cuối thế kỷ XVIII, quân Trịnh tiến vào Thuận Hóa trong lúc phong trào Tây Sơn phát triển, khiến cục diện tiếp tục biến đổi."
+      ],
+      "distinction": {
+        "title": "Thời gian chiến tranh và thời gian phân chia",
+        "text": "Khoảng 1627–1672 dùng để nói về những cuộc chiến chủ yếu, không phải toàn bộ thời gian tồn tại Đàng Ngoài–Đàng Trong. Phân chia chính trị cũng không có nghĩa giao thương và văn hóa ngừng diễn ra."
+      },
+      "selfExplain": {
+        "prompt": "Dùng Hội An làm ví dụ để giải thích vì sao lịch sử một thời kỳ không chỉ là lịch sử chiến tranh.",
+        "expectedPoints": [
+          "Hội An phản ánh hoạt động của thương nhân và giao lưu trong các thế kỷ XVII–XVIII.",
+          "Hoạt động ấy là một mặt đời sống khác với tranh chấp quyền lực.",
+          "Cần xem đồng thời biến động chính trị và hoạt động kinh tế, xã hội."
+        ]
+      },
+      "sourceIds": [
+        "leandmac",
+        "division1775",
+        "landhistory",
+        "trinhletter",
+        "hoianlife"
+      ]
+    },
+    {
+      "stage": 2,
+      "subperiod": 12,
+      "leadQuestion": "Phong trào Tây Sơn, các chính quyền Tây Sơn và triều Quang Trung khác nhau thế nào?",
+      "connections": [
+        "Phong trào Tây Sơn khởi đầu năm 1771 trước khi các thủ lĩnh xưng đế.",
+        "Nguyễn Nhạc và Nguyễn Huệ có các chặng cầm quyền riêng; bên cạnh chống ngoại xâm còn có tranh chấp với Nguyễn Ánh và công việc xây dựng chính quyền.",
+        "Chiếu lệnh về khuyến nông, việc học cho thấy định hướng chính sách; năm 1802 là bước chuyển sang triều Nguyễn."
+      ],
+      "distinction": {
+        "title": "Văn bản chính sách không tự chứng minh kết quả toàn xã hội",
+        "text": "Một chiếu khuyến nông cho biết công việc chính quyền muốn thực hiện. Để kết luận sản xuất đã phục hồi đến đâu, cần thêm tư liệu thực thi và đời sống, không chỉ nội dung chiếu lệnh."
+      },
+      "selfExplain": {
+        "prompt": "Khi đánh giá Tây Sơn, vì sao cần đặt chiến thắng quân sự cạnh văn bản khuyến nông và việc học?",
+        "expectedPoints": [
+          "Chiến thắng cho biết một mặt bảo vệ đất nước và hoạt động quân sự.",
+          "Văn bản chính sách cho biết chủ trương tổ chức sản xuất và sử dụng tri thức.",
+          "Phân biệt thành công quân sự, mục tiêu chính sách và kết quả thực hiện."
+        ]
+      },
+      "sourceIds": [
+        "tayson",
+        "quangtrungdocs",
+        "landhistory",
+        "rachgam",
+        "nguyen"
+      ]
+    },
+    {
+      "stage": 2,
+      "subperiod": 13,
+      "leadQuestion": "Cải cách hành chính đầu triều Nguyễn giúp hiểu việc quản lý một lãnh thổ rộng ra sao?",
+      "connections": [
+        "Gia Long lập triều Nguyễn năm 1802 và đặt trung tâm chính quyền tại Huế.",
+        "Cải cách 1831–1832 sắp xếp lại đơn vị cấp tỉnh và chức năng của bộ máy địa phương.",
+        "Năm 1858 mở đầu cuộc xâm lược của liên quân Pháp–Tây Ban Nha; triều Nguyễn còn tiếp tục trong hoàn cảnh mới."
+      ],
+      "distinction": {
+        "title": "Mốc phân kỳ bài học không phải ngày kết thúc triều đại",
+        "text": "Bài này dừng ở bước ngoặt 1858 để chuyển sang chủ đề xâm lược và giải phóng dân tộc. Không vì vậy mà kết luận nhà Nguyễn đã chấm dứt ngay năm 1858 hoặc áp địa giới hiện nay cho thế kỷ XIX."
+      },
+      "selfExplain": {
+        "prompt": "Vì sao học cải cách Minh Mệnh cần xem cả đơn vị hành chính và nhiệm vụ của quan chức?",
+        "expectedPoints": [
+          "Tên tỉnh cho biết cách chia không gian quản lý theo mốc.",
+          "Chức quan và nhiệm vụ cho biết bộ máy vận hành ra sao.",
+          "Muốn đặt đường ranh lên bản đồ còn cần dữ liệu địa giới phù hợp, không chỉ danh sách tên."
+        ]
+      },
+      "sourceIds": [
+        "nguyen",
+        "nationalnames",
+        "minhadmin",
+        "nguyencongtru",
+        "invasion1858"
+      ]
+    }
+  ],
+  "limits": [
+    "Không phát hiện sai lệch cứng buộc đổi đáp án trong các bản ghi stage2 đã đọc; không sửa câu hỏi hoặc mã định danh.",
+    "Các hướng dẫn trên là tổng hợp sư phạm dựa vào phần bài đọc hiện có, không phải trích dẫn nguyên văn một nguồn.",
+    "Đã mở đối chiếu nguồn Bảo tàng Lịch sử Quốc gia về nhà Mạc, Quốc triều hình luật, văn bản Quang Trung; SCOV về Lê Trung hưng; Trung tâm Lưu trữ quốc gia I về cải cách Minh Mệnh; Bảo tàng Lịch sử TP.HCM về Lê sơ–Mạc–Lê Trung hưng.",
+    "Nguồn có cách phân kỳ Lê Trung hưng đến1788 trong khi web dùng1789 và đã chú thích quy ước; không coi việc khác cách phân kỳ tự nó là lỗi.",
+    "Không thẩm định hình học bản đồ hoặc xác nhận từng đường ranh/diện tích. Các mốc loại trừ bản đồ hiện có cần tiếp tục giữ.",
+    "Không đánh đồng triều đại với phạm vi kiểm soát, văn bản chủ trương với kết quả thực thi, hoặc luật quân chủ với chuẩn bình đẳng pháp lý hiện nay."
+  ]
+}

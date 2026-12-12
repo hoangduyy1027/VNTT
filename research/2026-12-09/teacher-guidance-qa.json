@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "date": "2026-12-09",
+  "lessonsVisited": 41,
+  "sourceEntries": 108,
+  "readingRefinements": 6,
+  "questionRecordsPreserved": 487,
+  "checks": [
+    "Every lesson has a leading question, three connected ideas, a distinction and an explain-it-yourself prompt",
+    "Every guidance source resolves and appears in the lesson",
+    "Guidance follows the active period without duplicate lead blocks or stale answer hints",
+    "Reflection text is kept per lesson, restored on reload and separate from quiz scoring",
+    "Storage failure leaves reading and reflection usable",
+    "Targeted factual/interpretive refinements are embedded",
+    "All existing question records, IDs and correct answers remain unchanged"
+  ]
+}

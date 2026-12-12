@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-08",
+  "scope": "Editorial UI redesign, navigation density, reading hierarchy, responsive controls and accessibility",
+  "checks": {
+    "editorialInterface": "passed",
+    "41PeriodReading": "passed",
+    "beginnerLearningAndExactQuiz": "passed",
+    "nativeBackForwardAndDraftDeadlines": "passed",
+    "allFourReviewTypesAndGrading": "passed",
+    "atlasTemporalDataAndExclusions": "passed",
+    "repeatableEmbedding": "passed",
+    "historicalDataUnchanged": "passed"
+  },
+  "unchangedSourceData": [
+    "historical-content-review.json",
+    "subperiod-reading.json",
+    "modern-study.json",
+    "review-bank.json",
+    "historical-facts.json",
+    "atlas-reference.json",
+    "beginner-content.json"
+  ],
+  "browserReview": [
+    "Overview in light and dark themes",
+    "Persistent sidebar while reading",
+    "Period selector, collapse and focus return",
+    "Takeaways shortcut",
+    "Practice question and green correct-answer feedback",
+    "Fact card suppressed while answering"
+  ],
+  "limits": [
+    "Narrow browser viewport could not be visually emulated with the available browser API; 375px and 768px navigation behavior and CSS breakpoints were checked separately."
+  ]
+}

@@ -1,0 +1,933 @@
+{
+  "reviewedOn": "2026-11-30",
+  "policy": "Dated source snapshots only. Names-only evidence never creates a polygon. No interpolation between snapshots.",
+  "snapshots": [
+    {
+      "id": "monre-iscgm-2009",
+      "validYears": [
+        2009
+      ],
+      "kind": "archival",
+      "level": "Cấp tỉnh",
+      "count": 63,
+      "title": "63 tỉnh, thành · 2009",
+      "source": "Cục Đo đạc và Bản đồ / ISCGM; bản lưu Open Development Vietnam",
+      "sourceUrl": "https://data.opendevelopmentcambodia.net/en/dataset/a-phn-tnh",
+      "license": "CC BY-SA 4.0 · điều kiện sử dụng theo nguồn",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "dateLabel": "Bản đồ gốc công bố năm 2009; bản lưu được công bố lại ngày 30/06/2016.",
+      "note": "Bản đồ tư liệu gồm 63 tỉnh, thành. Năm 2009 là năm công bố bản đồ gốc theo hồ sơ nguồn; không phải ngày hiệu lực pháp lý của từng đường ranh. Chỉ dùng làm mốc tham khảo 2009, không suy rộng cho cả giai đoạn. Hồ sơ nguồn giới hạn sử dụng cho mục đích phi thương mại.",
+      "viewBox": [
+        -20,
+        -10,
+        710,
+        830
+      ],
+      "sourceSha256": "95475ee5e8abe71485d9564ea11e990c8dae7da34a6fc7cb6a62c2b260ca6be9",
+      "units": [
+        {
+          "id": "1",
+          "name": "An Giang",
+          "sourceName": "An Giang"
+        },
+        {
+          "id": "2",
+          "name": "Bà Rịa – Vũng Tàu",
+          "sourceName": "Bà Rịa -Vũng Tàu"
+        },
+        {
+          "id": "3",
+          "name": "Bắc Giang",
+          "sourceName": "Bắc Giang"
+        },
+        {
+          "id": "4",
+          "name": "Bắc Kạn",
+          "sourceName": "Bắc Kạn"
+        },
+        {
+          "id": "5",
+          "name": "Bạc Liêu",
+          "sourceName": "Bạc Liêu"
+        },
+        {
+          "id": "6",
+          "name": "Bắc Ninh",
+          "sourceName": "Bắc Ninh"
+        },
+        {
+          "id": "7",
+          "name": "Bến Tre",
+          "sourceName": "Bến Tre"
+        },
+        {
+          "id": "8",
+          "name": "Bình Định",
+          "sourceName": "Bình Định"
+        },
+        {
+          "id": "9",
+          "name": "Bình Dương",
+          "sourceName": "Bình Dương"
+        },
+        {
+          "id": "10",
+          "name": "Bình Phước",
+          "sourceName": "Bình Phước"
+        },
+        {
+          "id": "11",
+          "name": "Bình Thuận",
+          "sourceName": "Bình Thuận"
+        },
+        {
+          "id": "12",
+          "name": "Cà Mau",
+          "sourceName": "Cà Mau"
+        },
+        {
+          "id": "13",
+          "name": "Cần Thơ",
+          "sourceName": "Cần Thơn"
+        },
+        {
+          "id": "14",
+          "name": "Cao Bằng",
+          "sourceName": "Cao Bằng"
+        },
+        {
+          "id": "15",
+          "name": "Đà Nẵng",
+          "sourceName": "Đà Nẵng"
+        },
+        {
+          "id": "16",
+          "name": "Đắk Lắk",
+          "sourceName": "Đăk Lăk"
+        },
+        {
+          "id": "17",
+          "name": "Đắk Nông",
+          "sourceName": "Đăk Nông"
+        },
+        {
+          "id": "18",
+          "name": "Điện Biên",
+          "sourceName": "Điện Biên"
+        },
+        {
+          "id": "19",
+          "name": "Đồng Nai",
+          "sourceName": "Đồng Nai"
+        },
+        {
+          "id": "20",
+          "name": "Đồng Tháp",
+          "sourceName": "Đồng Tháp"
+        },
+        {
+          "id": "21",
+          "name": "Gia Lai",
+          "sourceName": "Gia Lai"
+        },
+        {
+          "id": "22",
+          "name": "Hà Giang",
+          "sourceName": "Hà Giang"
+        },
+        {
+          "id": "23",
+          "name": "Hà Nam",
+          "sourceName": "Hà Nam"
+        },
+        {
+          "id": "24",
+          "name": "Hà Nội",
+          "sourceName": "Hà Nội"
+        },
+        {
+          "id": "25",
+          "name": "Hà Tĩnh",
+          "sourceName": "Hà Tĩnh"
+        },
+        {
+          "id": "26",
+          "name": "Hải Dương",
+          "sourceName": "Hải Dương"
+        },
+        {
+          "id": "27",
+          "name": "Hải Phòng",
+          "sourceName": "Hải Phòng"
+        },
+        {
+          "id": "28",
+          "name": "Hậu Giang",
+          "sourceName": "Hậu Giang"
+        },
+        {
+          "id": "29",
+          "name": "Hòa Bình",
+          "sourceName": "Hòa Bình"
+        },
+        {
+          "id": "30",
+          "name": "Hưng Yên",
+          "sourceName": "Hưng Yên"
+        },
+        {
+          "id": "31",
+          "name": "Khánh Hòa",
+          "sourceName": "Khánh Hòa"
+        },
+        {
+          "id": "32",
+          "name": "Kiên Giang",
+          "sourceName": "Kien Giang"
+        },
+        {
+          "id": "33",
+          "name": "Kon Tum",
+          "sourceName": "Kon Tum"
+        },
+        {
+          "id": "34",
+          "name": "Lai Châu",
+          "sourceName": "Lai Châu"
+        },
+        {
+          "id": "35",
+          "name": "Lâm Đồng",
+          "sourceName": "Lâm Đồng"
+        },
+        {
+          "id": "36",
+          "name": "Lạng Sơn",
+          "sourceName": "Lạng Sơn"
+        },
+        {
+          "id": "37",
+          "name": "Lào Cai",
+          "sourceName": "Lào Cai"
+        },
+        {
+          "id": "38",
+          "name": "Long An",
+          "sourceName": "Long An"
+        },
+        {
+          "id": "39",
+          "name": "Nam Định",
+          "sourceName": "Nam Định"
+        },
+        {
+          "id": "40",
+          "name": "Nghệ An",
+          "sourceName": "Nghệ An"
+        },
+        {
+          "id": "41",
+          "name": "Ninh Bình",
+          "sourceName": "Ninh Bình"
+        },
+        {
+          "id": "42",
+          "name": "Ninh Thuận",
+          "sourceName": "Ninh Thuận"
+        },
+        {
+          "id": "43",
+          "name": "Phú Thọ",
+          "sourceName": "Phú Thọ"
+        },
+        {
+          "id": "44",
+          "name": "Phú Yên",
+          "sourceName": "Phú Yên"
+        },
+        {
+          "id": "45",
+          "name": "Quảng Bình",
+          "sourceName": "Quản Bình"
+        },
+        {
+          "id": "46",
+          "name": "Quảng Nam",
+          "sourceName": "Quảng Nam"
+        },
+        {
+          "id": "47",
+          "name": "Quảng Ngãi",
+          "sourceName": "Quảng Ngãi"
+        },
+        {
+          "id": "48",
+          "name": "Quảng Ninh",
+          "sourceName": "Quảng Ninh"
+        },
+        {
+          "id": "49",
+          "name": "Quảng Trị",
+          "sourceName": "Quảng Trị"
+        },
+        {
+          "id": "50",
+          "name": "Sóc Trăng",
+          "sourceName": "Sóc Trăng"
+        },
+        {
+          "id": "51",
+          "name": "Sơn La",
+          "sourceName": "Sơn La"
+        },
+        {
+          "id": "52",
+          "name": "Tây Ninh",
+          "sourceName": "Tây Ninh"
+        },
+        {
+          "id": "53",
+          "name": "Thái Bình",
+          "sourceName": "Thái Bình"
+        },
+        {
+          "id": "54",
+          "name": "Thái Nguyên",
+          "sourceName": "Thái Nguyên"
+        },
+        {
+          "id": "55",
+          "name": "Thanh Hóa",
+          "sourceName": "Thanh Hóa"
+        },
+        {
+          "id": "56",
+          "name": "Thừa Thiên Huế",
+          "sourceName": "Thừa Thiên Huế"
+        },
+        {
+          "id": "57",
+          "name": "Tiền Giang",
+          "sourceName": "Tiền Giang"
+        },
+        {
+          "id": "58",
+          "name": "TP. Hồ Chí Minh",
+          "sourceName": "TP. Hồ Chí Minh"
+        },
+        {
+          "id": "59",
+          "name": "Trà Vinh",
+          "sourceName": "Trà Vinh"
+        },
+        {
+          "id": "60",
+          "name": "Tuyên Quang",
+          "sourceName": "Tuyên Quang"
+        },
+        {
+          "id": "61",
+          "name": "Vĩnh Long",
+          "sourceName": "Vĩnh Long"
+        },
+        {
+          "id": "62",
+          "name": "Vĩnh Phúc",
+          "sourceName": "Vĩnh Phúc"
+        },
+        {
+          "id": "63",
+          "name": "Yên Bái",
+          "sourceName": "Yên Bái"
+        }
+      ],
+      "geometryRepairs": [],
+      "simplificationDegrees": 0.0004,
+      "simplificationMethod": "Douglas-Peucker, preserve individual polygon topology",
+      "labelPlacement": "Interior representative point of largest source polygon; not a capital location."
+    },
+    {
+      "id": "gso-ocha-adm1-2025",
+      "validYears": [
+        2025
+      ],
+      "kind": "source-checked",
+      "level": "Cấp tỉnh",
+      "count": 34,
+      "title": "34 tỉnh, thành · 2025",
+      "source": "Cục Thống kê (GSO) / UN OCHA – HDX",
+      "sourceUrl": "https://data.humdata.org/dataset/cod-ab-vnm",
+      "license": "CC BY 3.0 IGO",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/igo/",
+      "dateLabel": "Địa giới từ 01/07/2025; bộ dữ liệu được OCHA rà soát ngày 25/09/2025, phiên bản v02.",
+      "note": "34 tỉnh, thành theo bộ dữ liệu GSO/OCHA sau sắp xếp năm 2025. Khi tra cứu năm 2025, bản đồ này thể hiện mốc sau ngày 01/07, không đại diện cho sáu tháng đầu năm. Đường ranh được lược bớt đỉnh để hiển thị; không dùng cho đo đạc pháp lý.",
+      "viewBox": [
+        -20,
+        -10,
+        710,
+        830
+      ],
+      "sourceSha256": "d606ad96b97bf1686709738b4ab7b228442f8e5666e05c7c0e9693329ab44fad",
+      "units": [
+        {
+          "id": "VN91",
+          "name": "An Giang",
+          "sourceName": "An Giang"
+        },
+        {
+          "id": "VN24",
+          "name": "Bắc Ninh",
+          "sourceName": "Bắc Ninh"
+        },
+        {
+          "id": "VN96",
+          "name": "Cà Mau",
+          "sourceName": "Cà Mau"
+        },
+        {
+          "id": "VN92",
+          "name": "Cần Thơ",
+          "sourceName": "Cần Thơ"
+        },
+        {
+          "id": "VN04",
+          "name": "Cao Bằng",
+          "sourceName": "Cao Bằng"
+        },
+        {
+          "id": "VN48",
+          "name": "Đà Nẵng",
+          "sourceName": "Đà Nẵng"
+        },
+        {
+          "id": "VN66",
+          "name": "Đắk Lắk",
+          "sourceName": "Đắk Lắk"
+        },
+        {
+          "id": "VN11",
+          "name": "Điện Biên",
+          "sourceName": "Điện Biên"
+        },
+        {
+          "id": "VN75",
+          "name": "Đồng Nai",
+          "sourceName": "Đồng Nai"
+        },
+        {
+          "id": "VN82",
+          "name": "Đồng Tháp",
+          "sourceName": "Đồng Tháp"
+        },
+        {
+          "id": "VN52",
+          "name": "Gia Lai",
+          "sourceName": "Gia Lai"
+        },
+        {
+          "id": "VN01",
+          "name": "Hà Nội",
+          "sourceName": "Hà Nội"
+        },
+        {
+          "id": "VN42",
+          "name": "Hà Tĩnh",
+          "sourceName": "Hà Tĩnh"
+        },
+        {
+          "id": "VN31",
+          "name": "Hải Phòng",
+          "sourceName": "Hải Phòng"
+        },
+        {
+          "id": "VN46",
+          "name": "Huế",
+          "sourceName": "Huế"
+        },
+        {
+          "id": "VN33",
+          "name": "Hưng Yên",
+          "sourceName": "Hưng Yên"
+        },
+        {
+          "id": "VN56",
+          "name": "Khánh Hòa",
+          "sourceName": "Khánh Hòa"
+        },
+        {
+          "id": "VN12",
+          "name": "Lai Châu",
+          "sourceName": "Lai Châu"
+        },
+        {
+          "id": "VN68",
+          "name": "Lâm Đồng",
+          "sourceName": "Lâm Đồng"
+        },
+        {
+          "id": "VN20",
+          "name": "Lạng Sơn",
+          "sourceName": "Lạng Sơn"
+        },
+        {
+          "id": "VN15",
+          "name": "Lào Cai",
+          "sourceName": "Lào Cai"
+        },
+        {
+          "id": "VN40",
+          "name": "Nghệ An",
+          "sourceName": "Nghệ An"
+        },
+        {
+          "id": "VN37",
+          "name": "Ninh Bình",
+          "sourceName": "Ninh Bình"
+        },
+        {
+          "id": "VN25",
+          "name": "Phú Thọ",
+          "sourceName": "Phú Thọ"
+        },
+        {
+          "id": "VN51",
+          "name": "Quảng Ngãi",
+          "sourceName": "Quảng Ngãi"
+        },
+        {
+          "id": "VN22",
+          "name": "Quảng Ninh",
+          "sourceName": "Quảng Ninh"
+        },
+        {
+          "id": "VN44",
+          "name": "Quảng Trị",
+          "sourceName": "Quảng Trị"
+        },
+        {
+          "id": "VN14",
+          "name": "Sơn La",
+          "sourceName": "Sơn La"
+        },
+        {
+          "id": "VN80",
+          "name": "Tây Ninh",
+          "sourceName": "Tây Ninh"
+        },
+        {
+          "id": "VN19",
+          "name": "Thái Nguyên",
+          "sourceName": "Thái Nguyên"
+        },
+        {
+          "id": "VN38",
+          "name": "Thanh Hóa",
+          "sourceName": "Thanh Hóa"
+        },
+        {
+          "id": "VN79",
+          "name": "TP. Hồ Chí Minh",
+          "sourceName": "TP. Hồ Chí Minh"
+        },
+        {
+          "id": "VN08",
+          "name": "Tuyên Quang",
+          "sourceName": "Tuyên Quang"
+        },
+        {
+          "id": "VN86",
+          "name": "Vĩnh Long",
+          "sourceName": "Vĩnh Long"
+        }
+      ],
+      "geometryRepairs": [
+        {
+          "name": "An Giang",
+          "issue": "Ring Self-intersection[104.5777111 10.1717049000001]",
+          "areaDeltaSquareDegrees": -6.994405055138486e-15
+        }
+      ],
+      "simplificationDegrees": 0.001,
+      "simplificationMethod": "coverage_simplify, coverage valid before and after",
+      "labelPlacement": "Interior representative point of largest source polygon; not a capital location."
+    }
+  ],
+  "excluded": [
+    {
+      "id": "esoc-smith-1966",
+      "reason": "Original ESOC download requires access; the available VietnamWarData derivative contains unresolved province labels (Khanh Long, Xuyen) and geometry/name issues in the Saigon/Gia Dinh area. Retained as a reference link only; no geometry displayed.",
+      "source": "https://gl-smith.github.io/VietnamWarData/reference/get_province_boundaries.html",
+      "sha256": "5d7fe6ab082f5894abc87f559552193ab53ea7665bbd5a60b38a7547fe420e67"
+    },
+    {
+      "id": "geoboundaries-vnm-adm2-2020",
+      "reason": "708 districts in the source, date reconciliation against official administrative counts still unresolved. No dated district polygons displayed.",
+      "source": "https://www.geoboundaries.org/api/current/gbOpen/VNM/ADM2/",
+      "sha256": "17db305257c1794fb5f3f4ff3c4f747a07cc5525774b8edb395d53f65219fc33"
+    },
+    {
+      "id": "geoboundaries-vnm-adm1-2008",
+      "reason": "64 provinces, but Hanoi expansion merged Ha Tay during 2008. An annual date without a dated snapshot is insufficient for this application."
+    }
+  ],
+  "namesOnly": [
+    {
+      "id": "archives-names-1466",
+      "validYears": [
+        1466
+      ],
+      "kind": "names-only",
+      "title": "12 đạo thừa tuyên và phủ Trung Đô · 1466",
+      "level": "Theo hệ thống đương thời",
+      "count": 13,
+      "units": [
+        {
+          "id": "1",
+          "name": "Bắc Giang",
+          "type": "Đạo thừa tuyên"
+        },
+        {
+          "id": "2",
+          "name": "Lạng Sơn",
+          "type": "Đạo thừa tuyên"
+        },
+        {
+          "id": "3",
+          "name": "Nam Sách",
+          "type": "Đạo thừa tuyên"
+        },
+        {
+          "id": "4",
+          "name": "Quốc Oai",
+          "type": "Đạo thừa tuyên"
+        },
+        {
+          "id": "5",
+          "name": "An Bang",
+          "type": "Đạo thừa tuyên"
+        },
+        {
+          "id": "6",
+          "name": "Hưng Hóa",
+          "type": "Đạo thừa tuyên"
+        },
+        {
+          "id": "7",
+          "name": "Thái Nguyên",
+          "type": "Đạo thừa tuyên"
+        },
+        {
+          "id": "8",
+          "name": "Tuyên Quang",
+          "type": "Đạo thừa tuyên"
+        },
+        {
+          "id": "9",
+          "name": "Thiên Trường",
+          "type": "Đạo thừa tuyên"
+        },
+        {
+          "id": "10",
+          "name": "Thanh Hóa",
+          "type": "Đạo thừa tuyên"
+        },
+        {
+          "id": "11",
+          "name": "Nghệ An",
+          "type": "Đạo thừa tuyên"
+        },
+        {
+          "id": "12",
+          "name": "Thuận Hóa",
+          "type": "Đạo thừa tuyên"
+        },
+        {
+          "id": "13",
+          "name": "Trung Đô",
+          "type": "Phủ"
+        }
+      ],
+      "source": "Trung tâm Lưu trữ quốc gia I · Nguyễn Thu Hoài",
+      "sourceUrl": "https://www.archives.org.vn/gioi-thieu-tai-lieu-nghiep-vu/ky-i-dia-gioi-hanh-chinh-viet-nam-thoi-ky-quan-chu.htm",
+      "dateLabel": "Mốc tư liệu: 1466.",
+      "note": "Danh mục theo cải cách năm Quang Thuận thứ 7. Đã đối chiếu tên đơn vị; chưa có lớp ranh giới đủ cơ sở để thể hiện trên bản đồ."
+    },
+    {
+      "id": "archives-names-1471",
+      "validYears": [
+        1471
+      ],
+      "kind": "names-only",
+      "title": "13 đạo thừa tuyên và phủ Phụng Thiên · 1471",
+      "level": "Theo hệ thống đương thời",
+      "count": 14,
+      "units": [
+        {
+          "id": "1",
+          "name": "Sơn Nam",
+          "type": "Đạo thừa tuyên"
+        },
+        {
+          "id": "2",
+          "name": "Kinh Bắc",
+          "type": "Đạo thừa tuyên"
+        },
+        {
+          "id": "3",
+          "name": "Sơn Tây",
+          "type": "Đạo thừa tuyên"
+        },
+        {
+          "id": "4",
+          "name": "Hải Dương",
+          "type": "Đạo thừa tuyên"
+        },
+        {
+          "id": "5",
+          "name": "An Bang",
+          "type": "Đạo thừa tuyên"
+        },
+        {
+          "id": "6",
+          "name": "Lạng Sơn",
+          "type": "Đạo thừa tuyên"
+        },
+        {
+          "id": "7",
+          "name": "Ninh Sóc",
+          "type": "Đạo thừa tuyên"
+        },
+        {
+          "id": "8",
+          "name": "Tuyên Quang",
+          "type": "Đạo thừa tuyên"
+        },
+        {
+          "id": "9",
+          "name": "Hưng Hóa",
+          "type": "Đạo thừa tuyên"
+        },
+        {
+          "id": "10",
+          "name": "Thanh Hóa",
+          "type": "Đạo thừa tuyên"
+        },
+        {
+          "id": "11",
+          "name": "Nghệ An",
+          "type": "Đạo thừa tuyên"
+        },
+        {
+          "id": "12",
+          "name": "Thuận Hóa",
+          "type": "Đạo thừa tuyên"
+        },
+        {
+          "id": "13",
+          "name": "Quảng Nam",
+          "type": "Đạo thừa tuyên"
+        },
+        {
+          "id": "14",
+          "name": "Phụng Thiên",
+          "type": "Phủ"
+        }
+      ],
+      "source": "Trung tâm Lưu trữ quốc gia I · Nguyễn Thu Hoài",
+      "sourceUrl": "https://www.archives.org.vn/gioi-thieu-tai-lieu-nghiep-vu/ky-i-dia-gioi-hanh-chinh-viet-nam-thoi-ky-quan-chu.htm",
+      "dateLabel": "Mốc tư liệu: 1471.",
+      "note": "Danh mục 13 đạo thừa tuyên sau khi lập Quảng Nam; phủ Trung Đô đã đổi tên thành Phụng Thiên năm 1469. Đây là tên đơn vị có tư liệu đối chiếu, chưa bao gồm ranh giới số hóa.",
+      "relatedSources": [
+        {
+          "title": "Trung Đô đổi thành phủ Phụng Thiên năm 1469",
+          "publisher": "Bảo tàng Lịch sử Quốc gia",
+          "url": "https://baotanglichsuquocgia.vn/vi/Articles/3096/6020/thang-long-duoi-thoi-phuc-hung-cua-djai-viet.html"
+        }
+      ]
+    },
+    {
+      "id": "archives-names-1832",
+      "validYears": [
+        1832
+      ],
+      "kind": "names-only",
+      "title": "30 tỉnh và phủ Thừa Thiên · 1832",
+      "level": "Theo hệ thống đương thời",
+      "count": 31,
+      "units": [
+        {
+          "id": "1",
+          "name": "Cao Bằng",
+          "type": "Tỉnh"
+        },
+        {
+          "id": "2",
+          "name": "Lạng Sơn",
+          "type": "Tỉnh"
+        },
+        {
+          "id": "3",
+          "name": "Hưng Hóa",
+          "type": "Tỉnh"
+        },
+        {
+          "id": "4",
+          "name": "Thái Nguyên",
+          "type": "Tỉnh"
+        },
+        {
+          "id": "5",
+          "name": "Tuyên Quang",
+          "type": "Tỉnh"
+        },
+        {
+          "id": "6",
+          "name": "Sơn Tây",
+          "type": "Tỉnh"
+        },
+        {
+          "id": "7",
+          "name": "Quảng Yên",
+          "type": "Tỉnh"
+        },
+        {
+          "id": "8",
+          "name": "Bắc Ninh",
+          "type": "Tỉnh"
+        },
+        {
+          "id": "9",
+          "name": "Hải Dương",
+          "type": "Tỉnh"
+        },
+        {
+          "id": "10",
+          "name": "Hưng Yên",
+          "type": "Tỉnh"
+        },
+        {
+          "id": "11",
+          "name": "Hà Nội",
+          "type": "Tỉnh"
+        },
+        {
+          "id": "12",
+          "name": "Nam Định",
+          "type": "Tỉnh"
+        },
+        {
+          "id": "13",
+          "name": "Ninh Bình",
+          "type": "Tỉnh"
+        },
+        {
+          "id": "14",
+          "name": "Thanh Hóa",
+          "type": "Tỉnh"
+        },
+        {
+          "id": "15",
+          "name": "Nghệ An",
+          "type": "Tỉnh"
+        },
+        {
+          "id": "16",
+          "name": "Hà Tĩnh",
+          "type": "Tỉnh"
+        },
+        {
+          "id": "17",
+          "name": "Quảng Bình",
+          "type": "Tỉnh"
+        },
+        {
+          "id": "18",
+          "name": "Quảng Trị",
+          "type": "Tỉnh"
+        },
+        {
+          "id": "19",
+          "name": "Quảng Nam",
+          "type": "Tỉnh"
+        },
+        {
+          "id": "20",
+          "name": "Quảng Ngãi",
+          "type": "Tỉnh"
+        },
+        {
+          "id": "21",
+          "name": "Bình Định",
+          "type": "Tỉnh"
+        },
+        {
+          "id": "22",
+          "name": "Phú Yên",
+          "type": "Tỉnh"
+        },
+        {
+          "id": "23",
+          "name": "Khánh Hòa",
+          "type": "Tỉnh"
+        },
+        {
+          "id": "24",
+          "name": "Bình Thuận",
+          "type": "Tỉnh"
+        },
+        {
+          "id": "25",
+          "name": "Phiên An",
+          "type": "Tỉnh"
+        },
+        {
+          "id": "26",
+          "name": "Biên Hòa",
+          "type": "Tỉnh"
+        },
+        {
+          "id": "27",
+          "name": "An Giang",
+          "type": "Tỉnh"
+        },
+        {
+          "id": "28",
+          "name": "Vĩnh Long",
+          "type": "Tỉnh"
+        },
+        {
+          "id": "29",
+          "name": "Định Tường",
+          "type": "Tỉnh"
+        },
+        {
+          "id": "30",
+          "name": "Hà Tiên",
+          "type": "Tỉnh"
+        },
+        {
+          "id": "31",
+          "name": "Thừa Thiên",
+          "type": "Phủ"
+        }
+      ],
+      "source": "Trung tâm Lưu trữ quốc gia I · Nguyễn Thu Hoài",
+      "sourceUrl": "https://www.archives.org.vn/gioi-thieu-tai-lieu-nghiep-vu/ky-i-dia-gioi-hanh-chinh-viet-nam-thoi-ky-quan-chu.htm",
+      "dateLabel": "Mốc tư liệu: 1832.",
+      "note": "Danh mục sau cải cách Minh Mệnh năm 1831–1832. Giữ tên Phiên An tại mốc 1832. Tên đơn vị có tư liệu đối chiếu; ranh giới số hóa cho mốc này đang được bổ sung."
+    }
+  ],
+  "followupReview": "2026-11-30: corrected dated1471capitalname toPhụngThiên using1469rename; snapshotunitcount/types reviewed(2009:58+5;2025:28+6).",
+  "followupReview20261201": {
+    "reviewedOn": "2026-12-01",
+    "dateClarification": "Bộ dữ liệu theo mốc 01/07/2025; OCHA rà soát ngày 25/09/2025, phiên bản v02.",
+    "note": "34 tỉnh, thành theo bộ dữ liệu GSO/OCHA sau sắp xếp năm 2025. Nghị quyết sắp xếp có hiệu lực ngày 12/06/2025; chính quyền tại các đơn vị mới chính thức hoạt động từ 01/07/2025. Bản đồ hiển thị theo mốc dữ liệu tháng 7, không đại diện cho mọi thời điểm trong năm. Đường ranh được lược bớt đỉnh để hiển thị; không dùng cho đo đạc pháp lý.",
+    "relatedSources": [
+      {
+        "title": "Nghị quyết 202/2025/QH15 và thời điểm chính quyền mới hoạt động",
+        "publisher": "Cổng Thông tin điện tử Chính phủ / Quốc hội",
+        "url": "https://xaydungchinhsach.chinhphu.vn/quoc-hoi-thong-qua-nghi-quyet-sap-xep-don-vi-hanh-chinh-cap-tinh-119250612101356465.htm"
+      }
+    ]
+  }
+}

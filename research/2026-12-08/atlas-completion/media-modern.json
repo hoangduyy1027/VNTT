@@ -1,0 +1,750 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-08",
+  "sources": {
+    "media-img-modern-hanoi-citadel": {
+      "title": "Bắc môn thành Hà Nội, khoảng 1884–1885",
+      "publisher": "Wikimedia Commons · hồ sơ ảnh và nguồn gốc tác phẩm",
+      "url": "https://commons.wikimedia.org/wiki/File:Hanoi_citadel.jpg",
+      "license": "Public domain (PD-old theo hồ sơ Commons)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "media-img-modern-phan-boi-chau": {
+      "title": "Chân dung Phan Bội Châu trong bản in năm 1939",
+      "publisher": "Wikimedia Commons · hồ sơ ảnh và nguồn gốc tác phẩm",
+      "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Mr._Phan_B%E1%BB%99i_Ch%C3%A2u.jpg",
+      "license": "Public domain (PD-Vietnam, PD-old theo hồ sơ Commons)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "media-img-modern-phan-chau-trinh": {
+      "title": "Chân dung Phan Châu Trinh",
+      "publisher": "Wikimedia Commons · hồ sơ ảnh và nguồn gốc tác phẩm",
+      "url": "https://commons.wikimedia.org/wiki/File:Phan_Chau_Trinh.jpg",
+      "license": "Public domain (PD-Vietnam theo hồ sơ Commons)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "media-img-modern-nguyen-ai-quoc-1921": {
+      "title": "Nguyễn Ái Quốc tại Marseille, 1921",
+      "publisher": "Wikimedia Commons · hồ sơ ảnh và nguồn gốc tác phẩm",
+      "url": "https://commons.wikimedia.org/wiki/File:Nguyen_A%C3%AFn_Nu%C3%A4'C_(Ho-Chi-Minh),_d%C3%A9l%C3%A9gu%C3%A9_indochinois,_Congr%C3%A8s_communiste_de_Marseille,_1921,_Meurisse,_BNF_Gallica.jpg",
+      "license": "Public domain (PD-scan, PD-France, PD-US-expired theo hồ sơ Commons)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "media-img-modern-paris-1973": {
+      "title": "Lễ ký Hiệp định Paris, 27/1/1973",
+      "publisher": "Wikimedia Commons · hồ sơ ảnh và nguồn gốc tác phẩm",
+      "url": "https://commons.wikimedia.org/wiki/File:Vietnam_peace_agreement_signing.jpg",
+      "license": "Public domain · tác phẩm công vụ liên bang Hoa Kỳ",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "media-img-modern-hien-luong": {
+      "title": "Di tích cầu Hiền Lương nhìn từ bờ sông",
+      "publisher": "Wikimedia Commons · hồ sơ ảnh và nguồn gốc tác phẩm",
+      "url": "https://commons.wikimedia.org/wiki/File:Benhai03.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "media-img-modern-wef-2010": {
+      "title": "Diễn đàn Kinh tế Thế giới về Đông Á tại TP.HCM",
+      "publisher": "Wikimedia Commons · hồ sơ ảnh và nguồn gốc tác phẩm",
+      "url": "https://commons.wikimedia.org/wiki/File:World_Economic_Forum_(WEF)_meeting_in_Ho_Chi_Minh_City,_Vietnam,_June_7,_2010.jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    "media-img-modern-state-bank": {
+      "title": "Trụ sở Ngân hàng Nhà nước tại Hà Nội",
+      "publisher": "Wikimedia Commons · hồ sơ ảnh và nguồn gốc tác phẩm",
+      "url": "https://commons.wikimedia.org/wiki/File:Banco_Estatal_de_Vietnam,_Hanoi,_Vietnam_(36733497852).jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    "media-vid-modern-nguyen-ai-quoc": {
+      "title": "Nguyễn Ái Quốc: hồ sơ những năm ở Pháp",
+      "publisher": "VTV4",
+      "url": "https://www.youtube.com/watch?v=eONB3Lx8iqk"
+    },
+    "media-vid-modern-august-1945": {
+      "title": "Mùa thu cách mạng năm 1945",
+      "publisher": "VTV24",
+      "url": "https://www.youtube.com/watch?v=fQb6hLWvl-c"
+    },
+    "media-vid-modern-independence-1945": {
+      "title": "Ký ức nhân chứng ngày 2/9/1945",
+      "publisher": "VTV24",
+      "url": "https://www.youtube.com/watch?v=t64U1YhgHbo"
+    },
+    "media-vid-modern-dien-bien-phu": {
+      "title": "Điện Biên Phủ qua hồ sơ từ nước Pháp",
+      "publisher": "VTV4",
+      "url": "https://vtv4.vtv.vn/tin-tuc/dien-bien-phu-nhin-tu-nuoc-phap-phim-tai-lieu-an-tuong-vtv-awards-2024-20618.html"
+    },
+    "media-vid-modern-us-vietnam-war": {
+      "title": "Cuộc đọ sức của ý chí — tập 1",
+      "publisher": "VTV4",
+      "url": "https://www.youtube.com/watch?v=dMToE60KU0Q"
+    },
+    "media-vid-modern-paris-diplomacy": {
+      "title": "Ngoại giao tại Hội nghị Paris",
+      "publisher": "VTV TALK",
+      "url": "https://www.youtube.com/watch?v=u239ijO8ols"
+    },
+    "media-vid-modern-election-1976": {
+      "title": "Tổng tuyển cử chung của cả nước năm 1976",
+      "publisher": "VTV4",
+      "url": "https://www.youtube.com/watch?v=_QLQj37K7g0"
+    },
+    "media-vid-modern-before-doimoi": {
+      "title": "Mùa xuân trước Đổi mới",
+      "publisher": "VTV4",
+      "url": "https://www.youtube.com/watch?v=MTf6E8DXHs8"
+    },
+    "media-vid-modern-wto-ten-years": {
+      "title": "Nhìn lại mười năm Việt Nam là thành viên WTO",
+      "publisher": "VTV4",
+      "url": "https://www.youtube.com/watch?v=9EpOVMgBMuU"
+    },
+    "media-vid-modern-asean-thirty-years": {
+      "title": "Ba mươi năm Việt Nam tham gia ASEAN: phát biểu tại Ban Thư ký",
+      "publisher": "Báo Thanh Niên",
+      "url": "https://www.youtube.com/watch?v=X2sfP86avTc"
+    }
+  },
+  "items": [
+    {
+      "id": "img-modern-hanoi-citadel",
+      "type": "image",
+      "title": "Bắc môn thành Hà Nội, khoảng 1884–1885",
+      "caption": "Góc nhìn từ phía ngoài Bắc môn thành Hà Nội trong bộ ảnh của Charles-Édouard Hocquard.",
+      "stage": 3,
+      "subperiods": [
+        0,
+        1
+      ],
+      "url": "https://commons.wikimedia.org/wiki/File:Hanoi_citadel.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Hanoi_citadel.jpg",
+      "creator": "Charles-Édouard Hocquard",
+      "publisher": "Wikimedia Commons",
+      "date": "Khoảng 1884–1885",
+      "license": "Public domain (PD-old theo hồ sơ Commons)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hanoi_citadel.jpg",
+      "sourceIds": [
+        "media-img-modern-hanoi-citadel"
+      ],
+      "verifiedOn": "2026-12-08",
+      "scopeNote": "Ảnh tư liệu ở mốc chuyển tiếp 1884–1885; không phải ảnh cuộc tấn công năm 1873 hay 1882.",
+      "materialKind": "historical-photograph",
+      "refIds": [
+        "turn837561199view1",
+        "turn470794271view0"
+      ],
+      "verification": {
+        "metadata": "opened file-description page",
+        "image": "direct image URL followed with web tool; see limits for download status",
+        "license": "explicit file license read"
+      },
+      "changes": "Không thay đổi nội dung; nếu thu nhỏ để hiển thị, ghi thu nhỏ."
+    },
+    {
+      "id": "img-modern-phan-boi-chau",
+      "type": "image",
+      "title": "Chân dung Phan Bội Châu trong bản in năm 1939",
+      "caption": "Ảnh trích từ sách Thi Tù Tùng Thoại của Huỳnh Thúc Kháng; dùng để nhận diện nhân vật, không xác định ngày chụp.",
+      "stage": 3,
+      "subperiods": [
+        1
+      ],
+      "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Mr._Phan_B%E1%BB%99i_Ch%C3%A2u.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/de/Portrait_of_Mr._Phan_B%E1%BB%99i_Ch%C3%A2u.jpg",
+      "creator": "Không rõ tác giả ảnh; bản in: Huỳnh Thúc Kháng, Thi Tù Tùng Thoại",
+      "publisher": "Wikimedia Commons",
+      "date": "Công bố trong sách năm 1939; ngày chụp chưa rõ",
+      "license": "Public domain (PD-Vietnam, PD-old theo hồ sơ Commons)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_Mr._Phan_B%E1%BB%99i_Ch%C3%A2u.jpg",
+      "sourceIds": [
+        "media-img-modern-phan-boi-chau"
+      ],
+      "verifiedOn": "2026-12-08",
+      "scopeNote": "Ảnh chân dung minh họa nhân vật của phong trào cứu nước đầu thế kỷ XX. Năm 1939 là mốc bản in, không khẳng định ảnh được chụp năm đó.",
+      "materialKind": "historical-photograph",
+      "refIds": [
+        "turn815730426view2",
+        "turn778117209view2",
+        "turn470794271view1"
+      ],
+      "verification": {
+        "metadata": "opened file-description page",
+        "image": "direct image URL followed with web tool; see limits for download status",
+        "license": "explicit file license read"
+      },
+      "changes": "Không thay đổi nội dung; nếu thu nhỏ để hiển thị, ghi thu nhỏ."
+    },
+    {
+      "id": "img-modern-phan-chau-trinh",
+      "type": "image",
+      "title": "Chân dung Phan Châu Trinh",
+      "caption": "Hồ sơ Commons ghi tác giả Khánh Ký; bản chân dung đã được dùng trên một ấn phẩm xuất bản tại Huế năm 1959.",
+      "stage": 3,
+      "subperiods": [
+        1
+      ],
+      "url": "https://commons.wikimedia.org/wiki/File:Phan_Chau_Trinh.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Phan_Chau_Trinh.jpg",
+      "creator": "Khánh Ký",
+      "publisher": "Wikimedia Commons",
+      "date": "Ngày chụp chưa rõ; bản in được dẫn năm 1959",
+      "license": "Public domain (PD-Vietnam theo hồ sơ Commons)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phan_Chau_Trinh.jpg",
+      "sourceIds": [
+        "media-img-modern-phan-chau-trinh"
+      ],
+      "verifiedOn": "2026-12-08",
+      "scopeNote": "Minh họa nhân vật, không phải ảnh chụp hoạt động của phong trào Duy Tân tại một ngày xác định.",
+      "materialKind": "historical-photograph",
+      "refIds": [
+        "turn657002252view1",
+        "turn470794271view2"
+      ],
+      "verification": {
+        "metadata": "opened file-description page",
+        "image": "direct image URL followed with web tool; see limits for download status",
+        "license": "explicit file license read"
+      },
+      "changes": "Không thay đổi nội dung; nếu thu nhỏ để hiển thị, ghi thu nhỏ."
+    },
+    {
+      "id": "img-modern-nguyen-ai-quoc-1921",
+      "type": "image",
+      "title": "Nguyễn Ái Quốc tại Marseille, 1921",
+      "caption": "Chân dung do Agence Meurisse thực hiện; bản lưu tại Thư viện Quốc gia Pháp được số hóa và phục hồi trên Commons.",
+      "stage": 3,
+      "subperiods": [
+        1
+      ],
+      "url": "https://commons.wikimedia.org/wiki/File:Nguyen_A%C3%AFn_Nu%C3%A4'C_(Ho-Chi-Minh),_d%C3%A9l%C3%A9gu%C3%A9_indochinois,_Congr%C3%A8s_communiste_de_Marseille,_1921,_Meurisse,_BNF_Gallica.jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Nguyen_A%C3%AFn_Nu%C3%A4%27C_%28Ho-Chi-Minh%29%2C_d%C3%A9l%C3%A9gu%C3%A9_indochinois%2C_Congr%C3%A8s_communiste_de_Marseille%2C_1921%2C_Meurisse%2C_BNF_Gallica.jpg/960px-Nguyen_A%C3%AFn_Nu%C3%A4%27C_%28Ho-Chi-Minh%29%2C_d%C3%A9l%C3%A9gu%C3%A9_indochinois%2C_Congr%C3%A8s_communiste_de_Marseille%2C_1921%2C_Meurisse%2C_BNF_Gallica.jpg",
+      "creator": "Agence de presse Meurisse · BnF/Gallica; phục hồi: Jebulon",
+      "publisher": "Wikimedia Commons",
+      "date": "26/12/1921",
+      "license": "Public domain (PD-scan, PD-France, PD-US-expired theo hồ sơ Commons)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nguyen_A%C3%AFn_Nu%C3%A4'C_(Ho-Chi-Minh),_d%C3%A9l%C3%A9gu%C3%A9_indochinois,_Congr%C3%A8s_communiste_de_Marseille,_1921,_Meurisse,_BNF_Gallica.jpg",
+      "sourceIds": [
+        "media-img-modern-nguyen-ai-quoc-1921"
+      ],
+      "verifiedOn": "2026-12-08",
+      "scopeNote": "Đây là ảnh tại Marseille năm 1921, không phải ảnh Đại hội Tours tháng 12/1920. Bản phục hồi đã làm sạch vết xước và điều chỉnh tương phản theo hồ sơ gốc.",
+      "materialKind": "historical-photograph",
+      "refIds": [
+        "turn657002252view0",
+        "turn470794271view3"
+      ],
+      "verification": {
+        "metadata": "opened file-description page",
+        "image": "direct image URL followed with web tool; see limits for download status",
+        "license": "explicit file license read"
+      },
+      "changes": "Không thay đổi nội dung; nếu thu nhỏ để hiển thị, ghi thu nhỏ."
+    },
+    {
+      "id": "img-modern-paris-1973",
+      "type": "image",
+      "title": "Lễ ký Hiệp định Paris, 27/1/1973",
+      "caption": "William Rogers ký văn kiện tại Paris. Ảnh do nhiếp ảnh gia Nhà Trắng Robert L. Knudsen chụp, hiện có trong hồ sơ NARA.",
+      "stage": 4,
+      "subperiods": [
+        3
+      ],
+      "url": "https://commons.wikimedia.org/wiki/File:Vietnam_peace_agreement_signing.jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Vietnam_peace_agreement_signing.jpg/960px-Vietnam_peace_agreement_signing.jpg",
+      "creator": "Robert LeRoy Knudsen · Nhà Trắng / NARA",
+      "publisher": "Wikimedia Commons",
+      "date": "27/1/1973",
+      "license": "Public domain · tác phẩm công vụ liên bang Hoa Kỳ",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vietnam_peace_agreement_signing.jpg",
+      "sourceIds": [
+        "media-img-modern-paris-1973"
+      ],
+      "verifiedOn": "2026-12-08",
+      "scopeNote": "Ảnh thể hiện một đại diện đang ký, không phải toàn bộ các phái đoàn. Hiệp định năm 1973 không đồng nghĩa chiến tranh ở miền Nam đã kết thúc.",
+      "materialKind": "historical-photograph",
+      "refIds": [
+        "turn837561199view2",
+        "turn470794271view4"
+      ],
+      "verification": {
+        "metadata": "opened file-description page",
+        "image": "direct image URL followed with web tool; see limits for download status",
+        "license": "explicit file license read"
+      },
+      "changes": "Không thay đổi nội dung; nếu thu nhỏ để hiển thị, ghi thu nhỏ."
+    },
+    {
+      "id": "img-modern-hien-luong",
+      "type": "image",
+      "title": "Di tích cầu Hiền Lương nhìn từ bờ sông",
+      "caption": "Ảnh di tích được chụp nhiều thập niên sau Genève, giúp định vị không gian Hiền Lương – Bến Hải trong bài học.",
+      "stage": 4,
+      "subperiods": [
+        2
+      ],
+      "url": "https://commons.wikimedia.org/wiki/File:Benhai03.JPG",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Benhai03.JPG",
+      "creator": "Đỗ Tuấn Hưng",
+      "publisher": "Wikimedia Commons",
+      "date": "18/11/2005 theo EXIF; tải lên Commons năm 2007",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Benhai03.JPG",
+      "sourceIds": [
+        "media-img-modern-hien-luong"
+      ],
+      "verifiedOn": "2026-12-08",
+      "scopeNote": "Ảnh di tích thời hiện đại, không phải ảnh tư liệu năm 1954. Giới tuyến quân sự tạm thời không phải biên giới quốc gia.",
+      "materialKind": "later-heritage-photograph",
+      "refIds": [
+        "turn778117209view5",
+        "turn470794271view5"
+      ],
+      "verification": {
+        "metadata": "opened file-description page",
+        "image": "direct image URL followed with web tool; see limits for download status",
+        "license": "explicit file license read"
+      },
+      "changes": "Không thay đổi nội dung; nếu thu nhỏ để hiển thị, ghi thu nhỏ."
+    },
+    {
+      "id": "img-modern-wef-2010",
+      "type": "image",
+      "title": "Diễn đàn Kinh tế Thế giới về Đông Á tại TP.HCM",
+      "caption": "Một phiên thảo luận tại diễn đàn ngày 7/6/2010, dùng minh họa hoạt động hợp tác kinh tế quốc tế sau khi Việt Nam gia nhập WTO.",
+      "stage": 5,
+      "subperiods": [
+        4
+      ],
+      "url": "https://commons.wikimedia.org/wiki/File:World_Economic_Forum_(WEF)_meeting_in_Ho_Chi_Minh_City,_Vietnam,_June_7,_2010.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fe/World_Economic_Forum_%28WEF%29_meeting_in_Ho_Chi_Minh_City%2C_Vietnam%2C_June_7%2C_2010.jpg",
+      "creator": "World Economic Forum / Sikarin Thanachaiary",
+      "publisher": "Wikimedia Commons",
+      "date": "7/6/2010",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:World_Economic_Forum_(WEF)_meeting_in_Ho_Chi_Minh_City,_Vietnam,_June_7,_2010.jpg",
+      "sourceIds": [
+        "media-img-modern-wef-2010"
+      ],
+      "verifiedOn": "2026-12-08",
+      "scopeNote": "Đây là diễn đàn năm 2010, không phải lễ gia nhập WTO năm 2007. Hồ sơ và giấy phép đã đọc; đường ảnh có thật nhưng công cụ xem ảnh báo không truy cập được.",
+      "materialKind": "historical-photograph",
+      "refIds": [
+        "turn657002252view2",
+        "turn470794271view6"
+      ],
+      "verification": {
+        "metadata": "opened file-description page",
+        "image": "direct image URL followed with web tool; see limits for download status",
+        "license": "explicit file license read"
+      },
+      "changes": "Không thay đổi nội dung; nếu thu nhỏ để hiển thị, ghi thu nhỏ."
+    },
+    {
+      "id": "img-modern-state-bank",
+      "type": "image",
+      "title": "Trụ sở Ngân hàng Nhà nước tại Hà Nội",
+      "caption": "Ảnh kiến trúc chụp năm 2017, dùng minh họa cơ quan trong bài học về thể chế và kinh tế; không phải ảnh ghi lại sự kiện Đổi mới năm 1986.",
+      "stage": 5,
+      "subperiods": [
+        2,
+        3,
+        4
+      ],
+      "url": "https://commons.wikimedia.org/wiki/File:Banco_Estatal_de_Vietnam,_Hanoi,_Vietnam_(36733497852).jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Banco_Estatal_de_Vietnam%2C_Hanoi%2C_Vietnam_%2836733497852%29.jpg",
+      "creator": "Edgardo W. Olivera",
+      "publisher": "Wikimedia Commons",
+      "date": "9/6/2017",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banco_Estatal_de_Vietnam,_Hanoi,_Vietnam_(36733497852).jpg",
+      "sourceIds": [
+        "media-img-modern-state-bank"
+      ],
+      "verifiedOn": "2026-12-08",
+      "scopeNote": "Ảnh minh họa cơ quan hiện nay, không chứng minh trực tiếp chính sách hay mức sống của các năm 1986–1995. Đường ảnh có thật nhưng công cụ xem ảnh báo không truy cập được.",
+      "materialKind": "later-illustrative-photograph",
+      "refIds": [
+        "turn778117209view6",
+        "turn470794271view7"
+      ],
+      "verification": {
+        "metadata": "opened file-description page",
+        "image": "direct image URL followed with web tool; see limits for download status",
+        "license": "explicit file license read"
+      },
+      "changes": "Không thay đổi nội dung; nếu thu nhỏ để hiển thị, ghi thu nhỏ."
+    },
+    {
+      "id": "vid-modern-nguyen-ai-quoc",
+      "type": "video",
+      "title": "Nguyễn Ái Quốc: hồ sơ những năm ở Pháp",
+      "caption": "Phim VTV Đặc biệt lần theo hoạt động của Nguyễn Ái Quốc tại Pháp từ hồ sơ và tư liệu lưu trữ.",
+      "stage": 3,
+      "subperiods": [
+        1
+      ],
+      "url": "https://www.youtube.com/watch?v=eONB3Lx8iqk",
+      "videoId": "eONB3Lx8iqk",
+      "creator": "VTV4",
+      "publisher": "VTV4",
+      "date": "4/9/2017",
+      "license": "Bản quyền của đơn vị sản xuất; xem bằng liên kết hoặc trình phát YouTube",
+      "licenseUrl": "https://www.youtube.com/static?template=terms",
+      "sourceUrl": "https://www.youtube.com/watch?v=eONB3Lx8iqk",
+      "sourceIds": [
+        "media-vid-modern-nguyen-ai-quoc"
+      ],
+      "verifiedOn": "2026-12-08",
+      "scopeNote": "Phim hồi cố về hoạt động đầu thế kỷ XX; không phải hình ảnh quay đồng thời với mọi sự kiện được kể. Có phụ đề tiếng Anh.",
+      "materialKind": "retrospective-documentary-or-report",
+      "refIds": [
+        "turn337720268youtube0",
+        "turn390198921search10"
+      ],
+      "verification": {
+        "metadata": "Video ID, tiêu đề và kênh xác minh từ kết quả YouTube được lập chỉ mục",
+        "playback": "Chưa kiểm tra; search tool không mở được trang phát YouTube",
+        "channel": "Kết quả YouTube hiển thị Verified"
+      },
+      "thumbnailUrl": null
+    },
+    {
+      "id": "vid-modern-august-1945",
+      "type": "video",
+      "title": "Mùa thu cách mạng năm 1945",
+      "caption": "Phóng sự VTV24 giúp nối bối cảnh khởi nghĩa với mốc giành chính quyền tại Hà Nội ngày 19/8.",
+      "stage": 3,
+      "subperiods": [
+        3
+      ],
+      "url": "https://www.youtube.com/watch?v=fQb6hLWvl-c",
+      "videoId": "fQb6hLWvl-c",
+      "creator": "VTV24",
+      "publisher": "VTV24",
+      "date": "18/8/2020",
+      "license": "Bản quyền của đơn vị sản xuất; xem bằng liên kết hoặc trình phát YouTube",
+      "licenseUrl": "https://www.youtube.com/static?template=terms",
+      "sourceUrl": "https://www.youtube.com/watch?v=fQb6hLWvl-c",
+      "sourceIds": [
+        "media-vid-modern-august-1945"
+      ],
+      "verifiedOn": "2026-12-08",
+      "scopeNote": "Một mốc tại Hà Nội được đặt trong tổng thể Cách mạng tháng Tám; không coi mọi địa phương giành chính quyền cùng ngày.",
+      "materialKind": "retrospective-documentary-or-report",
+      "refIds": [
+        "turn858768991youtube0"
+      ],
+      "verification": {
+        "metadata": "Video ID, tiêu đề và kênh xác minh từ kết quả YouTube được lập chỉ mục",
+        "playback": "Chưa kiểm tra; search tool không mở được trang phát YouTube",
+        "channel": "Kết quả YouTube hiển thị Verified"
+      },
+      "thumbnailUrl": null
+    },
+    {
+      "id": "vid-modern-independence-1945",
+      "type": "video",
+      "title": "Ký ức nhân chứng ngày 2/9/1945",
+      "caption": "VTV24 ghi lại lời kể của những người nhớ về lễ Độc lập tại Ba Đình.",
+      "stage": 4,
+      "subperiods": [
+        0
+      ],
+      "url": "https://www.youtube.com/watch?v=t64U1YhgHbo",
+      "videoId": "t64U1YhgHbo",
+      "creator": "VTV24",
+      "publisher": "VTV24",
+      "date": "2/9/2023",
+      "license": "Bản quyền của đơn vị sản xuất; xem bằng liên kết hoặc trình phát YouTube",
+      "licenseUrl": "https://www.youtube.com/static?template=terms",
+      "sourceUrl": "https://www.youtube.com/watch?v=t64U1YhgHbo",
+      "sourceIds": [
+        "media-vid-modern-independence-1945"
+      ],
+      "verifiedOn": "2026-12-08",
+      "scopeNote": "Phóng sự hồi cố có lời kể nhân chứng; phân biệt đoạn phim tư liệu với hình ảnh phỏng vấn hoặc cảnh quay sau này.",
+      "materialKind": "retrospective-documentary-or-report",
+      "refIds": [
+        "turn791069863youtube0"
+      ],
+      "verification": {
+        "metadata": "Video ID, tiêu đề và kênh xác minh từ kết quả YouTube được lập chỉ mục",
+        "playback": "Chưa kiểm tra; search tool không mở được trang phát YouTube",
+        "channel": "Kết quả YouTube hiển thị Verified"
+      },
+      "thumbnailUrl": null
+    },
+    {
+      "id": "vid-modern-dien-bien-phu",
+      "type": "video",
+      "title": "Điện Biên Phủ qua hồ sơ từ nước Pháp",
+      "caption": "Phim VTV4 đọc lại chiến dịch năm 1954 từ nguồn lưu trữ và các góc nhìn của phía Pháp.",
+      "stage": 4,
+      "subperiods": [
+        1
+      ],
+      "url": "https://www.youtube.com/watch?v=OraI2rKcJC4",
+      "videoId": "OraI2rKcJC4",
+      "creator": "VTV4",
+      "publisher": "VTV4",
+      "date": "Phim phát hành năm 2024",
+      "license": "Bản quyền của đơn vị sản xuất; xem bằng liên kết hoặc trình phát YouTube",
+      "licenseUrl": "https://www.youtube.com/static?template=terms",
+      "sourceUrl": "https://vtv4.vtv.vn/tin-tuc/dien-bien-phu-nhin-tu-nuoc-phap-phim-tai-lieu-an-tuong-vtv-awards-2024-20618.html",
+      "sourceIds": [
+        "media-vid-modern-dien-bien-phu"
+      ],
+      "verifiedOn": "2026-12-08",
+      "scopeNote": "Phim tài liệu phân tích hồi cố, không thay cho việc đối chiếu từng điều khoản của Hiệp định Genève. Trang VTV4 chính thức dẫn đúng video ID này.",
+      "materialKind": "retrospective-documentary-or-report",
+      "refIds": [
+        "turn390198921youtube36",
+        "turn284555985search0"
+      ],
+      "verification": {
+        "metadata": "Video ID, tiêu đề và kênh xác minh từ kết quả YouTube được lập chỉ mục",
+        "playback": "Chưa kiểm tra; search tool không mở được trang phát YouTube",
+        "channel": "Kết quả YouTube hiển thị Verified"
+      },
+      "thumbnailUrl": null
+    },
+    {
+      "id": "vid-modern-us-vietnam-war",
+      "type": "video",
+      "title": "Cuộc đọ sức của ý chí — tập 1",
+      "caption": "Phim VTV4 tiếp cận chiến tranh Việt Nam qua hồi ức và câu chuyện gia đình Robert McNamara.",
+      "stage": 4,
+      "subperiods": [
+        2,
+        3
+      ],
+      "url": "https://www.youtube.com/watch?v=dMToE60KU0Q",
+      "videoId": "dMToE60KU0Q",
+      "creator": "VTV4",
+      "publisher": "VTV4",
+      "date": "26/4/2025",
+      "license": "Bản quyền của đơn vị sản xuất; xem bằng liên kết hoặc trình phát YouTube",
+      "licenseUrl": "https://www.youtube.com/static?template=terms",
+      "sourceUrl": "https://www.youtube.com/watch?v=dMToE60KU0Q",
+      "sourceIds": [
+        "media-vid-modern-us-vietnam-war"
+      ],
+      "verifiedOn": "2026-12-08",
+      "scopeNote": "Phim có cách kể và luận điểm của ê-kíp; dùng để thảo luận về góc nhìn, đối chiếu với bài đọc thay vì coi mọi diễn giải là nguồn sơ cấp đồng thời.",
+      "materialKind": "retrospective-documentary-or-report",
+      "refIds": [
+        "turn202086607youtube0"
+      ],
+      "verification": {
+        "metadata": "Video ID, tiêu đề và kênh xác minh từ kết quả YouTube được lập chỉ mục",
+        "playback": "Chưa kiểm tra; search tool không mở được trang phát YouTube",
+        "channel": "Kết quả YouTube hiển thị Verified"
+      },
+      "thumbnailUrl": null
+    },
+    {
+      "id": "vid-modern-paris-diplomacy",
+      "type": "video",
+      "title": "Ngoại giao tại Hội nghị Paris",
+      "caption": "Nội dung VTV TALK giới thiệu ý nghĩa lịch sử của hoạt động đàm phán và ký kết Hiệp định Paris.",
+      "stage": 4,
+      "subperiods": [
+        2,
+        3
+      ],
+      "url": "https://www.youtube.com/watch?v=u239ijO8ols",
+      "videoId": "u239ijO8ols",
+      "creator": "VTV TALK",
+      "publisher": "VTV TALK",
+      "date": "5/12/2025",
+      "license": "Bản quyền của đơn vị sản xuất; xem bằng liên kết hoặc trình phát YouTube",
+      "licenseUrl": "https://www.youtube.com/static?template=terms",
+      "sourceUrl": "https://www.youtube.com/watch?v=u239ijO8ols",
+      "sourceIds": [
+        "media-vid-modern-paris-diplomacy"
+      ],
+      "verifiedOn": "2026-12-08",
+      "scopeNote": "Kết quả ghi kênh VTV TALK tự giới thiệu là kênh của Đài THVN; không có dấu Verified trong kết quả. Có thể ưu tiên video VTV4 khác nếu chỉ nhận kênh đã xác thực.",
+      "materialKind": "retrospective-documentary-or-report",
+      "refIds": [
+        "turn612454494youtube9"
+      ],
+      "verification": {
+        "metadata": "Video ID, tiêu đề và kênh xác minh từ kết quả YouTube được lập chỉ mục",
+        "playback": "Chưa kiểm tra; search tool không mở được trang phát YouTube",
+        "channel": "Phần giới thiệu kênh tự nhận thuộc VTV; cần đối chiếu bổ sung nếu yêu cầu kênh Verified"
+      },
+      "thumbnailUrl": null
+    },
+    {
+      "id": "vid-modern-election-1976",
+      "type": "video",
+      "title": "Tổng tuyển cử chung của cả nước năm 1976",
+      "caption": "VTV4 giới thiệu tư liệu về cuộc bầu cử Quốc hội chung sau chiến tranh.",
+      "stage": 5,
+      "subperiods": [
+        0
+      ],
+      "url": "https://www.youtube.com/watch?v=_QLQj37K7g0",
+      "videoId": "_QLQj37K7g0",
+      "creator": "VTV4",
+      "publisher": "VTV4",
+      "date": "26/4/2021",
+      "license": "Bản quyền của đơn vị sản xuất; xem bằng liên kết hoặc trình phát YouTube",
+      "licenseUrl": "https://www.youtube.com/static?template=terms",
+      "sourceUrl": "https://www.youtube.com/watch?v=_QLQj37K7g0",
+      "sourceIds": [
+        "media-vid-modern-election-1976"
+      ],
+      "verifiedOn": "2026-12-08",
+      "scopeNote": "Tiêu đề gốc dùng từ “đầu tiên”, dễ nhầm với Tổng tuyển cử năm 1946. Ở đây ghi rõ là Tổng tuyển cử CHUNG của cả nước sau năm 1975, không phải cuộc bầu cử đầu tiên trong lịch sử Việt Nam.",
+      "materialKind": "retrospective-documentary-or-report",
+      "refIds": [
+        "turn285118223youtube1"
+      ],
+      "verification": {
+        "metadata": "Video ID, tiêu đề và kênh xác minh từ kết quả YouTube được lập chỉ mục",
+        "playback": "Chưa kiểm tra; search tool không mở được trang phát YouTube",
+        "channel": "Kết quả YouTube hiển thị Verified"
+      },
+      "thumbnailUrl": null
+    },
+    {
+      "id": "vid-modern-before-doimoi",
+      "type": "video",
+      "title": "Mùa xuân trước Đổi mới",
+      "caption": "VTV4 nhìn lại bối cảnh kinh tế và đời sống để giải thích nhu cầu đổi mới.",
+      "stage": 5,
+      "subperiods": [
+        1,
+        2
+      ],
+      "url": "https://www.youtube.com/watch?v=MTf6E8DXHs8",
+      "videoId": "MTf6E8DXHs8",
+      "creator": "VTV4",
+      "publisher": "VTV4",
+      "date": "18/2/2026",
+      "license": "Bản quyền của đơn vị sản xuất; xem bằng liên kết hoặc trình phát YouTube",
+      "licenseUrl": "https://www.youtube.com/static?template=terms",
+      "sourceUrl": "https://www.youtube.com/watch?v=MTf6E8DXHs8",
+      "sourceIds": [
+        "media-vid-modern-before-doimoi"
+      ],
+      "verifiedOn": "2026-12-08",
+      "scopeNote": "Phóng sự hồi cố; những đánh giá thành tựu và xếp hạng hiện tại trong video có thể phụ thuộc thời điểm, không đưa vào ngân hàng kiến thức nếu chưa đối chiếu chỉ tiêu.",
+      "materialKind": "retrospective-documentary-or-report",
+      "refIds": [
+        "turn284555985youtube5"
+      ],
+      "verification": {
+        "metadata": "Video ID, tiêu đề và kênh xác minh từ kết quả YouTube được lập chỉ mục",
+        "playback": "Chưa kiểm tra; search tool không mở được trang phát YouTube",
+        "channel": "Kết quả YouTube hiển thị Verified"
+      },
+      "thumbnailUrl": null
+    },
+    {
+      "id": "vid-modern-wto-ten-years",
+      "type": "video",
+      "title": "Nhìn lại mười năm Việt Nam là thành viên WTO",
+      "caption": "Chuyên mục Việt Nam và Thế giới của VTV4 nhìn lại tiến trình hội nhập thương mại.",
+      "stage": 5,
+      "subperiods": [
+        4
+      ],
+      "url": "https://www.youtube.com/watch?v=9EpOVMgBMuU",
+      "videoId": "9EpOVMgBMuU",
+      "creator": "VTV4",
+      "publisher": "VTV4",
+      "date": "2/9/2017",
+      "license": "Bản quyền của đơn vị sản xuất; xem bằng liên kết hoặc trình phát YouTube",
+      "licenseUrl": "https://www.youtube.com/static?template=terms",
+      "sourceUrl": "https://www.youtube.com/watch?v=9EpOVMgBMuU",
+      "sourceIds": [
+        "media-vid-modern-wto-ten-years"
+      ],
+      "verifiedOn": "2026-12-08",
+      "scopeNote": "Bản tổng kết năm 2017. Phân biệt hồ sơ được thông qua năm 2006 với tư cách thành viên có hiệu lực ngày 11/1/2007; không dùng số liệu 2017 như số liệu hiện nay.",
+      "materialKind": "retrospective-documentary-or-report",
+      "refIds": [
+        "turn970751720youtube1"
+      ],
+      "verification": {
+        "metadata": "Video ID, tiêu đề và kênh xác minh từ kết quả YouTube được lập chỉ mục",
+        "playback": "Chưa kiểm tra; search tool không mở được trang phát YouTube",
+        "channel": "Kết quả YouTube hiển thị Verified"
+      },
+      "thumbnailUrl": null
+    },
+    {
+      "id": "vid-modern-asean-thirty-years",
+      "type": "video",
+      "title": "Ba mươi năm Việt Nam tham gia ASEAN: phát biểu tại Ban Thư ký",
+      "caption": "Báo Thanh Niên đăng toàn văn phát biểu chính sách tại lễ kỷ niệm năm 2025, cho thấy cách Việt Nam nhìn lại chặng đường tham gia ASEAN.",
+      "stage": 5,
+      "subperiods": [
+        3,
+        4
+      ],
+      "url": "https://www.youtube.com/watch?v=X2sfP86avTc",
+      "videoId": "X2sfP86avTc",
+      "creator": "Báo Thanh Niên",
+      "publisher": "Báo Thanh Niên",
+      "date": "10/3/2025",
+      "license": "Bản quyền của đơn vị sản xuất; xem bằng liên kết hoặc trình phát YouTube",
+      "licenseUrl": "https://www.youtube.com/static?template=terms",
+      "sourceUrl": "https://www.youtube.com/watch?v=X2sfP86avTc",
+      "sourceIds": [
+        "media-vid-modern-asean-thirty-years"
+      ],
+      "verifiedOn": "2026-12-08",
+      "scopeNote": "Đây là một bài phát biểu chính sách năm 2025, không phải phim tư liệu lễ kết nạp năm 1995. Lời phát biểu là nguồn sơ cấp cho quan điểm tại thời điểm phát biểu, cần tách khỏi phân tích lịch sử độc lập.",
+      "materialKind": "retrospective-documentary-or-report",
+      "refIds": [
+        "turn286370061youtube1"
+      ],
+      "verification": {
+        "metadata": "Video ID, tiêu đề và kênh xác minh từ kết quả YouTube được lập chỉ mục",
+        "playback": "Chưa kiểm tra; search tool không mở được trang phát YouTube",
+        "channel": "Kết quả YouTube hiển thị Verified"
+      },
+      "thumbnailUrl": null
+    }
+  ],
+  "coverage": {
+    "images": 8,
+    "videos": 10,
+    "stages": [
+      3,
+      4,
+      5
+    ],
+    "notDirectlyCovered": [
+      [
+        3,
+        2
+      ]
+    ],
+    "limitations": [
+      "Không tìm được đủ video riêng đã xác minh cho từng thời kỳ nhỏ trong giới hạn nghiên cứu; giai đoạn 1930–1939 còn thiếu tư liệu trực tiếp trong bộ chọn này.",
+      "Ảnh thời hiện đại minh họa di tích hoặc cơ quan được ghi rõ; không gán nhầm làm ảnh cùng thời với sự kiện cổ hơn.",
+      "YouTube chỉ xác minh ID, tiêu đề và kênh qua kết quả lập chỉ mục; công cụ không mở được trang phát, nên chưa kiểm tra phát video hoặc quyền nhúng.",
+      "Tải ảnh trực tiếp bằng urllib nhận HTTP403; không có file ảnh đã tải thành công. Sáu URL ảnh xem được bằng web click, hai URL WEF/Ngân hàng có hồ sơ hợp lệ nhưng công cụ xem ảnh không truy cập được.",
+      "VTV TALK là mục tùy chọn cần đối chiếu kênh thêm; chín video còn lại có kết quả hiển thị channel Verified.",
+      "Các giấy phép ảnh là trạng thái được ghi trên trang tệp Commons, không phải kết luận pháp lý mới. Giữ tên tác giả, link trang tệp, link giấy phép và ghi việc thu nhỏ nếu có.",
+      "Không dùng chân dung Hồ Chí Minh có tên 1946 nhưng metadata mâu thuẫn 1947/1962; không dùng cảnh cắm cờ Điện Biên Phủ để khẳng định khoảnh khắc gốc."
+    ]
+  }
+}

@@ -1,0 +1,1293 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-08",
+  "sources": {
+    "media-early-phung-pottery": {
+      "title": "Đồ gốm văn hóa Phùng Nguyên · hồ sơ ảnh và giấy phép",
+      "url": "https://commons.wikimedia.org/wiki/File:Phung_Nguyen_Culture_Pottery.jpg",
+      "publisher": "Wikimedia Commons · hồ sơ tác giả",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    "media-early-phung-spear": {
+      "title": "Mũi giáo đá văn hóa Phùng Nguyên · hồ sơ ảnh và giấy phép",
+      "url": "https://commons.wikimedia.org/wiki/File:Phung_Nguyen_Culture_Stone_Spear.jpg",
+      "publisher": "Wikimedia Commons · hồ sơ tác giả",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    "media-early-dongdau-pottery": {
+      "title": "Đồ gốm văn hóa Đồng Đậu · hồ sơ ảnh và giấy phép",
+      "url": "https://commons.wikimedia.org/wiki/File:Dong_Dau_Culture_Pottery_Pot.jpg",
+      "publisher": "Wikimedia Commons · hồ sơ tác giả",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    "media-early-dongdau-bracelet": {
+      "title": "Vòng đá văn hóa Đồng Đậu · hồ sơ ảnh và giấy phép",
+      "url": "https://commons.wikimedia.org/wiki/File:Dong_Dau_Culture_Stone_Bracelet.jpg",
+      "publisher": "Wikimedia Commons · hồ sơ tác giả",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    "media-early-gomun-hooks": {
+      "title": "Lưỡi câu đồng văn hóa Gò Mun · hồ sơ ảnh và giấy phép",
+      "url": "https://commons.wikimedia.org/wiki/File:Go_Mun_Bronze_Fishhooks.jpg",
+      "publisher": "Wikimedia Commons · hồ sơ tác giả",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    "media-early-gomun-pottery": {
+      "title": "Đồ gốm văn hóa Gò Mun · hồ sơ ảnh và giấy phép",
+      "url": "https://commons.wikimedia.org/wiki/File:Go_Mun_Pottery.jpg",
+      "publisher": "Wikimedia Commons · hồ sơ tác giả",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    "media-early-dongson-drum": {
+      "title": "Trống đồng Đông Sơn trong trưng bày · hồ sơ ảnh và giấy phép",
+      "url": "https://commons.wikimedia.org/wiki/File:Dong_Son_Bronze_Drum_04.jpg",
+      "publisher": "Wikimedia Commons · hồ sơ tác giả",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    "media-early-coloa-drum": {
+      "title": "Trống đồng Cổ Loa tại Bảo tàng Hà Nội · hồ sơ ảnh và giấy phép",
+      "url": "https://commons.wikimedia.org/wiki/File:Co_Loa_drums.JPG",
+      "publisher": "Wikimedia Commons · hồ sơ tác giả",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "media-early-trung-temple": {
+      "title": "Đền Hai Bà Trưng ở Mê Linh · hồ sơ ảnh và giấy phép",
+      "url": "https://commons.wikimedia.org/wiki/File:Hai_B%C3%A0_Tr%C6%B0ng_Temple_(M%C3%AA_Linh)_20230123_(34).png",
+      "publisher": "Wikimedia Commons · hồ sơ tác giả",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "media-early-hoa-lu": {
+      "title": "Đền thờ Đinh Tiên Hoàng ở Hoa Lư · hồ sơ ảnh và giấy phép",
+      "url": "https://commons.wikimedia.org/wiki/File:Dinh_Bo_Linh_Shrine,_Hoa_L%C6%B0,_Ninh_B%C3%ACnh,_Vietnam,_20240203_1458_5685.jpg",
+      "publisher": "Wikimedia Commons · hồ sơ tác giả",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+    },
+    "media-early-le-dai-hanh": {
+      "title": "Đền thờ Lê Đại Hành ở Hoa Lư · hồ sơ ảnh và giấy phép",
+      "url": "https://commons.wikimedia.org/wiki/File:Temple_of_Emperor_Le_Dai_Hanh,_Hoa_L%C6%B0,_Ninh_B%C3%ACnh,_Vietnam,_20240203_1525_5704.jpg",
+      "publisher": "Wikimedia Commons · hồ sơ tác giả",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+    },
+    "media-early-thang-long": {
+      "title": "Đoan Môn trong khu di sản Hoàng thành Thăng Long · hồ sơ ảnh và giấy phép",
+      "url": "https://commons.wikimedia.org/wiki/File:Thang_Long_Citadel.jpg",
+      "publisher": "Wikimedia Commons · hồ sơ tác giả",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "media-early-ho-citadel": {
+      "title": "Tường thành đá của Thành nhà Hồ · hồ sơ ảnh và giấy phép",
+      "url": "https://commons.wikimedia.org/wiki/File:Ho_dynasty%27s_citadel,_Vietnam.jpg",
+      "publisher": "Wikimedia Commons · hồ sơ tác giả",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "media-early-lam-kinh": {
+      "title": "Không gian di tích Lam Kinh · hồ sơ ảnh và giấy phép",
+      "url": "https://commons.wikimedia.org/wiki/File:Lam_Kinh.jpg",
+      "publisher": "Wikimedia Commons · hồ sơ tác giả",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "media-early-mac-ceramics": {
+      "title": "Gạch gốm thời Mạc trong bộ sưu tập bảo tàng · hồ sơ ảnh và giấy phép",
+      "url": "https://commons.wikimedia.org/wiki/File:Mac_Dynasty_Ceramic_Bricks,_16th_Century_(9735664337).jpg",
+      "publisher": "Wikimedia Commons · hồ sơ tác giả",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    "media-early-hoi-an": {
+      "title": "Chùa Cầu trong đô thị cổ Hội An · hồ sơ ảnh và giấy phép",
+      "url": "https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An,_Ch%C3%B9a_C%E1%BA%A7u,_2020-01_CN-01.jpg",
+      "publisher": "Wikimedia Commons · hồ sơ tác giả",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "media-early-hue": {
+      "title": "Một cổng trong Hoàng thành Huế · hồ sơ ảnh và giấy phép",
+      "url": "https://commons.wikimedia.org/wiki/File:Gate_in_Imperial_City,_Hu%E1%BA%BF_(III).jpg",
+      "publisher": "Wikimedia Commons · hồ sơ tác giả",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+    },
+    "media-early-taberd-map": {
+      "title": "An Nam đại quốc họa đồ của Jean-Louis Taberd, 1838 · hồ sơ ảnh và giấy phép",
+      "url": "https://commons.wikimedia.org/wiki/File:Map_of_Annam_Taberd.jpg",
+      "publisher": "Wikimedia Commons · hồ sơ tác giả",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "media-early-dainam-map": {
+      "title": "Đại Nam nhất thống toàn đồ — bản chụp tư liệu thế kỷ XIX · hồ sơ ảnh và giấy phép",
+      "url": "https://commons.wikimedia.org/wiki/File:DaiNamNhatThongToanDo_1834-1838.jpg",
+      "publisher": "Wikimedia Commons · hồ sơ tác giả",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "media-hannom-map": {
+      "title": "Phạm Hân · Xuất xứ của Đại Nam nhất thống toàn đồ",
+      "publisher": "Tạp chí Hán Nôm 4/1996 · Viện Nghiên cứu Hán Nôm",
+      "url": "https://hannom.vass.gov.vn/web/tchn/data/9604v.htm"
+    },
+    "media-early-video-dongson": {
+      "title": "Sống dậy di sản trống đồng Đông Sơn | Di sản kể chuyện",
+      "url": "https://www.youtube.com/watch?v=Y5aBevEHpYg",
+      "publisher": "HTV - Đài Hà Nội"
+    },
+    "media-early-video-coloa": {
+      "title": "Cổ Loa – dấu ấn lịch sử và văn hóa | Tin tức",
+      "url": "https://hanoionline.vn/video/trung-bay-dau-an-lich-su-va-van-hoa-co-loa-271292.htm",
+      "publisher": "HTV - Đài Hà Nội"
+    },
+    "media-early-video-trung": {
+      "title": "Lễ hội đền Hai Bà Trưng là di sản văn hóa phi vật thể quốc gia | Tin tức",
+      "url": "https://www.youtube.com/watch?v=oUj8_v62WvA",
+      "publisher": "HTV - Đài Hà Nội"
+    },
+    "media-early-video-hoalu": {
+      "title": "Cố đô Hoa Lư Vang vọng mãi ngàn năm | VTV4",
+      "url": "https://www.youtube.com/watch?v=bmbg8WqcjCs",
+      "publisher": "VTV4"
+    },
+    "media-early-video-thanglong": {
+      "title": "[VI VU HÀ NỘI] Khám phá Hoàng Thành Thăng Long | VTVIndex",
+      "url": "https://www.youtube.com/watch?v=RW0IMi13sSE",
+      "publisher": "VTV Index"
+    },
+    "media-early-video-ho": {
+      "title": "Thành Nhà Hồ - di sản văn hóa thế giới",
+      "url": "https://www.youtube.com/watch?v=CqIT9ebon5c",
+      "publisher": "Thông tin Chính phủ"
+    },
+    "media-early-video-hoian": {
+      "title": "Hoi An Ancient Town (UNESCO/NHK)",
+      "url": "https://whc.unesco.org/en/documents/104012/",
+      "publisher": "UNESCO"
+    },
+    "media-early-video-hue": {
+      "title": "Complex of Hué Monuments (UNESCO/NHK)",
+      "url": "https://whc.unesco.org/en/documents/104016/",
+      "publisher": "UNESCO"
+    }
+  },
+  "items": [
+    {
+      "id": "media-early-phung-pottery",
+      "type": "image",
+      "title": "Đồ gốm văn hóa Phùng Nguyên",
+      "caption": "Ảnh hiện vật trong trưng bày Bảo tàng Lịch sử quốc gia. Dùng quan sát hình dáng và kỹ thuật làm gốm, không phải cảnh phục dựng đời sống.",
+      "stage": 0,
+      "subperiods": [
+        2
+      ],
+      "url": "https://commons.wikimedia.org/wiki/File:Phung_Nguyen_Culture_Pottery.jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Phung_Nguyen_Culture_Pottery.jpg/960px-Phung_Nguyen_Culture_Pottery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/Phung_Nguyen_Culture_Pottery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "Gary Todd",
+      "publisher": "Wikimedia Commons",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phung_Nguyen_Culture_Pottery.jpg",
+      "verifiedOn": "2026-12-08",
+      "scopeNote": "Ảnh chụp hiện vật hoặc di tích; không phải ảnh đương thời sự kiện",
+      "sourceIds": [
+        "media-early-phung-pottery"
+      ],
+      "refIds": [],
+      "evidenceFile": "commons-early-candidates.json",
+      "localPath": "/workspace/scratch/23ea8a7d62dd/atlas-completion/early-assets/media-early-phung-pottery.jpg",
+      "downloadVerified": true,
+      "sha256": "66e6d148be5cf9f58501973d2537cdf605fad8484f6ac0ce44d42f03f90548d0",
+      "contentType": "image/jpeg",
+      "byteLength": 83468
+    },
+    {
+      "id": "media-early-phung-spear",
+      "type": "image",
+      "title": "Mũi giáo đá văn hóa Phùng Nguyên",
+      "caption": "Ảnh hiện vật khảo cổ được chụp tại bảo tàng; không suy từ một công cụ thành ranh giới lãnh thổ hoặc tổ chức nhà nước.",
+      "stage": 0,
+      "subperiods": [
+        2
+      ],
+      "url": "https://commons.wikimedia.org/wiki/File:Phung_Nguyen_Culture_Stone_Spear.jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Phung_Nguyen_Culture_Stone_Spear.jpg/960px-Phung_Nguyen_Culture_Stone_Spear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/86/Phung_Nguyen_Culture_Stone_Spear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "Gary Todd",
+      "publisher": "Wikimedia Commons",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phung_Nguyen_Culture_Stone_Spear.jpg",
+      "verifiedOn": "2026-12-08",
+      "scopeNote": "Ảnh chụp hiện vật hoặc di tích; không phải ảnh đương thời sự kiện",
+      "sourceIds": [
+        "media-early-phung-spear"
+      ],
+      "refIds": [],
+      "evidenceFile": "commons-early-candidates.json",
+      "localPath": "/workspace/scratch/23ea8a7d62dd/atlas-completion/early-assets/media-early-phung-spear.jpg",
+      "downloadVerified": true,
+      "sha256": "f046fa27d99892301b02ca96a95e1ffd7424791b9cb852f0bac946471429b00e",
+      "contentType": "image/jpeg",
+      "byteLength": 351705
+    },
+    {
+      "id": "media-early-dongdau-pottery",
+      "type": "image",
+      "title": "Đồ gốm văn hóa Đồng Đậu",
+      "caption": "Ảnh đồ gốm trong bộ sưu tập được trưng bày; minh họa văn hóa vật chất của cộng đồng cư dân.",
+      "stage": 0,
+      "subperiods": [
+        3
+      ],
+      "url": "https://commons.wikimedia.org/wiki/File:Dong_Dau_Culture_Pottery_Pot.jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Dong_Dau_Culture_Pottery_Pot.jpg/960px-Dong_Dau_Culture_Pottery_Pot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Dong_Dau_Culture_Pottery_Pot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "Gary Todd",
+      "publisher": "Wikimedia Commons",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dong_Dau_Culture_Pottery_Pot.jpg",
+      "verifiedOn": "2026-12-08",
+      "scopeNote": "Ảnh chụp hiện vật hoặc di tích; không phải ảnh đương thời sự kiện",
+      "sourceIds": [
+        "media-early-dongdau-pottery"
+      ],
+      "refIds": [],
+      "evidenceFile": "commons-early-candidates.json",
+      "localPath": "/workspace/scratch/23ea8a7d62dd/atlas-completion/early-assets/media-early-dongdau-pottery.jpg",
+      "downloadVerified": true,
+      "sha256": "c45a499d97263549d3e6830552728feae3223c75f8d71839e02c3a99022f1679",
+      "contentType": "image/jpeg",
+      "byteLength": 106958
+    },
+    {
+      "id": "media-early-dongdau-bracelet",
+      "type": "image",
+      "title": "Vòng đá văn hóa Đồng Đậu",
+      "caption": "Ảnh hiện vật bảo tàng giúp quan sát hoạt động chế tác đồ trang sức; không phải trang sức phục dựng mới.",
+      "stage": 0,
+      "subperiods": [
+        3
+      ],
+      "url": "https://commons.wikimedia.org/wiki/File:Dong_Dau_Culture_Stone_Bracelet.jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Dong_Dau_Culture_Stone_Bracelet.jpg/960px-Dong_Dau_Culture_Stone_Bracelet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Dong_Dau_Culture_Stone_Bracelet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "Gary Todd",
+      "publisher": "Wikimedia Commons",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dong_Dau_Culture_Stone_Bracelet.jpg",
+      "verifiedOn": "2026-12-08",
+      "scopeNote": "Ảnh chụp hiện vật hoặc di tích; không phải ảnh đương thời sự kiện",
+      "sourceIds": [
+        "media-early-dongdau-bracelet"
+      ],
+      "refIds": [],
+      "evidenceFile": "commons-early-candidates.json",
+      "localPath": "/workspace/scratch/23ea8a7d62dd/atlas-completion/early-assets/media-early-dongdau-bracelet.jpg",
+      "downloadVerified": true,
+      "sha256": "f8ef6e892a7f63058bd748168341c4651dbf1e1b71707655c86bc9fba54b7cff",
+      "contentType": "image/jpeg",
+      "byteLength": 93526
+    },
+    {
+      "id": "media-early-gomun-hooks",
+      "type": "image",
+      "title": "Lưỡi câu đồng văn hóa Gò Mun",
+      "caption": "Ảnh hiện vật khảo cổ minh họa công cụ khai thác nguồn lợi thủy sản; không dùng làm bằng chứng về một nhà nước thống nhất.",
+      "stage": 0,
+      "subperiods": [
+        4
+      ],
+      "url": "https://commons.wikimedia.org/wiki/File:Go_Mun_Bronze_Fishhooks.jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Go_Mun_Bronze_Fishhooks.jpg/960px-Go_Mun_Bronze_Fishhooks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Go_Mun_Bronze_Fishhooks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "Gary Todd",
+      "publisher": "Wikimedia Commons",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Go_Mun_Bronze_Fishhooks.jpg",
+      "verifiedOn": "2026-12-08",
+      "scopeNote": "Ảnh chụp hiện vật hoặc di tích; không phải ảnh đương thời sự kiện",
+      "sourceIds": [
+        "media-early-gomun-hooks"
+      ],
+      "refIds": [],
+      "evidenceFile": "commons-early-candidates.json",
+      "localPath": "/workspace/scratch/23ea8a7d62dd/atlas-completion/early-assets/media-early-gomun-hooks.jpg",
+      "downloadVerified": true,
+      "sha256": "0162769a05bf3f2bdb2a100cb9a48ca871571069ecfdcc756d5ccd8908c8d785",
+      "contentType": "image/jpeg",
+      "byteLength": 141130
+    },
+    {
+      "id": "media-early-gomun-pottery",
+      "type": "image",
+      "title": "Đồ gốm văn hóa Gò Mun",
+      "caption": "Ảnh hiện vật bảo tàng, bổ sung góc nhìn về đời sống vật chất ngoài vũ khí và chiến tranh.",
+      "stage": 0,
+      "subperiods": [
+        4
+      ],
+      "url": "https://commons.wikimedia.org/wiki/File:Go_Mun_Pottery.jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Go_Mun_Pottery.jpg/960px-Go_Mun_Pottery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Go_Mun_Pottery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "Gary Todd",
+      "publisher": "Wikimedia Commons",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Go_Mun_Pottery.jpg",
+      "verifiedOn": "2026-12-08",
+      "scopeNote": "Ảnh chụp hiện vật hoặc di tích; không phải ảnh đương thời sự kiện",
+      "sourceIds": [
+        "media-early-gomun-pottery"
+      ],
+      "refIds": [],
+      "evidenceFile": "commons-early-candidates.json",
+      "localPath": "/workspace/scratch/23ea8a7d62dd/atlas-completion/early-assets/media-early-gomun-pottery.jpg",
+      "downloadVerified": true,
+      "sha256": "7881e633fb00ad3830b860e9ca6dde4a36d8bd6c51c1f18b93d75100462ed726",
+      "contentType": "image/jpeg",
+      "byteLength": 104956
+    },
+    {
+      "id": "media-early-dongson-drum",
+      "type": "image",
+      "title": "Trống đồng Đông Sơn trong trưng bày",
+      "caption": "Ảnh chụp hiện vật trong Bảo tàng Lịch sử quốc gia. Văn hóa Đông Sơn và niên đại các nhà nước sơ khai là những khái niệm cần phân biệt.",
+      "stage": 0,
+      "subperiods": [
+        5
+      ],
+      "url": "https://commons.wikimedia.org/wiki/File:Dong_Son_Bronze_Drum_04.jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Dong_Son_Bronze_Drum_04.jpg/960px-Dong_Son_Bronze_Drum_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Dong_Son_Bronze_Drum_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "Gary Todd",
+      "publisher": "Wikimedia Commons",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dong_Son_Bronze_Drum_04.jpg",
+      "verifiedOn": "2026-12-08",
+      "scopeNote": "Ảnh chụp hiện vật hoặc di tích; không phải ảnh đương thời sự kiện",
+      "sourceIds": [
+        "media-early-dongson-drum"
+      ],
+      "refIds": [],
+      "evidenceFile": "commons-early-candidates.json",
+      "localPath": "/workspace/scratch/23ea8a7d62dd/atlas-completion/early-assets/media-early-dongson-drum.jpg",
+      "downloadVerified": true,
+      "sha256": "4ae3bd8ff4cd2fe7f17c3932194ba0ec4f362edccf0f175b52604d3a3843c2bd",
+      "contentType": "image/jpeg",
+      "byteLength": 98915
+    },
+    {
+      "id": "media-early-coloa-drum",
+      "type": "image",
+      "title": "Trống đồng Cổ Loa tại Bảo tàng Hà Nội",
+      "caption": "Ảnh hiện vật được trưng bày tại bảo tàng; tên hiện vật không có nghĩa toàn bộ niên đại và câu chuyện truyền thuyết đều đã được khảo cổ xác nhận.",
+      "stage": 0,
+      "subperiods": [
+        6
+      ],
+      "url": "https://commons.wikimedia.org/wiki/File:Co_Loa_drums.JPG",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Co_Loa_drums.JPG/960px-Co_Loa_drums.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/50/Co_Loa_drums.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "Daaé",
+      "publisher": "Wikimedia Commons",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Co_Loa_drums.JPG",
+      "verifiedOn": "2026-12-08",
+      "scopeNote": "Ảnh chụp hiện vật hoặc di tích; không phải ảnh đương thời sự kiện",
+      "sourceIds": [
+        "media-early-coloa-drum"
+      ],
+      "refIds": [],
+      "evidenceFile": "commons-early-candidates.json",
+      "localPath": "/workspace/scratch/23ea8a7d62dd/atlas-completion/early-assets/media-early-coloa-drum.jpg",
+      "downloadVerified": true,
+      "sha256": "527a0a2b8b508aea3439aabaf26967745d58cb5d60067104267822a75da2c7dc",
+      "contentType": "image/jpeg",
+      "byteLength": 164295
+    },
+    {
+      "id": "media-early-trung-temple",
+      "type": "image",
+      "title": "Đền Hai Bà Trưng ở Mê Linh",
+      "caption": "Ảnh di tích thờ phụng chụp thời hiện đại, phản ánh hoạt động tưởng niệm; không phải ảnh công trình nguyên trạng của thế kỷ I.",
+      "stage": 1,
+      "subperiods": [
+        2
+      ],
+      "url": "https://commons.wikimedia.org/wiki/File:Hai_B%C3%A0_Tr%C6%B0ng_Temple_(M%C3%AA_Linh)_20230123_(34).png",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Hai_B%C3%A0_Tr%C6%B0ng_Temple_%28M%C3%AA_Linh%29_20230123_%2834%29.png/960px-Hai_B%C3%A0_Tr%C6%B0ng_Temple_%28M%C3%AA_Linh%29_20230123_%2834%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Hai_B%C3%A0_Tr%C6%B0ng_Temple_%28M%C3%AA_Linh%29_20230123_%2834%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "Ltn12345",
+      "publisher": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hai_B%C3%A0_Tr%C6%B0ng_Temple_(M%C3%AA_Linh)_20230123_(34).png",
+      "verifiedOn": "2026-12-08",
+      "scopeNote": "Ảnh chụp hiện vật hoặc di tích; không phải ảnh đương thời sự kiện",
+      "sourceIds": [
+        "media-early-trung-temple"
+      ],
+      "refIds": [],
+      "evidenceFile": "commons-early-candidates.json",
+      "localPath": "/workspace/scratch/23ea8a7d62dd/atlas-completion/early-assets/media-early-trung-temple.jpg",
+      "downloadVerified": true,
+      "sha256": "30045972eddf5337894ce5abc86ba4716d3c7e30680a8cca5306874910844012",
+      "contentType": "image/png",
+      "byteLength": 1231888
+    },
+    {
+      "id": "media-early-hoa-lu",
+      "type": "image",
+      "title": "Đền thờ Đinh Tiên Hoàng ở Hoa Lư",
+      "caption": "Ảnh di tích tưởng niệm hiện nay tại Hoa Lư; không trình bày như cung điện thế kỷ X còn nguyên vẹn.",
+      "stage": 2,
+      "subperiods": [
+        1,
+        2
+      ],
+      "url": "https://commons.wikimedia.org/wiki/File:Dinh_Bo_Linh_Shrine,_Hoa_L%C6%B0,_Ninh_B%C3%ACnh,_Vietnam,_20240203_1458_5685.jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Dinh_Bo_Linh_Shrine%2C_Hoa_L%C6%B0%2C_Ninh_B%C3%ACnh%2C_Vietnam%2C_20240203_1458_5685.jpg/960px-Dinh_Bo_Linh_Shrine%2C_Hoa_L%C6%B0%2C_Ninh_B%C3%ACnh%2C_Vietnam%2C_20240203_1458_5685.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Dinh_Bo_Linh_Shrine%2C_Hoa_L%C6%B0%2C_Ninh_B%C3%ACnh%2C_Vietnam%2C_20240203_1458_5685.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "Jakub Hałun",
+      "publisher": "Wikimedia Commons",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dinh_Bo_Linh_Shrine,_Hoa_L%C6%B0,_Ninh_B%C3%ACnh,_Vietnam,_20240203_1458_5685.jpg",
+      "verifiedOn": "2026-12-08",
+      "scopeNote": "Ảnh chụp hiện vật hoặc di tích; không phải ảnh đương thời sự kiện",
+      "sourceIds": [
+        "media-early-hoa-lu"
+      ],
+      "refIds": [],
+      "evidenceFile": "commons-early-candidates.json",
+      "localPath": "/workspace/scratch/23ea8a7d62dd/atlas-completion/early-assets/media-early-hoa-lu.jpg",
+      "downloadVerified": true,
+      "sha256": "5b882470ec68980fa9cad5ec984f50c2306f03d684ce3116f57f053e6cd6c943",
+      "contentType": "image/jpeg",
+      "byteLength": 621518
+    },
+    {
+      "id": "media-early-le-dai-hanh",
+      "type": "image",
+      "title": "Đền thờ Lê Đại Hành ở Hoa Lư",
+      "caption": "Ảnh di tích tưởng niệm hiện nay, giúp liên hệ nhân vật và không gian Hoa Lư; không phải ảnh đương thời Tiền Lê.",
+      "stage": 2,
+      "subperiods": [
+        3
+      ],
+      "url": "https://commons.wikimedia.org/wiki/File:Temple_of_Emperor_Le_Dai_Hanh,_Hoa_L%C6%B0,_Ninh_B%C3%ACnh,_Vietnam,_20240203_1525_5704.jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Temple_of_Emperor_Le_Dai_Hanh%2C_Hoa_L%C6%B0%2C_Ninh_B%C3%ACnh%2C_Vietnam%2C_20240203_1525_5704.jpg/960px-Temple_of_Emperor_Le_Dai_Hanh%2C_Hoa_L%C6%B0%2C_Ninh_B%C3%ACnh%2C_Vietnam%2C_20240203_1525_5704.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/df/Temple_of_Emperor_Le_Dai_Hanh%2C_Hoa_L%C6%B0%2C_Ninh_B%C3%ACnh%2C_Vietnam%2C_20240203_1525_5704.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "Jakub Hałun",
+      "publisher": "Wikimedia Commons",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Temple_of_Emperor_Le_Dai_Hanh,_Hoa_L%C6%B0,_Ninh_B%C3%ACnh,_Vietnam,_20240203_1525_5704.jpg",
+      "verifiedOn": "2026-12-08",
+      "scopeNote": "Ảnh chụp hiện vật hoặc di tích; không phải ảnh đương thời sự kiện",
+      "sourceIds": [
+        "media-early-le-dai-hanh"
+      ],
+      "refIds": [],
+      "evidenceFile": "commons-early-candidates.json",
+      "localPath": "/workspace/scratch/23ea8a7d62dd/atlas-completion/early-assets/media-early-le-dai-hanh.jpg",
+      "downloadVerified": true,
+      "sha256": "f27210465aadb97e921b0b23a7d1562bb97bb76d6777c07eaac72f5c7d938201",
+      "contentType": "image/jpeg",
+      "byteLength": 299774
+    },
+    {
+      "id": "media-early-thang-long",
+      "type": "image",
+      "title": "Đoan Môn trong khu di sản Hoàng thành Thăng Long",
+      "caption": "Ảnh chụp năm 2021 của một bộ phận di sản nhiều lớp thời gian. Không gán niên đại toàn bộ kiến trúc đang thấy cho riêng thời Lý hoặc Trần.",
+      "stage": 2,
+      "subperiods": [
+        4,
+        5,
+        7,
+        8,
+        10
+      ],
+      "url": "https://commons.wikimedia.org/wiki/File:Thang_Long_Citadel.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/41/Thang_Long_Citadel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/41/Thang_Long_Citadel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "Minhle817",
+      "publisher": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thang_Long_Citadel.jpg",
+      "verifiedOn": "2026-12-08",
+      "scopeNote": "Ảnh chụp hiện vật hoặc di tích; không phải ảnh đương thời sự kiện",
+      "sourceIds": [
+        "media-early-thang-long"
+      ],
+      "refIds": [],
+      "evidenceFile": "commons-early-additional.json",
+      "localPath": "/workspace/scratch/23ea8a7d62dd/atlas-completion/early-assets/media-early-thang-long.jpg",
+      "downloadVerified": true,
+      "sha256": "bfffdeaeb4a50c1721721886362d3e2e524665e321e0f81e6fefc79c404082ef",
+      "contentType": "image/jpeg",
+      "byteLength": 123685
+    },
+    {
+      "id": "media-early-ho-citadel",
+      "type": "image",
+      "title": "Tường thành đá của Thành nhà Hồ",
+      "caption": "Ảnh di tích chụp năm 2011. Có thể đối chiếu kỹ thuật xây đá; hình ảnh hiện nay không tái hiện đầy đủ cung điện bên trong thời Hồ.",
+      "stage": 2,
+      "subperiods": [
+        6
+      ],
+      "url": "https://commons.wikimedia.org/wiki/File:Ho_dynasty%27s_citadel,_Vietnam.jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Ho_dynasty%27s_citadel%2C_Vietnam.jpg/1280px-Ho_dynasty%27s_citadel%2C_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/06/Ho_dynasty%27s_citadel%2C_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "Loi Nguyen Duc",
+      "publisher": "Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ho_dynasty%27s_citadel,_Vietnam.jpg",
+      "verifiedOn": "2026-12-08",
+      "scopeNote": "Ảnh chụp hiện vật hoặc di tích; không phải ảnh đương thời sự kiện",
+      "sourceIds": [
+        "media-early-ho-citadel"
+      ],
+      "refIds": [],
+      "evidenceFile": "commons-early-additional.json",
+      "localPath": "/workspace/scratch/23ea8a7d62dd/atlas-completion/early-assets/media-early-ho-citadel.jpg",
+      "downloadVerified": true,
+      "sha256": "8e639ba82cfd72a5dd3879745c22c5ce83fa32101657867363a3c47d7eaa2b3f",
+      "contentType": "image/jpeg",
+      "byteLength": 364157
+    },
+    {
+      "id": "media-early-lam-kinh",
+      "type": "image",
+      "title": "Không gian di tích Lam Kinh",
+      "caption": "Ảnh di tích hiện nay gắn với triều Lê sơ; các hạng mục bảo tồn và phục dựng cần được phân biệt với cấu kiện gốc.",
+      "stage": 2,
+      "subperiods": [
+        8
+      ],
+      "url": "https://commons.wikimedia.org/wiki/File:Lam_Kinh.jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Lam_Kinh.jpg/960px-Lam_Kinh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Lam_Kinh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "Bùi Lê Việt Cường",
+      "publisher": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lam_Kinh.jpg",
+      "verifiedOn": "2026-12-08",
+      "scopeNote": "Ảnh chụp hiện vật hoặc di tích; không phải ảnh đương thời sự kiện",
+      "sourceIds": [
+        "media-early-lam-kinh"
+      ],
+      "refIds": [],
+      "evidenceFile": "commons-early-candidates.json",
+      "localPath": "/workspace/scratch/23ea8a7d62dd/atlas-completion/early-assets/media-early-lam-kinh.jpg",
+      "downloadVerified": true,
+      "sha256": "799eddc24d2a8a918298a35252481128b24f8ecf451eac6fd39ee20c07a7ca7a",
+      "contentType": "image/jpeg",
+      "byteLength": 150542
+    },
+    {
+      "id": "media-early-mac-ceramics",
+      "type": "image",
+      "title": "Gạch gốm thời Mạc trong bộ sưu tập bảo tàng",
+      "caption": "Ảnh hiện vật gốm thế kỷ XVI theo hồ sơ ảnh. Đây là tư liệu văn hóa vật chất, không phải hình phục dựng cung điện triều Mạc.",
+      "stage": 2,
+      "subperiods": [
+        9
+      ],
+      "url": "https://commons.wikimedia.org/wiki/File:Mac_Dynasty_Ceramic_Bricks,_16th_Century_(9735664337).jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Mac_Dynasty_Ceramic_Bricks%2C_16th_Century_%289735664337%29.jpg/960px-Mac_Dynasty_Ceramic_Bricks%2C_16th_Century_%289735664337%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Mac_Dynasty_Ceramic_Bricks%2C_16th_Century_%289735664337%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "Gary Todd from Xinzheng, China",
+      "publisher": "Wikimedia Commons",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mac_Dynasty_Ceramic_Bricks,_16th_Century_(9735664337).jpg",
+      "verifiedOn": "2026-12-08",
+      "scopeNote": "Ảnh chụp hiện vật hoặc di tích; không phải ảnh đương thời sự kiện",
+      "sourceIds": [
+        "media-early-mac-ceramics"
+      ],
+      "refIds": [],
+      "evidenceFile": "commons-early-candidates.json",
+      "localPath": "/workspace/scratch/23ea8a7d62dd/atlas-completion/early-assets/media-early-mac-ceramics.jpg",
+      "downloadVerified": true,
+      "sha256": "bd1814e2913712a211a386dfdd3e06e79faead2ada5f4f9c612d7520d2a1dbb1",
+      "contentType": "image/jpeg",
+      "byteLength": 106754
+    },
+    {
+      "id": "media-early-hoi-an",
+      "type": "image",
+      "title": "Chùa Cầu trong đô thị cổ Hội An",
+      "caption": "Ảnh di tích vào tháng 1/2020. Giới thiệu giao lưu ở thương cảng; không coi hình ảnh sau nhiều lần tu sửa là nguyên trạng của thế kỷ XVII.",
+      "stage": 2,
+      "subperiods": [
+        11
+      ],
+      "url": "https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An,_Ch%C3%B9a_C%E1%BA%A7u,_2020-01_CN-01.jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/H%E1%BB%99i_An%2C_Ch%C3%B9a_C%E1%BA%A7u%2C_2020-01_CN-01.jpg/960px-H%E1%BB%99i_An%2C_Ch%C3%B9a_C%E1%BA%A7u%2C_2020-01_CN-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/H%E1%BB%99i_An%2C_Ch%C3%B9a_C%E1%BA%A7u%2C_2020-01_CN-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "Steffen Schmitz (more photos)",
+      "publisher": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An,_Ch%C3%B9a_C%E1%BA%A7u,_2020-01_CN-01.jpg",
+      "verifiedOn": "2026-12-08",
+      "scopeNote": "Ảnh chụp hiện vật hoặc di tích; không phải ảnh đương thời sự kiện",
+      "sourceIds": [
+        "media-early-hoi-an"
+      ],
+      "refIds": [],
+      "evidenceFile": "commons-early-candidates.json",
+      "localPath": "/workspace/scratch/23ea8a7d62dd/atlas-completion/early-assets/media-early-hoi-an.jpg",
+      "downloadVerified": true,
+      "sha256": "f5c8eb6829dd4f03a51cee33bcbc39e13a556eb95aab995e171fca2b9ecfa01a",
+      "contentType": "image/jpeg",
+      "byteLength": 230526
+    },
+    {
+      "id": "media-early-hue",
+      "type": "image",
+      "title": "Một cổng trong Hoàng thành Huế",
+      "caption": "Ảnh kiến trúc di sản hiện nay. Dùng tham khảo không gian cố đô, không suy từ ảnh ra ranh giới hay diện tích quốc gia thời Nguyễn.",
+      "stage": 2,
+      "subperiods": [
+        13
+      ],
+      "url": "https://commons.wikimedia.org/wiki/File:Gate_in_Imperial_City,_Hu%E1%BA%BF_(III).jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Gate_in_Imperial_City%2C_Hu%E1%BA%BF_%28III%29.jpg/960px-Gate_in_Imperial_City%2C_Hu%E1%BA%BF_%28III%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Gate_in_Imperial_City%2C_Hu%E1%BA%BF_%28III%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "This Photo was taken by Supanut Arunoprayote.\n\nFeel free to use any of my images, but please mention me as the author and may send me a message.  (สามารถใช้ภาพได้อิสระ แต่กรุณาใส่เครดิตผู้ถ่ายและอาจส่งข้อความบอกกล่าวด้วย) \n\n\n\nPlease do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+      "publisher": "Wikimedia Commons",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gate_in_Imperial_City,_Hu%E1%BA%BF_(III).jpg",
+      "verifiedOn": "2026-12-08",
+      "scopeNote": "Ảnh chụp hiện vật hoặc di tích; không phải ảnh đương thời sự kiện",
+      "sourceIds": [
+        "media-early-hue"
+      ],
+      "refIds": [],
+      "evidenceFile": "commons-early-candidates.json",
+      "localPath": "/workspace/scratch/23ea8a7d62dd/atlas-completion/early-assets/media-early-hue.jpg",
+      "downloadVerified": true,
+      "sha256": "fe22107bc9736d537ae22877cbc214e6462966c01629138b3a7e4150f50a47c7",
+      "contentType": "image/jpeg",
+      "byteLength": 239308
+    },
+    {
+      "id": "media-early-taberd-map",
+      "type": "image",
+      "title": "An Nam đại quốc họa đồ của Jean-Louis Taberd, 1838",
+      "caption": "Bản chụp tư liệu bản đồ thế kỷ XIX. Giữ nguyên cách ghi địa danh và biểu đạt của bản gốc; không dùng thay cho ranh giới GIS chính xác hoặc làm bản đồ cho mọi năm thời Nguyễn.",
+      "stage": 2,
+      "subperiods": [
+        13
+      ],
+      "url": "https://commons.wikimedia.org/wiki/File:Map_of_Annam_Taberd.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/93/Map_of_Annam_Taberd.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/93/Map_of_Annam_Taberd.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "Jean-Louis Taberd",
+      "publisher": "Wikimedia Commons",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Map_of_Annam_Taberd.jpg",
+      "verifiedOn": "2026-12-08",
+      "scopeNote": "Ảnh chụp tư liệu gốc",
+      "sourceIds": [
+        "media-early-taberd-map"
+      ],
+      "refIds": [
+        "turn811884999view0",
+        "turn604212887search5"
+      ],
+      "evidenceFile": "commons-early-additional.json",
+      "mediaKind": "archival-map",
+      "historicalMap": true,
+      "date": "1838",
+      "secondarySourceUrl": "https://gallica.bnf.fr/ark:/12148/btv1b53093605j/f1.item",
+      "localPath": "/workspace/scratch/23ea8a7d62dd/atlas-completion/early-assets/media-early-taberd-map.jpg",
+      "downloadVerified": true,
+      "sha256": "6d392c14f3c547e21db44604fe537e09b630aa3ae900700eb11f5a140194b9a5",
+      "contentType": "image/jpeg",
+      "byteLength": 408860
+    },
+    {
+      "id": "media-early-dainam-map",
+      "type": "image",
+      "title": "Đại Nam nhất thống toàn đồ — bản chụp tư liệu thế kỷ XIX",
+      "caption": "Niên đại và xuất xứ có cách xác định khác nhau. Nghiên cứu của Phạm Hân trên Tạp chí Hán Nôm 4/1996 đối chiếu một bản đồng dạng với tập Nam Bắc Kỳ hội đồ và đề xuất khoảng1854–1875. Không gán bản chụp này thành dữ liệu ranh giới chính xác của năm1834 hoặc1838.",
+      "stage": 2,
+      "subperiods": [
+        13
+      ],
+      "url": "https://commons.wikimedia.org/wiki/File:DaiNamNhatThongToanDo_1834-1838.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/33/DaiNamNhatThongToanDo_1834-1838.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/33/DaiNamNhatThongToanDo_1834-1838.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "Tác giả và niên đại cần đối chiếu; không sử dụng quy tác giả của trang ảnh như kết luận chắc chắn",
+      "publisher": "Wikimedia Commons",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:DaiNamNhatThongToanDo_1834-1838.jpg",
+      "verifiedOn": "2026-12-08",
+      "scopeNote": "Ảnh chụp tư liệu gốc",
+      "sourceIds": [
+        "media-early-dainam-map",
+        "media-hannom-map"
+      ],
+      "refIds": [
+        "turn811884999view1",
+        "turn732433606view2"
+      ],
+      "evidenceFile": "commons-early-additional.json",
+      "mediaKind": "archival-map",
+      "historicalMap": true,
+      "date": "Thế kỷ XIX · niên đại đang được đối chiếu",
+      "secondarySourceUrl": "https://hannom.vass.gov.vn/web/tchn/data/9604v.htm",
+      "datingStatus": "disputed",
+      "localPath": "/workspace/scratch/23ea8a7d62dd/atlas-completion/early-assets/media-early-dainam-map.jpg",
+      "downloadVerified": true,
+      "sha256": "6d682efb30b21b1768def521ca6844d4d575efe9b908478187ec551bf0b5270b",
+      "contentType": "image/jpeg",
+      "byteLength": 911076
+    },
+    {
+      "id": "media-early-video-dongson",
+      "type": "video",
+      "videoId": "Y5aBevEHpYg",
+      "title": "Sống dậy di sản trống đồng Đông Sơn | Di sản kể chuyện",
+      "caption": "Chương trình về di sản trống đồng và giá trị của hiện vật. Dùng xem thêm sau bài về văn hóa Đông Sơn; lời dẫn truyền hình không thay thế hồ sơ khảo cổ.",
+      "stage": 0,
+      "subperiods": [
+        5
+      ],
+      "url": "https://www.youtube.com/watch?v=Y5aBevEHpYg",
+      "creator": "HTV - Đài Hà Nội",
+      "publisher": "HTV - Đài Hà Nội",
+      "license": "All Rights Reserved · xem qua trình phát/liên kết chính thức; không tải lại hoặc tái đăng",
+      "licenseUrl": "https://www.youtube.com/static?template=terms",
+      "sourceUrl": "https://www.youtube.com/watch?v=Y5aBevEHpYg",
+      "verifiedOn": "2026-12-08",
+      "scopeNote": "Phóng sự di sản hiện đại",
+      "sourceIds": [
+        "media-early-video-dongson"
+      ],
+      "refIds": [
+        "turn754132596youtube47"
+      ],
+      "availabilityNote": "ID, tiêu đề, kênh và ảnh thu nhỏ đã đối chiếu qua YouTube oEmbed và nguồn phát hành. Khả năng phát nhúng có thể thay đổi theo chính sách của kênh; luôn có liên kết mở bản gốc.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Y5aBevEHpYg/hqdefault.jpg",
+      "verifiedChannel": "HTV - Đài Hà Nội",
+      "channelUrl": "https://www.youtube.com/@daihanoi-htv"
+    },
+    {
+      "id": "media-early-video-coloa",
+      "type": "video",
+      "videoId": "cRBmkPfupms",
+      "title": "Cổ Loa – dấu ấn lịch sử và văn hóa | Tin tức",
+      "caption": "Phóng sự giới thiệu trưng bày về dấu ấn lịch sử, khảo cổ và văn hóa Cổ Loa. Tư liệu giúp nối bài học Âu Lạc với quá trình nghiên cứu và bảo tồn di tích.",
+      "stage": 0,
+      "subperiods": [
+        6
+      ],
+      "url": "https://www.youtube.com/watch?v=cRBmkPfupms",
+      "creator": "HTV - Đài Hà Nội",
+      "publisher": "HTV - Đài Hà Nội",
+      "license": "All Rights Reserved · xem qua trình phát/liên kết chính thức; không tải lại hoặc tái đăng",
+      "licenseUrl": "https://www.youtube.com/static?template=terms",
+      "sourceUrl": "https://hanoionline.vn/video/trung-bay-dau-an-lich-su-va-van-hoa-co-loa-271292.htm",
+      "verifiedOn": "2026-12-08",
+      "scopeNote": "Phóng sự di sản và trưng bày hiện đại; không phải cảnh quay đương thời cổ đại.",
+      "sourceIds": [
+        "media-early-video-coloa"
+      ],
+      "refIds": [
+        "turn592392815youtube7",
+        "turn592392815search0"
+      ],
+      "availabilityNote": "ID, tiêu đề, kênh và ảnh thu nhỏ đã đối chiếu qua YouTube oEmbed và nguồn phát hành. Khả năng phát nhúng có thể thay đổi theo chính sách của kênh; luôn có liên kết mở bản gốc.",
+      "date": "2024-10-08",
+      "thumbnailUrl": "https://i.ytimg.com/vi/cRBmkPfupms/hqdefault.jpg",
+      "verifiedChannel": "HTV - Đài Hà Nội",
+      "channelUrl": "https://www.youtube.com/@daihanoi-htv"
+    },
+    {
+      "id": "media-early-video-trung",
+      "type": "video",
+      "videoId": "oUj8_v62WvA",
+      "title": "Lễ hội đền Hai Bà Trưng là di sản văn hóa phi vật thể quốc gia | Tin tức",
+      "caption": "Phóng sự về lễ hội tưởng niệm Hai Bà Trưng trong hiện tại, bổ sung góc nhìn về ký ức và thực hành văn hóa sau khi học cuộc khởi nghĩa.",
+      "stage": 1,
+      "subperiods": [
+        2
+      ],
+      "url": "https://www.youtube.com/watch?v=oUj8_v62WvA",
+      "creator": "HTV - Đài Hà Nội",
+      "publisher": "HTV - Đài Hà Nội",
+      "license": "All Rights Reserved · xem qua trình phát/liên kết chính thức; không tải lại hoặc tái đăng",
+      "licenseUrl": "https://www.youtube.com/static?template=terms",
+      "sourceUrl": "https://www.youtube.com/watch?v=oUj8_v62WvA",
+      "verifiedOn": "2026-12-08",
+      "scopeNote": "Lễ hội tưởng niệm năm2025; không phải tái dựng diễn biến năm40",
+      "sourceIds": [
+        "media-early-video-trung"
+      ],
+      "refIds": [
+        "turn892964269youtube5"
+      ],
+      "availabilityNote": "ID, tiêu đề, kênh và ảnh thu nhỏ đã đối chiếu qua YouTube oEmbed và nguồn phát hành. Khả năng phát nhúng có thể thay đổi theo chính sách của kênh; luôn có liên kết mở bản gốc.",
+      "date": "2025-03-04",
+      "thumbnailUrl": "https://i.ytimg.com/vi/oUj8_v62WvA/hqdefault.jpg",
+      "verifiedChannel": "HTV - Đài Hà Nội",
+      "channelUrl": "https://www.youtube.com/@daihanoi-htv"
+    },
+    {
+      "id": "media-early-video-hoalu",
+      "type": "video",
+      "videoId": "bmbg8WqcjCs",
+      "title": "Cố đô Hoa Lư Vang vọng mãi ngàn năm | VTV4",
+      "caption": "Khám phá không gian Hoa Lư và dấu tích được gìn giữ. Phù hợp liên hệ các bài Đinh, Tiền Lê với địa điểm kinh đô.",
+      "stage": 2,
+      "subperiods": [
+        1,
+        2,
+        3
+      ],
+      "url": "https://www.youtube.com/watch?v=bmbg8WqcjCs",
+      "creator": "VTV4",
+      "publisher": "VTV4",
+      "license": "All Rights Reserved · xem qua trình phát/liên kết chính thức; không tải lại hoặc tái đăng",
+      "licenseUrl": "https://www.youtube.com/static?template=terms",
+      "sourceUrl": "https://www.youtube.com/watch?v=bmbg8WqcjCs",
+      "verifiedOn": "2026-12-08",
+      "scopeNote": "Phóng sự di tích hiện nay",
+      "sourceIds": [
+        "media-early-video-hoalu"
+      ],
+      "refIds": [
+        "turn457552419youtube5"
+      ],
+      "availabilityNote": "ID, tiêu đề, kênh và ảnh thu nhỏ đã đối chiếu qua YouTube oEmbed và nguồn phát hành. Khả năng phát nhúng có thể thay đổi theo chính sách của kênh; luôn có liên kết mở bản gốc.",
+      "date": "2024-10-28",
+      "thumbnailUrl": "https://i.ytimg.com/vi/bmbg8WqcjCs/hqdefault.jpg",
+      "verifiedChannel": "VTV4",
+      "channelUrl": "https://www.youtube.com/@VTV4go"
+    },
+    {
+      "id": "media-early-video-thanglong",
+      "type": "video",
+      "videoId": "RW0IMi13sSE",
+      "title": "[VI VU HÀ NỘI] Khám phá Hoàng Thành Thăng Long | VTVIndex",
+      "caption": "Trải nghiệm khu di sản nhiều lớp lịch sử, gợi cách quan sát dấu tích và hoạt động bảo tồn. Không dùng một cảnh quay hiện nay để khẳng định kiến trúc thuộc riêng một triều đại.",
+      "stage": 2,
+      "subperiods": [
+        4,
+        5,
+        7,
+        8,
+        10
+      ],
+      "url": "https://www.youtube.com/watch?v=RW0IMi13sSE",
+      "creator": "VTV Index",
+      "publisher": "VTV Index",
+      "license": "All Rights Reserved · xem qua trình phát/liên kết chính thức; không tải lại hoặc tái đăng",
+      "licenseUrl": "https://www.youtube.com/static?template=terms",
+      "sourceUrl": "https://www.youtube.com/watch?v=RW0IMi13sSE",
+      "verifiedOn": "2026-12-08",
+      "scopeNote": "Phóng sự trải nghiệm di sản hiện nay",
+      "sourceIds": [
+        "media-early-video-thanglong"
+      ],
+      "refIds": [
+        "turn163355942youtube6"
+      ],
+      "availabilityNote": "ID, tiêu đề, kênh và ảnh thu nhỏ đã đối chiếu qua YouTube oEmbed và nguồn phát hành. Khả năng phát nhúng có thể thay đổi theo chính sách của kênh; luôn có liên kết mở bản gốc.",
+      "date": "2025-12-03",
+      "thumbnailUrl": "https://i.ytimg.com/vi/RW0IMi13sSE/hqdefault.jpg",
+      "verifiedChannel": "VTV Index",
+      "channelUrl": "https://www.youtube.com/@VTVIndex"
+    },
+    {
+      "id": "media-early-video-ho",
+      "type": "video",
+      "videoId": "CqIT9ebon5c",
+      "title": "Thành Nhà Hồ - di sản văn hóa thế giới",
+      "caption": "Giới thiệu di sản Thành nhà Hồ và không gian tường thành đá, giúp nối bài học với di tích còn lại.",
+      "stage": 2,
+      "subperiods": [
+        6
+      ],
+      "url": "https://www.youtube.com/watch?v=CqIT9ebon5c",
+      "creator": "Thông tin Chính phủ",
+      "publisher": "Thông tin Chính phủ",
+      "license": "All Rights Reserved · xem qua trình phát/liên kết chính thức; không tải lại hoặc tái đăng",
+      "licenseUrl": "https://www.youtube.com/static?template=terms",
+      "sourceUrl": "https://www.youtube.com/watch?v=CqIT9ebon5c",
+      "verifiedOn": "2026-12-08",
+      "scopeNote": "Phóng sự di sản; các cảnh quay là hình ảnh hiện đại",
+      "sourceIds": [
+        "media-early-video-ho"
+      ],
+      "refIds": [
+        "turn887404847youtube7"
+      ],
+      "availabilityNote": "ID, tiêu đề, kênh và ảnh thu nhỏ đã đối chiếu qua YouTube oEmbed và nguồn phát hành. Khả năng phát nhúng có thể thay đổi theo chính sách của kênh; luôn có liên kết mở bản gốc.",
+      "date": "2023-07-29",
+      "thumbnailUrl": "https://i.ytimg.com/vi/CqIT9ebon5c/hqdefault.jpg",
+      "verifiedChannel": "Thông tin Chính phủ",
+      "channelUrl": "https://www.youtube.com/@ThongTinChinhPhu"
+    },
+    {
+      "id": "media-early-video-hoian",
+      "type": "video",
+      "videoId": "N0BIcOTSD9k",
+      "title": "Hoi An Ancient Town (UNESCO/NHK)",
+      "caption": "Phim ngắn giới thiệu đô thị thương cảng và sự giao thoa văn hóa trong kiến trúc Hội An. Có thể dùng đối chiếu bài về giao thương thời Đàng Trong.",
+      "stage": 2,
+      "subperiods": [
+        11
+      ],
+      "url": "https://www.youtube.com/watch?v=N0BIcOTSD9k",
+      "creator": "NHK Nippon Hoso Kyokai",
+      "publisher": "UNESCO",
+      "license": "All Rights Reserved · xem qua trình phát/liên kết chính thức; không tải lại hoặc tái đăng",
+      "licenseUrl": "https://www.youtube.com/static?template=terms",
+      "sourceUrl": "https://whc.unesco.org/en/documents/104012/",
+      "verifiedOn": "2026-12-08",
+      "scopeNote": "Video tiếng Anh; giới thiệu di sản tồn tại qua nhiều thế kỷ",
+      "sourceIds": [
+        "media-early-video-hoian"
+      ],
+      "refIds": [
+        "turn386867722youtube9",
+        "turn732433606view1"
+      ],
+      "availabilityNote": "ID, tiêu đề, kênh và ảnh thu nhỏ đã đối chiếu qua YouTube oEmbed và nguồn phát hành. Khả năng phát nhúng có thể thay đổi theo chính sách của kênh; luôn có liên kết mở bản gốc.",
+      "date": "2010-06-03",
+      "thumbnailUrl": "https://i.ytimg.com/vi/N0BIcOTSD9k/hqdefault.jpg",
+      "verifiedChannel": "UNESCO",
+      "channelUrl": "https://www.youtube.com/@UNESCO"
+    },
+    {
+      "id": "media-early-video-hue",
+      "type": "video",
+      "videoId": "nm772MwvvnM",
+      "title": "Complex of Hué Monuments (UNESCO/NHK)",
+      "caption": "Giới thiệu mối quan hệ giữa kinh đô Huế, sông Hương và các thành phần kiến trúc cung đình. Phạm vi phim rộng hơn riêng giai đoạn1802–1858.",
+      "stage": 2,
+      "subperiods": [
+        13
+      ],
+      "url": "https://www.youtube.com/watch?v=nm772MwvvnM",
+      "creator": "NHK Nippon Hoso Kyokai",
+      "publisher": "UNESCO",
+      "license": "All Rights Reserved · xem qua trình phát/liên kết chính thức; không tải lại hoặc tái đăng",
+      "licenseUrl": "https://www.youtube.com/static?template=terms",
+      "sourceUrl": "https://whc.unesco.org/en/documents/104016/",
+      "verifiedOn": "2026-12-08",
+      "scopeNote": "Video tiếng Anh; di sản thời Nguyễn và hình ảnh hiện đại",
+      "sourceIds": [
+        "media-early-video-hue"
+      ],
+      "refIds": [
+        "turn732433606view0"
+      ],
+      "availabilityNote": "ID, tiêu đề, kênh và ảnh thu nhỏ đã đối chiếu qua YouTube oEmbed và nguồn phát hành. Khả năng phát nhúng có thể thay đổi theo chính sách của kênh; luôn có liên kết mở bản gốc.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/nm772MwvvnM/hqdefault.jpg",
+      "verifiedChannel": "UNESCO",
+      "channelUrl": "https://www.youtube.com/@UNESCO"
+    }
+  ],
+  "coverage": [
+    {
+      "stage": 0,
+      "subperiod": 0,
+      "itemIds": [],
+      "status": "no-verified-specific-media-in-this-pass",
+      "note": "Chưa chọn được ảnh/video đủ nguồn cho riêng thời kỳ này trong lượt rà soát; không chèn video hoặc ảnh gần giống để lấp chỗ trống."
+    },
+    {
+      "stage": 0,
+      "subperiod": 1,
+      "itemIds": [],
+      "status": "no-verified-specific-media-in-this-pass",
+      "note": "Chưa chọn được ảnh/video đủ nguồn cho riêng thời kỳ này trong lượt rà soát; không chèn video hoặc ảnh gần giống để lấp chỗ trống."
+    },
+    {
+      "stage": 0,
+      "subperiod": 2,
+      "itemIds": [
+        "media-early-phung-pottery",
+        "media-early-phung-spear"
+      ],
+      "status": "has-curated-material",
+      "note": "Tư liệu có thể là ảnh hiện vật, di tích hoặc chương trình giới thiệu di sản; không mặc định đó là tư liệu đương thời."
+    },
+    {
+      "stage": 0,
+      "subperiod": 3,
+      "itemIds": [
+        "media-early-dongdau-pottery",
+        "media-early-dongdau-bracelet"
+      ],
+      "status": "has-curated-material",
+      "note": "Tư liệu có thể là ảnh hiện vật, di tích hoặc chương trình giới thiệu di sản; không mặc định đó là tư liệu đương thời."
+    },
+    {
+      "stage": 0,
+      "subperiod": 4,
+      "itemIds": [
+        "media-early-gomun-hooks",
+        "media-early-gomun-pottery"
+      ],
+      "status": "has-curated-material",
+      "note": "Tư liệu có thể là ảnh hiện vật, di tích hoặc chương trình giới thiệu di sản; không mặc định đó là tư liệu đương thời."
+    },
+    {
+      "stage": 0,
+      "subperiod": 5,
+      "itemIds": [
+        "media-early-dongson-drum",
+        "media-early-video-dongson"
+      ],
+      "status": "has-curated-material",
+      "note": "Tư liệu có thể là ảnh hiện vật, di tích hoặc chương trình giới thiệu di sản; không mặc định đó là tư liệu đương thời."
+    },
+    {
+      "stage": 0,
+      "subperiod": 6,
+      "itemIds": [
+        "media-early-coloa-drum",
+        "media-early-video-coloa"
+      ],
+      "status": "has-curated-material",
+      "note": "Tư liệu có thể là ảnh hiện vật, di tích hoặc chương trình giới thiệu di sản; không mặc định đó là tư liệu đương thời."
+    },
+    {
+      "stage": 1,
+      "subperiod": 0,
+      "itemIds": [],
+      "status": "no-verified-specific-media-in-this-pass",
+      "note": "Chưa chọn được ảnh/video đủ nguồn cho riêng thời kỳ này trong lượt rà soát; không chèn video hoặc ảnh gần giống để lấp chỗ trống."
+    },
+    {
+      "stage": 1,
+      "subperiod": 1,
+      "itemIds": [],
+      "status": "no-verified-specific-media-in-this-pass",
+      "note": "Chưa chọn được ảnh/video đủ nguồn cho riêng thời kỳ này trong lượt rà soát; không chèn video hoặc ảnh gần giống để lấp chỗ trống."
+    },
+    {
+      "stage": 1,
+      "subperiod": 2,
+      "itemIds": [
+        "media-early-trung-temple",
+        "media-early-video-trung"
+      ],
+      "status": "has-curated-material",
+      "note": "Tư liệu có thể là ảnh hiện vật, di tích hoặc chương trình giới thiệu di sản; không mặc định đó là tư liệu đương thời."
+    },
+    {
+      "stage": 1,
+      "subperiod": 3,
+      "itemIds": [],
+      "status": "no-verified-specific-media-in-this-pass",
+      "note": "Chưa chọn được ảnh/video đủ nguồn cho riêng thời kỳ này trong lượt rà soát; không chèn video hoặc ảnh gần giống để lấp chỗ trống."
+    },
+    {
+      "stage": 1,
+      "subperiod": 4,
+      "itemIds": [],
+      "status": "no-verified-specific-media-in-this-pass",
+      "note": "Chưa chọn được ảnh/video đủ nguồn cho riêng thời kỳ này trong lượt rà soát; không chèn video hoặc ảnh gần giống để lấp chỗ trống."
+    },
+    {
+      "stage": 1,
+      "subperiod": 5,
+      "itemIds": [],
+      "status": "no-verified-specific-media-in-this-pass",
+      "note": "Chưa chọn được ảnh/video đủ nguồn cho riêng thời kỳ này trong lượt rà soát; không chèn video hoặc ảnh gần giống để lấp chỗ trống."
+    },
+    {
+      "stage": 1,
+      "subperiod": 6,
+      "itemIds": [],
+      "status": "no-verified-specific-media-in-this-pass",
+      "note": "Chưa chọn được ảnh/video đủ nguồn cho riêng thời kỳ này trong lượt rà soát; không chèn video hoặc ảnh gần giống để lấp chỗ trống."
+    },
+    {
+      "stage": 2,
+      "subperiod": 0,
+      "itemIds": [],
+      "status": "no-verified-specific-media-in-this-pass",
+      "note": "Chưa chọn được ảnh/video đủ nguồn cho riêng thời kỳ này trong lượt rà soát; không chèn video hoặc ảnh gần giống để lấp chỗ trống."
+    },
+    {
+      "stage": 2,
+      "subperiod": 1,
+      "itemIds": [
+        "media-early-hoa-lu",
+        "media-early-video-hoalu"
+      ],
+      "status": "has-curated-material",
+      "note": "Tư liệu có thể là ảnh hiện vật, di tích hoặc chương trình giới thiệu di sản; không mặc định đó là tư liệu đương thời."
+    },
+    {
+      "stage": 2,
+      "subperiod": 2,
+      "itemIds": [
+        "media-early-hoa-lu",
+        "media-early-video-hoalu"
+      ],
+      "status": "has-curated-material",
+      "note": "Tư liệu có thể là ảnh hiện vật, di tích hoặc chương trình giới thiệu di sản; không mặc định đó là tư liệu đương thời."
+    },
+    {
+      "stage": 2,
+      "subperiod": 3,
+      "itemIds": [
+        "media-early-le-dai-hanh",
+        "media-early-video-hoalu"
+      ],
+      "status": "has-curated-material",
+      "note": "Tư liệu có thể là ảnh hiện vật, di tích hoặc chương trình giới thiệu di sản; không mặc định đó là tư liệu đương thời."
+    },
+    {
+      "stage": 2,
+      "subperiod": 4,
+      "itemIds": [
+        "media-early-thang-long",
+        "media-early-video-thanglong"
+      ],
+      "status": "has-curated-material",
+      "note": "Tư liệu có thể là ảnh hiện vật, di tích hoặc chương trình giới thiệu di sản; không mặc định đó là tư liệu đương thời."
+    },
+    {
+      "stage": 2,
+      "subperiod": 5,
+      "itemIds": [
+        "media-early-thang-long",
+        "media-early-video-thanglong"
+      ],
+      "status": "has-curated-material",
+      "note": "Tư liệu có thể là ảnh hiện vật, di tích hoặc chương trình giới thiệu di sản; không mặc định đó là tư liệu đương thời."
+    },
+    {
+      "stage": 2,
+      "subperiod": 6,
+      "itemIds": [
+        "media-early-ho-citadel",
+        "media-early-video-ho"
+      ],
+      "status": "has-curated-material",
+      "note": "Tư liệu có thể là ảnh hiện vật, di tích hoặc chương trình giới thiệu di sản; không mặc định đó là tư liệu đương thời."
+    },
+    {
+      "stage": 2,
+      "subperiod": 7,
+      "itemIds": [
+        "media-early-thang-long",
+        "media-early-video-thanglong"
+      ],
+      "status": "has-curated-material",
+      "note": "Tư liệu có thể là ảnh hiện vật, di tích hoặc chương trình giới thiệu di sản; không mặc định đó là tư liệu đương thời."
+    },
+    {
+      "stage": 2,
+      "subperiod": 8,
+      "itemIds": [
+        "media-early-thang-long",
+        "media-early-lam-kinh",
+        "media-early-video-thanglong"
+      ],
+      "status": "has-curated-material",
+      "note": "Tư liệu có thể là ảnh hiện vật, di tích hoặc chương trình giới thiệu di sản; không mặc định đó là tư liệu đương thời."
+    },
+    {
+      "stage": 2,
+      "subperiod": 9,
+      "itemIds": [
+        "media-early-mac-ceramics"
+      ],
+      "status": "has-curated-material",
+      "note": "Tư liệu có thể là ảnh hiện vật, di tích hoặc chương trình giới thiệu di sản; không mặc định đó là tư liệu đương thời."
+    },
+    {
+      "stage": 2,
+      "subperiod": 10,
+      "itemIds": [
+        "media-early-thang-long",
+        "media-early-video-thanglong"
+      ],
+      "status": "has-curated-material",
+      "note": "Tư liệu có thể là ảnh hiện vật, di tích hoặc chương trình giới thiệu di sản; không mặc định đó là tư liệu đương thời."
+    },
+    {
+      "stage": 2,
+      "subperiod": 11,
+      "itemIds": [
+        "media-early-hoi-an",
+        "media-early-video-hoian"
+      ],
+      "status": "has-curated-material",
+      "note": "Tư liệu có thể là ảnh hiện vật, di tích hoặc chương trình giới thiệu di sản; không mặc định đó là tư liệu đương thời."
+    },
+    {
+      "stage": 2,
+      "subperiod": 12,
+      "itemIds": [],
+      "status": "no-verified-specific-media-in-this-pass",
+      "note": "Chưa chọn được ảnh/video đủ nguồn cho riêng thời kỳ này trong lượt rà soát; không chèn video hoặc ảnh gần giống để lấp chỗ trống."
+    },
+    {
+      "stage": 2,
+      "subperiod": 13,
+      "itemIds": [
+        "media-early-hue",
+        "media-early-taberd-map",
+        "media-early-dainam-map",
+        "media-early-video-hue"
+      ],
+      "status": "has-curated-material",
+      "note": "Tư liệu có thể là ảnh hiện vật, di tích hoặc chương trình giới thiệu di sản; không mặc định đó là tư liệu đương thời."
+    }
+  ],
+  "limitations": [
+    "Không phải mọi thời kỳ trong 28 thời kỳ đều có ảnh/video riêng; xem bảng độ phủ.",
+    "Các ảnh bảo tàng/di tích đều có ghi tác giả và giấy phép; chúng không phải ảnh đương thời cổ đại.",
+    "Không chọn ảnh do AI tạo, ảnh gán sai niên đại, video đăng lại không xác minh chủ kênh, phim huyền sử để làm tư liệu gốc.",
+    "Chỉ dùng trình phát hoặc liên kết chính thức cho video giữ bản quyền, không sao chép file phim.",
+    "Hai bản đồ cổ là ảnh tư liệu để đọc nguồn, không có tọa độ GIS đã kiểm định; riêng Đại Nam nhất thống toàn đồ có tranh luận niên đại."
+  ],
+  "counts": {
+    "images": 19,
+    "videos": 8,
+    "archivalMaps": 2
+  },
+  "visualInspection": {
+    "images": "Đã xem contact sheet của toàn bộ19ảnh đã tải; nội dung khớp loại hiện vật/di tích và hai bản đồ.",
+    "videos": "Đã đối chiếu metadata của8video quaAPIoEmbed chính thức; chưa thử phát toàn bộvideo."
+  }
+}

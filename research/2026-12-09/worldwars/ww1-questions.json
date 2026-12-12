@@ -1,0 +1,1573 @@
+{
+  "sources": {
+    "ww1-acad-indochina": {
+      "title": "Indochina — kinh tế, huy động và tác động của Đại chiến",
+      "publisher": "1914–1918-online, Freie Universität Berlin",
+      "url": "https://encyclopedia.1914-1918-online.net/article/indochina/?format=pdf"
+    },
+    "ww1-acad-workers": {
+      "title": "Indochinese Workers in France (Indochina)",
+      "publisher": "Kimloan Vu-Hill / 1914–1918-online",
+      "url": "https://encyclopedia.1914-1918-online.net/article/indochinese-workers-in-france-indochina/?format=pdf"
+    },
+    "ww1-acad-society": {
+      "title": "Colonial Society (Indochina)",
+      "publisher": "1914–1918-online, Freie Universität Berlin",
+      "url": "https://encyclopedia.1914-1918-online.net/wp-content/uploads/2023/01/ams/960072/pdf/1914-1918-Online-colonial_society_indochina-2015-04-14.pdf"
+    },
+    "ww1-cnrs-asia": {
+      "title": "World War I: Asians on the European Front",
+      "publisher": "Claire Tran / CNRS News",
+      "url": "https://news.cnrs.fr/opinions/world-war-i-asians-on-the-european-front"
+    },
+    "ww1-museum-labour": {
+      "title": "L’appel aux travailleurs étrangers, coloniaux et chinois pendant la Grande Guerre",
+      "publisher": "Musée national de l’histoire de l’immigration",
+      "url": "https://www.histoire-immigration.fr/les-etrangers-dans-les-guerres-en-france/l-appel-aux-travailleurs-etrangers-coloniaux-et-chinois-pendant-la-grande-guerre"
+    },
+    "ww1-vass-duytan": {
+      "title": "Thái Phiên — người chí sĩ cách mạng tiêu biểu của phong trào chống Pháp đầu thế kỷ XX",
+      "publisher": "Viện Sử học, Viện Hàn lâm KHXH Việt Nam",
+      "url": "https://viensuhoc.vass.gov.vn/bao-ve-nen-tang-tu-tuong-cua-dang/thai-phien-584938"
+    },
+    "ww1-archives-thainguyen": {
+      "title": "Lời hiệu triệu của Đội Cấn trong cuộc khởi nghĩa của binh sĩ Thái Nguyên",
+      "publisher": "Cục Văn thư và Lưu trữ nhà nước",
+      "url": "https://www.archives.org.vn/gioi-thieu-tai-lieu-nghiep-vu/loi-hieu-trieu-cua-doi-can-trong-cuoc-khoi-nghia-cua-binh-si-thai-nguyen.htm"
+    },
+    "ww1-moit-colonial": {
+      "title": "Lịch sử Công Thương Việt Nam (1945–2010), phần bối cảnh trước 1945",
+      "publisher": "Bộ Công Thương",
+      "url": "https://moit.gov.vn/upload/2005517/fck/files/Sach_LS_nganh_Cong_Thuong_compressed_8fe4f.pdf"
+    },
+    "ww1-hcm-versailles": {
+      "title": "Nguyễn Tất Thành gửi đến Hội nghị Vécxây bản Yêu sách của nhân dân An Nam",
+      "publisher": "Bảo tàng Hồ Chí Minh",
+      "url": "https://baotanghochiminh.vn/nguyen-tat-thanh-gui-den-hoi-nghi-vecxay-versailles-ban-yeu-sach-cua-nhan-dan-an-nam.htm"
+    },
+    "ww1-vnmh-requests": {
+      "title": "Nguyễn Ái Quốc gửi bản yêu sách tới Hội nghị Versailles, 18/6/1919",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/3097/14528/cach-djay-94-nam-18-6-1919-18-6-2013-nguyen-ai-quoc-gui-toi-hoi-nghi-vecxay-versailles-ban-yeu-sach-cua-nhan-dan-viet-nam.html"
+    },
+    "ww1-hcm-chronology": {
+      "title": "Hồ Chí Minh — Biên niên tiểu sử, tập 1 (1890–1929)",
+      "publisher": "Trang thông tin Hồ Chí Minh / Ban Tuyên giáo và Dân vận Trung ương",
+      "url": "https://hochiminh.vn/book/cuoc-doi-su-nghiep/bien-nien-tieu-su-ho-chi-minh/ho-chi-minh-bien-nien-tieu-su-tap-1-19-5-1890-1929-21"
+    },
+    "ww1-vnmh-training": {
+      "title": "Nhóm thanh niên yêu nước đầu tiên sang Quảng Châu dự lớp huấn luyện chính trị (Phần 1)",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/3097/62027/nhom-thanh-nien-yeu-nuoc-djau-tien-sang-quang-chau-du-lop-huan-luyen-chinh-tri-phan-1.html"
+    },
+    "ww1-vass-thanhniên": {
+      "title": "Vai trò của báo Thanh Niên đối với sự phát triển của cách mạng Việt Nam (1925–1930)",
+      "publisher": "Viện Hàn lâm KHXH Việt Nam",
+      "url": "https://vass.gov.vn/bao-ve-nen-tang-tu-tuong-cua-dang/vai-tro-cua-bao-thanh-nien-doi-voi-su-phat-trien-cua-cach-mang-viet-nam-1925-1930-565060"
+    },
+    "ww1-archives-thanhniên": {
+      "title": "Báo Thanh Niên và những ghi chép của mật thám Pháp",
+      "publisher": "Cục Văn thư và Lưu trữ nhà nước",
+      "url": "https://www.archives.org.vn/gioi-thieu-tai-lieu-nghiep-vu/bao-thanh-nien-va-nhung-ghi-chep-cua-mat-tham-phap.htm"
+    },
+    "ww1-party-bason": {
+      "title": "Tôn Đức Thắng — Một con người bình thường, vĩ đại; phần Công hội và Ba Son",
+      "publisher": "Tư liệu Văn kiện Đảng",
+      "url": "https://tulieuvankien.dangcongsan.vn/van-kien-tu-lieu-ve-dang/book/sach-chinh-tri/ton-duc-thang-mot-con-nguoi-binh-thuong-vi-dai-348"
+    },
+    "ww1-vrg-rubber": {
+      "title": "Đội ngũ công nhân cao su ra đời",
+      "publisher": "Tập đoàn Công nghiệp Cao su Việt Nam",
+      "url": "https://news.vrg.vn/tam-huyet-voi-nganh/doi-ngu-cong-nhan-cao-su-ra-doi/"
+    },
+    "ww1-vnmh-congress1929": {
+      "title": "Hội nghị lần thứ nhất Việt Nam Thanh niên Cách mạng đồng chí Hội, tháng 5/1929",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/VI/Articles/3097/14316/hoi-nghi-lan-thu-nhat-viet-nam-thanh-nien-cach-mang-djong-chi-hoi-tu-ngay-1-djen-ngay-9-thang-5-nam-1929.html"
+    },
+    "ww1-hcma-unification": {
+      "title": "Tư liệu về Nguyễn Ái Quốc và hội nghị hợp nhất các tổ chức cộng sản",
+      "publisher": "Học viện Chính trị khu vực III",
+      "url": "https://hcma3.hcma.vn/Pages/chi-tiet-tin.aspx/View_Detail.aspx?ItemID=40216"
+    },
+    "ww1-vnmh-yenbai": {
+      "title": "Kỷ niệm 83 năm khởi nghĩa Yên Bái",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/2002/67963/ky-niem-83-nam-khoi-nghia-yen-bai-10-2-1930-10-2-2013.html"
+    },
+    "ww1-archives-yenbai": {
+      "title": "VNQDĐ qua tài liệu lưu trữ Hải ngoại Pháp, kỳ III",
+      "publisher": "Cục Văn thư và Lưu trữ nhà nước",
+      "url": "https://www.archives.org.vn/gioi-thieu-tai-lieu-nghiep-vu/viet-nam-quoc-dan-dang-qua-tai-lieu-luu-tru-hai-ngoai-phap-ky-iii-phien-toa-xet-xu-tai-yen-bai-sau-that-bai-cua-cuoc-tong-khoi-nghia.htm"
+    },
+    "ww1-museum-xoviet": {
+      "title": "Xô viết Nghệ Tĩnh — đỉnh cao phong trào 1930–1931",
+      "publisher": "Bảo tàng Lịch sử TP.HCM",
+      "url": "https://www.baotanglichsutphcm.com.vn/ban-tin/ky-niem-89-nam-phong-trao--xo-viet-nghe-tinh-dinh-cao-cua-phong-trao-cach-mang--nhung-nam-1930--1931?pagenumber=33"
+    },
+    "ww1-vnmh-dempress": {
+      "title": "Nhóm báo chí cách mạng thời kỳ 1936–1939",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/4053/nhom-bao-chi-cach-mang-thoi-ky-1936-1939"
+    },
+    "ww1-vnmh-danchung": {
+      "title": "Sưu tập Báo Dân Chúng (1938–1939)",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/VI/Articles/1002/14270/suu-tap-bao-dan-chung-1938-1939-cua-bao-tang-lich-su-quoc-gia.html"
+    },
+    "ww1-vnmh-songhuong": {
+      "title": "Vai trò của báo Sông Hương tục bản trong cuộc vận động dân chủ 1936–1939 tại Trung Kỳ",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/2001/68248/vai-tro-cua-bao-song-huong-tuc-ban-trong-cuoc-van-djong-dan-chu-1936-1939-tai-trung-ky.html"
+    },
+    "ww1-vnmh-censorship": {
+      "title": "Báo Dân Chúng với cuộc đấu tranh vì tự do báo chí trong phong trào dân chủ 1936–1939",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/2001/66728/bao-dan-chung-voi-cuoc-djau-tranh-vi-tu-do-bao-chi-trong-phong-trao-dan-chu-1936-1939.html"
+    }
+  },
+  "questions": [
+    {
+      "id": "rev-ww1-deep-01",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 1,
+      "topic": "wars",
+      "level": "understand",
+      "prompt": "Vì sao người Việt bị huy động phục vụ nước Pháp trong Chiến tranh thế giới thứ nhất dù chiến trường chính ở xa Đông Dương?",
+      "options": [
+        "Việt Nam đã là một quốc gia đồng minh độc lập của Pháp.",
+        "Pháp sử dụng nguồn nhân lực trong đế quốc thuộc địa để đáp ứng nhu cầu chiến tranh.",
+        "Triều Nguyễn tự quyết định tuyên chiến với Đức rồi nhờ Pháp vận chuyển quân.",
+        "Hội nghị Versailles đã yêu cầu Việt Nam đưa người sang châu Âu."
+      ],
+      "answer": 1,
+      "optionExplanations": [
+        "Việt Nam lúc đó chịu sự thống trị thực dân, không có địa vị đồng minh độc lập.",
+        "Đúng: mạng lưới thuộc địa cho phép Pháp huy động binh lính và lao động.",
+        "Không có quyết định chiến tranh độc lập như mô tả.",
+        "Versailles họp sau chiến tranh; không thể là nguyên nhân của các đợt huy động thời chiến."
+      ],
+      "explanation": "Chiến tranh ở châu Âu tác động đến Việt Nam qua quan hệ thuộc địa, cả về con người lẫn nguồn lực.",
+      "hint": "Xét địa vị chính trị của Việt Nam, không chỉ khoảng cách địa lý.",
+      "pitfall": "Nhầm người Việt tham gia chiến tranh với Việt Nam tham chiến như một nhà nước độc lập.",
+      "sourceIds": [
+        "ww1-acad-indochina",
+        "ww1-museum-labour"
+      ],
+      "studyTheme": "ww1",
+      "learningStep": "context",
+      "concept": "war-mobilisation-colonial-status"
+    },
+    {
+      "id": "rev-ww1-deep-02",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 1,
+      "topic": "society",
+      "level": "apply",
+      "prompt": "Một bức ảnh ghi người Việt ở nhà máy đạn tại Pháp năm 1917. Kết luận nào thận trọng nhất?",
+      "options": [
+        "Họ chắc chắn đều là lính bộ binh trực tiếp chiến đấu.",
+        "Họ không liên quan đến chiến tranh vì đang ở trong nhà máy.",
+        "Người Việt tham gia chiến tranh còn qua lao động sản xuất, bên cạnh các vai trò quân sự.",
+        "Mọi người Việt ở Pháp lúc đó đều là sinh viên tự túc."
+      ],
+      "answer": 2,
+      "optionExplanations": [
+        "Nhà máy đạn không chứng minh nhiệm vụ bộ binh.",
+        "Sản xuất đạn là một bộ phận của kinh tế chiến tranh.",
+        "Đúng: cần phân biệt lao động, hậu cần và chiến đấu.",
+        "Nguồn ghi nhận cả lực lượng lao động được huy động; không chỉ du học sinh."
+      ],
+      "explanation": "Một nhãn gọi chung không thay thế việc xác định nhiệm vụ cụ thể của từng nhóm.",
+      "hint": "Hãy phân biệt tiền tuyến và hệ thống sản xuất phục vụ tiền tuyến.",
+      "pitfall": "Đồng nhất lính thợ với mọi binh sĩ Đông Dương.",
+      "sourceIds": [
+        "ww1-cnrs-asia",
+        "ww1-museum-labour"
+      ],
+      "studyTheme": "ww1",
+      "learningStep": "comparison",
+      "concept": "war-worker-soldier-distinction"
+    },
+    {
+      "id": "rev-ww1-deep-03",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 1,
+      "topic": "society",
+      "level": "understand",
+      "prompt": "Thuế, xuất gạo và mua công trái thời Đại chiến cho thấy điều gì về đóng góp của Đông Dương cho nước Pháp?",
+      "options": [
+        "Gánh nặng chiến tranh được chuyển một phần sang người dân và ngân sách thuộc địa.",
+        "Chính quốc chịu toàn bộ chi phí, dân thuộc địa không phải đóng góp.",
+        "Công trái đồng nghĩa với việc thuộc địa được trao chủ quyền.",
+        "Các khoản huy động chỉ nhằm phát triển thị trường nội địa Việt Nam."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Đúng: nhân lực không phải nguồn lực duy nhất Pháp huy động.",
+        "Trái với tư liệu về thuế, hàng hóa và tài chính.",
+        "Quan hệ vay tài chính không phải sự công nhận độc lập.",
+        "Đích phục vụ chiến tranh của Pháp không thể bỏ khỏi phân tích."
+      ],
+      "explanation": "Đọc lịch sử chiến tranh cần theo dõi cả dòng tiền và hàng hóa, không chỉ các trận đánh.",
+      "hint": "Ngoài người ra trận, còn những nguồn lực nào được huy động?",
+      "pitfall": "Chỉ tính đóng góp quân sự rồi bỏ qua gánh nặng kinh tế.",
+      "sourceIds": [
+        "ww1-acad-indochina"
+      ],
+      "studyTheme": "ww1",
+      "learningStep": "context",
+      "concept": "war-fiscal-burden"
+    },
+    {
+      "id": "rev-ww1-deep-04",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 1,
+      "topic": "society",
+      "level": "understand",
+      "prompt": "Vì sao không nên quy mọi khó khăn của nông dân Việt Nam những năm 1914–1918 chỉ cho thiên tai?",
+      "options": [
+        "Nông dân khi đó đã hoàn toàn thoát thuế và lao dịch.",
+        "Chính quyền thuộc địa chỉ thu thuế ở các thành phố.",
+        "Thiên tai chỉ ảnh hưởng thương mại quốc tế, không ảnh hưởng mùa màng.",
+        "Thiên tai đi cùng thuế, lao dịch và các hình thức trưng dụng thuộc địa."
+      ],
+      "answer": 3,
+      "optionExplanations": [
+        "Không phù hợp với bằng chứng về gánh nặng nông thôn.",
+        "Thuế khóa và lao dịch tác động cả dân cư nông thôn.",
+        "Lũ lụt, hạn hán có thể phá hoại ruộng và nguồn sống.",
+        "Đúng: cần phân tích tác động chồng lên nhau của tự nhiên và chính sách."
+      ],
+      "explanation": "Khó khăn xã hội thường có nhiều nguyên nhân; không nên biến một yếu tố thành lời giải duy nhất.",
+      "hint": "Phân biệt tác động tự nhiên với tác động của cơ chế cai trị.",
+      "pitfall": "Giải thích nghèo đói chỉ bằng khí hậu.",
+      "sourceIds": [
+        "ww1-acad-society"
+      ],
+      "studyTheme": "ww1",
+      "learningStep": "analysis",
+      "concept": "war-peasant-compound-pressure"
+    },
+    {
+      "id": "rev-ww1-deep-05",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 1,
+      "topic": "society",
+      "level": "apply",
+      "prompt": "Khi đọc khẩu hiệu tuyển người sang Pháp hứa lương và đãi ngộ, cách xử lý tư liệu nào hợp lý?",
+      "options": [
+        "Tin rằng mọi lời hứa đều được thực hiện như nhau.",
+        "Đối chiếu lời hứa với thư, hồ sơ lao động và điều kiện sống thực tế.",
+        "Loại bỏ toàn bộ tư liệu tuyển dụng vì nó không có giá trị lịch sử.",
+        "Suy ra mọi người ra đi đều có cùng động cơ và trải nghiệm."
+      ],
+      "answer": 1,
+      "optionExplanations": [
+        "Quảng cáo tuyển dụng không đủ chứng minh việc thực hiện.",
+        "Đúng: đối chiếu nhiều loại tư liệu giúp nhận ra khoảng cách giữa tuyên truyền và đời sống.",
+        "Tư liệu tuyên truyền vẫn cho biết mục tiêu và cách vận động của nhà cầm quyền.",
+        "Cá nhân và địa điểm khác nhau có thể tạo ra trải nghiệm khác nhau."
+      ],
+      "explanation": "Tư liệu cần được đọc theo mục đích tạo lập, rồi kiểm chứng bằng nguồn độc lập.",
+      "hint": "Ai tạo ra khẩu hiệu, nhằm thuyết phục ai?",
+      "pitfall": "Lấy lời quảng cáo làm mô tả đầy đủ về thực tế.",
+      "sourceIds": [
+        "ww1-cnrs-asia",
+        "ww1-acad-workers"
+      ],
+      "studyTheme": "ww1",
+      "learningStep": "synthesis",
+      "concept": "war-recruitment-experience-variety"
+    },
+    {
+      "id": "rev-ww1-deep-06",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 1,
+      "topic": "society",
+      "level": "understand",
+      "prompt": "Trải nghiệm làm việc ở Pháp có thể góp phần thay đổi nhận thức của một bộ phận người Việt trở về sau Đại chiến theo cơ chế nào?",
+      "options": [
+        "Họ đương nhiên được trao quyền điều hành Đông Dương.",
+        "Mọi người đều trở thành thành viên của cùng một đảng.",
+        "Họ tiếp xúc kỹ năng mới, quan hệ lao động và các hình thức hoạt động tập thể.",
+        "Họ không tiếp xúc với bất cứ đời sống xã hội nào ngoài doanh trại."
+      ],
+      "answer": 2,
+      "optionExplanations": [
+        "Không có chuyển giao quyền cai trị như vậy.",
+        "Không thể khái quát lựa chọn chính trị của mọi cá nhân.",
+        "Đúng: trải nghiệm xã hội và nghề nghiệp mở thêm khả năng nhận thức, tổ chức.",
+        "Nguồn ghi nhận tiếp xúc với đời sống công nhân và xã hội Pháp."
+      ],
+      "explanation": "Tác động của chiến tranh có thể thông qua sự lưu chuyển con người, kỹ năng và ý tưởng; tác động ấy không đồng nhất ở mọi người.",
+      "hint": "Tìm quá trình học hỏi thay vì một kết quả chính trị tự động.",
+      "pitfall": "Khẳng định tất cả cựu binh, lính thợ đều có cùng lập trường.",
+      "sourceIds": [
+        "ww1-acad-workers"
+      ],
+      "studyTheme": "ww1",
+      "learningStep": "analysis",
+      "concept": "war-returnees-new-awareness"
+    },
+    {
+      "id": "rev-ww1-deep-07",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 1,
+      "topic": "wars",
+      "level": "understand",
+      "prompt": "Việc lính mộ ở Huế sắp bị đưa sang Pháp có ý nghĩa gì đối với kế hoạch khởi nghĩa Duy Tân năm 1916?",
+      "options": [
+        "Tạo sức ép phải hành động trước khi lực lượng dự kiến tham gia bị chuyển đi.",
+        "Chứng minh Pháp đã chấp thuận kế hoạch khởi nghĩa.",
+        "Khiến các thủ lĩnh từ bỏ mọi liên hệ với binh lính.",
+        "Là kết quả của một thắng lợi quân sự do nghĩa quân giành được ở Pháp."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Đúng: nhu cầu giữ lực lượng tại chỗ tác động đến thời điểm dự định khởi sự.",
+        "Việc kế hoạch bị lộ và bị đàn áp cho thấy điều ngược lại.",
+        "Binh lính là một lực lượng được vận động trong kế hoạch.",
+        "Không có thắng lợi ở Pháp dẫn đến sự việc này."
+      ],
+      "explanation": "Bối cảnh chiến tranh thế giới đi vào một kế hoạch chống Pháp ở Việt Nam qua việc điều chuyển binh lính.",
+      "hint": "Chú ý việc lực lượng có thể không còn ở Huế.",
+      "pitfall": "Học khởi nghĩa như sự kiện tách rời bối cảnh Đại chiến.",
+      "sourceIds": [
+        "ww1-vass-duytan"
+      ],
+      "studyTheme": "ww1",
+      "learningStep": "developments",
+      "concept": "duytan-1916-war-urgency"
+    },
+    {
+      "id": "rev-ww1-deep-08",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 1,
+      "topic": "wars",
+      "level": "understand",
+      "prompt": "Trong kế hoạch khởi nghĩa Duy Tân năm 1916, vì sao sự bại lộ là trở ngại trực tiếp nghiêm trọng?",
+      "options": [
+        "Nó làm Hội nghị Versailles hủy bỏ yêu sách.",
+        "Nó khiến cuộc bãi công Ba Son kết thúc trước hạn.",
+        "Nó làm triều Nguyễn tự động khôi phục đầy đủ chủ quyền.",
+        "Pháp kịp tước vũ khí, cấm trại và bắt các đầu mối, làm đứt sự phối hợp."
+      ],
+      "answer": 3,
+      "optionExplanations": [
+        "Yêu sách Versailles thuộc năm 1919, không giải thích thất bại này.",
+        "Ba Son thuộc năm 1925, khác sự kiện và lực lượng.",
+        "Bại lộ kế hoạch không tạo ra độc lập.",
+        "Đúng: mất vũ khí và liên lạc làm kế hoạch huy động không thể thực hiện như dự định."
+      ],
+      "explanation": "Phân tích thất bại phải chỉ ra cơ chế cụ thể, không chỉ ghi chung rằng đối phương mạnh.",
+      "hint": "Kế hoạch cần lực lượng, vũ khí và tín hiệu phối hợp.",
+      "pitfall": "Dùng một câu nguyên nhân chung thay cho diễn biến thực tế.",
+      "sourceIds": [
+        "ww1-vass-duytan"
+      ],
+      "studyTheme": "ww1",
+      "learningStep": "analysis",
+      "concept": "duytan-1916-failure-mechanism"
+    },
+    {
+      "id": "rev-ww1-deep-09",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 1,
+      "topic": "wars",
+      "level": "understand",
+      "prompt": "Thành phần nào giúp hiểu đặc điểm liên kết của khởi nghĩa Thái Nguyên năm 1917?",
+      "options": [
+        "Chỉ các chủ đồn điền Pháp với giới buôn ngoại quốc.",
+        "Binh lính người Việt và tù chính trị thuộc nhiều phong trào yêu nước.",
+        "Chỉ các nghị viên hoạt động công khai tại Pháp.",
+        "Một liên quân độc lập do các nước thắng trận Versailles lập ra."
+      ],
+      "answer": 1,
+      "optionExplanations": [
+        "Không phải lực lượng được nguồn lưu trữ mô tả.",
+        "Đúng: hồ sơ ghi nhận binh sĩ và tù từng tham gia Đông Du, Yên Thế, Quang phục hội.",
+        "Không phản ánh cơ sở lực lượng tại Thái Nguyên.",
+        "Hội nghị Versailles diễn ra sau cuộc khởi nghĩa."
+      ],
+      "explanation": "Nhà tù và trại lính có thể trở thành nơi nối những người chống thực dân từ các xuất phát điểm khác nhau.",
+      "hint": "Ai ở trong trại lính, ai bị giam gần đó?",
+      "pitfall": "Coi mọi người tham gia đều xuất thân từ một tổ chức duy nhất.",
+      "sourceIds": [
+        "ww1-archives-thainguyen"
+      ],
+      "studyTheme": "ww1",
+      "learningStep": "developments",
+      "concept": "thainguyen-prison-soldier-alliance"
+    },
+    {
+      "id": "rev-ww1-deep-10",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 1,
+      "topic": "society",
+      "level": "understand",
+      "prompt": "Đường sắt, cảng và các cơ sở sản xuất thuộc địa phát triển có đủ để kết luận Pháp xây dựng một nền kinh tế Việt Nam độc lập không?",
+      "options": [
+        "Đủ, vì có kỹ thuật mới tất yếu có chủ quyền kinh tế.",
+        "Đủ, vì mọi ngành đều phục vụ trước hết nhu cầu dân bản xứ.",
+        "Không; phải xét chúng phục vụ khai thác tài nguyên, lao động và lợi ích của ai.",
+        "Không; vì thời thuộc địa hoàn toàn không có công trình hạ tầng mới."
+      ],
+      "answer": 2,
+      "optionExplanations": [
+        "Đổi mới kỹ thuật không tự tạo quyền quyết định kinh tế.",
+        "Không phù hợp với mục tiêu khai thác thuộc địa.",
+        "Đúng: mục tiêu và quan hệ kiểm soát quan trọng hơn việc chỉ đếm công trình.",
+        "Phủ nhận mọi hạ tầng mới cũng sai với tư liệu."
+      ],
+      "explanation": "Có biến đổi kinh tế và kỹ thuật, nhưng sự biến đổi ấy diễn ra trong cơ cấu phục vụ quyền lực thực dân.",
+      "hint": "Phân biệt có công trình với có quyền tự chủ.",
+      "pitfall": "Hoặc ca ngợi mọi hạ tầng, hoặc phủ nhận mọi thay đổi.",
+      "sourceIds": [
+        "ww1-moit-colonial"
+      ],
+      "studyTheme": "interwar",
+      "learningStep": "context",
+      "concept": "postwar-extraction-infrastructure-purpose"
+    },
+    {
+      "id": "rev-ww1-deep-11",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 1,
+      "topic": "society",
+      "level": "understand",
+      "prompt": "Sự mở rộng đồn điền cao su sau Đại chiến gắn với hiện tượng xã hội nào?",
+      "options": [
+        "Tuyển mộ thêm lao động từ Bắc Kỳ và Trung Kỳ vào các đồn điền phía Nam.",
+        "Toàn bộ công nhân đồn điền được thay bằng địa chủ sở hữu cổ phần.",
+        "Lao động nông thôn chấm dứt di chuyển vì sản xuất đã cơ giới hóa hoàn toàn.",
+        "Các đồn điền chỉ sử dụng công nhân từ chính quốc."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Đúng: nhu cầu nhân lực vượt nguồn tuyển tại chỗ, làm tăng việc mộ phu liên vùng.",
+        "Người làm thuê không vì thế trở thành chủ sở hữu.",
+        "Không có sự thay thế hoàn toàn lao động như mô tả.",
+        "Tư liệu ghi nhận người Việt địa phương và người được mộ từ miền khác."
+      ],
+      "explanation": "Lịch sử kinh tế còn là lịch sử di chuyển và điều kiện sống của người lao động.",
+      "hint": "Đồn điền mở rộng thì nguồn nhân lực có thay đổi không?",
+      "pitfall": "Chỉ học sản lượng, bỏ qua nguồn gốc và đời sống công nhân.",
+      "sourceIds": [
+        "ww1-vrg-rubber"
+      ],
+      "studyTheme": "interwar",
+      "learningStep": "context",
+      "concept": "rubber-labour-migration"
+    },
+    {
+      "id": "rev-ww1-deep-12",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 1,
+      "topic": "diplomacy",
+      "level": "understand",
+      "prompt": "Điểm nào mô tả đúng trọng tâm các yêu cầu cụ thể của bản Yêu sách năm 1919?",
+      "options": [
+        "Lập ngay chính quyền Xô viết trên toàn Việt Nam.",
+        "Mở tổng khởi nghĩa vũ trang đồng loạt ở Đông Dương.",
+        "Ký một hiệp ước công nhận Việt Nam là nước độc lập ngay tại hội nghị.",
+        "Đòi các quyền tự do, bình đẳng pháp lý và đại diện cho người bản xứ."
+      ],
+      "answer": 3,
+      "optionExplanations": [
+        "Không thuộc nội dung tám điểm.",
+        "Yêu sách là văn bản kiến nghị, không phải lệnh khởi nghĩa.",
+        "Không nên thay nội dung yêu cầu cụ thể bằng kết quả độc lập mà hội nghị không đem lại.",
+        "Đúng: cần đọc các điểm thực tế, không suy diễn thành một chương trình khởi nghĩa."
+      ],
+      "explanation": "Khát vọng giải phóng dân tộc cần được phân biệt với hình thức yêu cầu cụ thể của từng văn bản.",
+      "hint": "Xét các quyền dân sự, pháp lý và chính trị được nêu.",
+      "pitfall": "Cho rằng yêu nước thì mọi văn bản đều trực tiếp yêu cầu cùng một biện pháp.",
+      "sourceIds": [
+        "ww1-vnmh-requests"
+      ],
+      "studyTheme": "interwar",
+      "learningStep": "developments",
+      "concept": "versailles-1919-immediate-content"
+    },
+    {
+      "id": "rev-ww1-deep-13",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 1,
+      "topic": "diplomacy",
+      "level": "apply",
+      "prompt": "Tìm thấy thư của đoàn Mỹ xác nhận đã nhận Yêu sách năm 1919, người học nên kết luận thế nào?",
+      "options": [
+        "Mỹ đã ký hiệp ước công nhận nền độc lập Việt Nam.",
+        "Văn bản đã tới người nhận; thư xác nhận không phải sự chấp thuận toàn bộ yêu sách.",
+        "Hội nghị đã trao cho Nguyễn Ái Quốc quyền cai trị Đông Dương.",
+        "Pháp đã bãi bỏ chế độ thuộc địa ngay sau bức thư."
+      ],
+      "answer": 1,
+      "optionExplanations": [
+        "Thư nhận tài liệu không phải hiệp ước công nhận.",
+        "Đúng: phải phân biệt hành vi tiếp nhận với cam kết chính trị.",
+        "Không có nội dung trao quyền như vậy.",
+        "Không thể suy ra thay đổi chế độ từ lời xác nhận nhận thư."
+      ],
+      "explanation": "Đọc tư liệu ngoại giao cần chú ý loại văn bản và mức độ cam kết thực sự.",
+      "hint": "Một thư báo đã nhận có hiệu lực giống một hiệp ước không?",
+      "pitfall": "Biến một cử chỉ ngoại giao thành kết quả pháp lý không có trong tài liệu.",
+      "sourceIds": [
+        "ww1-hcm-versailles"
+      ],
+      "studyTheme": "interwar",
+      "learningStep": "analysis",
+      "concept": "versailles-receipt-versus-recognition"
+    },
+    {
+      "id": "rev-ww1-deep-14",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 1,
+      "topic": "figures",
+      "level": "understand",
+      "prompt": "Vì sao việc Nguyễn Ái Quốc đọc Luận cương của Lênin năm 1920 có ý nghĩa vượt việc tiếp nhận một văn bản lý luận?",
+      "options": [
+        "Văn bản trao sẵn cho Việt Nam một chính phủ độc lập.",
+        "Văn bản yêu cầu từ bỏ mọi liên hệ với phong trào quốc tế.",
+        "Nó giúp Người tìm lời giải về con đường giải phóng dân tộc gắn với cách mạng vô sản.",
+        "Nó dẫn tới việc thành lập ngay Hội Việt Nam Cách mạng Thanh niên trong năm 1920."
+      ],
+      "answer": 2,
+      "optionExplanations": [
+        "Lý luận không đồng nghĩa với chuyển giao chính quyền.",
+        "Luận cương đặt vấn đề thuộc địa trong quan hệ với cách mạng thế giới.",
+        "Đúng: ý nghĩa nằm ở chuyển biến nhận thức và lựa chọn con đường.",
+        "Hội Thanh niên ra đời năm 1925, không phải 1920."
+      ],
+      "explanation": "Mốc 1920 cần được hiểu là bước chuyển về đường hướng; tổ chức và lực lượng còn phải được xây dựng sau đó.",
+      "hint": "Phân biệt thay đổi nhận thức với thành lập tổ chức.",
+      "pitfall": "Gộp mọi bước chuẩn bị cách mạng vào một thời điểm.",
+      "sourceIds": [
+        "ww1-hcm-chronology"
+      ],
+      "studyTheme": "interwar",
+      "learningStep": "analysis",
+      "concept": "lenin1920-colonial-question"
+    },
+    {
+      "id": "rev-ww1-deep-15",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 1,
+      "topic": "figures",
+      "level": "understand",
+      "prompt": "Lựa chọn nào của Nguyễn Ái Quốc tại Đại hội Tua cuối năm 1920 thể hiện bước chuyển từ nhận thức sang lập trường tổ chức?",
+      "options": [
+        "Tán thành gia nhập Quốc tế Cộng sản và tham gia sáng lập Đảng Cộng sản Pháp.",
+        "Thành lập Việt Nam Quốc dân đảng tại Paris.",
+        "Đề nghị phục hồi chế độ quân chủ Đông Dương.",
+        "Tổ chức Đông Dương Đại hội để thu thập dân nguyện."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Đúng: đây là một lựa chọn chính trị, tổ chức cụ thể tại Đại hội Tua.",
+        "VNQDĐ không ra đời tại Đại hội Tua.",
+        "Không phải lựa chọn của Nguyễn Ái Quốc tại đây.",
+        "Đông Dương Đại hội thuộc bối cảnh 1936."
+      ],
+      "explanation": "Đọc Luận cương và dự Đại hội Tua là hai mốc liên hệ nhau nhưng không đồng nhất về tính chất.",
+      "hint": "Sự kiện nào diễn ra trong nội bộ phong trào xã hội chủ nghĩa Pháp?",
+      "pitfall": "Lẫn mốc tư tưởng, tổ chức và phong trào thuộc các thập niên khác nhau.",
+      "sourceIds": [
+        "ww1-hcm-chronology"
+      ],
+      "studyTheme": "interwar",
+      "learningStep": "developments",
+      "concept": "tours1920-political-choice"
+    },
+    {
+      "id": "rev-ww1-deep-16",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 1,
+      "topic": "figures",
+      "level": "apply",
+      "prompt": "Chuỗi nào thể hiện đúng tiến trình hoạt động của Nguyễn Ái Quốc từ sau Đại chiến đến giữa thập niên 1920?",
+      "options": [
+        "Lập Hội Thanh niên → gửi Yêu sách → dự Đại hội Tua.",
+        "Dự Đại hội Tua → lập Hội Thanh niên → gửi Yêu sách.",
+        "Gửi Yêu sách → lập Hội Thanh niên → đọc Luận cương.",
+        "Gửi Yêu sách năm 1919 → lựa chọn cộng sản năm 1920 → xây dựng Hội Thanh niên năm 1925."
+      ],
+      "answer": 3,
+      "optionExplanations": [
+        "Đảo ngược 1925 và 1919.",
+        "Đặt Yêu sách 1919 sau các mốc 1920, 1925.",
+        "Luận cương được đọc năm 1920, trước Hội Thanh niên.",
+        "Đúng: chuỗi giúp nối vận động quốc tế, lựa chọn đường hướng và chuẩn bị tổ chức."
+      ],
+      "explanation": "Niên biểu hữu ích khi mỗi mốc được gắn với một công việc và ý nghĩa cụ thể.",
+      "hint": "Ba mốc tương ứng 1919, 1920, 1925.",
+      "pitfall": "Chỉ thuộc năm rời rạc mà chưa hiểu quá trình.",
+      "sourceIds": [
+        "ww1-hcm-chronology",
+        "ww1-vnmh-training"
+      ],
+      "studyTheme": "interwar",
+      "learningStep": "synthesis",
+      "concept": "1919-1925-chronology-with-roles"
+    },
+    {
+      "id": "rev-ww1-deep-17",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 1,
+      "topic": "figures",
+      "level": "understand",
+      "prompt": "Vì sao các lớp huấn luyện ở Quảng Châu được nối với đường liên lạc về Việt Nam?",
+      "options": [
+        "Để thay toàn bộ hoạt động trong nước bằng hoạt động lưu vong.",
+        "Để người được đào tạo có thể trở về gây dựng cơ sở và chuyển tài liệu.",
+        "Để tuyển binh cho quân đội Pháp tiếp tục Đại chiến.",
+        "Để lập một cơ quan ngoại giao chính thức của triều Nguyễn."
+      ],
+      "answer": 1,
+      "optionExplanations": [
+        "Mục tiêu có cả xây dựng cơ sở trong nước.",
+        "Đúng: huấn luyện và mạng liên lạc tạo thành một quá trình chuẩn bị lực lượng.",
+        "Khác mục tiêu và bối cảnh của Hội Thanh niên.",
+        "Không phải thiết chế ngoại giao của triều đình."
+      ],
+      "explanation": "Một lớp học không tự tạo phong trào; cần người vận dụng, tài liệu và đường nối tới quần chúng.",
+      "hint": "Sau khi học xong, cán bộ đi đâu và làm gì?",
+      "pitfall": "Đánh giá việc huấn luyện tách rời hoạt động tổ chức.",
+      "sourceIds": [
+        "ww1-vnmh-training"
+      ],
+      "studyTheme": "interwar",
+      "learningStep": "analysis",
+      "concept": "training-return-network"
+    },
+    {
+      "id": "rev-ww1-deep-18",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 1,
+      "topic": "society",
+      "level": "understand",
+      "prompt": "Báo Thanh Niên năm 1925 có vai trò nào trong việc chuẩn bị phong trào cách mạng?",
+      "options": [
+        "Chỉ đăng lệnh hành chính của chính quyền thuộc địa.",
+        "Thay thế hoàn toàn các lớp huấn luyện và cơ sở tổ chức.",
+        "Truyền bá nhận thức cách mạng, giải thích hoàn cảnh và cổ vũ tổ chức đấu tranh.",
+        "Là văn bản quốc tế công nhận Việt Nam đã độc lập."
+      ],
+      "answer": 2,
+      "optionExplanations": [
+        "Báo là công cụ vận động cách mạng, không phải công báo thuộc địa.",
+        "Báo chí kết hợp với huấn luyện và tổ chức, không thay hết các hoạt động ấy.",
+        "Đúng: nội dung báo gắn giải thích với hướng hành động tập thể.",
+        "Một tờ báo không có chức năng công nhận chủ quyền như hiệp ước."
+      ],
+      "explanation": "Báo chí vừa cung cấp thông tin vừa góp phần xây dựng cách nhìn và mạng lưới người hoạt động.",
+      "hint": "Phân biệt tuyên truyền, tổ chức với công nhận pháp lý.",
+      "pitfall": "Coi báo chỉ là nơi ghi sự kiện, không có vai trò giáo dục.",
+      "sourceIds": [
+        "ww1-vass-thanhniên",
+        "ww1-archives-thanhniên"
+      ],
+      "studyTheme": "interwar",
+      "learningStep": "developments",
+      "concept": "thanhniên-publication-purpose"
+    },
+    {
+      "id": "rev-ww1-deep-19",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 1,
+      "topic": "events",
+      "level": "understand",
+      "prompt": "Điều gì làm cuộc bãi công Ba Son năm 1925 vượt khỏi một yêu cầu tiền lương đơn lẻ?",
+      "options": [
+        "Yêu cầu lao động gắn với việc cản trở tàu Pháp phục vụ đàn áp phong trào ở Trung Quốc.",
+        "Công nhân đã thành lập một nhà nước độc lập ở Sài Gòn.",
+        "Cuộc bãi công do Hội nghị Versailles trực tiếp điều hành.",
+        "Công nhân tuyên bố từ bỏ mọi yêu cầu đời sống để chỉ học lý luận."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Đúng: cuộc đấu tranh nối quyền lợi công nhân với ý thức đoàn kết quốc tế.",
+        "Không có sự thành lập chính quyền như vậy.",
+        "Hội nghị 1919 không điều hành cuộc bãi công năm 1925.",
+        "Các yêu cầu tăng lương và nhận lại người bị sa thải vẫn hiện diện."
+      ],
+      "explanation": "Yêu cầu kinh tế và mục tiêu chính trị có thể cùng có mặt trong một cuộc đấu tranh.",
+      "hint": "Xét cả yêu sách tại xưởng và hoạt động của chiến hạm.",
+      "pitfall": "Cho rằng đã có yếu tố chính trị thì không còn yêu cầu kinh tế.",
+      "sourceIds": [
+        "ww1-party-bason"
+      ],
+      "studyTheme": "interwar",
+      "learningStep": "analysis",
+      "concept": "bason-economic-political-link"
+    },
+    {
+      "id": "rev-ww1-deep-20",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 1,
+      "topic": "society",
+      "level": "understand",
+      "prompt": "Việc tiếp tục lãn công sau khi trở lại xưởng Ba Son cho thấy cách đấu tranh nào?",
+      "options": [
+        "Chỉ có hai lựa chọn: bãi công toàn bộ hoặc làm việc hết công suất.",
+        "Lãn công là tên khác của một bản kiến nghị ngoại giao.",
+        "Công nhân đã chuyển ngay sang khởi nghĩa giành chính quyền toàn thành phố.",
+        "Người lao động có thể điều chỉnh nhịp làm việc để duy trì sức ép."
+      ],
+      "answer": 3,
+      "optionExplanations": [
+        "Thực tế có nhiều mức độ và hình thức gây sức ép.",
+        "Lãn công liên quan quá trình lao động, không phải hoạt động ngoại giao.",
+        "Không phản ánh diễn biến của Ba Son.",
+        "Đúng: trở lại xưởng không đồng nghĩa với chấm dứt mọi hành động tập thể."
+      ],
+      "explanation": "Phân tích phương pháp cần nhìn hành vi cụ thể, không chỉ nhãn bãi công hay đi làm.",
+      "hint": "Tốc độ sửa chữa có thể trở thành công cụ gây sức ép.",
+      "pitfall": "Hiểu việc quay lại làm là đã mất hoàn toàn mục tiêu đấu tranh.",
+      "sourceIds": [
+        "ww1-party-bason"
+      ],
+      "studyTheme": "interwar",
+      "learningStep": "analysis",
+      "concept": "bason-action-repertoire"
+    },
+    {
+      "id": "rev-ww1-deep-21",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 1,
+      "topic": "events",
+      "level": "understand",
+      "prompt": "Vì sao sự xuất hiện nhiều tổ chức cộng sản năm 1929 vừa là bước phát triển vừa đặt ra yêu cầu thống nhất?",
+      "options": [
+        "Vì các tổ chức đã cùng có một ban lãnh đạo ngay từ đầu.",
+        "Vì xu hướng cộng sản lớn mạnh nhưng lực lượng và chỉ đạo còn bị phân tán.",
+        "Vì mọi tổ chức đều chủ trương từ bỏ cách mạng.",
+        "Vì chính quyền Pháp đã tự giải tán, không còn đối tượng đấu tranh."
+      ],
+      "answer": 1,
+      "optionExplanations": [
+        "Nếu đã thống nhất thì không còn vấn đề tổ chức nêu trong câu.",
+        "Đúng: phải nhận ra đồng thời sự trưởng thành và nguy cơ chia rẽ.",
+        "Không phù hợp với mục tiêu của những tổ chức ấy.",
+        "Pháp vẫn duy trì quyền cai trị thuộc địa."
+      ],
+      "explanation": "Một sự kiện có thể tạo tiến bộ về tư tưởng nhưng còn hạn chế về phối hợp tổ chức.",
+      "hint": "Đừng chỉ chọn một mặt tích cực hoặc tiêu cực.",
+      "pitfall": "Đánh đồng nhiều tổ chức với phong trào đã được thống nhất.",
+      "sourceIds": [
+        "ww1-hcma-unification",
+        "ww1-vnmh-congress1929"
+      ],
+      "studyTheme": "interwar",
+      "learningStep": "comparison",
+      "concept": "1929-split-contradictory-significance"
+    },
+    {
+      "id": "rev-ww1-deep-22",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 2,
+      "topic": "events",
+      "level": "remember",
+      "prompt": "Nhận định nào chính xác về thành phần hội nghị hợp nhất đầu năm 1930?",
+      "options": [
+        "Cả ba tổ chức cộng sản đều có đại biểu ngay từ phiên khai mạc.",
+        "Chỉ có Nguyễn Ái Quốc, không có đại diện tổ chức trong nước.",
+        "Đại biểu Đông Dương Cộng sản Đảng và An Nam Cộng sản Đảng tham dự; Đông Dương Cộng sản liên đoàn chưa cử được đại biểu.",
+        "Hội nghị chỉ gồm đại biểu Việt Nam Quốc dân đảng."
+      ],
+      "answer": 2,
+      "optionExplanations": [
+        "Đông Dương Cộng sản liên đoàn không có đại biểu tại hội nghị ban đầu.",
+        "Có đại biểu của hai tổ chức cộng sản.",
+        "Đúng: cần phân biệt hội nghị ban đầu với quá trình thống nhất rộng hơn sau đó.",
+        "VNQDĐ không phải hai tổ chức tham dự hợp nhất."
+      ],
+      "explanation": "Không nên rút gọn quá trình hợp nhất thành hình ảnh ba tổ chức cùng ngồi họp từ đầu.",
+      "hint": "Phân biệt đối tượng được thống nhất và thành phần thực tế dự họp.",
+      "pitfall": "Kể đúng kết quả chung nhưng sai cách sự kiện diễn ra.",
+      "sourceIds": [
+        "ww1-hcma-unification"
+      ],
+      "studyTheme": "interwar",
+      "learningStep": "developments",
+      "concept": "hongkong-unification-representation"
+    },
+    {
+      "id": "rev-ww1-deep-23",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 2,
+      "topic": "wars",
+      "level": "understand",
+      "prompt": "Yếu tố nào góp phần đẩy lãnh đạo Việt Nam Quốc dân đảng đến quyết định khởi nghĩa trong tình thế gấp gáp đầu năm 1930?",
+      "options": [
+        "Mạng lưới bị Pháp truy quét, cơ sở bị tổn thất và nguy cơ tiếp tục tan rã.",
+        "Pháp đã cam kết không dùng quân đội để đối phó.",
+        "Các lực lượng đã kiểm soát chắc chắn mọi đô thị Bắc Kỳ.",
+        "Mặt trận Nhân dân Pháp đã giao quyền lực cho Việt Nam Quốc dân đảng."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Đúng: quyết định phải được đặt trong sức ép đàn áp và suy giảm lực lượng.",
+        "Không có bảo đảm như vậy; Pháp phản công nhanh.",
+        "Chuẩn bị và phối hợp còn nhiều hạn chế.",
+        "Nhầm bối cảnh năm 1936 với khởi nghĩa 1930."
+      ],
+      "explanation": "Không thể chỉ nhìn quyết định khởi nghĩa như lựa chọn trong điều kiện thuận lợi; sức ép tồn vong của tổ chức cũng có vai trò.",
+      "hint": "Xét tình trạng cơ sở tổ chức sau năm 1929.",
+      "pitfall": "Lấy tinh thần quyết tâm làm bằng chứng rằng mọi điều kiện đã chín muồi.",
+      "sourceIds": [
+        "ww1-vnmh-yenbai"
+      ],
+      "studyTheme": "interwar",
+      "learningStep": "context",
+      "concept": "yenbai-repression-pressure"
+    },
+    {
+      "id": "rev-ww1-deep-24",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 2,
+      "topic": "figures",
+      "level": "understand",
+      "prompt": "Tư liệu về Nguyễn Thị Giang và Nguyễn Thị Bắc trong chuẩn bị khởi nghĩa Yên Bái giúp bổ sung điều gì?",
+      "options": [
+        "Phụ nữ chỉ xuất hiện trong lịch sử như người thân của các nam lãnh tụ.",
+        "Hai bà điều hành Chính phủ Mặt trận Nhân dân Pháp.",
+        "Hai bà sáng lập báo Thanh Niên ở Quảng Châu năm 1925.",
+        "Phụ nữ tham gia cả gây dựng cơ sở và tổ chức lực lượng, không chỉ hỗ trợ hậu cần."
+      ],
+      "answer": 3,
+      "optionExplanations": [
+        "Hồ sơ ghi nhận hoạt động tổ chức trực tiếp.",
+        "Không phải vai trò được tư liệu phản ánh.",
+        "Không phải hoạt động được nêu trong nguồn về Yên Bái.",
+        "Đúng: hai bà được giao xây dựng binh đoàn và cơ sở trong lính khố đỏ."
+      ],
+      "explanation": "Bổ sung lịch sử phụ nữ cần chỉ rõ công việc và năng lực chủ động, thay vì chỉ kể quan hệ gia đình.",
+      "hint": "Nguồn ghi hai bà được giao nhiệm vụ nào?",
+      "pitfall": "Chỉ nhớ phụ nữ qua danh xưng vợ hoặc người yêu của một nhân vật.",
+      "sourceIds": [
+        "ww1-archives-yenbai"
+      ],
+      "studyTheme": "interwar",
+      "learningStep": "developments",
+      "concept": "yenbai-women-organisation"
+    },
+    {
+      "id": "rev-ww1-deep-25",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 2,
+      "topic": "events",
+      "level": "understand",
+      "prompt": "Khi so sánh khởi nghĩa Yên Bái với phong trào Xô viết Nghệ Tĩnh, nhận định nào tránh lẫn tổ chức và lực lượng?",
+      "options": [
+        "Cả hai đều do Việt Nam Quốc dân đảng lãnh đạo với cùng một kế hoạch.",
+        "Yên Bái gắn với VNQDĐ và vận động binh lính; Xô viết Nghệ Tĩnh gắn với phong trào công–nông dưới sự lãnh đạo của Đảng Cộng sản.",
+        "Xô viết Nghệ Tĩnh là một cuộc vận động tranh cử vào Viện Dân biểu Trung Kỳ.",
+        "Yên Bái do Hội Việt Nam Cách mạng Thanh niên tổ chức ngay từ năm 1925."
+      ],
+      "answer": 1,
+      "optionExplanations": [
+        "Trùng thời gian không có nghĩa cùng tổ chức lãnh đạo.",
+        "Đúng: cần phân biệt chủ thể, cơ sở quần chúng và diễn biến.",
+        "Tranh cử hợp pháp là nét của bối cảnh dân chủ sau đó.",
+        "Không đúng tổ chức và năm của khởi nghĩa."
+      ],
+      "explanation": "So sánh nên đặt cạnh nhau ít nhất ba tiêu chí: tổ chức, lực lượng và phương thức.",
+      "hint": "Hai sự kiện năm 1930 không có chung toàn bộ chủ thể.",
+      "pitfall": "Gộp mọi phong trào yêu nước năm 1930 thành một cuộc khởi nghĩa.",
+      "sourceIds": [
+        "ww1-vnmh-yenbai",
+        "ww1-museum-xoviet"
+      ],
+      "studyTheme": "interwar",
+      "learningStep": "comparison",
+      "concept": "yenbai-vs-xoviet-organisation"
+    },
+    {
+      "id": "rev-ww1-deep-26",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 2,
+      "topic": "society",
+      "level": "understand",
+      "prompt": "Vì sao khủng hoảng kinh tế 1929–1933 là một yếu tố cần xét khi học phong trào 1930–1931 ở Việt Nam?",
+      "options": [
+        "Khủng hoảng tự động tạo ra một phong trào giống hệt ở mọi thuộc địa.",
+        "Khủng hoảng làm mọi mâu thuẫn thuộc địa biến mất.",
+        "Gánh nặng kinh tế và đời sống khó khăn làm sâu sắc bất mãn, trong khi tổ chức chính trị định hướng đấu tranh.",
+        "Khủng hoảng chỉ ảnh hưởng các nước công nghiệp nên không liên quan Việt Nam."
+      ],
+      "answer": 2,
+      "optionExplanations": [
+        "Không thể bỏ qua điều kiện chính trị và tổ chức từng nơi.",
+        "Khó khăn có thể làm mâu thuẫn gay gắt hơn.",
+        "Đúng: phải kết hợp bối cảnh kinh tế với vai trò tổ chức, lực lượng.",
+        "Kinh tế thuộc địa gắn với chính quốc và thị trường thế giới."
+      ],
+      "explanation": "Một tác động kinh tế không tự biến thành hành động chính trị; cần xét cả cách quần chúng được tập hợp.",
+      "hint": "Phân biệt điều kiện thúc đẩy với nguyên nhân tự động duy nhất.",
+      "pitfall": "Giải thích toàn bộ phong trào bằng một yếu tố kinh tế.",
+      "sourceIds": [
+        "ww1-museum-xoviet"
+      ],
+      "studyTheme": "interwar",
+      "learningStep": "context",
+      "concept": "depression-social-political-interaction"
+    },
+    {
+      "id": "rev-ww1-deep-27",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 2,
+      "topic": "society",
+      "level": "understand",
+      "prompt": "Các yêu cầu tăng lương, giảm giờ làm, bỏ sưu và giảm thuế trong phong trào Nghệ Tĩnh năm 1930 cho thấy điều gì?",
+      "options": [
+        "Quyền lợi công nhân và nông dân được nối trong một phong trào đấu tranh.",
+        "Phong trào chỉ đề cập công việc ngoại giao ở châu Âu.",
+        "Chỉ địa chủ và chủ nhà máy có vai trò trong phong trào.",
+        "Mọi yêu cầu đời sống đã được Pháp đáp ứng trước khi đấu tranh."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Đúng: các yêu cầu phản ánh những nhóm lao động có hoàn cảnh khác nhau nhưng cùng tham gia.",
+        "Đây là những vấn đề đời sống, lao động tại Việt Nam.",
+        "Không phản ánh thành phần công–nông được nguồn ghi nhận.",
+        "Yêu cầu nêu ra vì những vấn đề ấy chưa được giải quyết."
+      ],
+      "explanation": "Liên minh lực lượng có thể nhận ra qua cả người tham gia lẫn nội dung yêu sách.",
+      "hint": "Tăng lương gắn với ai, sưu thuế gắn với ai?",
+      "pitfall": "Chỉ nhìn khẩu hiệu chung mà không đọc các lợi ích cụ thể.",
+      "sourceIds": [
+        "ww1-museum-xoviet"
+      ],
+      "studyTheme": "interwar",
+      "learningStep": "developments",
+      "concept": "1930-workers-peasants-demands"
+    },
+    {
+      "id": "rev-ww1-deep-28",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 2,
+      "topic": "government",
+      "level": "understand",
+      "prompt": "Gọi Xô viết Nghệ Tĩnh là hình thức chính quyền cách mạng sơ khai cần đi cùng lưu ý nào?",
+      "options": [
+        "Nó đã quản lý ổn định toàn bộ Đông Dương.",
+        "Nó đã được mọi cường quốc công nhận về ngoại giao.",
+        "Nó tồn tại liên tục đến ngày thống nhất đất nước.",
+        "Nó xuất hiện tại một số địa phương, tồn tại ngắn và bị thực dân đàn áp."
+      ],
+      "answer": 3,
+      "optionExplanations": [
+        "Phạm vi địa phương không phải quyền kiểm soát toàn Đông Dương.",
+        "Không có sự công nhận quốc tế như mô tả.",
+        "Không tồn tại liên tục như một nhà nước toàn quốc.",
+        "Đúng: cần đánh giá ý nghĩa cùng giới hạn không gian và thời gian."
+      ],
+      "explanation": "Một thử nghiệm chính quyền địa phương có ý nghĩa lớn nhưng không thể đồng nhất với một quốc gia độc lập hoàn chỉnh.",
+      "hint": "Chú ý cấp độ địa phương và hoàn cảnh đàn áp.",
+      "pitfall": "Phóng đại phạm vi để chứng minh ý nghĩa lịch sử.",
+      "sourceIds": [
+        "ww1-museum-xoviet"
+      ],
+      "studyTheme": "interwar",
+      "learningStep": "analysis",
+      "concept": "xoviet-local-power-scope"
+    },
+    {
+      "id": "rev-ww1-deep-29",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 2,
+      "topic": "society",
+      "level": "understand",
+      "prompt": "Việc mở lớp chữ Quốc ngữ, bỏ hủ tục và tổ chức tương trợ trong vùng Xô viết cho thấy phong trào còn quan tâm mặt nào?",
+      "options": [
+        "Chỉ thay đổi trang phục của quan chức.",
+        "Cải biến đời sống văn hóa, xã hội bên cạnh đấu tranh chính trị và kinh tế.",
+        "Chỉ tổ chức tuyển quân đi Pháp.",
+        "Khôi phục mọi lệ cũ, không can thiệp đời sống làng xã."
+      ],
+      "answer": 1,
+      "optionExplanations": [
+        "Các hoạt động được ghi nhận rộng hơn nghi lễ hoặc trang phục.",
+        "Đúng: chương trình đời sống mới có cả giáo dục và quan hệ cộng đồng.",
+        "Khác mục tiêu và nội dung hoạt động của các Xô viết.",
+        "Bỏ hủ tục là một thay đổi so với lệ cũ."
+      ],
+      "explanation": "Đánh giá một phong trào không chỉ bằng đối đầu quân sự mà còn qua việc nó dự định tổ chức cuộc sống ra sao.",
+      "hint": "Xếp việc học chữ và tương trợ vào nhóm chính sách nào?",
+      "pitfall": "Chỉ ghi đấu tranh và đàn áp, bỏ nội dung xã hội.",
+      "sourceIds": [
+        "ww1-museum-xoviet"
+      ],
+      "studyTheme": "interwar",
+      "learningStep": "developments",
+      "concept": "xoviet-literacy-social-programme"
+    },
+    {
+      "id": "rev-ww1-deep-30",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 2,
+      "topic": "events",
+      "level": "understand",
+      "prompt": "Nhóm yêu cầu nào phù hợp nhất với cuộc vận động dân chủ 1936–1939?",
+      "options": [
+        "Lập tức chia lại toàn bộ châu Âu theo kết quả Versailles.",
+        "Khôi phục chế độ quân chủ chuyên chế ở Đông Dương.",
+        "Tự do dân chủ, cải thiện đời sống và bảo vệ hòa bình.",
+        "Chỉ vận động lính khố đỏ nổi dậy đồng loạt ở Yên Bái."
+      ],
+      "answer": 2,
+      "optionExplanations": [
+        "Không phải nhiệm vụ trực tiếp của phong trào ở Đông Dương.",
+        "Không phải định hướng dân chủ được nguồn phản ánh.",
+        "Đúng: các yêu cầu dân sinh, dân chủ là trọng tâm vận động trước mắt.",
+        "Thu hẹp sai phạm vi và nhầm với khởi nghĩa 1930."
+      ],
+      "explanation": "Nhiệm vụ trước mắt có thể được điều chỉnh theo bối cảnh mà không nên giản lược thành từ bỏ toàn bộ mục tiêu lâu dài.",
+      "hint": "Nhớ bộ ba quyền lợi chính trị, đời sống và hòa bình.",
+      "pitfall": "Lẫn mục tiêu trước mắt với toàn bộ mục tiêu chiến lược.",
+      "sourceIds": [
+        "ww1-vnmh-songhuong",
+        "ww1-vnmh-danchung"
+      ],
+      "studyTheme": "interwar",
+      "learningStep": "context",
+      "concept": "democratic-movement-immediate-demands"
+    },
+    {
+      "id": "rev-ww1-deep-31",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 2,
+      "topic": "government",
+      "level": "understand",
+      "prompt": "Việc báo chí cách mạng xuất bản công khai trong những năm 1936–1939 có đồng nghĩa chế độ thuộc địa đã chấm dứt không?",
+      "options": [
+        "Không; đó là khả năng hoạt động được tận dụng trong giới hạn, vẫn có kiểm soát và đàn áp.",
+        "Có; hễ báo được in công khai thì chủ quyền đã được trao trả.",
+        "Có; các tòa soạn đã thay thế toàn bộ bộ máy hành chính thuộc địa.",
+        "Không; vì trong giai đoạn này không có bất kỳ báo công khai nào."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Đúng: mở rộng không gian vận động không đồng nghĩa thay đổi chủ quyền.",
+        "Quyền xuất bản và quyền tự quyết quốc gia là hai cấp độ khác nhau.",
+        "Tòa soạn không trở thành cơ quan quản lý toàn lãnh thổ.",
+        "Nguồn bảo tàng lưu giữ nhiều tờ báo công khai của thời kỳ này."
+      ],
+      "explanation": "Cần phân biệt quyền hoạt động hạn chế trong một chế độ với việc chế độ ấy đã bị thay thế.",
+      "hint": "Xem các vụ kiểm duyệt và bắt bớ có còn xảy ra không.",
+      "pitfall": "Đánh đồng nhượng bộ dân chủ với nền độc lập.",
+      "sourceIds": [
+        "ww1-vnmh-dempress",
+        "ww1-vnmh-danchung"
+      ],
+      "studyTheme": "interwar",
+      "learningStep": "analysis",
+      "concept": "legal-space-not-independence"
+    },
+    {
+      "id": "rev-ww1-deep-32",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 2,
+      "topic": "society",
+      "level": "understand",
+      "prompt": "Ra báo tiếng Pháp, mua hoặc thuê lại báo đã có phép trong thời kỳ dân chủ phản ánh điều gì?",
+      "options": [
+        "Người hoạt động không còn quan tâm độc giả Việt Nam.",
+        "Mọi báo tiếng Việt đều đã bị xóa bỏ vĩnh viễn.",
+        "Pháp hoàn toàn giao quyền quản lý báo chí cho phong trào cách mạng.",
+        "Sự linh hoạt trong tận dụng những quy định và khoảng hoạt động hợp pháp."
+      ],
+      "answer": 3,
+      "optionExplanations": [
+        "Hình thức xuất bản cần được đọc trong bối cảnh pháp lý, không suy ra từ bỏ đối tượng vận động.",
+        "Thực tế có nhiều báo tiếng Việt.",
+        "Quyền kiểm soát và đàn áp vẫn tồn tại.",
+        "Đúng: phương tiện được điều chỉnh để tiếp tục tuyên truyền và vận động."
+      ],
+      "explanation": "Một lựa chọn ngôn ngữ hoặc giấy phép có thể là chiến thuật hoạt động dưới kiểm soát thuộc địa.",
+      "hint": "Cân nhắc trở ngại về xin phép và kiểm duyệt.",
+      "pitfall": "Đánh giá lựa chọn phương tiện chỉ bằng vẻ ngoài.",
+      "sourceIds": [
+        "ww1-vnmh-songhuong",
+        "ww1-vnmh-dempress"
+      ],
+      "studyTheme": "interwar",
+      "learningStep": "analysis",
+      "concept": "press-language-legal-tactics"
+    },
+    {
+      "id": "rev-ww1-deep-33",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 2,
+      "topic": "government",
+      "level": "understand",
+      "prompt": "Vì sao phong trào dân chủ vẫn vận động tranh cử vào Viện Dân biểu Trung Kỳ dù cơ quan này có quyền hạn rất hạn chế?",
+      "options": [
+        "Vì cơ quan này đã là quốc hội của Việt Nam độc lập.",
+        "Để dùng một diễn đàn sẵn có nêu nguyện vọng, tố cáo bất công và tập hợp lực lượng.",
+        "Vì chỉ người Pháp mới quan tâm quyền lợi dân bản xứ.",
+        "Để chấm dứt mọi hình thức vận động quần chúng khác."
+      ],
+      "answer": 1,
+      "optionExplanations": [
+        "Viện là thiết chế trong trật tự thuộc địa, không phải quốc hội độc lập.",
+        "Đúng: có thể tận dụng một thiết chế hạn chế mà không đồng nhất nó với dân chủ đầy đủ.",
+        "Không giải thích chủ trương vận động của các lực lượng trong nước.",
+        "Tranh cử kết hợp báo chí và vận động, không thay thế mọi hình thức khác."
+      ],
+      "explanation": "Lịch sử đấu tranh có cả tận dụng không gian thể chế để mở rộng ảnh hưởng xã hội.",
+      "hint": "Một diễn đàn hạn chế có vẫn hữu ích cho việc công khai yêu cầu không?",
+      "pitfall": "Coi tham gia một thiết chế là chấp nhận toàn bộ tính chất của nó.",
+      "sourceIds": [
+        "ww1-vnmh-songhuong"
+      ],
+      "studyTheme": "interwar",
+      "learningStep": "analysis",
+      "concept": "election-struggle-colonial-institution"
+    },
+    {
+      "id": "rev-ww1-deep-34",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 2,
+      "topic": "society",
+      "level": "apply",
+      "prompt": "Một số báo Dân Chúng đòi lập nghiệp đoàn, tự do hội họp và trả tù chính trị. Nhận xét nào có căn cứ nhất?",
+      "options": [
+        "Tờ báo chỉ bàn chuyện giải trí, không liên quan đời sống chính trị.",
+        "Những yêu cầu ấy chứng minh tất cả quyền dân chủ đã được bảo đảm.",
+        "Báo chí được sử dụng để chuyển nguyện vọng xã hội thành yêu cầu công khai.",
+        "Nội dung này phải thuộc cuộc tuyển lính sang Pháp năm 1916."
+      ],
+      "answer": 2,
+      "optionExplanations": [
+        "Các yêu cầu rõ ràng liên quan quyền xã hội, chính trị.",
+        "Đòi một quyền thường cho thấy quyền ấy chưa được thực hiện hoặc còn bị hạn chế.",
+        "Đúng: đây là bằng chứng về chức năng vận động của báo chí.",
+        "Tên báo và nội dung nằm trong bối cảnh dân chủ 1936–1939."
+      ],
+      "explanation": "Hãy suy luận từ điều tư liệu thực sự thể hiện, thay vì chỉ nhớ tên và năm của tờ báo.",
+      "hint": "Phân biệt một yêu cầu và một quyền đã được bảo đảm.",
+      "pitfall": "Lấy nội dung đòi hỏi làm bằng chứng rằng vấn đề đã giải quyết xong.",
+      "sourceIds": [
+        "ww1-vnmh-danchung"
+      ],
+      "studyTheme": "interwar",
+      "learningStep": "developments",
+      "concept": "danchung-read-demands-from-artifact"
+    },
+    {
+      "id": "rev-ww1-deep-35",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 2,
+      "topic": "events",
+      "level": "understand",
+      "prompt": "So với cao trào 1930–1931, nét nổi bật về phương thức của cuộc vận động dân chủ 1936–1939 là gì?",
+      "options": [
+        "Tận dụng mạnh hơn báo chí, diễn đàn và các hình thức công khai, hợp pháp hoặc nửa hợp pháp.",
+        "Chỉ sử dụng các cuộc tập kích trại lính, không vận động đời sống.",
+        "Từ bỏ hoàn toàn việc tổ chức quần chúng công nhân và nông dân.",
+        "Đã lập một chính phủ độc lập quản lý toàn quốc."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Đúng: thay đổi phương thức gắn với không gian hoạt động và nhiệm vụ trực tiếp của từng thời kỳ.",
+        "Không phản ánh đặc điểm nổi bật của phong trào dân chủ.",
+        "Tổ chức và vận động quần chúng vẫn là nội dung quan trọng.",
+        "Không phong trào nào trong hai thời kỳ đã tạo ra chính phủ toàn quốc độc lập."
+      ],
+      "explanation": "So sánh phải xác định tiêu chí; khác về phương thức không có nghĩa mất mọi điểm liên tục.",
+      "hint": "Báo công khai, tranh cử và quyền đời sống thuộc kiểu vận động nào?",
+      "pitfall": "Dùng một khuôn phương thức cho cả thập niên 1930.",
+      "sourceIds": [
+        "ww1-museum-xoviet",
+        "ww1-vnmh-songhuong",
+        "ww1-vnmh-dempress"
+      ],
+      "studyTheme": "interwar",
+      "learningStep": "comparison",
+      "concept": "1930s-methods-comparison"
+    },
+    {
+      "id": "rev-ww1-deep-36",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 2,
+      "topic": "society",
+      "level": "understand",
+      "prompt": "Những biện pháp kiểm duyệt và cấm báo vào năm 1939 giúp giải thích chuyển biến nào?",
+      "options": [
+        "Không gian hoạt động công khai mở rộng vô hạn khi chiến tranh tới gần.",
+        "Chính quyền thuộc địa không còn can thiệp vào báo chí.",
+        "Báo chí cách mạng trở thành cơ quan của quân đội Pháp.",
+        "Chiến tranh và đàn áp làm thu hẹp khả năng vận động công khai, thúc đẩy chuyển vào bí mật."
+      ],
+      "answer": 3,
+      "optionExplanations": [
+        "Nguồn ghi nhận chiều hướng siết kiểm soát.",
+        "Kiểm duyệt và cấm báo chính là những can thiệp.",
+        "Không phù hợp với việc các tòa soạn bị cấm và cán bộ chuyển hoạt động.",
+        "Đúng: thay đổi bối cảnh quốc tế tác động trực tiếp đến phương thức trong nước."
+      ],
+      "explanation": "Mốc 1939 là điểm nối giữa cuộc vận động dân chủ và hoàn cảnh chiến tranh mới; không nên xem các hình thức công khai là cố định.",
+      "hint": "Đặt lệnh kiểm duyệt cạnh thời điểm chiến tranh thế giới bùng nổ.",
+      "pitfall": "Cho rằng phương pháp thích hợp năm 1936 sẽ luôn giữ nguyên.",
+      "sourceIds": [
+        "ww1-vnmh-censorship"
+      ],
+      "studyTheme": "interwar",
+      "learningStep": "synthesis",
+      "concept": "1939-war-shrinks-public-sphere"
+    },
+    {
+      "id": "rev-ww1-deep-37",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 1,
+      "topic": "society",
+      "level": "understand",
+      "prompt": "Điều gì nối việc Pháp đưa đông nam giới ra mặt trận với việc tuyển lao động từ Đông Dương?",
+      "options": [
+        "Nhà máy vũ khí cần thêm người khi lao động Pháp bị động viên quân sự.",
+        "Động viên quân sự làm mọi nhà máy ở Pháp đóng cửa ngay lập tức.",
+        "Người lao động Đông Dương chỉ được tuyển để thay sĩ quan chỉ huy.",
+        "Việc tuyển người không liên quan nhu cầu sản xuất, chỉ là chương trình du học."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Đúng: sức ép ở tiền tuyến đồng thời gây thiếu người trong nền sản xuất phục vụ chiến tranh.",
+        "Nhu cầu vũ khí đòi hỏi duy trì, mở rộng sản xuất chứ không đóng toàn bộ nhà máy.",
+        "Nhiều người được phân vào công việc sản xuất, không phải chức vụ chỉ huy.",
+        "Đây là huy động lao động cho chiến tranh; đào tạo nếu có không biến nó thành chương trình du học."
+      ],
+      "explanation": "Tiền tuyến và hậu phương là một hệ thống: đưa người ra trận có thể làm tăng nhu cầu nhân công ở nơi sản xuất.",
+      "hint": "Ai thay người công nhân đã bị động viên ra mặt trận?",
+      "pitfall": "Tách nhu cầu chiến trường khỏi nhu cầu lao động trong nhà máy.",
+      "sourceIds": [
+        "ww1-acad-workers",
+        "ww1-museum-labour"
+      ],
+      "studyTheme": "ww1",
+      "learningStep": "context",
+      "concept": "france-conscription-industrial-shortage"
+    },
+    {
+      "id": "rev-ww1-deep-38",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 1,
+      "topic": "society",
+      "level": "apply",
+      "prompt": "Một hồ sơ gọi người lao động là tình nguyện, trong khi báo cáo địa phương ghi có trường hợp bị ép ghi tên. Cách giải thích nào đúng phương pháp?",
+      "options": [
+        "Hai tài liệu nhất thiết nói về hai cuộc chiến khác nhau.",
+        "Từ đó có thể khẳng định mọi người đều bị ép hoặc mọi người đều tự nguyện.",
+        "Nên phân biệt quy định chính thức với cách thực hiện và hoàn cảnh từng đợt tuyển.",
+        "Chỉ cần giữ tên gọi chính thức, không cần đọc báo cáo thực hiện."
+      ],
+      "answer": 2,
+      "optionExplanations": [
+        "Mâu thuẫn về cách thực hiện có thể xuất hiện ngay trong cùng một cuộc huy động.",
+        "Cả hai khái quát tuyệt đối đều vượt quá bằng chứng được nêu.",
+        "Đúng: nghiên cứu ghi nhận hợp đồng tuyển và cả việc cưỡng ép tại một số địa phương.",
+        "Tên gọi hành chính không tự chứng minh trải nghiệm thực tế."
+      ],
+      "explanation": "Tính tự nguyện không thể được xác định chỉ bằng tên biểu mẫu; phải kiểm tra điều kiện lựa chọn của người tham gia.",
+      "hint": "Hãy tách điều văn bản quy định và điều thực tế xảy ra.",
+      "pitfall": "Lấy một trường hợp hoặc một nhãn hành chính đại diện cho tất cả.",
+      "sourceIds": [
+        "ww1-acad-workers"
+      ],
+      "studyTheme": "ww1",
+      "learningStep": "analysis",
+      "concept": "recruitment-contract-coercion-distinction"
+    },
+    {
+      "id": "rev-ww1-deep-39",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 1,
+      "topic": "society",
+      "level": "understand",
+      "prompt": "Nghiên cứu về lính thợ cho biết cuối năm 1915 thời hạn phục vụ được kéo dài theo thời gian chiến tranh, thay cho hợp đồng một năm ban đầu. Thay đổi ấy phản ánh điều gì?",
+      "options": [
+        "Pháp đã biết chắc chiến tranh kết thúc trong vài tuần.",
+        "Lao động thuộc địa đã được giao quyền quyết định chiến lược của Pháp.",
+        "Nhu cầu nhân lực chiến tranh giảm nên hợp đồng không còn cần thiết.",
+        "Chiến tranh kéo dài hơn dự tính, khiến nhà nước tìm cách giữ nguồn lao động lâu hơn."
+      ],
+      "answer": 3,
+      "optionExplanations": [
+        "Kéo dài cam kết không phù hợp với dự tính một cuộc chiến sắp kết thúc ngay.",
+        "Thay đổi hợp đồng không phải chuyển giao quyền lực chính trị.",
+        "Nhu cầu duy trì nhân lực mới giải thích hướng thay đổi này.",
+        "Đúng: điều khoản hợp đồng cho thấy sự thích ứng của huy động lao động với chiến tranh kéo dài."
+      ],
+      "explanation": "Một thay đổi hành chính nhỏ có thể phản ánh biến chuyển lớn trong dự báo và nhu cầu chiến tranh.",
+      "hint": "Vì sao một hợp đồng ngắn được thay bằng thời hạn gắn với cuộc chiến?",
+      "pitfall": "Học hợp đồng như chi tiết riêng lẻ, không nối với diễn biến chiến tranh.",
+      "sourceIds": [
+        "ww1-acad-workers"
+      ],
+      "studyTheme": "ww1",
+      "learningStep": "developments",
+      "concept": "wartime-service-contract-extension"
+    },
+    {
+      "id": "rev-ww1-deep-40",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 1,
+      "topic": "society",
+      "level": "understand",
+      "prompt": "Có người Việt được học nghề tại Pháp, nhưng vẫn chịu quản lý và phân biệt thuộc địa. Nhận định nào dung hòa được hai dữ kiện?",
+      "options": [
+        "Có đào tạo nghĩa là mọi bất bình đẳng thuộc địa đã bị xóa bỏ.",
+        "Đào tạo kỹ năng có thể cùng tồn tại với kiểm soát và bất bình đẳng về địa vị.",
+        "Có bất bình đẳng nghĩa là không ai từng học được kỹ năng mới.",
+        "Học nghề tự động biến người lao động thành công dân có toàn bộ quyền chính trị."
+      ],
+      "answer": 1,
+      "optionExplanations": [
+        "Quyền chính trị không tự đi theo cơ hội học nghề.",
+        "Đúng: phát triển năng lực nghề nghiệp và thay đổi địa vị pháp lý là hai quá trình khác nhau.",
+        "Phủ nhận việc học nghề vì có bất bình đẳng cũng trái với tư liệu.",
+        "Kỹ năng chuyên môn không quyết định tự động tư cách công dân."
+      ],
+      "explanation": "Lịch sử có thể chứa những chuyển biến trái chiều: cơ hội học hỏi tăng mà trật tự quyền lực vẫn tồn tại.",
+      "hint": "Đừng biến một cơ hội cá nhân thành kết luận về toàn bộ chế độ.",
+      "pitfall": "Chỉ chấp nhận một trong hai mặt học hỏi hoặc áp bức.",
+      "sourceIds": [
+        "ww1-acad-workers",
+        "ww1-cnrs-asia"
+      ],
+      "studyTheme": "ww1",
+      "learningStep": "comparison",
+      "concept": "wartime-workplace-hierarchy-not-equal-rights"
+    },
+    {
+      "id": "rev-ww1-deep-41",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 1,
+      "topic": "figures",
+      "level": "understand",
+      "prompt": "Theo nghiên cứu của Claire Tran, Phan Châu Trinh từng kêu gọi ủng hộ nỗ lực chiến tranh của Pháp. Cần hiểu việc ấy trong kỳ vọng nào của ông?",
+      "options": [
+        "Mong đổi lấy cải cách và vị thế chính trị, giáo dục tốt hơn cho người Việt.",
+        "Mong duy trì mọi bất bình đẳng để ngăn người Việt học tập.",
+        "Cho rằng Việt Nam đã hoàn toàn độc lập nên không cần thay đổi gì.",
+        "Đây là kế hoạch vận động binh lính khởi nghĩa ở Thái Nguyên năm 1917."
+      ],
+      "answer": 0,
+      "optionExplanations": [
+        "Đúng: ông kỳ vọng sự đóng góp sẽ mở đường cho cải cách, không phải vì chế độ hiện tại đã thỏa đáng.",
+        "Trái với mục tiêu cải cách và mở mang dân trí.",
+        "Kỳ vọng cải cách xuất phát từ địa vị và quyền lợi còn bị hạn chế.",
+        "Đây là hai phương thức và chủ thể hoạt động khác nhau."
+      ],
+      "explanation": "Người yêu nước có thể lựa chọn cách vận động khác nhau; cần hiểu mục tiêu và kỳ vọng trước khi đánh giá phương thức.",
+      "hint": "Phân biệt mục tiêu cải cách và biện pháp mà một nhân vật lựa chọn.",
+      "pitfall": "Gán mọi hành vi hợp tác trong một hoàn cảnh cho cùng một động cơ.",
+      "sourceIds": [
+        "ww1-cnrs-asia"
+      ],
+      "studyTheme": "ww1",
+      "learningStep": "comparison",
+      "concept": "phanchaustrinh-wartime-reform-expectation"
+    },
+    {
+      "id": "rev-ww1-deep-42",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 1,
+      "topic": "figures",
+      "level": "remember",
+      "prompt": "Cách ghép nhân vật–sự kiện nào giúp tránh lẫn hai cuộc vận động chống Pháp trong Đại chiến?",
+      "options": [
+        "Đội Cấn và Lương Ngọc Quyến — kế hoạch Duy Tân; Thái Phiên và Trần Cao Vân — Thái Nguyên.",
+        "Thái Phiên và Trần Cao Vân — Ba Son; Đội Cấn và Lương Ngọc Quyến — Versailles.",
+        "Thái Phiên và Trần Cao Vân — kế hoạch Duy Tân 1916; Đội Cấn và Lương Ngọc Quyến — Thái Nguyên 1917.",
+        "Thái Phiên và Đội Cấn cùng chỉ huy một cuộc khởi nghĩa duy nhất tại Huế năm 1917."
+      ],
+      "answer": 2,
+      "optionExplanations": [
+        "Đã đảo hai nhóm nhân vật.",
+        "Ba Son năm 1925 và Yêu sách năm 1919 không phải hai cuộc vận động được hỏi.",
+        "Đúng: hai nhóm lãnh đạo gắn với địa bàn, kế hoạch và lực lượng cụ thể khác nhau.",
+        "Không có một cuộc khởi nghĩa chung như mô tả."
+      ],
+      "explanation": "Cùng nằm trong thời Đại chiến không có nghĩa các phong trào là một sự kiện duy nhất.",
+      "hint": "Tách hai địa bàn Huế và Thái Nguyên.",
+      "pitfall": "Ghép tên quen thuộc vào sai phong trào.",
+      "sourceIds": [
+        "ww1-vass-duytan",
+        "ww1-archives-thainguyen"
+      ],
+      "studyTheme": "ww1",
+      "learningStep": "developments",
+      "concept": "1916-1917-two-uprisings-agency"
+    },
+    {
+      "id": "rev-ww1-deep-43",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 1,
+      "topic": "society",
+      "level": "understand",
+      "prompt": "Một bộ phận người trở về sau Đại chiến có tiếng Pháp và tay nghề được tuyển làm thợ kỹ thuật hoặc giám sát. Điều đó gợi ra cách nhìn nào về phân hóa xã hội?",
+      "options": [
+        "Mọi người trở về đều chuyển thành chủ đồn điền lớn.",
+        "Kỹ năng nghề nghiệp không thể ảnh hưởng vị trí xã hội trong bất kỳ trường hợp nào.",
+        "Mọi người lao động Việt Nam sau chiến tranh đều có thu nhập và vai trò như nhau.",
+        "Chiến tranh tạo thêm khác biệt về kỹ năng, cơ hội việc làm và vị thế giữa các nhóm lao động."
+      ],
+      "answer": 3,
+      "optionExplanations": [
+        "Từ làm thuê có kỹ năng không thể suy thành sở hữu đồn điền.",
+        "Nguồn ghi kỹ năng và ngoại ngữ tạo lợi thế nghề nghiệp.",
+        "Một nhóm có lợi thế không đại diện điều kiện của tất cả lao động.",
+        "Đúng: phân hóa không chỉ diễn ra giữa các giai cấp mà còn bên trong một nhóm xã hội."
+      ],
+      "explanation": "Theo dõi nghề nghiệp sau khi trở về giúp thấy hậu quả xã hội kéo dài của huy động thời chiến.",
+      "hint": "Tay nghề và ngoại ngữ có thể tạo lợi thế gì khi tìm việc?",
+      "pitfall": "Coi công nhân như một khối hoàn toàn đồng nhất.",
+      "sourceIds": [
+        "ww1-acad-workers"
+      ],
+      "studyTheme": "ww1",
+      "learningStep": "analysis",
+      "concept": "returnees-social-stratification-after-war"
+    },
+    {
+      "id": "rev-ww1-deep-44",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 1,
+      "topic": "events",
+      "level": "apply",
+      "prompt": "Chuỗi nào sắp xếp đúng các diễn biến và giúp nối phản kháng trong nước với vận động sau Đại chiến?",
+      "options": [
+        "Yêu sách Versailles 1919 → Duy Tân 1916 → Thái Nguyên 1917.",
+        "Duy Tân 1916 → Thái Nguyên 1917 → Yêu sách Versailles 1919.",
+        "Thái Nguyên 1917 → Yêu sách Versailles 1919 → Duy Tân 1916.",
+        "Duy Tân 1916 → Yêu sách Versailles 1919 → Thái Nguyên 1917."
+      ],
+      "answer": 1,
+      "optionExplanations": [
+        "Đặt sự kiện hậu chiến trước các phong trào thời chiến.",
+        "Đúng: hai cuộc vận động chống Pháp diễn ra trong chiến tranh; Yêu sách xuất hiện trong trật tự hòa bình sau đó.",
+        "Đặt sự kiện năm 1916 xuống cuối chuỗi.",
+        "Đặt sự kiện 1919 trước sự kiện 1917."
+      ],
+      "explanation": "Trình tự gắn với bối cảnh cho thấy nhiều hình thức chống thuộc địa diễn ra trong và sau chiến tranh, không phải một đường thẳng duy nhất.",
+      "hint": "Xét ranh giới chiến tranh kết thúc năm 1918.",
+      "pitfall": "Chỉ thuộc thứ tự nhưng không phân biệt bối cảnh thời chiến và hậu chiến.",
+      "sourceIds": [
+        "ww1-vass-duytan",
+        "ww1-archives-thainguyen",
+        "ww1-hcm-versailles"
+      ],
+      "studyTheme": "ww1",
+      "learningStep": "synthesis",
+      "concept": "greatwar-international-context-political-options"
+    },
+    {
+      "id": "rev-ww1-deep-45",
+      "type": "choice",
+      "stage": 3,
+      "subperiod": 1,
+      "topic": "society",
+      "level": "apply",
+      "prompt": "Bài tập suy luận kinh tế: nếu chiến tranh làm hàng chế tạo nhập từ Pháp khó cung ứng, một số cơ sở trong nước có cơ hội tăng sản xuất. Kết luận nào vẫn cần tránh?",
+      "options": [
+        "Nhu cầu thị trường có thể mở thêm cơ hội kinh doanh cho một số cơ sở.",
+        "Tình hình vận tải và nguồn cung quốc tế có thể tác động sản xuất trong nước.",
+        "Sự tăng sản xuất ở một số ngành đủ chứng minh nền kinh tế thuộc địa đã tự chủ toàn diện.",
+        "Muốn đánh giá sự phát triển phải xét cả quyền sở hữu, vốn, kỹ thuật và cơ cấu ngành."
+      ],
+      "answer": 2,
+      "optionExplanations": [
+        "Đây là khả năng hợp lý trong tình huống đã cho, không phải bảo đảm mọi cơ sở cùng có lợi.",
+        "Tình huống nêu chính mối liên hệ giữa nguồn cung bên ngoài và thị trường trong nước.",
+        "Đúng: đây là kết luận quá mức; tăng sản xuất cục bộ không chứng minh đã thoát lệ thuộc.",
+        "Đó là những tiêu chí cần thêm trước khi kết luận về nền kinh tế."
+      ],
+      "explanation": "Đây là tình huống suy luận được biên soạn, không phải một bảng số liệu. Hạn chế nhập khẩu có thể mở khoảng thị trường, còn mức tự chủ cần nhiều bằng chứng hơn.",
+      "hint": "Phân biệt tăng một bộ phận với thay đổi toàn bộ cơ cấu.",
+      "pitfall": "Biến cơ hội thay thế một số hàng nhập thành công nghiệp hóa độc lập hoàn chỉnh.",
+      "sourceIds": [
+        "ww1-moit-colonial",
+        "ww1-acad-indochina"
+      ],
+      "studyTheme": "ww1",
+      "learningStep": "synthesis",
+      "concept": "wartime-import-substitution-limits"
+    }
+  ],
+  "coverage": {
+    "period": "1914–1939",
+    "count": 45,
+    "ww1": 18,
+    "interwar": 27,
+    "byLevel": {
+      "remember": 2,
+      "understand": 35,
+      "apply": 8
+    },
+    "structure": "Bối cảnh, diễn biến, phân tích nguyên nhân–kết quả, so sánh và tổng hợp; phản hồi cho từng lựa chọn.",
+    "ww1LearningSteps": {
+      "context": 3,
+      "developments": 4,
+      "analysis": 5,
+      "comparison": 3,
+      "synthesis": 3
+    }
+  },
+  "limits": [
+    "Không sử dụng tổng số lính/lính thợ làm đáp án vì phạm vi Đông Dương/Việt Nam, vai trò và kỳ thống kê giữa nguồn khác nhau.",
+    "Không suy rộng trải nghiệm hoặc lựa chọn chính trị của một bộ phận cựu binh, người lao động thành kết luận cho toàn bộ người Việt sang Pháp.",
+    "Phân biệt nội dung cụ thể của Yêu sách 1919 với khát vọng độc lập; thư báo nhận tài liệu không phải công nhận chủ quyền.",
+    "Không khẳng định ba tổ chức cộng sản đều có đại biểu tại hội nghị hợp nhất ban đầu năm 1930.",
+    "Không gắn ngày cụ thể dễ bất nhất cho kế hoạch khởi nghĩa Duy Tân; tập trung năm 1916 và cơ chế sự kiện.",
+    "Các câu vận dụng tư liệu và suy luận sư phạm do người biên soạn tạo mới từ nguồn, không trình bày như trích dẫn nguyên văn.",
+    "Đây là nội dung bổ sung theo chủ đề, không phải tuyên bố đã bao quát trọn vẹn lịch sử 1914–1939.",
+    "Câu thay thế nhập khẩu dùng tình huống điều kiện để luyện suy luận, không coi tình huống tự viết là tư liệu gốc hay đưa ra số liệu phát triển ngành chưa kiểm chứng."
+  ]
+}

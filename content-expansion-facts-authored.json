@@ -1,0 +1,1139 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-08",
+  "facts": [
+    {
+      "id": "fact-expand-vn-many-stone-communities",
+      "stage": 0,
+      "region": "vn",
+      "topic": "society",
+      "to": -8000,
+      "dateLabel": "Thời đồ đá cũ · niên đại gần đúng",
+      "title": "Bốn tên di tích không phải bốn kinh đô",
+      "text": "An Khê, Núi Đọ, Ngườm và Sơn Vi phản ánh những cộng đồng và kỹ nghệ đá khác nhau trên đất Việt Nam ngày nay. Các tên này là đầu mối khảo cổ để tìm hiểu cư dân, không phải danh sách kinh đô của một triều vua.",
+      "sourceIds": [
+        "ankhe",
+        "palaeolithic_museum"
+      ],
+      "from": -800000
+    },
+    {
+      "id": "fact-expand-vn-farming-and-foraging",
+      "stage": 0,
+      "region": "vn",
+      "topic": "society",
+      "to": -2000,
+      "dateLabel": "Thời đồ đá mới · khoảng 8000–2000 TCN",
+      "title": "Trồng trọt không làm săn bắt biến mất ngay",
+      "text": "Nông nghiệp sơ khai xuất hiện cùng săn bắt, đánh cá và hái lượm. Cư dân kết hợp nhiều nguồn sống; quá trình thay đổi sinh kế diễn ra khác nhau giữa hang động, thềm sông và ven biển.",
+      "sourceIds": [
+        "neolithic_museum",
+        "predongson",
+        "hoabinh_economy2023"
+      ],
+      "from": -8000
+    },
+    {
+      "id": "fact-expand-vn-pottery-before-state",
+      "stage": 0,
+      "region": "vn",
+      "topic": "culture",
+      "to": -2000,
+      "dateLabel": "Thời đồ đá mới · niên đại gần đúng",
+      "title": "Có đồ gốm chưa đồng nghĩa đã có một nhà nước",
+      "text": "Công cụ đá mài, đồ gốm và tập tục mai táng giúp tìm hiểu kỹ thuật, đời sống của cư dân. Những dấu tích ấy chưa đủ để xác lập một bộ máy cai trị thống nhất hay tên người đứng đầu.",
+      "sourceIds": [
+        "neolithic_museum",
+        "predongson",
+        "hoabinh_economy2023"
+      ],
+      "from": -8000
+    },
+    {
+      "id": "fact-expand-vn-dongdau-patterns",
+      "stage": 0,
+      "region": "vn",
+      "topic": "culture",
+      "to": -1000,
+      "dateLabel": "Văn hóa Đồng Đậu · khoảng 1500–1000 TCN",
+      "title": "Hoa văn gốm trông như những khuông nhạc",
+      "text": "Đồ gốm Đồng Đậu có các dạng hoa văn được mô tả như sóng nước, khuông nhạc và vòng tròn đồng tâm. Kiểu trang trí là một trong những dấu hiệu giúp khảo cổ học nhận diện một văn hóa, bên cạnh công cụ và bối cảnh di tích.",
+      "sourceIds": [
+        "predongson"
+      ],
+      "from": -1500
+    },
+    {
+      "id": "fact-expand-vn-stone-and-bronze",
+      "stage": 0,
+      "region": "vn",
+      "topic": "science",
+      "to": -1000,
+      "dateLabel": "Văn hóa Đồng Đậu · niên đại gần đúng",
+      "title": "Có đồ đồng rồi, người xưa vẫn dùng đá và xương",
+      "text": "Tư liệu Đồng Đậu cho thấy công cụ đồng được dùng bên cạnh hiện vật đá, xương và gốm. Tên một thời đại vật liệu không có nghĩa mọi vật liệu khác lập tức bị thay thế.",
+      "sourceIds": [
+        "predongson"
+      ],
+      "from": -1500
+    },
+    {
+      "id": "fact-expand-vn-culture-outlasts-rulers",
+      "stage": 0,
+      "region": "vn",
+      "topic": "culture",
+      "to": -179,
+      "dateLabel": "Văn Lang–Âu Lạc · các mốc là ước lượng",
+      "title": "Một nền văn hóa có thể tồn tại qua nhiều chính quyền",
+      "text": "Văn hóa Đông Sơn tiếp tục qua các mốc chuyển từ Văn Lang sang Âu Lạc và những thay đổi quyền lực về sau. Vì vậy, niên đại văn hóa khảo cổ không nhất thiết trùng với thời gian tồn tại của một nhà nước.",
+      "sourceIds": [
+        "nationalnames",
+        "vanlang_aulac_museum",
+        "dongson",
+        "aulac"
+      ],
+      "from": -700
+    },
+    {
+      "id": "fact-expand-vn-thucphan-name",
+      "stage": 0,
+      "region": "vn",
+      "topic": "people",
+      "to": -179,
+      "dateLabel": "Âu Lạc · theo giả thuyết niên đại đang dùng",
+      "title": "Thục Phán và An Dương Vương là hai cách gọi cùng nhân vật",
+      "text": "Theo cách dựng lại lịch sử được bài học sử dụng, Thục Phán xưng An Dương Vương, gắn với nhà nước Âu Lạc và trung tâm Cổ Loa. Các mốc khoảng 208–179 TCN cần được đọc như một giả thuyết niên đại, không phải lịch trình chắc chắn đến từng năm.",
+      "sourceIds": [
+        "aulac",
+        "nationalnames"
+      ],
+      "from": -208
+    },
+    {
+      "id": "fact-expand-vn-aulac-communities",
+      "stage": 0,
+      "region": "vn",
+      "topic": "government",
+      "to": -179,
+      "dateLabel": "Âu Lạc · niên đại còn được thảo luận",
+      "title": "Tên Âu Lạc gợi một sự liên kết cư dân",
+      "text": "Bài học giới thiệu Âu Lạc gắn với sự liên kết giữa cư dân Âu Việt và Lạc Việt. Cổ Loa, thành lũy và dấu tích thủ công giúp nghiên cứu tổ chức của trung tâm này; chúng không tự cho phép vẽ một đường biên chính xác.",
+      "sourceIds": [
+        "aulac",
+        "nationalnames"
+      ],
+      "from": -208
+    },
+    {
+      "id": "fact-expand-vn-namviet-before-annexation",
+      "stage": 1,
+      "region": "vn",
+      "topic": "government",
+      "to": -111,
+      "dateLabel": "Khoảng 179–111 TCN",
+      "title": "Nam Việt đã tồn tại trước mốc Âu Lạc thất thủ",
+      "text": "Mốc khoảng 179 TCN trong cách phân kỳ của web chỉ việc chuyển quyền đối với Âu Lạc. Nam Việt do các vua họ Triệu cai trị đã tồn tại trước mốc ấy, rồi bị nhà Hán đánh bại năm 111 TCN.",
+      "sourceIds": [
+        "aulac",
+        "dongson",
+        "han_administration",
+        "nationalnames"
+      ],
+      "from": -179
+    },
+    {
+      "id": "fact-expand-vn-two-bce-milestones",
+      "stage": 1,
+      "region": "vn",
+      "topic": "events",
+      "to": -111,
+      "dateLabel": "179 TCN và 111 TCN · phân biệt hai sự kiện",
+      "title": "Hai mốc TCN dễ bị gộp làm một",
+      "text": "Khoảng 179 TCN gắn với việc Âu Lạc bị Triệu Đà thôn tính theo giả thuyết đang dùng; năm 111 TCN là cuộc chinh phục Nam Việt của nhà Hán. Hai mốc có chủ thể và phạm vi sự kiện khác nhau.",
+      "sourceIds": [
+        "han_administration",
+        "trung40",
+        "dongson",
+        "earlyindependence"
+      ],
+      "from": -179
+    },
+    {
+      "id": "fact-expand-vn-local-offices",
+      "stage": 1,
+      "region": "vn",
+      "topic": "government",
+      "to": 40,
+      "dateLabel": "Buổi đầu thời Hán",
+      "title": "Bộ máy cai trị mới không xóa ngay mọi vai trò địa phương",
+      "text": "Nhà Hán tổ chức quận và cử quan cai trị, nhưng thư tịch vẫn ghi nhận Lạc tướng ở địa phương trong buổi đầu. Khi đọc một cuộc chuyển quyền, cần nhìn cả bộ máy mới lẫn những yếu tố còn tiếp tục.",
+      "sourceIds": [
+        "han_administration",
+        "trung40",
+        "dongson",
+        "earlyindependence"
+      ],
+      "from": -111
+    },
+    {
+      "id": "fact-expand-vn-different-northern-dynasties",
+      "stage": 1,
+      "region": "vn",
+      "topic": "people",
+      "to": 544,
+      "dateLabel": "Thế kỷ III–VI",
+      "title": "Bà Triệu và Lý Bí không chống cùng một triều đại",
+      "text": "Lực lượng Bà Triệu chống Đông Ngô, còn Lý Bí khởi nghĩa chống nhà Lương. Khoảng thời gian thường gọi chung là Bắc thuộc trải qua nhiều thay đổi chính quyền, không phải một bộ máy bất biến.",
+      "sourceIds": [
+        "earlyindependence",
+        "trieu248",
+        "vanxuan",
+        "culture1_10"
+      ],
+      "from": 248
+    },
+    {
+      "id": "fact-expand-vn-khaiquoc",
+      "stage": 1,
+      "region": "vn",
+      "topic": "culture",
+      "to": 602,
+      "dateLabel": "Giai đoạn Vạn Xuân",
+      "title": "Một ngôi chùa cũng là dấu tích của đời sống chính trị",
+      "text": "Việc Lý Nam Đế dựng chùa Khai Quốc, theo sử liệu được bài học dẫn, phản ánh vị trí của Phật giáo trong giai đoạn Vạn Xuân. Lịch sử thời kỳ này có cả hoạt động xây dựng chính quyền và đời sống tôn giáo, bên cạnh chiến tranh.",
+      "sourceIds": [
+        "vanxuan"
+      ],
+      "from": 544
+    },
+    {
+      "id": "fact-expand-vn-glazed-pottery",
+      "stage": 1,
+      "region": "vn",
+      "topic": "culture",
+      "to": 799,
+      "dateLabel": "Thế kỷ VII–VIII",
+      "title": "Gốm men còn kể chuyện đời sống trong thời đô hộ",
+      "text": "Tư liệu về gốm men thế kỷ VII–VIII cho phép tìm hiểu kỹ thuật thủ công và đời sống văn hóa. Nhìn qua hiện vật giúp thấy thời đô hộ không chỉ có tên quan cai trị hay các cuộc nổi dậy.",
+      "sourceIds": [
+        "vanxuan",
+        "annam679",
+        "mai713",
+        "phunghung",
+        "culture1_10",
+        "earlyindependence"
+      ],
+      "from": 600
+    },
+    {
+      "id": "fact-expand-vn-duongdinhnghe",
+      "stage": 1,
+      "region": "vn",
+      "topic": "people",
+      "to": 931,
+      "dateLabel": "Các năm 930–931",
+      "title": "Trước Bạch Đằng còn có một lần khôi phục tự chủ",
+      "text": "Năm 930, Nam Hán tiến đánh và chính quyền họ Khúc thất bại. Dương Đình Nghệ khôi phục quyền tự chủ năm 931, một bước quan trọng trước chiến thắng Bạch Đằng năm 938.",
+      "sourceIds": [
+        "earlyindependence",
+        "khuc_reform",
+        "ngo938"
+      ],
+      "from": 930
+    },
+    {
+      "id": "fact-expand-vn-938-939",
+      "stage": 1,
+      "region": "vn",
+      "topic": "events",
+      "to": 939,
+      "dateLabel": "Các năm 938–939",
+      "title": "Chiến thắng và xưng vương là hai mốc kế tiếp",
+      "text": "Ngô Quyền đánh bại Nam Hán trên sông Bạch Đằng năm 938 rồi xưng vương năm 939. Hai mốc cho thấy một thắng lợi quân sự có thể mở đường cho việc xây dựng chính quyền độc lập.",
+      "sourceIds": [
+        "earlyindependence",
+        "khuc_reform",
+        "ngo938"
+      ],
+      "from": 938
+    },
+    {
+      "id": "fact-expand-vn-coloango",
+      "stage": 2,
+      "region": "vn",
+      "topic": "places",
+      "to": 944,
+      "dateLabel": "Đầu triều Ngô",
+      "title": "Cổ Loa trở lại vai trò kinh đô sau nhiều thế kỷ",
+      "text": "Ngô Quyền đóng đô ở Cổ Loa khi xưng vương năm 939. Địa danh từng gắn với Âu Lạc lại xuất hiện trong một hoàn cảnh nhà nước khác, cho thấy cần đọc một nơi chốn theo từng mốc lịch sử.",
+      "sourceIds": [
+        "ngo938",
+        "ngodinhmuseum",
+        "militaryearly"
+      ],
+      "from": 939
+    },
+    {
+      "id": "fact-expand-vn-dinh-coin",
+      "stage": 2,
+      "region": "vn",
+      "topic": "society",
+      "to": 979,
+      "dateLabel": "Thời Đinh",
+      "title": "Một đồng tiền là dấu vết của việc tổ chức nhà nước",
+      "text": "Tiền đồng thường được gọi là Thái Bình hưng bảo là di vật tiêu biểu của hoạt động đúc tiền thời Đinh. Hiện vật giúp tìm hiểu kinh tế và quyền lực; tên đọc quen thuộc cần được đối chiếu cùng tư liệu chuyên môn.",
+      "sourceIds": [
+        "dinhunification",
+        "nationalnames",
+        "ngodinhmuseum",
+        "dinhcoin",
+        "lehoan"
+      ],
+      "from": 968
+    },
+    {
+      "id": "fact-expand-vn-daiviet-1054",
+      "stage": 2,
+      "region": "vn",
+      "topic": "government",
+      "to": 1054,
+      "dateLabel": "1010 và 1054",
+      "title": "Dời đô và đổi quốc hiệu không diễn ra cùng năm",
+      "text": "Lý Thái Tổ dời đô ra Thăng Long năm 1010. Việc đổi quốc hiệu từ Đại Cồ Việt thành Đại Việt thuộc mốc năm 1054; hai thay đổi quan trọng của nhà Lý cần được đặt ở hai vị trí riêng trên dòng thời gian.",
+      "sourceIds": [
+        "ly",
+        "nationalnames",
+        "tran",
+        "militaryearly"
+      ],
+      "from": 1010
+    },
+    {
+      "id": "fact-expand-vn-nom-tran",
+      "stage": 2,
+      "region": "vn",
+      "topic": "culture",
+      "to": 1400,
+      "dateLabel": "Thời Trần",
+      "title": "Lịch sử thời Trần còn có Quốc học viện và chữ Nôm",
+      "text": "Bên cạnh các cuộc kháng chiến, thời Trần còn có hoạt động giáo dục với Quốc học viện và sự sử dụng chữ Nôm trong văn học. Đọc cả hai mặt giúp nhìn một vương triều qua đời sống xã hội lẫn việc bảo vệ đất nước.",
+      "sourceIds": [
+        "tran",
+        "mongol1258",
+        "ho",
+        "bach1288object"
+      ],
+      "from": 1226
+    },
+    {
+      "id": "fact-expand-vn-quangte",
+      "stage": 2,
+      "region": "vn",
+      "topic": "society",
+      "to": 1407,
+      "dateLabel": "Thời Hồ",
+      "title": "Quảng tế thự gắn với việc chữa bệnh cho dân",
+      "text": "Bài học giới thiệu Quảng tế thự như một thiết chế chữa bệnh cho dân dưới triều Hồ. Các chính sách thời kỳ này còn liên quan thi cử và nhiều cải cách bắt đầu từ cuối thời Trần; không phải mọi thay đổi đều khởi đầu đúng năm 1400.",
+      "sourceIds": [
+        "ho",
+        "horeforms",
+        "hoexams"
+      ],
+      "from": 1400
+    },
+    {
+      "id": "fact-expand-vn-mac-ceramic-inscriptions",
+      "stage": 2,
+      "region": "vn",
+      "topic": "culture",
+      "to": 1592,
+      "dateLabel": "Thời Mạc",
+      "title": "Đồ gốm có thể ghi cả người làm lẫn người cung tiến",
+      "text": "Một số đồ thờ gốm thời Mạc có minh văn ghi năm sản xuất, người làm và người cung tiến. Vì thế, một hiện vật không chỉ cho biết kiểu dáng mà còn lưu dấu người thợ và hoạt động tín ngưỡng của cộng đồng.",
+      "sourceIds": [
+        "mac",
+        "leandmac",
+        "macceramics"
+      ],
+      "from": 1527
+    },
+    {
+      "id": "fact-expand-vn-mac-caobang",
+      "stage": 2,
+      "region": "vn",
+      "topic": "government",
+      "to": 1677,
+      "dateLabel": "1592–1677",
+      "title": "Mất Thăng Long chưa phải kết thúc mọi chính quyền Mạc",
+      "text": "Nhà Mạc mất Thăng Long năm 1592, nhưng các chính quyền Mạc tiếp tục tồn tại ở Cao Bằng đến năm 1677. Khi ghi năm kết thúc một triều đại, cần phân biệt mất kinh đô với chấm dứt toàn bộ lực lượng chính trị.",
+      "sourceIds": [
+        "mac",
+        "leandmac",
+        "macceramics"
+      ],
+      "from": 1592
+    },
+    {
+      "id": "fact-expand-vn-phohien",
+      "stage": 2,
+      "region": "vn",
+      "topic": "places",
+      "to": 1799,
+      "dateLabel": "Thế kỷ XVII–XVIII",
+      "title": "Không chỉ Hội An mới có một thời buôn bán sầm uất",
+      "text": "Phố Hiến là một trung tâm giao thương và tiếp xúc văn hóa trong thế kỷ XVII–XVIII. Lịch sử đô thị và thương mại cho thấy đời sống thời Lê Trung hưng không chỉ có tranh chấp quyền lực hay chiến tranh.",
+      "sourceIds": [
+        "letrunghung",
+        "leandmac",
+        "landhistory",
+        "phohienlife",
+        "tayson"
+      ],
+      "from": 1600
+    },
+    {
+      "id": "fact-expand-vn-truongdinh",
+      "stage": 3,
+      "region": "vn",
+      "topic": "people",
+      "to": 1864,
+      "dateLabel": "Sau Hòa ước Nhâm Tuất 1862",
+      "title": "Một hòa ước không khép lại mọi cuộc kháng chiến",
+      "text": "Trương Định tiếp tục lãnh đạo nghĩa quân ở Gò Công sau Hòa ước Nhâm Tuất năm 1862. Tư liệu về nhân vật cho thấy cần phân biệt quyết định của triều đình với lựa chọn và hoạt động của các lực lượng tại địa phương.",
+      "sourceIds": [
+        "invasion1858",
+        "colonial",
+        "modern-truongdinh",
+        "party1930"
+      ],
+      "from": 1862
+    },
+    {
+      "id": "fact-expand-vn-two-phans",
+      "stage": 3,
+      "region": "vn",
+      "topic": "people",
+      "to": 1908,
+      "dateLabel": "Đầu thế kỷ XX",
+      "title": "Hai nhà yêu nước họ Phan có những trọng tâm khác nhau",
+      "text": "Phan Bội Châu gắn với Đông Du và việc đưa thanh niên sang Nhật học tập. Phan Châu Trinh cổ vũ Duy Tân, mở mang dân trí, dân sinh và cải cách xã hội; không nên gộp hai khuynh hướng thành cùng một tổ chức.",
+      "sourceIds": [
+        "canvuong",
+        "dongdu",
+        "duytan",
+        "colonial",
+        "modern-colonialsociety",
+        "party1930"
+      ],
+      "from": 1905
+    },
+    {
+      "id": "fact-expand-vn-danchung",
+      "stage": 3,
+      "region": "vn",
+      "topic": "culture",
+      "to": 1939,
+      "dateLabel": "Phong trào dân chủ 1936–1939",
+      "title": "Một tờ báo có thể là một phần của phong trào chính trị",
+      "text": "Nguyễn Văn Cừ sáng lập báo Dân Chúng trong phong trào dân chủ. Báo chí công khai tạo diễn đàn truyền bá tư tưởng và vận động quần chúng, bên cạnh những hình thức hoạt động khác.",
+      "sourceIds": [
+        "party1930",
+        "modern-colonialsociety",
+        "modern-democraticpress"
+      ],
+      "from": 1936
+    },
+    {
+      "id": "fact-expand-vn-two-press-languages",
+      "stage": 3,
+      "region": "vn",
+      "topic": "culture",
+      "to": 1939,
+      "dateLabel": "Thập niên 1930",
+      "title": "Báo chí cách mạng công khai không chỉ dùng tiếng Việt",
+      "text": "Trong thập niên 1930, báo chí công khai bằng tiếng Việt và tiếng Pháp được sử dụng để truyền bá tư tưởng, vận động quần chúng. Ngôn ngữ của một tờ báo là một đầu mối để tìm hiểu đối tượng và cách thức hoạt động.",
+      "sourceIds": [
+        "party1930",
+        "modern-colonialsociety",
+        "modern-democraticpress"
+      ],
+      "from": 1930
+    },
+    {
+      "id": "fact-expand-vn-youth1925",
+      "stage": 3,
+      "region": "vn",
+      "topic": "government",
+      "to": 1927,
+      "dateLabel": "Các năm 1925–1927",
+      "title": "Huấn luyện và làm báo đi cùng việc xây dựng tổ chức",
+      "text": "Tại Quảng Châu năm 1925, Nguyễn Ái Quốc thành lập Hội Việt Nam Cách mạng Thanh niên, tổ chức huấn luyện và xuất bản báo Thanh niên. Truyền bá tư tưởng gắn với đào tạo người hoạt động và gây dựng mạng lưới.",
+      "sourceIds": [
+        "depth-hcm-youth1925"
+      ],
+      "from": 1925
+    },
+    {
+      "id": "fact-expand-vn-tours-hongkong",
+      "stage": 3,
+      "region": "vn",
+      "topic": "events",
+      "to": 1930,
+      "dateLabel": "1920 và 1930",
+      "title": "Hai mốc thành lập đảng dễ bị nhầm lẫn",
+      "text": "Năm 1920, Nguyễn Ái Quốc tham gia thành lập Đảng Cộng sản Pháp tại Đại hội Tours. Năm 1930, ông chủ trì hội nghị hợp nhất thành lập Đảng Cộng sản Việt Nam; hai mốc nói về hai tổ chức khác nhau.",
+      "sourceIds": [
+        "depth-hcm-bio2020",
+        "depth-hcm-chronology1930"
+      ],
+      "from": 1920
+    },
+    {
+      "id": "fact-expand-vn-vietminh-not-party",
+      "stage": 3,
+      "region": "vn",
+      "topic": "government",
+      "to": 1945,
+      "dateLabel": "1941–1945",
+      "title": "Mặt trận không đồng nghĩa với chính đảng",
+      "text": "Việt Minh ra đời năm 1941 để tập hợp rộng rãi các tầng lớp cho nhiệm vụ giải phóng dân tộc. Mặt trận có tổ chức và chức năng riêng, nên không đồng nhất với Đảng hoặc bộ máy Chính phủ.",
+      "sourceIds": [
+        "modern-vietminh1941",
+        "depth-hcm-roles"
+      ],
+      "from": 1941
+    },
+    {
+      "id": "fact-expand-vn-japan-two-dates",
+      "stage": 3,
+      "region": "vn",
+      "topic": "events",
+      "to": 1945,
+      "dateLabel": "1940 và tháng 3/1945",
+      "title": "Quân Nhật vào Đông Dương và đảo chính Pháp là hai chuyện khác nhau",
+      "text": "Quân Nhật vào Đông Dương từ năm 1940, trong khi bộ máy thuộc địa Pháp còn tồn tại dưới sức ép quân sự Nhật. Đến tháng 3/1945, cuộc đảo chính Nhật–Pháp làm thay đổi cục diện cai trị.",
+      "sourceIds": [
+        "party1930",
+        "august1945",
+        "modern-vietminh1941",
+        "modern-famine1945"
+      ],
+      "from": 1940
+    },
+    {
+      "id": "fact-expand-vn-three-urgent-tasks",
+      "stage": 4,
+      "region": "vn",
+      "topic": "government",
+      "to": 1946,
+      "dateLabel": "1945–1946",
+      "title": "Nhà nước mới phải làm nhiều việc cùng lúc",
+      "text": "Sau khi tuyên bố độc lập, Chính phủ vừa tổ chức bộ máy, chống đói, chống mù chữ, vừa bảo vệ chính quyền. Những công việc về đời sống và giáo dục là một phần của lịch sử xây dựng nhà nước, không phải phần phụ của chiến trận.",
+      "sourceIds": [
+        "august1945",
+        "modern-literacy1945",
+        "nambo1945",
+        "military1945"
+      ],
+      "from": 1945
+    },
+    {
+      "id": "fact-expand-vn-preliminary-signers",
+      "stage": 4,
+      "region": "vn",
+      "topic": "diplomacy",
+      "to": 1946,
+      "dateLabel": "Ngày 6/3/1946",
+      "title": "Hiệp định Sơ bộ có hai đại diện Việt Nam được nêu trong tư liệu",
+      "text": "Hồ Chí Minh và Vũ Hồng Khanh đại diện Chính phủ Việt Nam ký Hiệp định Sơ bộ ngày 6/3/1946 với đại diện Pháp. Đây là cuộc thương lượng trong tình thế nhiều sức ép, có điều khoản và giới hạn cụ thể.",
+      "sourceIds": [
+        "depth-preliminary1946"
+      ],
+      "from": 1946
+    },
+    {
+      "id": "fact-expand-vn-giap-command",
+      "stage": 4,
+      "region": "vn",
+      "topic": "people",
+      "to": 1954,
+      "dateLabel": "Chiến dịch Điện Biên Phủ 1954",
+      "title": "Chức trách của một vị chỉ huy cần được gọi đúng",
+      "text": "Võ Nguyên Giáp là Tổng Tư lệnh và chỉ huy trưởng Chiến dịch Điện Biên Phủ. Phân biệt chức trách này với vai trò lãnh đạo nhà nước giúp hiểu sự phối hợp của nhiều cơ quan, lực lượng trong kháng chiến.",
+      "sourceIds": [
+        "modern-giap"
+      ],
+      "from": 1954
+    },
+    {
+      "id": "fact-expand-vn-education-during-war",
+      "stage": 4,
+      "region": "vn",
+      "topic": "society",
+      "to": 1954,
+      "dateLabel": "Kháng chiến chống Pháp",
+      "title": "Những lớp học vẫn tiếp tục giữa chiến tranh",
+      "text": "Bình dân học vụ và trường học tiếp tục hoạt động trong kháng chiến chống Pháp. Việc học gắn với sản xuất, phục vụ kháng chiến, cho thấy xây dựng đời sống xã hội không chỉ bắt đầu sau khi hết chiến sự.",
+      "sourceIds": [
+        "modern-wartimeeducation"
+      ],
+      "from": 1946
+    },
+    {
+      "id": "fact-expand-vn-temporary-line",
+      "stage": 4,
+      "region": "vn",
+      "topic": "diplomacy",
+      "to": 1954,
+      "dateLabel": "Các văn kiện Genève 1954",
+      "title": "Một đường trên bản đồ chưa chắc là biên giới quốc gia",
+      "text": "Giới tuyến gần vĩ tuyến 17 trong các văn kiện Genève là giới tuyến quân sự tạm thời để đình chiến và tập kết quân. Tuyên bố cuối cùng không coi đường này là ranh giới chính trị hay lãnh thổ.",
+      "sourceIds": [
+        "genevaagreement",
+        "genevadeclaration"
+      ],
+      "from": 1954
+    },
+    {
+      "id": "fact-expand-vn-huynhtanphat",
+      "stage": 4,
+      "region": "vn",
+      "topic": "people",
+      "to": 1975,
+      "dateLabel": "Từ năm 1969",
+      "title": "Chủ tịch và Bộ trưởng Ngoại giao là hai chức trách khác nhau",
+      "text": "Huỳnh Tấn Phát là Chủ tịch Chính phủ Cách mạng lâm thời, còn Nguyễn Thị Bình là Bộ trưởng Ngoại giao của chính phủ này. Cùng một thiết chế, mỗi nhân vật đảm nhiệm một vai trò riêng trong hoạt động chính trị và ngoại giao.",
+      "sourceIds": [
+        "prg",
+        "prgestablished"
+      ],
+      "from": 1969
+    },
+    {
+      "id": "fact-expand-vn-hcm-1969-limit",
+      "stage": 4,
+      "region": "vn",
+      "topic": "people",
+      "to": 1969,
+      "dateLabel": "Ngày 2/9/1969",
+      "title": "Tên một chiến dịch không có nghĩa người mang tên trực tiếp chỉ huy",
+      "text": "Hồ Chí Minh mất ngày 2/9/1969, trước Hiệp định Paris 1973 và chiến dịch năm 1975. Tên Chiến dịch Hồ Chí Minh thể hiện sự tưởng niệm, cần phân biệt với sự tham gia trực tiếp vào những sự kiện sau ngày mất.",
+      "sourceIds": [
+        "depth-hcm-roles",
+        "paris1973",
+        "military1945"
+      ],
+      "from": 1969
+    },
+    {
+      "id": "fact-expand-vn-recovery1973",
+      "stage": 4,
+      "region": "vn",
+      "topic": "society",
+      "to": 1975,
+      "dateLabel": "1973–1975",
+      "title": "Khôi phục giao thông cũng là một phần của lịch sử cuối chiến tranh",
+      "text": "Sau chiến tranh phá hoại, miền Bắc khôi phục cơ sở sản xuất và giao thông, đồng thời tiếp tục chi viện miền Nam. Tư liệu hậu phương giúp nhìn thấy lao động, vận tải và phục hồi đời sống bên cạnh các mốc chiến dịch.",
+      "sourceIds": [
+        "modern-recovery1973"
+      ],
+      "from": 1973
+    },
+    {
+      "id": "fact-expand-vn-election-council",
+      "stage": 5,
+      "region": "vn",
+      "topic": "people",
+      "to": 1976,
+      "dateLabel": "Tổng tuyển cử năm 1976",
+      "title": "Cuộc bầu cử chung cần cả một bộ máy tổ chức",
+      "text": "Trường Chinh là Chủ tịch Hội đồng bầu cử toàn quốc năm 1976; Phạm Hùng là Phó Chủ tịch. Những chức trách này gắn với việc chuẩn bị Tổng tuyển cử chung trong tiến trình thống nhất Nhà nước.",
+      "sourceIds": [
+        "unification1976"
+      ],
+      "from": 1976
+    },
+    {
+      "id": "fact-expand-vn-country-name",
+      "stage": 5,
+      "region": "vn",
+      "topic": "government",
+      "to": 1976,
+      "dateLabel": "Ngày 2/7/1976",
+      "title": "Quốc hiệu hiện nay gắn với một quyết định của Quốc hội",
+      "text": "Ngày 2/7/1976, Quốc hội khóa VI quyết định quốc hiệu Cộng hòa xã hội chủ nghĩa Việt Nam. Đây là một mốc của việc hoàn thành thống nhất về mặt Nhà nước, khác với ngày chiến tranh kết thúc năm 1975.",
+      "sourceIds": [
+        "unification1976",
+        "parliament1976"
+      ],
+      "from": 1976
+    },
+    {
+      "id": "fact-expand-vn-rationing-life",
+      "stage": 5,
+      "region": "vn",
+      "topic": "society",
+      "to": 1986,
+      "dateLabel": "Thời kỳ bao cấp sau chiến tranh",
+      "title": "Một mảnh tem phiếu gắn với bữa ăn và sinh hoạt gia đình",
+      "text": "Nhiều nhu yếu phẩm trong thời bao cấp được phân phối bằng tem phiếu. Những hiện vật nhỏ này giúp tìm hiểu cách cung cấp hàng hóa và đời sống gia đình, thay vì chỉ nhìn lịch sử qua các quyết định lớn.",
+      "sourceIds": [
+        "modern-rationing"
+      ],
+      "from": 1976
+    },
+    {
+      "id": "fact-expand-vn-doi-moi-many-steps",
+      "stage": 5,
+      "region": "vn",
+      "topic": "events",
+      "to": 1988,
+      "dateLabel": "1986–1988",
+      "title": "Đổi mới có một mốc khởi xướng, nhưng không hoàn thành trong một năm",
+      "text": "Đại hội VI năm 1986 khởi xướng đường lối Đổi mới; Nghị quyết 10 năm 1988 tiếp tục đổi mới quản lý nông nghiệp. Đặt các mốc cạnh nhau giúp thấy chủ trương và những bước triển khai cụ thể.",
+      "sourceIds": [
+        "doimoi",
+        "modern-khoan10"
+      ],
+      "from": 1986
+    },
+    {
+      "id": "fact-expand-vn-household-labour",
+      "stage": 5,
+      "region": "vn",
+      "topic": "society",
+      "to": 1988,
+      "dateLabel": "Nghị quyết 10 năm 1988",
+      "title": "Động lực sản xuất được nhìn từ từng hộ nông dân",
+      "text": "Khoán 10 đổi mới quản lý nông nghiệp, khuyến khích hộ nông dân đầu tư lao động và vốn. Một chủ trương kinh tế có thể được tìm hiểu qua vai trò và lựa chọn của người trực tiếp sản xuất.",
+      "sourceIds": [
+        "modern-khoan10"
+      ],
+      "from": 1988
+    },
+    {
+      "id": "fact-expand-vn-wto-two-dates",
+      "stage": 5,
+      "region": "vn",
+      "topic": "diplomacy",
+      "to": 2007,
+      "dateLabel": "1995–2007",
+      "title": "Nộp đơn gia nhập WTO không đồng nghĩa đã là thành viên",
+      "text": "Việt Nam nộp đơn gia nhập WTO năm 1995, nhưng tư cách thành viên chỉ có hiệu lực từ ngày 11/1/2007. Giữa hai mốc là quá trình đàm phán và hoàn tất hồ sơ.",
+      "sourceIds": [
+        "wto"
+      ],
+      "from": 1995
+    },
+    {
+      "id": "fact-expand-vn-thanglong-2010",
+      "stage": 5,
+      "region": "vn",
+      "topic": "places",
+      "to": 2010,
+      "dateLabel": "Năm 2010",
+      "title": "Di sản còn là công việc gìn giữ của cộng đồng",
+      "text": "Khu trung tâm Hoàng thành Thăng Long được UNESCO ghi danh Di sản thế giới năm 2010. Trong bài học, cộng đồng bảo tồn di sản cũng xuất hiện như một chủ thể góp phần giữ gìn các giá trị văn hóa.",
+      "sourceIds": [
+        "modern-thanglongunesco"
+      ],
+      "from": 2010
+    },
+    {
+      "id": "fact-expand-vn-evfta-treaty",
+      "stage": 5,
+      "region": "vn",
+      "topic": "diplomacy",
+      "to": 2020,
+      "dateLabel": "2019–2020",
+      "title": "EVFTA là một hiệp định, không phải một tổ chức",
+      "text": "EVFTA được ký năm 2019 và có hiệu lực ngày 1/8/2020. Đây là hiệp định thương mại tự do Việt Nam–Liên minh châu Âu; cần phân biệt ký một hiệp định với gia nhập một tổ chức.",
+      "sourceIds": [
+        "evfta"
+      ],
+      "from": 2019
+    },
+    {
+      "id": "fact-expand-world-new-monalisa-theft",
+      "stage": 3,
+      "region": "world",
+      "topic": "culture",
+      "to": 1913,
+      "dateLabel": "1911–1913",
+      "title": "Mona Lisa từng biến mất khỏi Louvre hơn hai năm",
+      "text": "Bức Mona Lisa bị đánh cắp khỏi Louvre ngày 21/8/1911. Theo bảo tàng, vụ việc và cuộc tìm lại bức tranh khiến danh tiếng của nó còn lan rộng hơn.",
+      "sourceIds": [
+        "exp-world-new-monalisa-theft"
+      ],
+      "from": 1911
+    },
+    {
+      "id": "fact-expand-world-new-monalisa-panel",
+      "stage": 5,
+      "region": "world",
+      "topic": "culture",
+      "to": 2005,
+      "dateLabel": "Từ năm 2005",
+      "title": "Mona Lisa được vẽ trên gỗ, không phải vải toan",
+      "text": "Louvre cho biết Mona Lisa được vẽ trên một tấm gỗ dương, vật liệu đã cong và xuất hiện vết nứt theo thời gian. Tủ kính bảo vệ được sử dụng từ năm 2005 còn giúp kiểm soát nhiệt độ và độ ẩm để bảo tồn tác phẩm.",
+      "sourceIds": [
+        "exp-world-new-monalisa-panel"
+      ],
+      "from": 2005
+    },
+    {
+      "id": "fact-expand-world-new-voyager-greetings",
+      "stage": 5,
+      "region": "world",
+      "topic": "science",
+      "to": 1977,
+      "dateLabel": "Năm 1977",
+      "title": "Một chiếc đĩa mang lời chào bằng 55 ngôn ngữ vào vũ trụ",
+      "text": "Hai tàu Voyager mang theo đĩa ghi âm mạ vàng với hình ảnh, âm nhạc và âm thanh từ Trái Đất. Trong bộ lời chào có 55 ngôn ngữ, được chuẩn bị để giới thiệu sự đa dạng của con người.",
+      "sourceIds": [
+        "exp-world-new-voyager-greetings"
+      ],
+      "from": 1977
+    },
+    {
+      "id": "fact-expand-world-new-apollo13",
+      "stage": 4,
+      "region": "world",
+      "topic": "science",
+      "to": 1970,
+      "dateLabel": "Tháng 4/1970",
+      "title": "Khoang đổ bộ Mặt Trăng trở thành nơi trú ẩn trên đường về",
+      "text": "Sau sự cố trên Apollo 13, phi hành đoàn dùng khoang đổ bộ làm nơi hỗ trợ sự sống thay vì xuống Mặt Trăng. Họ cùng đội điều khiển còn chế bộ nối để bộ lọc khí của khoang chỉ huy dùng được trong khoang đổ bộ; cả ba trở về an toàn ngày 17/4/1970.",
+      "sourceIds": [
+        "exp-world-new-apollo13"
+      ],
+      "from": 1970
+    },
+    {
+      "id": "fact-expand-world-new-hodgkin",
+      "stage": 4,
+      "region": "world",
+      "topic": "people",
+      "to": 1964,
+      "dateLabel": "Nobel Hóa học 1964",
+      "title": "Tia X giúp đọc cấu trúc của những phân tử phức tạp",
+      "text": "Dorothy Crowfoot Hodgkin được trao Nobel Hóa học năm 1964 cho việc xác định cấu trúc các chất sinh hóa quan trọng bằng kỹ thuật tia X. Công việc của bà và cộng sự bao gồm cấu trúc penicillin và vitamin B12, cho thấy lịch sử phát hiện thuốc còn có những bước nghiên cứu cấu trúc phân tử.",
+      "sourceIds": [
+        "exp-world-new-hodgkin"
+      ],
+      "from": 1964
+    },
+    {
+      "id": "fact-expand-world-new-maathai",
+      "stage": 5,
+      "region": "world",
+      "topic": "people",
+      "to": 2004,
+      "dateLabel": "Từ năm 1977 · Nobel Hòa bình 2004",
+      "title": "Trồng cây gắn với sinh kế và vai trò của phụ nữ",
+      "text": "Wangari Maathai khởi xướng phong trào Vành đai xanh tại Kenya năm 1977, khuyến khích phụ nữ trồng cây trong cộng đồng. Năm 2004, bà trở thành người phụ nữ châu Phi đầu tiên nhận Nobel Hòa bình, với những đóng góp nối môi trường, dân chủ và hòa bình.",
+      "sourceIds": [
+        "exp-world-new-maathai"
+      ],
+      "from": 1977
+    },
+    {
+      "id": "fact-expand-world-new-malala",
+      "stage": 5,
+      "region": "world",
+      "topic": "people",
+      "to": 2014,
+      "dateLabel": "2013–2014",
+      "title": "Một cuộc vận động vì quyền được đến trường",
+      "text": "Malala Yousafzai và cha đồng sáng lập Malala Fund năm 2013 để vận động cho giáo dục của trẻ em gái. Năm 2014, bà được trao Nobel Hòa bình và trở thành người trẻ nhất nhận giải Nobel Hòa bình theo giới thiệu của Liên Hợp Quốc.",
+      "sourceIds": [
+        "exp-world-new-malala"
+      ],
+      "from": 2013
+    },
+    {
+      "id": "fact-expand-world-new-women1975",
+      "stage": 4,
+      "region": "world",
+      "topic": "society",
+      "to": 1975,
+      "dateLabel": "Ngày 8/3/1975",
+      "title": "Liên Hợp Quốc bắt đầu kỷ niệm 8/3 trong Năm Quốc tế Phụ nữ",
+      "text": "Năm 1975, Liên Hợp Quốc bắt đầu kỷ niệm Ngày Quốc tế Phụ nữ vào 8/3. Phong trào và những ngày vận động cho quyền phụ nữ đã có lịch sử từ trước đó; mốc của Liên Hợp Quốc không phải điểm khởi đầu duy nhất.",
+      "sourceIds": [
+        "exp-world-new-women1975"
+      ],
+      "from": 1975
+    },
+    {
+      "id": "fact-expand-world-new-barcode",
+      "stage": 4,
+      "region": "world",
+      "topic": "society",
+      "to": 1974,
+      "dateLabel": "Ngày 26/6/1974",
+      "title": "Một gói kẹo cao su mở đầu lịch sử quét UPC ở siêu thị",
+      "text": "Ngày 26/6/1974, một gói kẹo cao su Wrigley được quét bằng hệ thống UPC tại siêu thị Marsh ở Troy, Ohio. Hiện vật máy quét được Smithsonian dùng để kể chuyện thay đổi trong thanh toán và quản lý hàng hóa.",
+      "sourceIds": [
+        "exp-world-new-barcode"
+      ],
+      "from": 1974
+    },
+    {
+      "id": "fact-expand-world-new-athens1896",
+      "stage": 3,
+      "region": "world",
+      "topic": "events",
+      "to": 1896,
+      "dateLabel": "Năm 1896",
+      "title": "Olympic hiện đại khởi đầu ở Athens",
+      "text": "Kỳ Thế vận hội hiện đại đầu tiên được tổ chức tại Athens, Hy Lạp, năm 1896. Đây là mốc của phong trào Olympic hiện đại, cần phân biệt với các cuộc thi cổ đại đã tồn tại từ nhiều thế kỷ trước.",
+      "sourceIds": [
+        "exp-world-new-athens1896"
+      ],
+      "from": 1896
+    },
+    {
+      "id": "fact-expand-world-new-chamonix1924",
+      "stage": 3,
+      "region": "world",
+      "topic": "events",
+      "to": 1924,
+      "dateLabel": "Năm 1924",
+      "title": "Olympic mùa đông có một điểm khởi đầu riêng",
+      "text": "Kỳ Olympic mùa đông đầu tiên được tổ chức tại Chamonix, Pháp, năm 1924. Dòng lịch sử Olympic vì thế có hai mốc khởi đầu khác nhau cho các kỳ hiện đại mùa hè và mùa đông.",
+      "sourceIds": [
+        "exp-world-new-chamonix1924"
+      ],
+      "from": 1924
+    },
+    {
+      "id": "fact-expand-world-new-heritage1972",
+      "stage": 4,
+      "region": "world",
+      "topic": "culture",
+      "to": 1972,
+      "dateLabel": "Ngày 16/11/1972",
+      "title": "Một công ước nối bảo tồn văn hóa với thiên nhiên",
+      "text": "UNESCO thông qua Công ước Di sản thế giới ngày 16/11/1972. Văn kiện kết hợp việc bảo vệ di sản văn hóa với bảo tồn thiên nhiên, nên danh sách di sản không chỉ gồm cung điện, đền và thành cổ.",
+      "sourceIds": [
+        "exp-world-new-heritage1972"
+      ],
+      "from": 1972
+    },
+    {
+      "id": "fact-expand-world-new-ipcc1988",
+      "stage": 5,
+      "region": "world",
+      "topic": "government",
+      "to": 1988,
+      "dateLabel": "Năm 1988",
+      "title": "Một cơ chế hợp tác khí hậu do hai tổ chức cùng lập",
+      "text": "IPCC được Chương trình Môi trường Liên Hợp Quốc và Tổ chức Khí tượng Thế giới thành lập năm 1988. Tên đầy đủ là Ủy ban Liên chính phủ về biến đổi khí hậu, gắn việc tổng hợp tri thức khoa học với nhu cầu hợp tác quốc tế.",
+      "sourceIds": [
+        "exp-world-new-ipcc1988"
+      ],
+      "from": 1988
+    },
+    {
+      "id": "fact-expand-world-new-hubble1993",
+      "stage": 5,
+      "region": "world",
+      "topic": "science",
+      "to": 1993,
+      "dateLabel": "Tháng 12/1993",
+      "title": "Hubble được cải thiện thị lực ngay trên quỹ đạo",
+      "text": "Trong chuyến bảo dưỡng đầu tiên năm 1993, các phi hành gia lắp thiết bị quang học hiệu chỉnh COSTAR và máy ảnh mới có hệ quang học bù lỗi. Giải pháp giúp kính Hubble khắc phục vấn đề ảnh mờ mà không phải mang kính trở về Trái Đất.",
+      "sourceIds": [
+        "exp-world-new-hubble1993"
+      ],
+      "from": 1993
+    },
+    {
+      "id": "fact-expand-world-new-deepblue1997",
+      "stage": 5,
+      "region": "world",
+      "topic": "science",
+      "to": 1997,
+      "dateLabel": "Tháng 5/1997",
+      "title": "Một cuộc đấu cờ sáu ván trở thành dấu mốc của máy tính",
+      "text": "Máy tính Deep Blue của IBM thắng trận đấu sáu ván trước nhà vô địch cờ vua Garry Kasparov năm 1997. Dấu mốc này thuộc lịch sử tính toán cho một nhiệm vụ chuyên biệt; không có nghĩa máy tính đã hiểu mọi lĩnh vực như con người.",
+      "sourceIds": [
+        "exp-world-new-deepblue1997"
+      ],
+      "from": 1997
+    },
+    {
+      "id": "fact-expand-world-new-bombe1940",
+      "stage": 3,
+      "region": "world",
+      "topic": "science",
+      "to": 1940,
+      "dateLabel": "Năm 1940",
+      "title": "Giải mã Enigma là công sức của nhiều người và nhiều thế hệ",
+      "text": "Thiết bị Bombe đi vào công việc giải mã tại Bletchley Park năm 1940, gắn với Alan Turing và Gordon Welchman. Lịch sử do bảo tàng giới thiệu còn ghi nhận những nghiên cứu trước chiến tranh của các nhà mật mã Ba Lan, thay vì quy toàn bộ thành quả cho một người.",
+      "sourceIds": [
+        "exp-world-new-bombe1940"
+      ],
+      "from": 1940
+    },
+    {
+      "id": "fact-expand-world-new-lego-wood",
+      "stage": 3,
+      "region": "world",
+      "topic": "culture",
+      "to": 1939,
+      "dateLabel": "Thập niên 1930",
+      "title": "Trước những viên gạch nhựa là đồ chơi bằng gỗ",
+      "text": "Hoạt động làm đồ chơi của Ole Kirk Kristiansen trong thập niên 1930 bắt đầu với các sản phẩm gỗ như ô tô, máy bay và con quay. Tên LEGO được ghép từ hai từ tiếng Đan Mạch mang nghĩa chơi hay, gắn một câu chuyện ngôn ngữ với lịch sử đồ chơi.",
+      "sourceIds": [
+        "exp-world-new-lego-wood"
+      ],
+      "from": 1932
+    },
+    {
+      "id": "fact-expand-world-new-nintendo-cards",
+      "stage": 3,
+      "region": "world",
+      "topic": "culture",
+      "to": 1889,
+      "dateLabel": "Năm 1889",
+      "title": "Nguồn gốc Nintendo nằm ở những lá bài, không phải màn hình",
+      "text": "Năm 1889, Fusajiro Yamauchi bắt đầu sản xuất và bán bài hanafuda tại Kyoto. Hoạt động này nằm ở đầu niên biểu chính thức của Nintendo, rất lâu trước những máy chơi trò chơi điện tử của hãng.",
+      "sourceIds": [
+        "exp-world-new-nintendo-cards"
+      ],
+      "from": 1889
+    },
+    {
+      "id": "fact-expand-world-new-unicef1946",
+      "stage": 4,
+      "region": "world",
+      "topic": "government",
+      "to": 1946,
+      "dateLabel": "Ngày 11/12/1946",
+      "title": "UNICEF ra đời từ nhu cầu cứu trợ trẻ em sau chiến tranh",
+      "text": "Đại hội đồng Liên Hợp Quốc lập UNICEF ngày 11/12/1946 để cung cấp thực phẩm và chăm sóc y tế khẩn cấp cho trẻ em, bà mẹ ở những nước bị chiến tranh tàn phá. Tên gọi ban đầu của tổ chức còn mang dấu ấn của nhiệm vụ cứu trợ khẩn cấp ấy.",
+      "sourceIds": [
+        "exp-world-new-unicef1946"
+      ],
+      "from": 1946
+    },
+    {
+      "id": "fact-expand-world-new-philae2014",
+      "stage": 5,
+      "region": "world",
+      "topic": "science",
+      "to": 2014,
+      "dateLabel": "Ngày 12/11/2014",
+      "title": "Con tàu nhỏ lần đầu chạm xuống một sao chổi",
+      "text": "Tàu đổ bộ Philae của sứ mệnh Rosetta chạm xuống sao chổi 67P/Churyumov–Gerasimenko ngày 12/11/2014. Đây là lần đầu một tàu thăm dò hạ cánh lên bề mặt sao chổi; tín hiệu xác nhận được truyền về qua tàu quỹ đạo Rosetta.",
+      "sourceIds": [
+        "exp-world-new-philae2014"
+      ],
+      "from": 2014
+    }
+  ],
+  "sources": {
+    "exp-world-new-monalisa-theft": {
+      "title": "From the Mona Lisa to The Wedding Feast at Cana",
+      "publisher": "Musée du Louvre",
+      "url": "https://www.louvre.fr/en/explore/the-palace/from-the-mona-lisa-to-the-wedding-feast-at-cana"
+    },
+    "exp-world-new-monalisa-panel": {
+      "title": "From the Mona Lisa to The Wedding Feast at Cana",
+      "publisher": "Musée du Louvre",
+      "url": "https://www.louvre.fr/en/explore/the-palace/from-the-mona-lisa-to-the-wedding-feast-at-cana"
+    },
+    "exp-world-new-voyager-greetings": {
+      "title": "Greetings to the Universe in 55 Different Languages",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/voyager/golden-record-contents/greetings/"
+    },
+    "exp-world-new-apollo13": {
+      "title": "Apollo 13 Launch",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/image-article/apollo-13-launch/"
+    },
+    "exp-world-new-hodgkin": {
+      "title": "Nobel Prize in Chemistry 1964 — Dorothy Crowfoot Hodgkin",
+      "publisher": "International Union of Crystallography",
+      "url": "https://www.iucr.org/what-we-do/awards-and-prizes/nobel-prize/hodgkin"
+    },
+    "exp-world-new-maathai": {
+      "title": "Wangari Maathai — Nobel Peace Prize 2004",
+      "publisher": "Norwegian Nobel Institute",
+      "url": "https://www.nobelpeaceprize.org/laureates/2004"
+    },
+    "exp-world-new-malala": {
+      "title": "Malala Yousafzai — UN Messenger of Peace",
+      "publisher": "United Nations",
+      "url": "https://www.un.org/en/messengers-peace/malala-yousafzai"
+    },
+    "exp-world-new-women1975": {
+      "title": "History of International Women’s Day",
+      "publisher": "United Nations",
+      "url": "https://www.un.org/womenwatch/feature/iwd/history.html"
+    },
+    "exp-world-new-barcode": {
+      "title": "Supermarket Scanner",
+      "publisher": "Smithsonian Institution",
+      "url": "https://www.si.edu/object/supermarket-scanner:nmah_892778"
+    },
+    "exp-world-new-athens1896": {
+      "title": "Olympic Games — Summer and Winter editions",
+      "publisher": "International Olympic Committee",
+      "url": "https://www.olympics.com/ioc/celebrate-olympic-games"
+    },
+    "exp-world-new-chamonix1924": {
+      "title": "Olympic Games — Summer and Winter editions",
+      "publisher": "International Olympic Committee",
+      "url": "https://www.olympics.com/ioc/celebrate-olympic-games"
+    },
+    "exp-world-new-heritage1972": {
+      "title": "The World Heritage Convention",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/convention"
+    },
+    "exp-world-new-ipcc1988": {
+      "title": "History of the IPCC",
+      "publisher": "Intergovernmental Panel on Climate Change",
+      "url": "https://www.ipcc.ch/about/history/"
+    },
+    "exp-world-new-hubble1993": {
+      "title": "Servicing Mission 1 — Hubble",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/hubble/observatory/missions-to-hubble/servicing-mission-1/"
+    },
+    "exp-world-new-deepblue1997": {
+      "title": "Deep Blue",
+      "publisher": "IBM",
+      "url": "https://www.ibm.com/history/deep-blue"
+    },
+    "exp-world-new-bombe1940": {
+      "title": "The Turing–Welchman Bombe",
+      "publisher": "The National Museum of Computing",
+      "url": "https://www.tnmoc.org/bombe"
+    },
+    "exp-world-new-lego-wood": {
+      "title": "The beginning of the LEGO Group",
+      "publisher": "LEGO Group",
+      "url": "https://www.lego.com/en-us/history/articles/b-the-beginning-of-the-lego-group"
+    },
+    "exp-world-new-nintendo-cards": {
+      "title": "Company History",
+      "publisher": "Nintendo",
+      "url": "https://www.nintendo.co.jp/corporate/en/history/index.html"
+    },
+    "exp-world-new-unicef1946": {
+      "title": "Conferences — Children and the establishment of UNICEF",
+      "publisher": "United Nations",
+      "url": "https://www.un.org/en/conferences/children"
+    },
+    "exp-world-new-philae2014": {
+      "title": "Touchdown! Rosetta’s Philae probe lands on comet",
+      "publisher": "European Space Agency",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/rosetta/touchdown-rosetta-s-philae-probe-lands-on-comet"
+    }
+  }
+}

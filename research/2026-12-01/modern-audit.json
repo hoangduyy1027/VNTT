@@ -1,0 +1,211 @@
+{
+  "reviewedScopes": [
+    "All 41 records in periods[3], periods[4], periods[5] (1858–2026).",
+    "All 13 subperiodDefinitions for stages 3/4/5.",
+    "All 13 reading entries at subperiod-reading-data.entries[28:41], including context, government, people/roles, life, outcome and fieldSourceIds.",
+    "All eight stage3/4/5 eventNotes (indices 1–8), including repeated-year matching precision.",
+    "Relevant staticText for period summaries, governments, persons, territory qualifications and social/economic development for stages3/4/5.",
+    "historicalReview source links and periodReviews for stages3/4/5."
+  ],
+  "findings": [
+    {
+      "severity": "citation-gap",
+      "target": "$.periods[5].records[9].sourceIds",
+      "old": "[\"nationalnames\"]",
+      "replacement": "[\"modern-thanglong2010\"]",
+      "reason": "Mốc kỷ niệm 1.000 năm Thăng Long–Hà Nội năm 2010 đúng, nhưng nationalnames là bài về quốc hiệu và kinh đô cổ, không đề cập sự kiện năm 2010. Bài tường thuật đương thời của Cổng TTĐT Chính phủ xác nhận lễ ngày 10/10/2010. Chỉ cần sửa nguồn, giữ nguyên văn mô tả.",
+      "sourceIds": [
+        "modern-thanglong2010"
+      ],
+      "sourceUrls": [
+        "https://baochinhphu.vn/mit-tinh-dieu-binh-dieu-hanh-ky-niem-1000-nam-thang-long-ha-noi-10240164.htm"
+      ]
+    },
+    {
+      "severity": "citation-gap",
+      "target": "$.subperiodDefinitions[5][3].sourceIds",
+      "old": "[\"unification1976\", \"doimoi\"]",
+      "replacement": "[\"asean\", \"wto\"]",
+      "reason": "Mô tả gia nhập ASEAN năm 1995 và WTO năm 2007 đúng. Hai nguồn đang gắn chỉ nói về thống nhất năm 1976 và Đại hội VI năm 1986; không chứng minh các mốc hội nhập này. Dùng trực tiếp nguồn của hai tổ chức đã có trong kho.",
+      "sourceIds": [
+        "asean",
+        "wto"
+      ],
+      "sourceUrls": [
+        "https://asean.org/asean-milestone/",
+        "https://www.wto.org/english/thewto_e/acc_e/a1_vietnam_e.htm"
+      ]
+    },
+    {
+      "severity": "citation-gap",
+      "target": "$.historicalReview.sources.north1979.url (also cited by $.periods[5].records[5], $.subperiod-reading-data.entries[37], $.subperiod-reading-data.eventNotes[7])",
+      "old": "https://bocongan.gov.vn/truyen-thong/longform/cung-ca-nuoc-chien-dau-bao-ve-bien-gioi-to-quoc-va-chong-chien-tranh-pha-hoai-nhieu-mat-cua-cac-the-luc-thu-dich-1750844232",
+      "replacement": "https://nvsk.vnanet.vn/su-kien/cuoc-chien-dau-bao-ve-bien-gioi-phia-bac-1979-2-141783.vna",
+      "reason": "Lời văn hiện tại đúng và cần giữ nguyên. Tuy nhiên bài Bộ Công an đang gắn không nêu ngày 17/2/1979, việc rút quân tháng 3 hay giao tranh kéo dài trong thập niên 1980. Hồ sơ TTXVN nêu cuộc chiến 17/2–18/3/1979 và xung đột kéo dài đến 1989; bài VOV xác nhận rút quân tháng 3 và tiếp diễn tại Vị Xuyên. Có thể thay nội dung nguồn north1979 bằng hồ sơ TTXVN để sửa đồng thời mọi nơi dùng ID này; thêm VOV nếu cần chứng minh riêng việc rút quân.",
+      "sourceIds": [
+        "modern-border1979-vna",
+        "modern-border1979-vov"
+      ],
+      "sourceUrls": [
+        "https://nvsk.vnanet.vn/su-kien/cuoc-chien-dau-bao-ve-bien-gioi-phia-bac-1979-2-141783.vna",
+        "https://vov.gov.vn/cuoc-chien-bao-ve-bien-gioi-phia-bac-de-the-he-tre-hieu-ro-ve-lich-su-dtnew-104439?keyDevice=true"
+      ]
+    },
+    {
+      "severity": "citation-gap",
+      "target": "$.subperiodDefinitions[5][4].description and .sourceIds",
+      "old": "Việt Nam tiếp tục hội nhập, phát triển kinh tế, khoa học, công nghệ và cải thiện đời sống nhân dân.",
+      "replacement": "Từ khi gia nhập WTO năm 2007, Việt Nam tiếp tục mở rộng hợp tác quốc tế; EVFTA có hiệu lực năm 2020 và quan hệ Việt Nam–Hoa Kỳ được nâng lên Đối tác chiến lược toàn diện năm 2023.",
+      "reason": "Các nguồn unification1976 và doimoi không chứng minh diễn biến từ năm 2007 đến nay, nhất là nhận định khái quát về khoa học, công nghệ và cải thiện đời sống. Có thể giữ mô tả nếu bổ sung nguồn kết quả phát triển có thời hạn rõ; phương án thay ở đây giới hạn vào các mốc cố định đã được xác nhận. Khi dùng phương án thay, gắn wto, evfta, us2023. Không biến định hướng tương lai thành thành tựu đã đạt.",
+      "sourceIds": [
+        "wto",
+        "evfta",
+        "us2023"
+      ],
+      "sourceUrls": [
+        "https://www.wto.org/english/thewto_e/acc_e/a1_vietnam_e.htm",
+        "https://www.consilium.europa.eu/en/documents/treaties-agreements/agreement/?DocLanguage=en&id=2019016",
+        "https://xaydungchinhsach.chinhphu.vn/toan-van-tuyen-bo-chung-ve-nang-cap-quan-he-viet-nam-hoa-ky-len-doi-tac-chien-luoc-toan-dien-119230911120518326.htm"
+      ]
+    }
+  ],
+  "sources": {
+    "modern-thanglong2010": {
+      "title": "Mít tinh, diễu binh, diễu hành kỷ niệm 1000 năm Thăng Long - Hà Nội",
+      "publisher": "Báo Điện tử Chính phủ / Cổng thông tin Hà Nội, 10/10/2010",
+      "url": "https://baochinhphu.vn/mit-tinh-dieu-binh-dieu-hanh-ky-niem-1000-nam-thang-long-ha-noi-10240164.htm"
+    },
+    "modern-border1979-vna": {
+      "title": "Cuộc chiến đấu bảo vệ biên giới phía Bắc 1979",
+      "publisher": "Thông tấn xã Việt Nam — Nhân vật và Sự kiện",
+      "url": "https://nvsk.vnanet.vn/su-kien/cuoc-chien-dau-bao-ve-bien-gioi-phia-bac-1979-2-141783.vna"
+    },
+    "modern-border1979-vov": {
+      "title": "Cuộc chiến bảo vệ biên giới phía Bắc: Để thế hệ trẻ hiểu rõ về lịch sử",
+      "publisher": "Đài Tiếng nói Việt Nam, 25/9/2019; dẫn PGS.TS Đinh Quang Hải, Viện trưởng Viện Sử học",
+      "url": "https://vov.gov.vn/cuoc-chien-bao-ve-bien-gioi-phia-bac-de-the-he-tre-hieu-ro-ve-lich-su-dtnew-104439?keyDevice=true"
+    },
+    "modern-rvn1955-frus": {
+      "title": "Despatch From the Ambassador in Vietnam (Reinhardt) to the Department of State, 29 November 1955",
+      "publisher": "U.S. Department of State, Office of the Historian — FRUS 1955–1957, Vietnam, Volume I, document 278",
+      "url": "https://history.state.gov/historicaldocuments/frus1955-57v01/d278"
+    },
+    "modern-premiers-readable": {
+      "title": "Các Thủ tướng tiền nhiệm",
+      "publisher": "Cổng Thông tin điện tử Chính phủ",
+      "url": "https://phamminhchinh.chinhphu.vn/cac-thu-tuong-tien-nhiem.htm"
+    },
+    "asean": {
+      "title": "Việt Nam gia nhập ASEAN, 28/7/1995",
+      "publisher": "ASEAN Secretariat",
+      "url": "https://asean.org/asean-milestone/"
+    },
+    "wto": {
+      "title": "Việt Nam trở thành thành viên WTO ngày 11/1/2007",
+      "publisher": "World Trade Organization",
+      "url": "https://www.wto.org/english/thewto_e/acc_e/a1_vietnam_e.htm"
+    },
+    "evfta": {
+      "title": "EVFTA: ngày có hiệu lực 1/8/2020",
+      "publisher": "Hội đồng Liên minh châu Âu — cơ quan lưu chiểu",
+      "url": "https://www.consilium.europa.eu/en/documents/treaties-agreements/agreement/?DocLanguage=en&id=2019016"
+    },
+    "us2023": {
+      "title": "Tuyên bố chung về Đối tác chiến lược toàn diện Việt Nam–Hoa Kỳ",
+      "publisher": "Cổng Thông tin điện tử Chính phủ",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-tuyen-bo-chung-ve-nang-cap-quan-he-viet-nam-hoa-ky-len-doi-tac-chien-luoc-toan-dien-119230911120518326.htm"
+    }
+  },
+  "retainedQualifications": [
+    "1858 identifies the French–Spanish coalition; 1859 campaign shift and gradual colonial/protectorate formation are retained.",
+    "Đông Du 1905–1909 with 1908 repression and 1909 expulsions is supported by dongdu; distinguish it from Duy Tân and Duy Tân Hội. The 1906 Duy Tân marker is expressly navigational, not an exact inception claim.",
+    "1945 Southern resistance and 19/12/1946 nationwide resistance remain distinct.",
+    "Geneva agreement dated20/7 and final declaration21/7, temporary military line along the described geography, and no national boundary inference remain accurate.",
+    "Quốc gia Việt Nam1949–1955, Việt Nam Cộng hòa from26/10/1955, PRG6/6/1969–1976, and four Paris parties remain accurate.",
+    "1972 is described as a strategic offensive consisting of campaigns; do not collapse it into one campaign.",
+    "30/4/1975 ending the North–South division is distinguished from formal state unification1976 and from actual control of disputed islands.",
+    "March1979 withdrawal does not imply an end to all border clashes; this qualification is correct despite needing a better source link.",
+    "UN20/9/1977; ASEAN28/7/1995; WTO11/1/2007 after2006 approval; EVFTA1/8/2020 distinct from EVIPA are all retained.",
+    "The2024 record is explicitly kind=overview and disclaims simultaneous annual events and unverified later years. The post2007 reading outcome says the period continues, not that its future targets have been reached.",
+    "1945 and1975 stage4 eventNotes have recordLabel disambiguation, preventing September1945 context from attaching to August/September2 and April30 context from attaching to the spring campaign record. Other year-only notes in these stages each correspond to a unique record."
+  ],
+  "checkedClaims": [
+    {
+      "scope": "1858–1884",
+      "result": "Dates and sequence consistent with institutional archives/museum accounts: September1858 coalition attack;1859GiaĐịnh;1862eastern provinces;1867western provinces;1873Hanoi;1883/84protectorates. Colonial source supports1862 and1884 but is not a detailed narrative of1867/1873; museum accounts corroborate the latter.",
+      "urls": [
+        "https://www.archives.org.vn/gioi-thieu-tai-lieu-nghiep-vu/ky-ii-dia-gioi-hanh-chinh-viet-nam-thoi-ky-thuoc-dia-phap.htm",
+        "https://baotanglichsu.vn/VI/Articles/3096/7427/lich-su-quan-he-viet-nam-trung-quoc-the-ky-xix-the-che-trieu-cong-thuc-va-hu.html"
+      ]
+    },
+    {
+      "scope": "1885–1945 people/life",
+      "result": "HàmNghi/CầnVương, PhanBộiChâu/ĐôngDu, PhanChâuTrinh/DuyTân, colonial workers, NguyễnVănCừ/DânChúng, NguyễnÁiQuốc/May1941ViệtMinh, famine and grain-store mobilization all have institutional support. Avoid importing the famine article’s more sweeping end-of-famine causal claims: input uses a narrower formulation.",
+      "sourceIds": [
+        "canvuong",
+        "dongdu",
+        "duytan",
+        "modern-colonialsociety",
+        "modern-democraticpress",
+        "modern-vietminh1941",
+        "modern-famine1945"
+      ]
+    },
+    {
+      "scope": "1945–1975 diplomacy/governments",
+      "result": "Primary FRUS texts support Geneva qualifications; UNTreatyCollection confirms fourParis parties and27/1/1973. PRG museum history confirms6/6/1969 and NguyễnThịBình’s foreign-minister/signatory role. Alternate FRUS primary document confirms Diệm proclaimed a republic26/10/1955.",
+      "urls": [
+        "https://history.state.gov/historicaldocuments/frus1952-54v16/d1035",
+        "https://history.state.gov/historicaldocuments/frus1952-54v16/d1038",
+        "https://treaties.un.org/Pages/showDetails.aspx?objid=080000028010e206",
+        "https://history.state.gov/historicaldocuments/frus1955-57v01/d278"
+      ]
+    },
+    {
+      "scope": "1968/1972/1975military",
+      "result": "military1945 has substantive text for the Tet offensive, three main1972campaign axes, TâyNguyên opening1975offensive and subsequent Huế/ĐàNẵng/HồChíMinh campaigns. No unsupported precise day was added.",
+      "sourceIds": [
+        "military1945"
+      ]
+    },
+    {
+      "scope": "1976 elections/1986 renewal/official roles",
+      "result": "unification1976 directly confirms TrườngChinh election-council chair and PhạmHùng deputy; doimoi directly confirms TrườngChinh’s political report and NguyễnVănLinh’s election. Readable GovernmentPortal predecessor page supports historical premierships of PhạmVănĐồng, VõVănKiệt and PhanVănKhải.",
+      "sourceIds": [
+        "unification1976",
+        "doimoi",
+        "modern-premiers-readable"
+      ]
+    },
+    {
+      "scope": "life1936–2007",
+      "result": "Reading descriptions stay within supporting documents: French/Vietnamese public newspapers, wartime literacy/education, northern production/support,1973recovery, ration coupons,1988Nghịquyết10 and ASEAN export basket. ASEANtrade2007report explicitly compares1995 with2006 and lists rice,textiles,seafood,electroniccomponents, so its use for1995–2007 is justified.",
+      "sourceIds": [
+        "modern-democraticpress",
+        "modern-wartimeeducation",
+        "modern-northernsociety",
+        "modern-recovery1973",
+        "modern-rationing",
+        "modern-khoan10",
+        "modern-aseantrade"
+      ]
+    },
+    {
+      "scope": "2007onward",
+      "result": "UNESCO confirms2010inscription. WTO,EUdepositary and2023jointstatement support fixed integration events. No named incumbent claim appears in the current-period people fields. Generic static development wording contains no numbers or specific annual achievement that would justify inventing a correction.",
+      "urls": [
+        "https://whc.unesco.org/en/list/1328/",
+        "https://www.wto.org/english/thewto_e/acc_e/a1_vietnam_e.htm",
+        "https://www.consilium.europa.eu/en/documents/treaties-agreements/agreement/?DocLanguage=en&id=2019016",
+        "https://xaydungchinhsach.chinhphu.vn/toan-van-tuyen-bo-chung-ve-nang-cap-quan-he-viet-nam-hoa-ky-len-doi-tac-chien-luoc-toan-dien-119230911120518326.htm"
+      ]
+    }
+  ],
+  "limitations": [
+    "This is a research-only content/source-support audit. No repository files were changed; UI event-note matching was assessed from data keys rather than executed.",
+    "The retired state.gov rvn1955 URL returned technical difficulties/forbidden during this check. The date was independently confirmed in a primary FRUS document supplied as modern-rvn1955-frus; this transient access failure alone is not treated as a factual error.",
+    "modern-premiers main landing page exposed no list in the text extractor. Historical roles were corroborated on the GovernmentPortal predecessor page supplied as modern-premiers-readable.",
+    "Some long institutional pages first returned navigation-only excerpts; targeted finds and official-domain search results were used to inspect substantive passages. No claim is inferred from menu or footer current dates.",
+    "No new false date, person-role or substantive military/diplomatic claim was identified beyond the citation-support issues listed. This does not assert that every viewpoint or omission in a short national-history teaching summary is exhaustive."
+  ]
+}
